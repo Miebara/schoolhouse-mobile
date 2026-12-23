@@ -84,11 +84,46 @@ def add_page_numbers(section):
 
 add_page_numbers(doc.sections[0])
 
-INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)")
+INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\[\^[\w-]+\])")
+
+# citations: [^key] becomes a superscript number, restarting in each file
+SRC = {}
+for _f in sorted(glob.glob(BASE + "/sources/*.md")):
+    for _l in open(_f, encoding="utf-8"):
+        _m = re.match(r"\[\^([\w-]+)\]: (.+)", _l)
+        if _m: SRC[_m[1]] = _m[2].strip()
+cited, chapter_notes, last_h1 = {}, [], {"t": ""}
+
+def add_link(par, url):
+    rid = par.part.relate_to(url, "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink", is_external=True)
+    h = OxmlElement("w:hyperlink"); h.set(qn("r:id"), rid)
+    r = par.add_run(url); r.font.size = Pt(8.5); r.font.color.rgb = RGBColor(0x1F, 0x4E, 0x99)
+    h.append(r._r); par._p.append(h)
+
+def emit_notes():
+    if not chapter_notes: return
+    page_break()
+    h = doc.add_heading(level=1); h.add_run("Sources by Chapter")
+    for title, notes in chapter_notes:
+        h = doc.add_heading(level=2); h.add_run(title)
+        for key, n in notes.items():
+            p = doc.add_paragraph()
+            p.paragraph_format.left_indent = Inches(0.3); p.paragraph_format.first_line_indent = Inches(-0.3)
+            p.paragraph_format.space_after = Pt(3); p.paragraph_format.line_spacing = 1.0
+            p.add_run(f"{n}. ").font.size = Pt(8.5)
+            for tok in re.split(r"(https?://\S+)", SRC.get(key, "MISSING SOURCE " + key)):
+                if tok.startswith("http"): add_link(p, tok)
+                elif tok: p.add_run(tok).font.size = Pt(8.5)
 
 def add_runs(par, text):
+    prev_cite = False
     for tok in INLINE.split(text):
         if not tok:
+            continue
+        was, prev_cite = prev_cite, tok.startswith("[^")
+        if tok.startswith("[^"):
+            k = tok[2:-1]; n = cited.setdefault(k, len(cited) + 1)
+            r = par.add_run(("," if was else "") + str(n)); r.font.superscript = True
             continue
         if tok.startswith("**") and tok.endswith("**"):
             r = par.add_run(tok[2:-2]); r.bold = True
@@ -168,6 +203,8 @@ for fname in files:
         if m:
             fig_entries.append(m.group("cap"))
 
+if SRC: toc_entries.append("Sources by Chapter")
+
 def emit_contents():
     page_break()
     h = doc.add_heading(level=1); h.add_run("Contents")
@@ -199,6 +236,7 @@ contents_done = False
 for fname in files:
     lines = open(f"{BASE}/{fname}", encoding="utf-8").read().splitlines()
     buf, i = [], 0
+    cited = {}; note_title = ""
     while i < len(lines):
         line = lines[i]
         s = line.strip()
@@ -218,6 +256,7 @@ for fname in files:
         if s.startswith("# "):
             flush_para(buf)
             title = s[2:].strip()
+            if not title.startswith("PART") and not note_title: note_title = title
             if not first_heading:
                 if not contents_done:
                     emit_contents()
@@ -257,6 +296,9 @@ for fname in files:
             buf.append(line)
         i += 1
     flush_para(buf)
+    if cited:
+        chapter_notes.append(("Front matter" if fname.startswith("00") else "Back matter" if fname.startswith("99") else note_title, cited))
+emit_notes()
 
 doc.save(OUT)
 print("saved", OUT)
