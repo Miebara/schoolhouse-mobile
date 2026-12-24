@@ -29,7 +29,8 @@ def box(name, x0, x1, y0, y1, z0, z1, m, uv=None, bev=0.):
     if bev:
         b = o.modifiers.new("b", "BEVEL"); b.width = bev; b.segments = 4; b.harden_normals = False
     return o
-cover = bpy.data.images.load(FRONT); black = (.0085, .0082, .0078)
+cover = bpy.data.images.load(FRONT)
+_p = np.array(cover.pixels[:3]); black = tuple(np.where(_p > .04045, ((_p + .055) / 1.055) ** 2.4, _p / 12.92))      # the cloth takes the colour of the cover
 Mc, Mb = mat("cover", black, .42, cover), mat("cloth", black, .42)
 # front board, with the shallow hinge groove of a hardback beside the spine
 R = .035; prof = [(0, BD), (0, R)] + [(R - R * math.cos(a), R - R * math.sin(a)) for a in np.linspace(.3, math.pi / 2, 5)]
