@@ -91,23 +91,13 @@ Sahara. The herald was given a hut and a salary, and the upkeep of the
 camel went into the budget. When the animal died in 1958 public money
 was approved for another.[^ch01-decker]
 
-It is a charming story, and it is also a record of a safety system. Two
-people had died, a cause was understood, a man was given a duty and a
-budget line kept him there. Later chapters of this book will describe
-airports with far more equipment that could not say as much.
-
-In 1937 the Public Works Department was told to build a chain of
-aerodromes, beginning with twenty four. Few were finished before the
-war. The main runways were about 3,000 feet long and some fields were
-lit at night by oil lamps in clay pots.[^ch01-decker]
-
 ## The road to Cairo
 
-The war finished what the Public Works Department had begun. In June
-1940 Italy entered the war and the Mediterranean became too dangerous
-for British supply ships. The other sea route, around the Cape of Good
-Hope, took three to four months.[^ch01-fpif] So the Royal Air Force
-turned to the line that Coningham had flown.
+The war gave Nigeria its real runways. In June 1940 Italy entered the
+war and the Mediterranean became too dangerous for British supply ships.
+The other sea route, around the Cape of Good Hope, took three to four
+months.[^ch01-fpif] So the Royal Air Force turned to the line that
+Coningham had flown.
 
 On 5 September 1940 the first crated Hurricanes and Blenheims reached
 Takoradi in the Gold Coast, now Ghana. They were unpacked, bolted
@@ -116,9 +106,7 @@ September. The journey took about six days, with a stop at Lagos, and
 some pilots steered by the burned wrecks of aircraft that had gone
 before them.[^ch01-fpif] An anniversary statement by the Royal Air
 Force, issued in about 1950, said that more than 5,000 aircraft had used
-the route.[^ch01-rafweb] Another account counts over 4,500 British
-machines assembled at Takoradi by June 1943, and 2,200 more arriving
-from the United States.[^ch01-fpif]
+the route.[^ch01-rafweb]
 
 From 1941 the Americans came too. Pan American Airways was contracted to
 run a transport line across Africa, with stations at Lagos, Kano and
@@ -150,15 +138,15 @@ On the side of each aircraft was a green elephant with wings, whose name
 was Skypower.[^ch01-waac]
 
 The new corporation did something the empire routes had not done. It
-connected Nigerian towns to one another at a price that some Nigerians
-could pay. In 1951 a cheap service from Lagos to Kano took four hours,
-against almost two days by rail, and cost three pounds less than the
-train.[^ch01-waac] The airline carried 13,813 passengers in its year to
-1949 and 73,473 in its year to 1958.[^ch01-decker]
+connected Nigerian towns to one another. In 1951 a cheap service from
+Lagos to Kano took four hours, against almost two days by rail, and cost
+three pounds less than the train.[^ch01-waac] The airline carried 13,813
+passengers in its year to 1949 and 73,473 in its year to
+1958.[^ch01-decker]
 
-A common view of colonial aviation is that it only looked outward and
-left nothing for the interior. The passenger figures do not support
-that.
+The figures cover all four colonies and do not say who the passengers
+were, so they cannot show how many Nigerians flew. They do show that the
+airline was more than a feeder for the route to London.
 
 ## The wing in the forest
 
@@ -187,16 +175,26 @@ in Nigeria "has decided to publish the Report of the Board of
 Investigation, and this will be done as soon as
 possible".[^ch01-hansard]
 
-It was published within months.[^ch01-waac] The idea that secrecy about
-crashes was simply inherited from the British does not survive this
-case. In 1955 a crash in Nigeria was investigated in days, explained in
-public and followed by the grounding of every sister aircraft.
+It was published within months.[^ch01-waac] A crash in Nigeria had been
+investigated in days, explained in public and followed by the grounding
+of every sister aircraft.
 
-The same answer also showed what the system rested on. For eight years,
-Lennox-Boyd said, a surveyor of the British board had been employed in
-Lagos to make sure the aircraft were kept to the standards of the United
-Kingdom.[^ch01-hansard] The oversight was real. The man who carried it
-out belonged to an institution in another country.
+Openness did not mean that every warning was taken up. On 24 June 1956
+an Argonaut of the British Overseas Airways Corporation took off from
+Kano beside a thunderstorm. At about 250 feet the wind reversed, the
+aircraft lost its speed and it came down among trees. Of the 45 people
+on board 32 died. The Nigerian board asked for an international
+committee to study the danger of taking off and landing near
+thunderstorms. London answered that a great deal was known already and
+that "the real problem is to apply the known lessons".[^ch01-argonaut]
+Half a century later a storm at the end of a Nigerian runway would kill
+the Sultan of Sokoto.
+
+The answer in the Commons also showed what the system rested on. For
+eight years, Lennox-Boyd said, a surveyor of the British board had been
+employed in Lagos to make sure the aircraft were kept to the standards
+of the United Kingdom.[^ch01-hansard] The man who carried out the
+oversight belonged to an institution in another country.
 
 ## Five men go to Hamble
 
@@ -226,10 +224,6 @@ no single African holding the rank of a senior staff," he wrote. They
 had been told by deeds and actions "that we African pilots were not
 wanted".[^ch01-decker]
 
-Which of these men was the first Nigerian pilot is still argued over.
-Hayes held the earliest licence. Some colleagues counted Orimoloye
-instead, because the father of Hayes was Welsh.[^ch01-decker]
-
 ## What independence inherited
 
 The regional airline ended before the empire did. Ghana, independent
@@ -256,10 +250,8 @@ department inside a ministry and would stay there until
 1990.[^ch01-ncaa] The British surveyor who had certified the fleet since
 the 1940s answered to London.[^ch01-hansard]
 
-I read that inheritance as better than the bitter version of the story
-allows and more fragile than the proud one admits. The runways, the
-schools and the habits were there. The question was who would keep them,
-and with what authority to refuse. On 1 May 1961 the government bought
-out its British partners and owned the airline outright.[^ch01-decker]
-The body that would have to tell that airline no was a department of the
-same government.[^ch01-ncaa]
+The runways, the schools and the habits were there. The question was who
+would keep them, and with what authority to refuse. On 1 May 1961 the
+government bought out its British partners and owned the airline
+outright.[^ch01-decker] The body that would have to tell that airline no
+was a department of the same government.[^ch01-ncaa]

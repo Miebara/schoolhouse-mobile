@@ -30,14 +30,9 @@ ambulance, no fast rescue vehicle and no radios. It was meant to have
 120 men and had 46.[^ch03-ph87] The accident could be survived, the
 report said, "only because there was no fire outbreak".[^ch03-ph87]
 
-The report went to the minister on 16 February 1988.[^ch03-ph87]
-Eighteen years after that evening, on 10 December 2005, a jet of
-Sosoliso Airlines came down in rain beside the same runway and burned.
-The investigators found that the fire cover at Port Harcourt lacked a
-standard ambulance, a rapid intervention vehicle and enough trained
-people.[^ch03-sosoliso] That story belongs to Chapter 8. This chapter is
-about how a country could be told in 1988 and still be in the same
-position in 2005.
+The report went to the minister on 16 February 1988.[^ch03-ph87] The
+airport had been told. Seventeen years later another jet would come down
+in the rain beside the same runway, and this time there would be a fire.
 
 ## A company paid in the wrong money
 
@@ -56,9 +51,13 @@ settle what they owe one another. That year its debts were put at about
 250 million dollars.[^ch03-wiki]
 
 It would be easy to stop there and blame the exchange rate. The trouble
-was older. A military government took power on the last day of 1983 and
-sent in Group Captain Bernard Banfa, who found about 10,000
-staff.[^ch03-decker][^ch03-wiki] The fleet a year later numbered 22
+was older. Nigeria lived on oil. Between 1980 and 1983 the value of its
+exports fell from about 26 billion dollars to about 10 billion, and by
+1986 it was about 5 billion.[^ch03-wbexports] An airline that bought its
+aircraft, fuel and spare parts in dollars could hardly have escaped,
+whoever ran it. A military government took power on the last day of 1983
+and sent in Group Captain Bernard Banfa, who found about 10,000
+staff.[^ch03-decker][^ch03-wiki] In March 1985 the fleet numbered 22
 aircraft.[^ch03-wiki] Banfa cut hard. Among those he dismissed was the
 president of the pilots and engineers association, Captain Augustine
 Okon, who went away and founded a private airline called
@@ -70,6 +69,17 @@ would pay bribes. "I felt like closing down the place," he
 said.[^ch03-decker] In December 1988 another 3,000 people were
 dismissed, a third of the workforce.[^ch03-wiki] Four of the seven chief
 executives who came after 1983 lasted about a year each.[^ch03-decker]
+
+The aircraft were being lost as well. On 28 November 1983 a Fokker of
+the airline went on down through fog at Enugu, below the height at which
+it should have turned away, with the landing aid reported out of
+service. Of the 72 people on board 53 died. In January 1987 a DC-10 on a
+training flight ran off the end of the runway at Ilorin and burned. The
+nine crew got out, and the report blamed the solidly built supports of
+the approach lights for the fire and spoke of the "shoddy performance of
+the airport fire services". On 13 November 1995 a Boeing 737 landed far
+down the runway at Kaduna, skidded and burned, and eleven were
+killed.[^ch03-baaa]
 
 ## The private airlines
 
@@ -93,38 +103,23 @@ Authority, began work only on 1 January 2000.[^ch03-ncaa] Chris Aligbe,
 a former Nigeria Airways manager who has written about that period, says
 that ministers took decisions on airworthiness without asking their own
 inspectors.[^ch03-aligbe] His is one account and some of those he
-criticises may dispute it. The dates are not in dispute. In the busiest
-ten years private aviation had yet seen, Nigeria changed its regulator
-three times.
+criticises may dispute it. In the busiest ten years private aviation had
+yet seen, Nigeria changed its regulator three times.
 
-## Was there radar
+## Half a radar
 
-It is often said that Nigeria had no radar in those years. The truth is
-untidier. There were six radar stations. Decker, writing from industry
-sources, says that between 1980 and the late 1990s all were out of
-action except the one at Lagos, which worked in fits, with three of its
-display screens faulty. In 1992 the distance and direction beacons at
-Lagos were out too.[^ch03-decker] Another Nigerian scholar goes further
-and writes that before 1999 all six had been grounded.[^ch03-omoleke]
-That cannot be right for every day, because on 7 November 1996 a
-controller called Lagos Radar identified an ADC Boeing 727 forty one
-miles out and gave it headings to steer. It crashed minutes later with
-144 people aboard, and the investigators put the immediate cause on the
-untidy way the radar controller had separated two aircraft.[^ch03-adc]
-That flight is the subject of Chapter 6.
+There were six radar stations. Decker, writing from industry sources,
+says that between 1980 and the late 1990s all were out of action except
+the one at Lagos, which worked in fits, with three of its display
+screens faulty. In 1992 the distance and direction beacons at Lagos were
+out too.[^ch03-decker]
 
 So there was a radar at Lagos that sometimes worked, watched by people
-who could not be sure of it. In November 1996, twenty days after the
-crash, the world association of airline pilots warned publicly about the
-skies over Africa. The United Nations aviation agency agreed that air
-traffic control was critically deficient in all but seven states on the
-continent. Nigeria was not among the seven.[^ch03-flight96] It was not
-only an African list. In 1998 the same pilots put Lagos and Port
-Harcourt on a register of deficient airports that also included San
-Francisco.[^ch03-sfgate]
-
-Full radar coverage of the country was contracted in 2003 and
-commissioned in October 2010.[^ch03-tracon]
+who could not be sure of it. In November 1996 the world association of
+airline pilots warned publicly about the skies over Africa. The United
+Nations aviation agency agreed that air traffic control was critically
+deficient in all but seven states on the continent. Nigeria was not
+among the seven.[^ch03-flight96]
 
 ## The women in the cockpit
 
@@ -153,14 +148,9 @@ for want of equipment.[^ch03-decker]
 
 Hadiza Lantana Oboh took the other road. She was flying as a first
 officer on the Boeing 737s of Nigeria Airways by 1984 and is remembered
-as the only woman pilot the airline ever employed. On 8 February 1998
-she was murdered at her home in Lagos. People who worked in her house
-were charged. Two were given bail and vanished, according to later
-accounts, and I have found no report of a
-conviction.[^ch03-oboh][^ch03-obohville] Twenty years after her death
-another Nigerian woman, Adeola Sowemimo, who had started at a domestic
-airline, joined Qatar Airways to fly its long distance
-jets.[^ch03-sowemimo]
+as the only woman pilot the airline ever employed. She was murdered at
+her home in Lagos on 8 February 1998, and no conviction has been
+reported.[^ch03-oboh][^ch03-obohville]
 
 ## Flight 470
 
@@ -244,8 +234,8 @@ neither.[^ch03-makpo]
 ## The last aircraft
 
 The rest of the story of Nigeria Airways can be told in numbers of
-aircraft. There were 32 in 1984 and three by October 2000. In May 2003
-one Boeing 737 was fit to fly.[^ch03-wiki]
+aircraft. One count gives 32 in 1984, and there were three by October
+2000. In May 2003 one Boeing 737 was fit to fly.[^ch03-wiki]
 
 In January 2002 the airline announced that it was dismissing 1,000 of
 its 2,300 employees and promised that they would have their money within
@@ -281,10 +271,9 @@ In 2008 the government paid some of them pension arrears worth five
 years.[^ch03-guardian17] Then there was silence again. The unions had
 negotiated a single final payment for each worker, calculated on twenty
 five years of salary, and put the total at 78 billion
-naira.[^ch03-sun26] A list of 5,909 names was drawn up. In 2016 the
-audit office of the finance ministry examined the claims and arrived at
-almost the same total, 78.3
-billion.[^ch03-guardian17][^ch03-guardian18b] In September 2017 the
+naira.[^ch03-sun26] In 2016 the audit office of the finance ministry
+examined the claims and arrived at almost the same
+total.[^ch03-guardian17][^ch03-guardian18b] In September 2017 the
 cabinet approved 45 billion.[^ch03-guardian18a] That gap between what
 was calculated and what was approved is the root of every argument
 since.
@@ -294,7 +283,7 @@ chairman of their Elders Forum gave reporters the names of colleagues
 who had died within a week. One was a Captain
 Akintaju.[^ch03-vanguard18] A Captain Akintaju had been in the first
 class of the federal flying school in 1961, one of seven chosen from
-nineteen.[^ch03-decker] I cannot prove that they are the same man.
+nineteen.[^ch03-decker] They may be the same man.
 
 The approved money did not come either. On 6 February 2018 pensioners
 blocked the road to Lagos airport for hours. One of their colleagues had
@@ -311,16 +300,13 @@ administration".[^ch03-guardian18b] In October the old staff queued at
 the airport in batches of up to 600 a day with their letters of
 appointment, confirmation, promotion and retirement. Relatives of the
 dead came too. Seun Wright, whose mother had been an engineer with the
-airline, said that more than 150 names had been left off the list. A
-leader of the retirees expected the balance within six
-months.[^ch03-punch18]
+airline, said that more than 150 names had been left off the list.
 
-It took more than a year to begin.[^ch03-ind19] In September 2021 the
-government side declared the matter closed, and Nzene agreed. "We have
-been cleared," he said.[^ch03-metric21] Many of those he spoke for did
-not agree. Seven months later a group of them asked the regulator to
-refuse a licence to the proposed new national airline until they were
-paid the other 33 billion.[^ch03-guardian22]
+In September 2021 the government side declared the matter closed, and
+Nzene agreed. "We have been cleared," he said.[^ch03-metric21] Many of
+those he spoke for did not agree. Seven months later a group of them
+asked the regulator to refuse a licence to the proposed new national
+airline until they were paid the other 33 billion.[^ch03-guardian22]
 
 In June 2025 President Bola Tinubu approved a final 36 billion
 naira.[^ch03-sun26] A year went by. Between 16 and 18 June 2026 four
@@ -336,36 +322,29 @@ and cleared another 600, at a total of 18 billion naira. "Some have
 grown old waiting," he said. He told them it was an entitlement and not
 a favour, and he apologised.[^ch03-thisday26][^ch03-businessday26] Then
 he was asked about inflation. The sums would be paid as documented, he
-said, with nothing added for the years.[^ch03-thisday26] Spread evenly,
-18 billion naira among 2,700 people is a little under 6.7 million each.
-A newspaper abroad valued the whole payment at 13.6 million
-dollars.[^ch03-riotimes]
+said, with nothing added for the years.[^ch03-thisday26] A newspaper
+abroad valued the whole payment at 13.6 million dollars.[^ch03-riotimes]
+The delay had eaten the money. The 45 billion that the cabinet approved
+in 2017 was worth about 147 million dollars at the official rate of that
+year. At the rate of September 2026 the same sum was worth about 34
+million.[^ch03-wbfx]
 
-On 19 October a further 4.04 billion went to 600 more, which brought the
-number paid to 3,300.[^ch03-finance][^ch03-punch26] At the end of that
-month families of the dead were still standing in line at Lagos airport
-to prove who they were.[^ch03-guardianoct] BusinessDay asked the
-government to publish how many people remained unpaid, how much they
-were owed and by when it would be settled.[^ch03-bdeditorial] The
-figures given by others range from 4,000 to more than
-6,000.[^ch03-guardianoct][^ch03-guardianjun] Some of that difference may
-be people paid in earlier rounds.
+By 19 October the number paid had reached
+3,300.[^ch03-finance][^ch03-punch26] The former workers have put the
+number still waiting at anything from 4,000 to more than 6,000.
+BusinessDay asked the government to publish a
+figure.[^ch03-guardianoct][^ch03-guardianjun][^ch03-bdeditorial]
 
-Nor does anyone agree on the dead. The former workers have said about
-600, 700, over 900 and more than
-2,000.[^ch03-sun26][^ch03-guardian17][^ch03-vanguard18][^ch03-guardian22]
-In September 2026 one union chairman said over 3,000.[^ch03-leadership]
-I have not found an official count.
+Nor does anyone agree on the dead. Over the years the former workers
+have given totals from about 600 to more than 2,000, and in September
+2026 one union chairman said over
+3,000.[^ch03-sun26][^ch03-guardian17][^ch03-guardian22][^ch03-leadership]
+There is no official count.
 
-This belongs in a book about safety. An engineer who signs for an
-aircraft is trusting that the institution behind the signature will keep
-its word to him. For more than twenty years everyone who worked at a
-Nigerian airport could see on the airport road what the word of the
-state had been worth. I cannot measure what that did to the decision of
-a young engineer to stay or to go. I would be surprised if it did
-nothing.
+An engineer who signs for an aircraft is trusting that the institution
+behind the signature will keep its word to him. For more than twenty
+years everyone who worked at a Nigerian airport could see on the airport
+road what the word of the state had been worth.
 
-The chapters that follow go back to the year when the national airline
-still had a fleet and hired other aircraft to carry its
-pilgrims.[^ch03-wiki] The first of them begins in July 1991, on a runway
-at Jeddah.
+At the end of October 2026 families of the dead were still standing in
+line at Lagos airport to prove who they were.[^ch03-guardianoct]
