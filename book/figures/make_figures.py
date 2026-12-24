@@ -584,9 +584,9 @@ def fig_approach():
 def fig_cycle():
     import numpy as np
     fig, ax = plt.subplots(figsize=(5.6, 3.7))
-    items = [(0, 1.45, "Look for danger", "reports, inspections, near misses"),
+    items = [(0, 1.45, "Look for danger", "reports and inspections"),
              (2.5, 0, "Judge it", "how bad, and how likely"),
-             (0, -1.45, "Act on it", "somebody named must answer"),
+             (0, -1.45, "Act on it", "a named person answers"),
              (-2.5, 0, "Check that it worked", "and look again")]
     for x, y, a, b in items:
         ax.add_patch(FancyBboxPatch((x - 1.75, y - .38), 3.5, .76, boxstyle="round,pad=0,rounding_size=0.12",
