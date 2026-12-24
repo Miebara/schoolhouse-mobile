@@ -1,12 +1,12 @@
 # Chapter 6. Descent into the Lagoon
 
-On the afternoon of 7 November 1996 a man named Ogungbamila was fishing
-with his son in the lagoon near the village of Oriba, east of Lagos.
-Aircraft went over all the time and he paid no attention to the sound of
-one. Without any warning the water around him heaved. His canoe almost
-turned over. While he was fighting to keep it upright he heard an
-explosion, and then another, from a point about a hundred yards
-away.[^ch06-report]
+A man named Ogungbamila was fishing with his son in the lagoon near the
+village of Oriba, east of Lagos. Aircraft went over all the time and he
+paid no attention to the sound of one. It was the afternoon of 7
+November 1996. Without any warning the water around him heaved and his
+canoe almost turned over, and while he was fighting to keep it upright
+he heard an explosion, and then another, from a point about a hundred
+yards away.[^ch06-report]
 
 After a few seconds the water was calm again. There was nothing on it,
 no wing and no tail. He told investigators that he suspected an aircraft
@@ -16,9 +16,9 @@ home.[^ch06-report]
 
 He was the nearest witness to the death of 144 people, and he had not
 seen it. Nobody in the villages had. The person who came closest to
-seeing was in a room at the airport in Lagos, 32 nautical miles away. A
-radar controller was watching a label with the number of the flight
-beside it. He said that it dropped off his screen.[^ch06-report]
+seeing was in a room at the airport in Lagos, 32 nautical miles away,
+where a radar controller was watching a label with the number of the
+flight beside it. He said that it dropped off his screen.[^ch06-report]
 
 ## The best in the country
 
@@ -35,8 +35,8 @@ study of the Niger Delta set up by Shell, in protest at the execution of
 the activist Ken Saro-Wiwa. A colleague at Yale called him the leading
 political scientist in Africa "and its most courageous".[^ch06-yale]
 Another passenger was Feniobu Ajumogobia, who had once been acting
-principal of the Kings College school in Lagos. He was 82, and was on
-his way to see his family.[^ch06-randle]
+principal of the Kings College school in Lagos. At 82, he was on his way
+to see his family.[^ch06-randle]
 
 The airline had a good name. In 1995 it had been rated the best in
 Nigeria, partly because nobody had ever died on it.[^ch06-ap] Its former
@@ -53,9 +53,9 @@ regulation required it.[^ch06-report] It works by itself, without any
 help from the ground.[^ch06-skybrary]
 
 There were four men in the cockpit. The captain was Dafe Sama, an
-instructor on the 727. Babajide Afonja was the first officer. The man
-flying was Lawrence Usen, a former air force pilot in the last part of
-his training. The flight engineer was named
+instructor on the 727, and the first officer was Babajide Afonja. The
+man flying was Lawrence Usen, a former air force pilot in the last part
+of his training. The flight engineer was named
 Folorunsho.[^ch06-ukim][^ch06-report] The voice recorder caught Sama
 teasing a colleague from the cabin, who had come to say that there was
 no juice left.[^ch06-report]
@@ -70,9 +70,8 @@ heights where this story takes place, is 1,000 feet up and down. Where
 there is radar it is about five nautical miles across, and less where
 the equipment is good enough.[^ch06-separation] Two jets flying towards
 each other can use up five miles in well under a minute. So the work is
-done in advance. A good controller is not dodging collisions. He is
-arranging the traffic so that no two aircraft will want the same piece
-of sky.
+done in advance, and a good controller arranges the traffic so that no
+two aircraft will want the same piece of sky.
 
 Lagos had two sets of controllers for arriving traffic. Approach control
 worked by radio, from the positions that pilots reported. Radar control
@@ -90,37 +89,37 @@ giving false positions in order to get ahead of others in the
 queue.[^ch06-report]
 
 At about two minutes to five the radar controller finished with another
-727. This was Triax Airlines Flight 185, which had just left for Enugu.
-He told it that it was ten miles east of the field, that radar service
-was ended, and that it should call approach. The Triax crew were still
-climbing, and still well inside the area that he was supposed to watch.
-The panel found that he had let them go too early.[^ch06-report]
+727. This was Triax Airlines Flight 185, which had just left for Enugu,
+and he told it that it was ten miles east of the field, that radar
+service was ended, and that it should call approach. The Triax crew were
+still climbing, and still well inside the area that he was supposed to
+watch. The panel found that he had let them go too early.[^ch06-report]
 
-Triax was going out to the east. ADC was coming in from the south east.
-They were flying in opposite directions on tracks that were only 24
-degrees apart.[^ch06-report]
+Triax was going out to the east and ADC was coming in from the south
+east, in opposite directions, on tracks that were only 24 degrees
+apart.[^ch06-report]
 
 Sama wanted to start down. Approach made him wait, because a small
 aircraft coming the other way was passing underneath. The equipment on
 the ADC jet had seen it already, and the crew told the controller that
-they had it on their display.[^ch06-report] The delay had a price. By
+they had it on their display.[^ch06-report] But the delay meant that by
 the time he was allowed to descend, he was so close in that he would
 have to come down fast.[^ch06-report]
 
 The next minute on the approach channel was confused. The controller
 called one aircraft by the wrong number, called again, and got no
 answer. The pilot of the Kabo flight broke in to complain that the
-traffic was being muddled. He wanted to know how the crews could be sure
-that the right people were being given the right
+traffic was being muddled, and wanted to know how the crews could be
+sure that the right people were being given the right
 clearance.[^ch06-report] Nobody had time to answer the question.
 
 ## Seventy one seconds
 
 At 5.00 and 39 seconds ADC 086 called the radar controller, going down
-through 21,000 feet. He asked for its signal and found it. The
-transcript puts this at 5.01 and 57 seconds. The flight was identified
-41 miles out to the south east. He told the crew to steer 320 degrees,
-to go round other traffic, and to go down to 5,000 feet.[^ch06-report]
+through 21,000 feet. He asked for its signal and found it, at 5.01 and
+57 seconds by the transcript, 41 miles out to the south east. He told
+the crew to steer 320 degrees, to go round other traffic, and to go down
+to 5,000 feet.[^ch06-report]
 
 To steer 320 the ADC jet had to turn right. Triax was on the
 right.[^ch06-report]
@@ -145,15 +144,15 @@ Traffic."[^ch06-report]
 
 Sama took the controls. "I have it," he said. By the transcript of the
 voice recorder it was 5.02 and 58 seconds. He had an instruction from
-the ground, and he had what he could see for himself. He told the
+the ground, and he had what he could see for himself, and he told the
 controller that he had the traffic, and that he would keep turning, to
-330, to avoid it. The controller did not object. He said that was
+330, to avoid it. The controller did not object, and said that was
 better.[^ch06-report]
 
 Then the device gave its real order. It was to reduce the descent and
 climb.[^ch06-report] A system of this kind can only tell a crew to go up
-or down. It cannot tell them to turn.[^ch06-skybrary] In that second the
-727 was in a turn, and the turn was getting steeper.
+or down, and has no way to tell them to turn.[^ch06-skybrary] In that
+second the 727 was in a turn, and the turn was getting steeper.
 
 Between the moment the flight was found on the radar and those last
 words from Sama on the radio, 71 seconds had passed.[^ch06-report]
@@ -169,8 +168,8 @@ over, part of its lift is spent on pulling it round, and the wing has to
 make more to hold the aircraft up. In a level turn with the wings at 60
 degrees it must carry twice the weight of the aircraft. At 80 degrees it
 must carry nearly six times the weight. The more it has to carry, the
-faster it must fly to avoid a stall.[^fm-phak5] That is how a jet can
-stall at a speed that would be ample in straight flight.
+faster it must fly to avoid a stall.[^fm-phak5] So a jet can stall at a
+speed that would be ample in straight flight.
 
 It passed 490 knots. It pulled a load of 8.4 times the force of gravity
 on a frame with a limit of 2.5, enough to damage it before it reached
@@ -238,9 +237,9 @@ The safety directorate that licensed the controllers did not employ
 anyone who was an expert in their work, and so the airports authority
 was left to judge itself.[^ch06-report]
 
-None of this is listed among the causes. The radar was working at the
-moment that mattered. The controller himself described how the label of
-Flight 086 dropped off his screen as the two aircraft
+None of this is listed among the causes, and the radar was working at
+the moment that mattered. The controller himself described how the label
+of Flight 086 dropped off his screen as the two aircraft
 crossed.[^ch06-report]
 
 What had failed was everything around it. A flight had been handed over

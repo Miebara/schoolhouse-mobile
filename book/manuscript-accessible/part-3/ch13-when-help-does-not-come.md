@@ -1,15 +1,15 @@
 # Chapter 13. When Help Does Not Come
 
-On 30 August 2008 hunters walking in thick forest in Obanliku came upon
-the wreck of an airliner. It had been missing for five and a half
-months. On the morning of 15 March a small Beechcraft of Wings Aviation,
-with three crew and no passengers, had been descending towards an
-airstrip near the Obudu hills. It did not arrive, and an intensive
-search had found nothing.[^ch13-wings]
+Hunters walking in thick forest in Obanliku came upon the wreck of an
+airliner. It was 30 August 2008, and the aircraft had been missing for
+five and a half months. On the morning of 15 March a small Beechcraft of
+Wings Aviation, with three crew and no passengers, had been descending
+towards an airstrip near the Obudu hills. It did not arrive, and an
+intensive search had found nothing.[^ch13-wings]
 
 The National Emergency Management Agency called everybody together in
-Abuja to ask what had gone wrong. The list of those invited shows part
-of the answer. There were the airspace agency, the airports authority,
+Abuja to ask what had gone wrong. Part of the answer was in the list of
+those invited. There were the airspace agency, the airports authority,
 the regulator, the accident bureau, the air force, the federal fire
 service, the road safety corps, the civil defence corps, the telephone
 regulator and the owners of private helicopters. The head of the agency,
@@ -21,12 +21,11 @@ would be allowed to operate in Nigeria without a modern emergency
 beacon, the kind that sends a digital signal when an aircraft goes
 down.[^ch13-nema]
 
-Rescue is the part of this subject that does not depend on engines or
-treaties. It depends on whether somebody knows where the aircraft is,
-whether the fire engine has water, and whether there is a bed at the end
-of the road. The earlier chapters have told what happened on the ground
-at Ejigbo, Lisa, Port Harcourt and Iju Ishaga. This one is about the
-bed, the names, and what has been built since.
+Rescue depends on whether somebody knows where the aircraft is, whether
+the fire engine has water, and whether there is a bed at the end of the
+road. The earlier chapters have told what happened on the ground at
+Ejigbo, Lisa, Port Harcourt and Iju Ishaga. This one is about the bed,
+the names, and what has been built since.
 
 ## The bed at the end of the road
 
@@ -43,23 +42,23 @@ Okwuchi was first treated in a clinic run by the oil company
 Shell.[^ch13-nbc][^ch13-trustkechi] She had burns over 65 percent of her
 body. She spent seven months in Milpark Hospital in Johannesburg, came
 home, and in 2007 moved with her family to Galveston in Texas, to be
-near a charity hospital for burned children. [^ch13-cnnkechi] In 2011 a
-Nigerian newspaper asked how the family had paid. They had not paid for
-any of it, she said, "because we have been blessed through the sheer
-generosity of others".[^ch13-trustkechi]
+near a charity hospital for burned children.[^ch13-cnnkechi] When a
+Nigerian newspaper asked in 2011 how the family had paid, she said that
+they had not paid for any of it, "because we have been blessed through
+the sheer generosity of others".[^ch13-trustkechi]
 
 It took an oil company, a South African hospital and an American charity
 to save her. A review of burn care published by two Nigerian surgeons in
 2010 suggests why. Until recently, it said, many Nigerian hospitals had
-no dedicated burn unit. Units were now being set up in many of the
-teaching hospitals. Standard care was held back by poor facilities and
-too few trained people, and most patients had to pay for it
+no dedicated burn unit, although units were now being set up in many of
+the teaching hospitals. Standard care was held back by poor facilities
+and too few trained people, and most patients had to pay for it
 directly.[^ch13-burns]
 
 ## Names
 
-There is a part of rescue that begins when nobody is left to save. It is
-the work of giving the dead back to the right people.
+When nobody is left to save, there is still the work of giving the dead
+back to the right people.
 
 In December 2005 that work was done at Port Harcourt by the families
 themselves. Bodies lay on the grass outside one hospital, and relatives
@@ -76,8 +75,7 @@ the end 148 of the dead had been given a name with certainty and three
 bodies had not. The flight crew could not be identified at all. The
 report does not explain the gap between these numbers and its own toll
 of 159. The list was put up on a wall for the families to read, and some
-were telephoned. It was slow, and for some it was
-incomplete.[^ch13-dana]
+were telephoned.[^ch13-dana]
 
 ## What has been built since
 

@@ -1,16 +1,17 @@
 # Chapter 7. Kano Again
 
-On the morning of Saturday 4 May 2002 the EAS Airlines flight from Lagos
-to Jos was full, and Alex Ekwueme wanted to be on it. Ekwueme had been
-vice president of Nigeria in the Second Republic. He was due to speak at
-a book launch in Kano, the next stop. He told the newspaper ThisDay that
-staff walked him out to the aircraft, that the captain agreed to take
-him, and that he sat in the exit row where the cabin attendants normally
-sat, on a ticket marked "crew seat".[^ch07-thisday]
+The flight was full, and Alex Ekwueme wanted to be on it. Ekwueme, who
+had been vice president of Nigeria in the Second Republic, was due to
+speak at a book launch in Kano, and on the morning of Saturday 4 May
+2002 the EAS Airlines service from Lagos to Jos was going on there. He
+told the newspaper ThisDay that staff walked him out to the aircraft,
+that the captain agreed to take him, and that he sat in the exit row
+where the cabin attendants normally sat, on a ticket marked "crew
+seat".[^ch07-thisday]
 
 He reached Kano too late for the launch. He could have gone straight
-back to Lagos. He decided instead to visit the governor and his host,
-and then to travel on to Abuja by road in a borrowed
+back to Lagos, but he decided instead to visit the governor and his
+host, and then to travel on to Abuja by road in a borrowed
 jeep.[^ch07-thisday]
 
 Behind him the aircraft was preparing to leave again. Forty seven
@@ -31,17 +32,18 @@ EAS had bought the jet from the Romanian airline TAROM and brought it to
 Lagos in August 2001. On 9 March 2002 its right engine began to vibrate
 and lose power, and the airline parked it to wait for a replacement. On
 30 April a sister aircraft in the same fleet developed a cooling fault
-that would take about a week to repair. EAS needed an aircraft at once.
-It took an engine off the sister aircraft and fitted it to the parked
-one. The jet returned to service on 2 May. By the time it reached Kano
-the transferred engine had run on it for about ten hours.[^ch07-report]
+that would take about a week to repair. EAS needed an aircraft at once,
+so it took an engine off the sister aircraft and fitted it to the parked
+one, and the jet returned to service on 2 May. By the time it reached
+Kano the transferred engine had run on it for about ten
+hours.[^ch07-report]
 
 The runway was different that day too. The main strip at Kano, 3,300
 metres long, had been closed since 1 April for resurfacing. Civil
 flights were using the shorter one, 2,600 metres long, which was
 normally left to the military. The investigators thought it was probably
 the first time these two pilots had taken off from it in a BAC 1-11.
-They were not novices. Captain Peter Abayomi Inneh, aged 49, had more
+Neither was a novice. Captain Peter Abayomi Inneh, aged 49, had more
 than 14,000 flying hours, about 7,000 of them on the type. His first
 officer, Chris Adewole Adeboye, had about 8,000 hours in
 all.[^ch07-report]
@@ -58,8 +60,8 @@ Then he saw a great burst of dust at the far end and knew that the
 aircraft had run off the runway.[^ch07-report]
 
 In the middle of the cabin a passenger named B. A. Adeshina sat at the
-window by the emergency exit. He had not fastened his belt, which he
-said was unusual for him. He flew often, and the roll felt normal to him
+window by the emergency exit. He flew often, and had not fastened his
+belt, which he said was unusual for him. The roll felt normal to him
 until the white markings at the end of the runway passed beneath the
 window with the wheels still on the ground. The jet crossed 60 metres of
 paved overrun and went on across dry grass. It struck two approach
@@ -100,16 +102,16 @@ water.[^ch07-thisday]
 
 ## How many died
 
-The simplest question about the crash has never had one answer.
+Nobody can say for certain how many people were killed.
 
 On Sunday the Nigerian Red Cross said that at least 148 bodies had been
 recovered. On Monday it added one more. By its count 74 of the dead had
 been on the ground, about as many as had died on the
 aircraft.[^ch07-irin7] That is the figure that went round the world.
 
-The official accident report gives something quite different. It says 73
-people on the aircraft died, and it puts the dead on the ground at 30 in
-one place and at more than 30 in another, with 47 people
+The official accident report gives something quite different. By its
+account 73 people on the aircraft died. It puts the dead on the ground
+at 30 in one place and at more than 30 in another, with 47 people
 injured.[^ch07-report] The Aviation Safety Network, which keeps the
 standard international database, follows the report.[^ch07-asn]
 
@@ -145,8 +147,8 @@ London insured the aircraft and had sent a
 representative.[^ch07-thisday]
 
 What reached Gwammaja after that is largely unknown. No record of any
-insurance payment to the people on the ground has been made public. What
-does exist is the survey of the 56 households. Among its respondents 24
+insurance payment to the people on the ground has been made public, but
+there is the survey of the 56 households. Among its respondents 24
 percent spoke of debts they could not pay, 23 percent of school fees
 they could not pay, and 17 percent said they could not feed their
 families. Forty five percent thought the response of the government had
@@ -175,10 +177,10 @@ A jet engine is a machine for moving air. Blades at the front turn at
 great speed, draw the air in and squeeze it. Fuel is sprayed into the
 squeezed air and burned. The hot gas rushes out at the back and pushes
 the aircraft forward, and on its way it spins a second set of blades
-which keeps the first set turning.[^ch07-phak7] Each part depends on the
-one before. The front blades work like small wings, and they need clean
-air that flows smoothly over them. If the flow is upset, they can stall
-just as a wing does, and the power falls away.[^ch07-phak7]
+which keeps the first set turning.[^ch07-phak7] The front blades work
+like small wings, and they need clean air that flows smoothly over them.
+If the flow is upset, they can stall just as a wing does, and the power
+falls away.[^ch07-phak7]
 
 When the engines were opened the investigators found dust. It had been
 sucked in as the wheels tore across the dry ground, and the compressors
@@ -206,25 +208,24 @@ The finding has weak points all the same. The notes on the left engine
 say that it showed little or no rotation at impact and might not have
 been running at high power, and that laboratories in Germany would be
 asked to settle the matter. The report gives no answer. It says that the
-pilots failed to act "for some unknown reasons". They were dead, and
-there was no recording of what they had said. The bureau was reasoning
-about the state of mind of two men from tyre marks and
+pilots failed to act "for some unknown reasons". Since they were dead,
+and there was no recording of what they had said, the bureau was
+reasoning about the state of mind of two men from tyre marks and
 dust.[^ch07-report]
 
 ## The recorder that recorded nothing
 
-It should not have had to. The aircraft was supposed to carry two
-recorders. The one for cockpit sound was never found, in spite of radio
-appeals, a display on local television and the promise of a
-reward.[^ch07-report] The one for flight data was recovered within a
-day, and an official told reporters that it "will tell us what actually
-happened".[^ch07-ap]
+The aircraft was supposed to carry two recorders. The one for cockpit
+sound was never found, in spite of radio appeals, a display on local
+television and the promise of a reward.[^ch07-report] The one for flight
+data was recovered within a day, and an official told reporters that it
+"will tell us what actually happened".[^ch07-ap]
 
 It was opened in England. The tape held takeoffs and landings on
 headings that match no runway in Nigeria, on flights longer than most
-Nigerian routes. The report called the device a "placebo". It was not
-even the model listed in the aircraft papers. The bureau said that an
-aircraft engineer had made the logbook entry for the exchange, and it
+Nigerian routes. The report called the device, which was not even the
+model listed in the aircraft papers, a "placebo". The bureau said that
+an aircraft engineer had made the logbook entry for the exchange, and it
 called the entry fictitious and fraudulent. The passage does not name
 the engineer, and it does not say that the management of the airline
 knew. The airline maintained throughout that a voice recorder had been
@@ -240,8 +241,8 @@ added that the same slackness over logbooks could be found at most
 Nigerian airlines. It asked for an end to the practice of keeping one
 grounded aircraft as a store of parts for the others.[^ch07-report]
 
-The bureau did not say that any of this caused the crash. But when the
-crash came, the state had no recording to tell it why.
+None of this, the bureau was careful not to say, had caused the crash.
+But when the crash came, the state had no recording to tell it why.
 
 ## The rule that came first
 
@@ -252,21 +253,14 @@ out those already flying.[^ch07-irin9] Nigeria was building up its
 airlines, she said, and "we do not intend to do so with geriatric
 aircraft".[^ch07-bbc9]
 
-The age limit has been remembered ever since as the lesson of Kano. It
-was not. The government had announced it in April, before the crash, and
-private airlines had already protested.[^ch07-bbc6] Kano gave an
-existing proposal the force it had lacked. Nor would the rule have kept
-this aircraft out. It was 21 years old. Harro Ranter of the Aviation
-Safety Network told Reuters that age should not really matter if an
-aircraft was well maintained,[^ch07-bbc9] and Nigerian investigators
-have since said much the same.[^ch07-metric]
-
-There is a fair defence of it. A regulator with too few qualified
-inspectors can at least read a date of manufacture. That defence holds
-only if somebody reads it. On 12 June 2003, thirteen months after the
-minister spoke, a DC-9 built in 1973 was entered on the Nigerian
-register. It was about 30 years old.[^ch07-sosreport] It belonged to
-Sosoliso Airlines.
+The age limit has been remembered ever since as the lesson of Kano, but
+the government had announced it in April, before the crash, and private
+airlines had already protested.[^ch07-bbc6] Kano gave an existing
+proposal the force it had lacked. Nor would the rule have kept this
+aircraft out, at 21 years old. Harro Ranter of the Aviation Safety
+Network told Reuters that age should not really matter if an aircraft
+was well maintained,[^ch07-bbc9] and Nigerian investigators have since
+said much the same.[^ch07-metric]
 
 The final report was finished before the end of 2002, and it closed with
 eight recommendations. Several asked the regulator to do things it was
@@ -274,3 +268,10 @@ already supposed to be doing. It should hire people who understood
 aircraft maintenance and audit the airlines regularly. And it should
 refuse to register an aircraft without a proper flight
 recorder.[^ch07-report]
+
+For the age limit there is at least a fair defence. A regulator with too
+few qualified inspectors can read a date of manufacture. That defence
+holds only if somebody reads it. On 12 June 2003, thirteen months after
+the minister spoke, a DC-9 built in 1973 was entered on the Nigerian
+register. It was about 30 years old,[^ch07-sosreport] and it belonged to
+Sosoliso Airlines.

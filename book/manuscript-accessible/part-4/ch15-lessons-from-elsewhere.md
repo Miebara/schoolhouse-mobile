@@ -2,20 +2,22 @@
 
 # Chapter 15. Lessons from Elsewhere
 
-On the afternoon of 17 August 2001 the Federal Aviation Administration
-in Washington put out a news release about South Korea. It said the
-country "does not comply with international safety standards" and had
-been moved from Category 1 to Category 2, the grade the Americans give
-when they conclude that a government does not properly supervise its own
-airlines.[^ch15-faakorea]
+Jin Nyum, the deputy prime minister of South Korea, went on a radio talk
+show in the summer of 2001. "It was a bit late, but we did as much as we
+could," he said of the effort to satisfy the
+inspectors.[^ch15-reuterskorea] They were American inspectors, and they
+had not been satisfied. On the afternoon of 17 August 2001 the Federal
+Aviation Administration in Washington put out a news release which said
+that his country "does not comply with international safety standards".
+It had been moved from Category 1 to Category 2, the grade the Americans
+give when they conclude that a government does not properly supervise
+its own airlines.[^ch15-faakorea]
 
-Seoul already knew. Prime Minister Lee Han-dong had called an emergency
-meeting with his foreign and transport ministers. The country was less
-than a year from hosting the football World Cup with Japan. Its two big
-airlines expected to lose 180.5 million dollars a year between them. The
-deputy prime minister, Jin Nyum, went on a radio talk show and said of
-the effort to satisfy the inspectors, "It was a bit late, but we did as
-much as we could."[^ch15-reuterskorea]
+Seoul already knew, and Prime Minister Lee Han-dong had called an
+emergency meeting with his foreign and transport ministers. The country
+was less than a year from hosting the football World Cup with Japan, and
+its two big airlines expected to lose 180.5 million dollars a year
+between them.[^ch15-reuterskorea]
 
 The new grade lasted 111 days. On the evening of 6 December 2001 the
 agency announced that South Korea was back in Category 1.[^ch15-upi]
@@ -25,9 +27,9 @@ in August 2010 and dropped from the list in September 2022, because, its
 regulator says, no Nigerian airline had flown to the United States under
 the required conditions in the two years before.[^ch15-ncaadelist] In
 July 2026 its officials met the Americans in Cairo and said that the
-country was ready to be assessed again.[^ch16-cat1] This chapter looks
-at four other countries, three of them judged from outside, and at what
-each of them did next. None of the four is a simple success.
+country was ready to be assessed again.[^ch16-cat1] Four other
+countries, three of them judged from outside, show what can be done
+next, though none of the four is a simple success.
 
 ## Korea, and the partner that walked away
 
@@ -54,7 +56,7 @@ managers". The accidents, he said, had dealt a "serious blow" to the
 image of the country. Some months earlier he had refused to fly with the
 airline and had taken its rival instead.[^ch15-upheaval]
 
-The new chairman was the son of the old one.[^ch15-upheaval] But the
+The new chairman was the son of the old one,[^ch15-upheaval] but the
 list of changes that the airline published that July was specific, and
 it cost 200 million dollars. Time in the simulator would be doubled.
 More than 100 additional foreign training captains were to be hired.
@@ -66,7 +68,7 @@ FlightSafety Boeing, whose instructors would test every crew every six
 months.[^ch15-reforms]
 
 A captain at Korean Air would now be examined by somebody who did not
-work for Korean Air and had no reason to be polite.
+work for Korean Air.
 
 The state was slower than the airline. When American inspectors visited
 in May 2001 they found unskilled technical staff, weak rules and a lack
@@ -78,10 +80,10 @@ team to look again. Its vice president for safety, John Marshall,
 reported that "Korean Air has made significant improvements in all areas
 of flight operations", and the partnership was set to resume.[^ch15-upi]
 
-It is common to tell this as a story about Korean culture, and about
-junior pilots too respectful to contradict their elders. The official
-finding on Guam does say that two men in the cockpit failed to challenge
-a third.[^ch15-ntsb] But nobody changed the culture of a nation between
+This is commonly told as a story about Korean culture, and about junior
+pilots too respectful to contradict their elders. The official finding
+on Guam does say that two men in the cockpit failed to challenge a
+third.[^ch15-ntsb] But nobody changed the culture of a nation between
 August and December. What had changed was a training contract, a set of
 rules, a staff of inspectors and the price of failure. I find that more
 encouraging than the cultural story, because those are things that can
@@ -95,7 +97,7 @@ mound had not met the standard. It stood 199 metres from the end of the
 runway, inside the zone where such a structure is supposed to break when
 it is hit.[^ch15-muan] On the American list of April 2025, four months
 after the crash, South Korea was still in Category 1.[^ch15-iasalist]
-The grade measures whether a government is able to supervise. It does
+The grade measures whether a government is able to supervise, and does
 not promise that every airport has been looked at.
 
 ## Indonesia, and the long way back
@@ -133,7 +135,7 @@ technical, material and personnel support".[^ch15-aljazeera07] In 2009
 parliament passed a new aviation act to replace the law of
 1992.[^ch15-icaowp]
 
-Then came the slow part. Europe released the airlines a few at a time.
+After that it was slow. Europe released the airlines a few at a time.
 Garuda and a handful of others came off the list from 2009 onward. Lion
 Air, Batik Air and Citilink waited until 2016.[^ch15-jakpost] In August
 of that year the United States restored Category 1, nine years and four
@@ -155,13 +157,12 @@ the maintenance of the airline and the actions of the crew.[^ch15-lion]
 In January 2021 a Sriwijaya Air Boeing 737 crashed minutes after leaving
 Jakarta and killed all 62 aboard. In that case the investigators found
 that trouble with the system that sets engine power had been written up
-in the maintenance logs 65 times since 2013. It was still not fixed. The
+in the maintenance logs 65 times since 2013 and was still not fixed. The
 pilots had not noticed in time what it was doing.[^ch15-sriwijaya]
 
-An entry repeated 65 times in a logbook is not a failure of law. The act
-was on the statute book and the audit score was good.[^ch15-icaowp]
-Indonesia had passed the law and passed the audit, and an old aircraft
-with a known defect still went flying.
+The act was on the statute book and the audit score was
+good,[^ch15-icaowp] and an old aircraft with a known defect still went
+flying.
 
 ## Ghana, and the airline it stopped trying to save
 
@@ -183,10 +184,10 @@ currently spending more time avoiding blame than addressing the
 problems," the cable said. It predicted that "Business as usual will
 likely result in the death of the airline."[^ch15-accra]
 
-It did. By one account the airline failed in December 2004.[^ch15-gia]
-The country had got through 39 chief executives in about 40 years of
-running it.[^ch15-soas] The comparison with Lagos is close. Nigeria
-Airways, a report of 2003 noted, had used up 12 managing directors in 18
+By one account the airline failed in December 2004.[^ch15-gia] The
+country had got through 39 chief executives in about 40 years of running
+it.[^ch15-soas] The comparison with Lagos is close. Nigeria Airways, a
+report of 2003 noted, had used up 12 managing directors in 18
 years.[^ch15-mg]
 
 In January 2008 the American agency was reported to have cut Ghana to
@@ -205,10 +206,10 @@ relaxed.[^ch15-graphic]
 
 The American grade was slower to follow. On the American list dated 18
 April 2025 Ghana does not appear in either category, and no record of a
-restoration has been traced.[^ch15-iasalist] The evidence from Ghana is
-narrower than its admirers claim, and still useful. A country can lose
-its airline and go on to build a regulator that scores better than its
-neighbours. The second task does not depend on the first.
+restoration has been traced.[^ch15-iasalist] So the evidence from Ghana
+is narrower than its admirers claim. Still, a country can lose its
+airline and go on to build a regulator that scores better than its
+neighbours.
 
 ## Ethiopia, and a condition of employment
 
@@ -256,7 +257,7 @@ crew.[^ch15-et302]
 
 ## What the four have in common
 
-The easy thing to say is that crises produce reform. The dates do not
+It would be easy to say that crises produce reform, but the dates do not
 support it. Korean Air had a dozen serious accidents in nine years
 before it handed its training to outsiders.[^ch15-upheaval] Nigeria, as
 Part Two has shown, had crises enough.
@@ -271,6 +272,6 @@ the next three years.[^ch15-lion][^ch15-sriwijaya] Korea won back its
 grade in 2001 and still had a concrete mound at the end of a runway in
 2024.[^ch15-muan]
 
-The bargain that lasted longest was the simplest. In 1980 one man told a
-military government on what terms he would run its airline, and the
+The bargain that has lasted longest was struck in 1980, when one man
+told a military government on what terms he would run its airline. The
 government largely kept to them.[^ch15-soas]

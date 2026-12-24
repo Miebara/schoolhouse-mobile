@@ -1,12 +1,12 @@
 # Chapter 8. The Year of Weeping
 
-On the evening of Saturday 22 October 2005 a captain at the Lagos
-airport asked another pilot about the weather. The other man had just
-flown in from Port Harcourt and warned of a line of storms near Benin,
-and the captain said he had met the same weather on his way down from
-Abuja.[^ch08-belreport]
+The captain wanted to know about the weather. The pilot he asked had
+just flown in to Lagos from Port Harcourt and warned him of a line of
+storms near Benin, and the captain said he had met the same weather on
+his way down from Abuja. It was the evening of Saturday 22 October
+2005.[^ch08-belreport]
 
-The captain was Lambert Imasuen of Bellview Airlines.[^ch08-imasuen] The
+He was Lambert Imasuen of Bellview Airlines,[^ch08-imasuen] and the
 aircraft waiting for him was a Boeing 737 built in 1981. It had been to
 Abidjan that day and come back through Accra, and had one leg left, to
 Abuja. On the way home its crew had noticed low pressure in the reserve
@@ -93,16 +93,16 @@ been,[^ch08-bbcmourn] and the error has been repeated ever since. The
 investigators had wreckage, paper and one wristwatch, which had stopped
 at 8.40.[^ch08-avherald]
 
-It was the paper that proved damning, though it did not solve the case.
-On 29 September a pilot had written that the controls were heavy and
-stiff when part of the autopilot was engaged. The reply mentioned a
-servo motor and the word noted, and recorded no repair. On 5 October a
-pilot reported that the right engine had surged on takeoff, and the
-space for the remedy was left blank. On 14 October the fuel flow gauges
-of both engines were out of order, and the reply to that was the single
-word "Noted". On the day before the crash a warning light came on in
-flight for the left thrust reverser, the device that turns the push of
-an engine forward to slow the aircraft after landing, and the entry says
+The paper told them a good deal, though it did not solve the case. On 29
+September a pilot had written that the controls were heavy and stiff
+when part of the autopilot was engaged. The reply mentioned a servo
+motor and the word noted, and recorded no repair. On 5 October a pilot
+reported that the right engine had surged on takeoff, and the space for
+the remedy was left blank. On 14 October the fuel flow gauges of both
+engines were out of order, and the reply to that was the single word
+"Noted". On the day before the crash a warning light came on in flight
+for the left thrust reverser, the device that turns the push of an
+engine forward to slow the aircraft after landing, and the entry says
 the switch was "being looked into".[^ch08-belreport] An aircraft may fly
 with some defects and not with others. By the analysis in the report,
 any one of the first three should have kept this one on the
@@ -122,17 +122,17 @@ who said that his performance was satisfactory.[^ch08-belreport]
 
 By the time of the crash he did have more than 1,000 hours on the type.
 The report added up his flying over ten months and came to 1,864 hours,
-where the limit was 1,000 in a year. That number is hard to square with
+where the limit was 1,000 in a year. That number does not agree with
 another in the same report, which gives him 91 hours in his last 28
 days, and the investigators said that his true flying and rest times
 could not be established.[^ch08-avherald]
 
-Then there was the theory that would not go away, that of a bomb.
-Villagers spoke of an explosion in the air.[^ch08-abc] A burnt piece of
-the fuselage lay about 100 feet from the crater, and the bureau took the
-suspicion seriously enough to call in the State Security Service and the
-American FBI. The FBI laboratory found no trace of explosives, although
-it could not tell whether the fire had begun before the impact or after
+There was also the suspicion of a bomb. Villagers spoke of an explosion
+in the air.[^ch08-abc] A burnt piece of the fuselage lay about 100 feet
+from the crater, and the bureau took the suspicion seriously enough to
+call in the State Security Service and the American FBI. The FBI
+laboratory found no trace of explosives, although it could not tell
+whether the fire had begun before the impact or after
 it.[^ch08-belreport] In 2012 a former aviation minister, Femi
 Fani-Kayode, said publicly that American findings pointed to something
 beyond the airline, which he declined to name. The newspaper that
@@ -153,6 +153,20 @@ The family of Captain Imasuen had by then gone to court as well. They
 sued the airline and its directors for compensation that they said had
 never been paid, and in May 2014 the National Industrial Court ruled
 that it could hear the case.[^ch08-imasuen]
+
+Where the aircraft fell there is a garden of remembrance, which
+President Obasanjo opened on the first anniversary, with the names of
+the dead on the stones. A reporter from Weekend Trust went there in
+2025, the year of the twentieth, and had to clear his way with a stick
+to read them. Some of the stones had fallen. The open ground around them
+was planted with rice, maize and cassava. "We don't want it to turn into
+a jungle, so we are using the fertile land to farm," said Okanlawon
+Muyideen, who was one of the farmers. The ruler of the town, Oba
+Najeemdeen Odugbemi, had given them leave, since a man who farms a place
+also keeps it clear. In the early years, he said, families had come from
+Benue and from the north to pray, and some had stayed on after the
+anniversary. A road had been built for them. It was good for six months,
+or at most a year.[^ch08-lisafarm]
 
 ## Eight miles to touchdown
 

@@ -34,14 +34,12 @@ aircraft in its path. The aircraft at Igbokoda is the only one that I
 cannot place.
 
 The second is that the finding almost never stops at a machine. In eight
-of the twelve it names something that the crew did or failed to do. That
-sounds like an answer, and it is the point at which public interest
-usually ends. But in most of those eight cases the same report goes on
-to something behind the crew, such as a blank page in a manual, lights
-left off to save the cost of running a generator, or an airline that had
-never trained its pilots to escape a sudden change of wind. The crew
-were the last people who could have stopped it. They were seldom the
-first.
+of the twelve it names something that the crew did or failed to do. But
+in most of those eight cases the same report goes on to something behind
+the crew, such as a blank page in a manual, lights left off to save the
+cost of running a generator, or an airline that had never trained its
+pilots to escape a sudden change of wind. The crew were the last people
+who could have stopped it, and seldom the first.
 
 The third is the weather. Fog, dust, rain or a sudden change of wind was
 part of the story in at least four of the twelve. In none of them did

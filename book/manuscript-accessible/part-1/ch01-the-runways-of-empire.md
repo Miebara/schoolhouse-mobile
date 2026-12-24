@@ -2,34 +2,36 @@
 
 # Chapter 1. The Runways of Empire
 
-On the first day of November 1925 a very large crowd stood on a polo
-ground outside the walls of Kano and waited for something that many of
-them did not believe would come.[^ch01-rafweb]
+A very large crowd stood on a polo ground outside the walls of Kano and
+waited for something that many of them did not believe would come. It
+was the first day of November 1925.[^ch01-rafweb]
 
 Three aircraft of the Royal Air Force had left Helwan, near Cairo, on 27
-October and were due at about ten in the morning.[^ch01-orange] The hour
-passed. The British Resident told the crowd that the machines would now
-arrive at about five in the afternoon. It was a rash promise, because he
-had no way of keeping it.[^ch01-orange] Many people went home. Squadron
-Leader Arthur Coningham, who led the flight, wrote in his report that
-"the great majority of the people were doubters, and went away convinced
-that the white man was simply telling a tale".[^ch01-rafweb]
+October and were due at about ten in the morning.[^ch01-orange] When the
+hour passed with an empty sky, the British Resident told the crowd that
+the machines would now arrive at about five in the afternoon, a rash
+promise that he had no way of keeping.[^ch01-orange] Many people went
+home. Squadron Leader Arthur Coningham, who led the flight, wrote in his
+report that "the great majority of the people were doubters, and went
+away convinced that the white man was simply telling a
+tale".[^ch01-rafweb]
 
 What the crowd could not know was that the delay came down to one faulty
 carburettor. The day before, Coningham had flown over the landing strip
 at Fort Lamy, in what is now Chad, meaning to press on to Maiduguri. He
 noticed more smoke than usual behind the aircraft of Flight Lieutenant
-Herbert Rowley and turned back. On the ground they found that Rowley had
-lost most of his fuel. Had they kept going, he would have come down in
-thick forest twenty miles further on.[^ch01-orange]
+Herbert Rowley and turned back, and on the ground they found that Rowley
+had lost most of his fuel. Had they kept going, he would have come down
+in thick forest twenty miles further on.[^ch01-orange]
 
-At ten past five the three biplanes came down on the polo ground. Troops
-held back at least 20,000 people. The Royal Air Force later put the
-crowd at between 20,000 and 30,000. The Resident told Coningham that the
-airmen had saved British prestige.[^ch01-orange][^ch01-rafweb]
+At ten past five the three biplanes came down on the polo ground.
+Doubters or not, at least 20,000 people had to be held back by troops,
+and the Royal Air Force later put the crowd at between 20,000 and
+30,000. The Resident told Coningham that the airmen had saved British
+prestige.[^ch01-orange][^ch01-rafweb]
 
 Kano has been remembered ever since as the place where aviation reached
-Nigeria. In strict fact it was second. Earlier the same day the three
+Nigeria. In strict fact Kano came second. Earlier the same day the three
 aircraft had landed at Maiduguri, so that Coningham could apologise for
 not having come the night before. They sank into soft yellow earth and
 it took forty five minutes of engine power and human muscle to get them
@@ -55,7 +57,7 @@ landed.[^ch01-eveningpost]
 
 The airmen stayed for eleven days. They flew on to Kaduna, where a
 grandstand had been built for the occasion, and gave rides. Coningham
-took up the Emir of Zaria. Rowley took up a sergeant major of police who
+took up the Emir of Zaria, and Rowley a sergeant major of police who
 looked thoughtful as he climbed in. "Once in the air he broke into a
 great smile," Rowley wrote, "and then sang at the top of his deep voice
 until we landed".[^ch01-orange] On 19 November they were back at Helwan.
@@ -67,8 +69,8 @@ few lines from Cairo.[^ch01-herald]
 ## The trumpet at the runway
 
 For ten years very little followed that an ordinary resident would have
-noticed. By the account of Decker the Royal Air Force came back about
-once a year and carried some mail. In 1930 a delegation from the Air
+noticed. The Royal Air Force came back about once a year, by the account
+of Decker, and carried some mail. In 1930 a delegation from the Air
 Ministry toured Nigeria to choose landing grounds.[^ch01-decker]
 
 The first scheduled commercial flight is dated to 1936, although some
@@ -81,11 +83,11 @@ flying boat, flew up the Nile to Khartoum and changed there for the
 smaller aircraft that crossed the Sudan to Kano and Lagos.[^ch01-decker]
 
 On the ground the new thing had to be fitted into an old city. People
-were used to walking across the open land where the runway now lay. One
-man was struck and killed by an aircraft. After a second death a British
-officer went to the Emir, who stationed a herald beside the field. When
-an aircraft was sighted the herald mounted his camel, rode to the
-parking area and blew a trumpet six feet long to warn people off. It was
+were used to walking across the open land where the runway now lay, and
+one man was struck and killed by an aircraft. After a second death a
+British officer went to the Emir, who stationed a herald beside the
+field. When an aircraft was sighted the herald mounted his camel, rode
+to the parking area and blew a trumpet six feet long to warn people off,
 the same signal that had once announced the caravans from across the
 Sahara. The herald was given a hut and a salary, and the upkeep of the
 camel went into the budget. When the animal died in 1958 public money
@@ -101,7 +103,7 @@ Coningham had flown.
 
 On 5 September 1940 the first crated Hurricanes and Blenheims reached
 Takoradi in the Gold Coast, now Ghana. They were unpacked, bolted
-together and flown to Cairo in stages. The first batch left on 20
+together and flown to Cairo in stages, the first batch leaving on 20
 September. The journey took about six days, with a stop at Lagos, and
 some pilots steered by the burned wrecks of aircraft that had gone
 before them.[^ch01-fpif] An anniversary statement by the Royal Air
@@ -119,11 +121,12 @@ built for Nigerians and all of it useful afterwards.[^ch01-decker]
 West Africans did much of the work. In the first years of the war the
 Royal Air Force recruited 10,000 of them across the four British
 colonies for duties on the ground.[^ch01-fpif] Very few were allowed to
-fly. Early in the war it was policy to steer black volunteers towards
-the army.[^ch01-ibcc] One who got through was Emanuel Peter John Adeniyi
-Thomas, born in Lagos in 1914. On 17 September 1942 he was commissioned
-as an officer and qualified as a pilot, the first West African to do so.
-He died in an air crash on 12 January 1945.[^ch01-thomas]
+fly, because early in the war it was policy to steer black volunteers
+towards the army.[^ch01-ibcc] One who got through was Emanuel Peter John
+Adeniyi Thomas, born in Lagos in 1914. On 17 September 1942 he was
+commissioned as an officer and qualified as a pilot, the first West
+African to do so. He died in an air crash on 12 January
+1945.[^ch01-thomas]
 
 ## Four governments and one airline
 
@@ -137,8 +140,8 @@ scheduled service flew from Lagos to Calabar the next month.[^ch01-waac]
 On the side of each aircraft was a green elephant with wings, whose name
 was Skypower.[^ch01-waac]
 
-The new corporation did something the empire routes had not done. It
-connected Nigerian towns to one another. In 1951 a cheap service from
+What the new corporation did, and the empire routes had not done, was to
+connect Nigerian towns to one another. In 1951 a cheap service from
 Lagos to Kano took four hours, against almost two days by rail, and cost
 three pounds less than the train.[^ch01-waac] The airline carried 13,813
 passengers in its year to 1949 and 73,473 in its year to
@@ -153,37 +156,35 @@ airline was more than a feeder for the route to London.
 At four minutes past ten on the morning of 5 February 1955 a Bristol
 Freighter of the corporation was at about 4,000 feet on its way from
 Enugu to Calabar when it went into a steep dive and struck a wooded
-hillside. It carried nine passengers and four crew. All thirteen
+hillside. All nine passengers and four crew
 died.[^ch01-asn1955][^ch01-ce]
 
-The inquiry was quick. On 10 February the government of the Federation
-of Nigeria convened a board. It included the Director of Civil Aviation
-in West Africa, an officer from the accidents branch in London and a
-surveyor of the British Air Registration Board, the body that certified
-aircraft as fit to fly.[^ch01-hansard] They found the left wing three
-quarters of a mile from the rest of the wreck. Rivets inside it had
-failed, then a main beam, and the wing had come off in the
+Five days later, on 10 February, the government of the Federation of
+Nigeria convened a board of inquiry that included the Director of Civil
+Aviation in West Africa, an officer from the accidents branch in London
+and a surveyor of the British Air Registration Board, the body that
+certified aircraft as fit to fly.[^ch01-hansard] The left wing was found
+three quarters of a mile from the rest of the wreck. Rivets inside it
+had failed, then a main beam, and the wing had come off in the
 air.[^ch01-waac]
 
 On 3 May the Colonial Secretary, Alan Lennox-Boyd, answered a question
 in the House of Commons. The board had found that neither the airline
 nor the crew were in any way to blame. Every aircraft of the same type
-in the fleet had been withdrawn until it was modified. The failed parts
-had gone to the Royal Aircraft Establishment at Farnborough. Then he
-added a sentence that matters for the rest of this book. The government
-in Nigeria "has decided to publish the Report of the Board of
-Investigation, and this will be done as soon as
+in the fleet had been withdrawn until it was modified, and the failed
+parts had gone to the Royal Aircraft Establishment at Farnborough. The
+government in Nigeria, he added, "has decided to publish the Report of
+the Board of Investigation, and this will be done as soon as
 possible".[^ch01-hansard]
 
-It was published within months.[^ch01-waac] A crash in Nigeria had been
-investigated within three months, explained in public and followed by
-the grounding of every sister aircraft.
+It was published within months.[^ch01-waac] Few of the crashes in the
+rest of this book were investigated so fast, or explained so openly.
 
 Openness did not mean that every warning was taken up. On 24 June 1956
 an Argonaut of the British Overseas Airways Corporation took off from
 Kano beside a thunderstorm. At about 250 feet the wind reversed, the
-aircraft lost its speed and it came down among trees. Of the 45 people
-on board 32 died. The Nigerian board asked for an international
+aircraft lost its speed and it came down among trees, killing 32 of the
+45 people on board. The Nigerian board asked for an international
 committee to study the danger of taking off and landing near
 thunderstorms. London answered that a great deal was known already and
 that "the real problem is to apply the known lessons".[^ch01-argonaut]
@@ -194,7 +195,8 @@ The answer in the Commons also showed what the system rested on. For
 eight years, Lennox-Boyd said, a surveyor of the British board had been
 employed in Lagos to make sure the aircraft were kept to the standards
 of the United Kingdom.[^ch01-hansard] The man who carried out the
-oversight belonged to an institution in another country.
+oversight, in other words, belonged to an institution in another
+country.
 
 ## Five men go to Hamble
 
@@ -206,23 +208,23 @@ it again.[^ch01-decker]
 
 On 12 August 1953 Samuel Ohiomah, Robert Hayes and Joseph Ajaikaiye flew
 out of Lagos. Two men from the Gold Coast joined them at Kano. Their
-school was at Hamble, near Southampton. Ohiomah left a memoir, and
-Decker, who interviewed him, relies on it. The instructors began with
-junior arithmetic. After two weeks one of them remarked that he was
-wasting his time, because he had discovered that all five held school
-certificates.[^ch01-decker] Another Nigerian, Rufus Orimoloye, came
-later and passed the instrument flying test at Stansted at his first
-attempt, something the students were told nobody had done
+school was at Hamble, near Southampton, and what is known of it comes
+from Ohiomah, who left a memoir and was interviewed by Decker. The
+instructors began with junior arithmetic. After two weeks one of them
+remarked that he was wasting his time, because he had discovered that
+all five held school certificates.[^ch01-decker] Another Nigerian, Rufus
+Orimoloye, came later and passed the instrument flying test at Stansted
+at his first attempt, something the students were told nobody had done
 before.[^ch01-decker]
 
 The harder test was at home. By the account of Ohiomah the new pilots
 were made to repeat examinations they had already passed. No official
-housing was provided for them. Trained to fly, they were put to work as
-radio officers in a room by a staircase at Airways House. The airline
-printed one rule book for Africans and another for Europeans. "There was
-no single African holding the rank of a senior staff," he wrote. They
-had been told by deeds and actions "that we African pilots were not
-wanted".[^ch01-decker]
+housing was provided for them, and although they had been trained to fly
+they were put to work as radio officers in a room by a staircase at
+Airways House. The airline printed one rule book for Africans and
+another for Europeans. "There was no single African holding the rank of
+a senior staff," he wrote. They had been told by deeds and actions "that
+we African pilots were not wanted".[^ch01-decker]
 
 ## What independence inherited
 
@@ -250,8 +252,8 @@ department inside a ministry and would stay there until
 1990.[^ch01-ncaa] The British surveyor who had certified the fleet since
 the 1940s answered to London.[^ch01-hansard]
 
-The runways, the schools and the habits were there. The question was who
-would keep them, and with what authority to refuse. On 1 May 1961 the
-government bought out its British partners and owned the airline
-outright.[^ch01-decker] The body that would have to tell that airline no
-was a department of the same government.[^ch01-ncaa]
+What nobody had yet settled was who would keep all this up, and with
+what authority to refuse. On 1 May 1961 the government bought out its
+British partners and owned the airline outright.[^ch01-decker] The body
+that would have to tell that airline no was a department of the same
+government.[^ch01-ncaa]

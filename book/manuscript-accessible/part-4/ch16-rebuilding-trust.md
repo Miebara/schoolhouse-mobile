@@ -1,11 +1,12 @@
 # Chapter 16. The Painted Aeroplane
 
-On the afternoon of Friday 26 May 2023 a Boeing 737 in the colours of
-Nigeria Air came in to land at Abuja. The government of President
-Muhammadu Buhari had three days left in office. The minister of
-aviation, Hadi Sirika, announced the arrival on Twitter. "We are here.
-To Almighty God be all the glory," he wrote. "It has been a very long,
-tedious, daunting, and difficult path."[^ch16-landing]
+"We are here. To Almighty God be all the glory," the minister wrote on
+Twitter. "It has been a very long, tedious, daunting, and difficult
+path." He was Hadi Sirika, the minister of aviation, and what had
+arrived was a Boeing 737 in the colours of Nigeria Air. It came in to
+land at Abuja on the afternoon of Friday 26 May 2023, when the
+government of President Muhammadu Buhari had three days left in
+office.[^ch16-landing]
 
 At the airport he told reporters that the aircraft was the first of 35
 planned over five years. "This airplane will be here and we will
@@ -19,8 +20,8 @@ House of Representatives committee, "It was a chartered flight, and it
 left the next day."[^ch16-reps]
 
 Nigeria Air was the last in a line of attempts to replace Nigeria
-Airways that had begun 22 years earlier.[^ch16-aligbe] The names changed
-and the ministers changed. Of all the attempts, one flew.
+Airways that had begun 22 years earlier.[^ch16-aligbe] Of all those
+attempts, one flew.
 
 ## The first Air Nigeria
 
@@ -31,16 +32,16 @@ with it. The report offered three choices, which were to close it, to
 repair it, or to build a new company with a small state holding. The
 privatisation bureau preferred the third.[^ch16-flight2003]
 
-The minister had a plan of her own. It was called Air Nigeria, and the
-fullest account of it comes from Chris Aligbe, who had been the
-spokesman of Nigeria Airways and was no friend of the idea. By his
+The minister had a plan of her own. It was called Air Nigeria, and for
+the fullest account of it we have to rely on Chris Aligbe, who had been
+the spokesman of Nigeria Airways and was no friend of the idea. By his
 account it was floated in 2001. The main investor was to be Air Wing
 Aerospace, a company registered in Britain with a paid up capital of one
 pound. He says it was appointed two months before it was incorporated,
 that six properties of Nigeria Airways were pledged to help it raise
 money, and that the regulator issued an operating certificate to an
 airline that had no aircraft.[^ch16-aligbe] These are the claims of a
-critic, set down in 2015. I have not seen the documents.
+critic, set down in 2015, and I have not seen the documents.
 
 A record made at the time supports the outline. In early 2003 the
 American embassy in Abuja reported to Washington on a meeting with
@@ -107,13 +108,13 @@ June 2005 with a large Airbus A340.[^ch16-wiki] "Nigeria has waited a
 long time for a new airline like this," said its chief executive, Simon
 Harford.[^ch16-flight2005]
 
-He was right, and passengers liked it. Even Aligbe concedes that it was
-easily the first choice at home and along the West African coast. His
-complaint is about the terms. Virgin ran the management, chose and
-leased the aircraft, and was given first call on the international route
-rights of the country, as well as the use of the international terminal
-in Lagos for its domestic flights.[^ch16-aligbe] American officials, for
-their part, declined to accept that the airline was really owned by
+Passengers liked it. Even Aligbe concedes that it was easily the first
+choice at home and along the West African coast. His complaint is about
+the terms. Virgin ran the management, chose and leased the aircraft, and
+was given first call on the international route rights of the country,
+as well as the use of the international terminal in Lagos for its
+domestic flights.[^ch16-aligbe] American officials, for their part,
+declined to accept that the airline was really owned by
 Nigerians.[^ch16-flight2005]
 
 Then the government that had made those promises left office, and its
@@ -183,7 +184,7 @@ more than 3.8 billion naira had been spent since 2017. A representative
 of the private airlines, Rowland Iyayi, alleged that the project had
 swallowed about 85 billion naira, which he said was the sum voted for it
 in budgets.[^ch16-reps] Part of that enormous gap may lie between money
-voted and money spent. I found no audit that settles it.
+voted and money spent, but I found no audit that settles it.
 
 The House committee did not wait for one. Its chairman, Nnolim Nnaji,
 called the unveiling a fraud.[^ch16-reps] The written resolution found
@@ -205,8 +206,8 @@ project.[^ch16-defends]
 
 ## In court
 
-Two courts have since dealt with the matter, and a reader needs to keep
-them apart.
+Two courts have since dealt with the matter, in two quite separate
+cases.
 
 The first was the civil case. On 5 August 2024 Justice Ambrose
 Lewis-Allagoa of the Federal High Court in Lagos ruled for the private
@@ -228,16 +229,16 @@ contracts said to be worth 19.4 billion naira and a company linked to
 his brother. They too have pleaded not guilty.[^ch16-brother]
 
 No charge asks the court to decide whether the unveiling in Abuja was a
-fraud. But the unveiling came up. On 10 June 2026 an investigator,
-Christopher Odofin, read out part of what he said was the agreement with
-Ethiopian Airlines, signed on 24 May 2023, five days before the
-government left. The aircraft was to stand at Abuja for "static display
-of Nigeria Air livery". It would leave early on 29 May. "The chartered
-flight will be operated by the Ethiopian Airlines crew in Ethiopian
-Airlines uniform." The Nigerian side "may put together local models who
-will be in Nigeria Air uniforms to pose for ceremonial
+fraud, but the unveiling came up all the same. On 10 June 2026 an
+investigator, Christopher Odofin, read out part of what he said was the
+agreement with Ethiopian Airlines, signed on 24 May 2023, five days
+before the government left. The aircraft was to stand at Abuja for
+"static display of Nigeria Air livery". It would leave early on 29 May.
+"The chartered flight will be operated by the Ethiopian Airlines crew in
+Ethiopian Airlines uniform." The Nigerian side "may put together local
+models who will be in Nigeria Air uniforms to pose for ceremonial
 pictures".[^ch16-models] The document was read by a witness for the
-prosecution. The defence has not yet called its case.
+prosecution, and the defence has not yet called its case.
 
 The defence has had some success with the evidence. In April the judge
 refused to admit statements that the daughter of Sirika and her husband
@@ -267,8 +268,7 @@ apologised for the delay.[^ch16-workers]
 The idea has not gone away. A few months later, at a conference in
 Lagos, Harold Demuren, the former head of the regulator, called for a
 new national carrier, professionally managed and protected from
-politics.[^ch16-furor] His own career raises the question of what should
-come first.
+politics.[^ch16-furor]
 
 Keyamo has not abandoned a carrier either. In February 2026 he said the
 idea remained open. "However, the FG will not invest in such a venture,"

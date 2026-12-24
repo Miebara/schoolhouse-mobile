@@ -1,10 +1,10 @@
 # Chapter 10. Dana 992 and the Fragile Peace
 
-On the afternoon of Sunday 3 June 2012, seventeen minutes after leaving
-Abuja, the two pilots of Dana Air flight 992 began talking about the
-engine on the left. The throttle was not doing what it should. The
-captain did not treat it as a reason to stop. They just wanted to get
-the aircraft home, he said.[^ch10-report]
+Something was wrong with the throttle for the left engine, and the two
+pilots of Dana Air flight 992 had begun to talk about it. They were
+seventeen minutes out of Abuja on the afternoon of Sunday 3 June 2012.
+The captain did not treat it as a reason to stop. They just wanted to
+get the aircraft home, he said.[^ch10-report]
 
 He was Peter Waxtan, an American aged 55 with more than 18,000 hours in
 the air.[^ch10-report][^ch10-cnnvictims] He had joined the airline
@@ -21,23 +21,24 @@ Abuja.[^ch10-report]
 
 Something had already seemed odd on the ground. The captain had ordered
 that the rear passenger door was not to be used, and nobody learned why.
-Twice the staff in Abuja asked for permission to board the passengers.
-Twice they were refused, once by each pilot, because the crew was
+Twice the staff in Abuja asked for permission to board the passengers,
+and twice they were refused, once by each pilot, because the crew was
 holding a meeting. What was said in it was never
 established.[^ch10-report]
 
 ## Twenty seven minutes
 
-One of the engineers of the airline was riding in the cabin. The first
-officer asked if he should call him forward to look at the problem. The
-captain said no. They could work it out themselves.[^ch10-report]
+One of the engineers of the airline was riding in the cabin, and the
+first officer asked if he should call him forward to look at the
+problem. The captain said no. They could work it out
+themselves.[^ch10-report]
 
-The rules were plain. When an engine fails, an aircraft is to land at
-the nearest suitable airport, and the pilots are to take out the
-checklist written for the purpose. The recording holds no sign that any
-checklist was opened during the whole flight. Behind them was Abuja.
-Below them, one after another, passed Ilorin, Akure and Ibadan. They
-flew on towards Lagos.[^ch10-report]
+When an engine fails, the rules say, an aircraft is to land at the
+nearest suitable airport, and the pilots are to take out the checklist
+written for the purpose. The recording holds no sign that any checklist
+was opened during the whole flight. Behind them was Abuja, and below
+them, one after another, passed Ilorin, Akure and Ibadan. They flew on
+towards Lagos.[^ch10-report]
 
 At 15.31 they agreed that the left throttle was dead, and the captain
 took the controls. The right engine still answered. They told nobody on
@@ -48,9 +49,9 @@ NCAA".[^ch10-report] Investigators later wrote of an "unexplained fear"
 of the regulator, and said that it had made everything that followed
 worse.[^ch10-report]
 
-The first officer suggested staying high for as long as possible. Height
-is what a pilot can spend if the engines stop. The captain overruled him
-and went down.[^ch10-report]
+The first officer suggested staying high for as long as possible, since
+height is what a pilot can spend if the engines stop. The captain
+overruled him and went down.[^ch10-report]
 
 They lowered the wheels and part of the flaps, which slow an aircraft
 and need power to carry. At 15.41 the first officer asked if both
@@ -64,8 +65,8 @@ passed since the left engine first lost power. The controller asked how
 he read him. The first officer said that he read him well, repeated the
 message and asked for a direct approach. The controller told him that he
 was ten miles from landing and should change to the frequency of the
-tower. The call to the tower was never made. The investigators thought
-that the controller should have kept him and guided him
+tower. The call to the tower was never made, and the investigators
+thought that the controller should have kept him and guided him
 in.[^ch10-report]
 
 The first officer told the cabin to prepare for landing. The captain saw
@@ -88,14 +89,14 @@ died, and the report confirmed six deaths on the ground.[^ch10-report]
 Maria Okwulehie was the principal of a government girls school at Bwari,
 outside Abuja. Her husband, Paul, would spend the next years asking the
 state for an explanation.[^ch14-dailypost][^ch14-punchokw] Maimuna
-Anyene had just gone back from maternity leave to her job in
-Connecticut. She was travelling with her husband and their four
-children, the youngest a few months old, to the wedding of her brother.
-Josephine and Jennifer Onita, sisters from Texas aged 23 and 28, had
-just been to a wedding in Abuja. A cousin who had grown up with
-Jennifer, an engineer, used to tell his friends that he knew a rocket
+Anyene, who had just gone back from maternity leave to her job in
+Connecticut, was travelling with her husband and their four children,
+the youngest a few months old, to the wedding of her brother. Josephine
+and Jennifer Onita, sisters from Texas aged 23 and 28, had just been to
+a wedding in Abuja. A cousin who had grown up with Jennifer, an
+engineer, used to tell his friends that he knew a rocket
 scientist.[^ch10-cnnvictims] On the ground, seven families lost their
-homes. One of them was that of Daniel Omowunmi, a pastor whose house and
+homes, among them that of Daniel Omowunmi, a pastor whose house and
 furniture factory were destroyed. Four months later he was still living
 in his church, and the airline was saying that claims were being
 processed.[^ch10-tales]
@@ -120,26 +121,24 @@ checklist, to grasp how serious the problem was and to land at the
 nearest suitable airport. And there was poor judgment and poor
 airmanship.[^ch10-report]
 
-The second part needs explaining, because an outsider may wonder why a
-man with 18,000 hours should need a list. Airlines use two kinds. One is
-for ordinary moments, when one pilot reads out an item and the other
-confirms that it is done. The other is for trouble. It is read and
-followed step by step, because the right actions are too many and too
-rarely needed to be trusted to memory.[^ch10-checklists] The list holds
-what the manufacturer and other crews have learned over many years. It
-does not get frightened, and it does not decide that things will
-probably be all right.
+An outsider may wonder why a man with 18,000 hours should need a list.
+Airlines use two kinds. One is for ordinary moments, when one pilot
+reads out an item and the other confirms that it is done. The other is
+for trouble, and it is read and followed step by step, because the right
+actions are too many and too rarely needed to be trusted to
+memory.[^ch10-checklists] The list holds what the manufacturer and other
+crews have learned over many years.
 
 The second pilot is there for a similar reason. When recorders were
 first fitted to jets, investigators found that many accidents did not
 come from a broken machine or from a lack of skill. The crew had failed
-to talk, or to notice, or to decide. Airlines began to train for that.
-They taught captains to ask for the views of others and juniors to give
-theirs, and they called it crew resource management.[^ch10-crm] On
-flight 992 the first officer wanted to call the engineer forward and was
-told no. He wanted to stay high and was overruled. When he asked about
-an emergency the answer was yes, but by then the second engine had
-stopped responding.[^ch10-report]
+to talk, or to notice, or to decide. So airlines began to teach captains
+to ask for the views of others and juniors to give theirs, and they
+called it crew resource management.[^ch10-crm] On flight 992 the first
+officer wanted to call the engineer forward and was told no. He wanted
+to stay high and was overruled. When he asked about an emergency the
+answer was yes, but by then the second engine had stopped
+responding.[^ch10-report]
 
 The evidence had gaps. The flight data recorder had burned and could not
 be read, so the investigators worked from the voices alone. One of the
@@ -150,9 +149,9 @@ Behind the captain they found a trail of paper that should have stopped
 him. In 2009 the American Federal Aviation Administration had suspended
 him over a heavy landing and the repair of some panels, neither of which
 had been reported or entered in the log. The reference letters he gave
-to Dana were unsigned. The airline had made background checks that the
-report calls inadequate. In five days of training flights in April his
-instructors wrote one adverse remark after another, and there was no
+to Dana were unsigned, and the airline had made background checks that
+the report calls inadequate. In five days of training flights in April
+his instructors wrote one adverse remark after another, and there was no
 sign that anything had been corrected before he was
 passed.[^ch10-report]
 
@@ -162,11 +161,11 @@ bureau was "unable to confirm" a leak or a blockage in
 either.[^ch10-report] The report names the loss of power as a cause and
 does not say what caused the loss of power.
 
-What it had instead was a second case. On 6 October 2013 another Dana
-jet took off from Port Harcourt, lost its left engine and turned back.
-This time there had been no impact to confuse matters, and a fuel tube
-had snapped at the same place. The engine had been overhauled that April
-by the same company in Florida that had worked on both engines of flight
+A year later there was a second case. On 6 October 2013 another Dana jet
+took off from Port Harcourt, lost its left engine and turned back. This
+time there had been no impact to confuse matters, and a fuel tube had
+snapped at the same place. The engine had been overhauled that April by
+the same company in Florida that had worked on both engines of flight
 992, by then under a new name. In December the regulator ordered that
 every engine the shop had handled be overhauled somewhere
 else.[^ch10-report] Chapter 12 follows the history of those tubes.
@@ -183,7 +182,26 @@ Ayene, who had lost six of his family, was asked if he was satisfied. "I
 have not received compensation," he said. Then he told the reporter not
 to blame the airline. "I blame the system."[^ch10-trustcomp]
 
-The politicians did not wait for the engineers. In March 2013, nine
+The people on the ground had their own claims. Grace Adekunle, a widow,
+owned a house on Popoola Street that the crash had damaged, and for a
+while she was moved to a home for the displaced. There, she told The
+Nation a year later, the airline gave her an umbrella. She found out
+that it cost 200 naira, and she had received nothing else. She had
+borrowed from her children to rebuild. "It is true we are alive but we
+are dead already," she said. Nobody at the office of the airline would
+comment to the newspaper.[^ch10-umbrella]
+
+About three years after the crash another newspaper, The Point, went
+back. The family of Chioma Ogbonnaya, six people, had lost everything
+they owned in a building that was destroyed. "We did not remove a pin
+from the house," she said. The airline had given them 200,000 naira
+towards somewhere to live. Daniel Omowunmi, the pastor, said that he had
+been paid 30,000 dollars, and nothing after that. James Okafor had lost
+his brother, whose wife was already dead, and the two children had gone
+to the village to be brought up by their grandparents. The spokesman of
+the airline did not comment, despite several calls.[^ch10-point]
+
+The politicians did not wait for the engineers, and in March 2013, nine
 months after the crash, the head of the regulator was
 dismissed.[^ch10-pmnews]
 
@@ -194,9 +212,18 @@ March and once more in October, after the Port Harcourt engine
 failure.[^ch10-again] In July 2022 the regulator suspended it because it
 could no longer meet its bills and conduct safe flights, and let it back
 four months later. On 23 April 2024 one of its jets ran off the runway
-in Lagos with 83 people on board. Nobody was hurt. The minister ordered
-a suspension the next day.[^ch10-sanctions] As of late 2026 it had not
-flown since.[^ch10-digest]
+in Lagos with 83 people on board, and although nobody was hurt the
+minister ordered a suspension the next day.[^ch10-sanctions] As of late
+2026 it had not flown since.[^ch10-digest]
+
+A memorial garden stands on the ground where the aircraft fell. In June
+2015 a reporter found the woman who lives on the other side of its wall,
+a widow known in the street as Alhaja Ojasope. After the crash her
+children had been afraid to stay, and had told her to come away with
+them. She refused, and lived there alone for nine months until they came
+home. The man who kept the garden had complained of not being paid, she
+said, and had stopped cutting the grass. People told stories of ghosts
+and of voices at night. "That is a lie," she said.[^ch10-ojasope]
 
 ## The funeral flight
 
@@ -206,17 +233,17 @@ people on board. It was carrying the body of Olusegun Agagu, a former
 governor of Ondo State, home to be buried.[^ch10-guardian]
 
 A gauge for the left engine was stuck, and the crew knew it. The captain
-was out of date on his simulator training. The two pilots had agreed in
-advance to ignore the warning about the flaps if it came. As the takeoff
-began a recorded voice gave that warning, and then another, that the
-system which protects against a failed engine was not armed. The gauge
-for the right propeller showed about half the proper speed. "We are not
-getting it," the first officer said, and asked if they should stop.
-"No," said the captain, and told him to go on.[^ch10-assoc]
+was out of date on his simulator training, and the two pilots had agreed
+in advance to ignore the warning about the flaps if it came. As the
+takeoff began a recorded voice gave that warning, and then another, that
+the system which protects against a failed engine was not armed. The
+gauge for the right propeller showed about half the proper speed. "We
+are not getting it," the first officer said, and asked if they should
+stop. "No," said the captain, and told him to go on.[^ch10-assoc]
 
 The aircraft was lifted off at about 95 knots, before its decision
 speed. It rose to 118 feet, stalled and fell into the Joint Users
-Hydrant Installation beside the airport. Sixteen people died and four
+Hydrant Installation beside the airport, killing sixteen people. Four
 lived. The report blamed the decision to go on and an unexplained fault
 in the right propeller. It also named the early liftoff, poor company
 culture and "inadequate regulatory oversight".[^ch10-assoc]
@@ -227,17 +254,16 @@ As far as the surveys show, no scheduled passenger airliner has had a
 fatal accident in Nigeria since flight 992, more than fourteen years
 ago.[^ch10-digest]
 
-How much flying was that? World Bank figures, which depend on what
-airlines report, put the passengers carried by Nigerian airlines from
-2013 to 2023 at about 55 million, on about 687,000
-flights.[^ch10-wbpsgr][^ch10-wbdprt] In the decade to 2007 scheduled
-flying in Africa had between four and five fatal accidents for every
-million departures.[^fm-wp24] At that rate so much flying would have
-brought about three. None came. That is unlikely to be luck alone. It
-also happened in years when ministers were still removing the people who
-ran the regulator, and I cannot fully explain it.
+World Bank figures, which depend on what airlines report, put the
+passengers carried by Nigerian airlines from 2013 to 2023 at about 55
+million, on about 687,000 flights.[^ch10-wbpsgr][^ch10-wbdprt] In the
+decade to 2007 scheduled flying in Africa had between four and five
+fatal accidents for every million departures.[^fm-wp24] At that rate so
+much flying would have brought about three. None came. That is unlikely
+to be luck alone, and yet these were years when ministers were still
+removing the people who ran the regulator. I cannot fully explain it.
 
-Helicopters have not shared in it. In August 2015 one belonging to
+The helicopters have a worse story. In August 2015 one belonging to
 Bristow fell into the lagoon at Lagos after a worn part of its controls
 came apart, and six of the twelve on board died.[^ch10-bristow] In
 August 2020 a small one ran out of fuel over Lagos and crashed in the
@@ -248,9 +274,9 @@ their sense of which way was up. All eight died.[^ch10-eastwind]
 
 The report on the last of these found that the law required a flight
 data recorder and that the helicopter had none. A test report sent to
-the regulator had described the recorders as working. It dated from the
-time of an earlier owner. The report also found that pilots were
-discouraged from writing defects in the technical log themselves. They
+the regulator had described the recorders as working, but it dated from
+the time of an earlier owner. Pilots, the bureau also found, were
+discouraged from writing defects in the technical log themselves, and
 told the engineers, who made the entries. The manager said this was
 because some entries by pilots could not be read. The bureau called the
 practice unsafe and against the regulations.[^ch10-eastwind]
@@ -278,13 +304,14 @@ City for Lagos. Controllers lost contact with it at 9.13. It had gone
 into a swamp near the naval base at Igbokoda, in Ondo State. The
 aviation minister said that 32 people had been on board. The air force
 corrected the number the next day to 25, five crew and twenty
-passengers.[^ch10-reuters] Six of them were civilians. All were dead. It
-was the worst air accident in Nigeria since flight 992.[^ch10-digest]
+passengers.[^ch10-reuters] Six of them were civilians. All were dead,
+and it was the worst air accident in Nigeria since flight
+992.[^ch10-digest]
 
 That same day the civilian investigators explained why they were not on
 their way. The bureau "does not investigate military accidents unless
 formally invited", it said, and it offered its laboratory.[^ch10-cannot]
-The law is plain. Section 42 of the Act of 2022 that created the present
+That is the law. Section 42 of the Act of 2022 that created the present
 bureau says that it "shall not investigate any transportation
 occurrences relating to any military carrier without a written request"
 from the armed forces.[^ch10-s42] That in itself is not unusual. The

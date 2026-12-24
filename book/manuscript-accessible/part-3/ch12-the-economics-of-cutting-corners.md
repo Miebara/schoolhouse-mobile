@@ -1,15 +1,15 @@
 # Chapter 12. The Economics of Keeping Aircraft Flying
 
-In 2001 the American engine maker Pratt and Whitney knew that a fuel
-tube on one family of its engines was cracking. Heat made the metal
-expand, and in time it tired. The company had counted 94 engines removed
-early, one shut down in flight, two aircraft turned back, and one fire
-that stayed inside its casing. In October 2003 it issued Service
-Bulletin 6452, which offered a new tube in better metal that would last
-about twice as long.[^ch12-dana]
+Heat made the metal of the fuel tube expand, and in time it tired and
+cracked. The company that made the engine knew it. By 2001 Pratt and
+Whitney, the American maker, had counted 94 engines of one family
+removed early, one shut down in flight, two aircraft turned back, and
+one fire that stayed inside its casing. In October 2003 it issued
+Service Bulletin 6452, which offered a new tube in better metal that
+would last about twice as long.[^ch12-dana]
 
 The manufacturer gave the cure a low urgency code and did not issue it
-as an alert. No authority had made it compulsory. The Nigerian
+as an alert, and no authority had made it compulsory. The Nigerian
 investigators later wrote that it should have been both.[^ch12-dana]
 
 Two of these engines came to hang on 5N-RAM, the Dana Air jet that would
@@ -35,15 +35,12 @@ taken apart.[^ch12-dana] Dana Air said that its engineers had no way of
 inspecting fuel lines inside an assembled engine.[^ch12-ap] No public
 reply from the workshop has been traced.
 
-It is often told as the story of an airline that ignored a warning. The
-report describes something more ordinary. A manufacturer knew of a
-defect and marked the cure as one that could wait. One engine got it and
-the other did not, and the records said so for anyone who looked. The
-report does not say that any rule was broken by leaving the old tube
+It is often told as the story of an airline that ignored a warning, but
+the report does not say that any rule was broken by leaving the old tube
 where it was.
 
-A cure that can wait is a cost that can wait, and an airline has many of
-those. This chapter is about the money.
+A cure marked as one that can wait is also a bill that can wait, and an
+airline has many of those.
 
 ## Nine of thirty
 
@@ -91,7 +88,7 @@ put at about 20 billion naira by one account and 32 billion by
 another.[^ch12-aero][^ch12-aeroniche] On 31 August 2016 Aero stopped its
 scheduled services. Three of its eleven aircraft were airworthy. The man
 running it by then, long after the debts were made, was Folayele
-Akinkuotu. He was the former head of the regulator met in the last
+Akinkuotu, the former head of the regulator met in the last
 chapter.[^ch12-aeroniche][^ch12-ncaa20]
 
 Before Aero there was Air Nigeria, once called Virgin Nigeria. In June
@@ -106,12 +103,11 @@ reporters, and "we will never crash."[^ch12-foxair]
 
 Nine of thirty, three of eleven, two of eleven. These were airlines in
 collapse, counted on their worst days, and they are not a picture of
-every fleet. Nor are they the airlines that crashed. None of the three
-is among the airlines whose crashes are told in this book. Debt can
-ground an aircraft as well as endanger it. In December 2026 Allen
-Onyema, the chairman of Air Peace, told a conference that 79 of the 123
-aircraft in the country had been reported grounded the year before. That
-leaves 44 to fly.[^ch12-onyema]
+every fleet. None of the three, either, is among the airlines whose
+crashes are told in this book. Debt can ground an aircraft as well as
+endanger it. In December 2026 Allen Onyema, the chairman of Air Peace,
+told a conference that 79 of the 123 aircraft in the country had been
+reported grounded the year before. That leaves 44 to fly.[^ch12-onyema]
 
 ## Twenty five years old
 
@@ -129,13 +125,13 @@ Akin Olateru, an aircraft engineer who then headed the accident bureau,
 called the limit on the age of imported aircraft "an over kill" in 2018.
 What mattered, he said, was whether a company had the money and the
 habits to look after what it flew. "Older aircraft are too costly to
-maintain."[^ch12-olateru] That is where age does its work. An old
-aircraft is cheap to buy and expensive to keep, and it goes to the buyer
-who can afford the first and may not manage the second. A survey that
-year found that the average aircraft at Air Peace was 19 years old, and
-at Ethiopian Airlines under six. The youngest Nigerian fleet belonged to
-Arik, which had bought new. It was also the airline with the largest
-known debt.[^ch12-vanguardage]
+maintain."[^ch12-olateru] An old aircraft is cheap to buy and expensive
+to keep, and it goes to the buyer who can afford the first and may not
+manage the second. A survey that year found that the average aircraft at
+Air Peace was 19 years old, and at Ethiopian Airlines under six. The
+youngest Nigerian fleet belonged to Arik, which had bought new, and
+which was also the airline with the largest known
+debt.[^ch12-vanguardage]
 
 ## What a check costs
 
@@ -158,10 +154,10 @@ makers no longer use the letters at all, but the light, heavy and very
 heavy layers remain.[^ch12-acheck][^ch12-ccheck][^ch12-dcheck]
 
 A passenger cannot tell a jet that has just had its C check from one
-that is due for it. The difference shows in the accounts. For up to a
-month the aircraft earns nothing, while the workshop is paid. A D check
-can cost millions of dollars. As an aircraft ages, one reference library
-for the industry notes, the checks "can cost more than an aircraft is
+that is due for it, but an accountant can. For up to a month the
+aircraft earns nothing, while the workshop is paid. A D check can cost
+millions of dollars. As an aircraft ages, one reference library for the
+industry notes, the checks "can cost more than an aircraft is
 worth."[^ch12-dcheck]
 
 ![The layers of aircraft maintenance. The lettered tier here is the A check, and the heavy tier is the C and D checks described in the text.](figures/fig-06-pyramid.png)
@@ -172,7 +168,7 @@ size at which it is dangerous. American guidance divides that time by at
 least two, so that there are "at least two opportunities" to find
 it.[^ch12-ac9182] An airline that postpones the inspection uses up the
 second opportunity. On that day the aircraft flies as well as it did the
-day before, which is what makes it tempting.
+day before.
 
 The heavy work mostly had to be done abroad and paid for in foreign
 money. In July 2016 BusinessDay put the cost of a C check on a Boeing
@@ -204,29 +200,29 @@ International Air Transport Association reported that 98 percent had
 been cleared, though the airlines had lost heavily on the way, because
 the naira had been devalued.[^ch12-iata]
 
-A leasing company looks at a country in the same way. If it lends an
-aircraft, can it get it back? Chris Aligbe dates the damage to the early
-1990s, when a leasing company placed three Boeing 737s with a Nigerian
-airline called Barnax. By his account the airline neither operated them
-nor released them, and gave them up only after a lawsuit. The cost of
-insuring against such a loss doubled, he wrote, and domestic airlines
-"could no longer bear the cost of leasing healthy
+A leasing company looks at a country in the same way, and asks whether
+an aircraft that it lends can be got back. Chris Aligbe dates the damage
+to the early 1990s, when a leasing company placed three Boeing 737s with
+a Nigerian airline called Barnax. By his account the airline neither
+operated them nor released them, and gave them up only after a lawsuit.
+The cost of insuring against such a loss doubled, he wrote, and domestic
+airlines "could no longer bear the cost of leasing healthy
 aircraft."[^ch12-aligbe] I have not found the court papers. There is a
 treaty meant to prevent that sort of thing, the Cape Town Convention of
 2001. A body that speaks for makers and lenders scored Nigeria at 49
 percent for how well it kept the treaty. After new directions to judges
 in September 2024, and new rules from the regulator in October, the
 score rose to 75.5 and Nigeria came off its
-watchlist.[^ch12-fmino26][^ch12-fmino24] A better score does not
-maintain an aircraft. It lets a careful airline rent a younger one.
+watchlist.[^ch12-fmino26][^ch12-fmino24] A better score lets a careful
+airline rent a younger aircraft.
 
 ## The register
 
 When the regulator opened for business in January 2000 there were about
-150 airlines on its books. By 2006 there were 28. In February 2017 there
-were eight or nine. Sam Adurogboye, who spoke for the authority, offered
-this as proof that it was doing its work. Had it not regulated, he said,
-the airlines would have been "dropping from the sky." The operators gave
+150 airlines on its books. By 2006 there were 28, and in February 2017
+eight or nine. Sam Adurogboye, who spoke for the authority, offered this
+as proof that it was doing its work. Had it not regulated, he said, the
+airlines would have been "dropping from the sky." The operators gave
 other reasons, among them the price of the dollar, the lack of a
 workshop at home and the weight of taxes.[^ch12-pruned]
 
@@ -235,6 +231,5 @@ There are more than twenty others, and the reasons offered for them were
 rules and money, not wreckage.[^ch12-pruned] In December 2026 the
 regulator held a meeting in Lagos on whether the survivors could pay
 their way. Its own audits showed many of them struggling, with bank
-loans at up to 30 percent.[^ch12-arise] A company in that position does
-not have to be wicked to be dangerous. It only has to choose, each
-month, which bill can wait.
+loans at up to 30 percent.[^ch12-arise] A company in that position has
+to decide, each month, which bill can wait.

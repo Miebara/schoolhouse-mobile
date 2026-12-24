@@ -1,13 +1,14 @@
 # Chapter 17. A Nigerian Century in the Air
 
-On the afternoon of Monday 23 February 2026 smoke filled the old
-international terminal at Lagos. The control tower stood on top of the
-building, and the controllers who were guiding aircraft into the busiest
-airport in Nigeria could not get out. "There are roughly 10 people
-trapped at the control tower on the 6th floor and we are making efforts
-to get them to safety," an airport official told reporters. At a quarter
-past five a helicopter was circling the building, and nobody on the
-ground seemed to know what it was there to do.[^ch17-fmino]
+The controllers could not get out. They had been guiding aircraft into
+the busiest airport in Nigeria from a tower that stood on top of the old
+international terminal at Lagos, and on the afternoon of Monday 23
+February 2026 the building beneath them filled with smoke. "There are
+roughly 10 people trapped at the control tower on the 6th floor and we
+are making efforts to get them to safety," an airport official told
+reporters. At a quarter past five a helicopter was circling the
+building, and nobody on the ground seemed to know what it was there to
+do.[^ch17-fmino]
 
 The number turned out to be 14. A crane was brought up to the tower, and
 all of them were taken off alive. Six people were hurt. The first
@@ -27,8 +28,8 @@ control tower was to follow within days. It took until 18 March, because
 the concrete platform it was to stand on needed about three weeks to
 set.[^ch17-tower]
 
-Nobody died, and the controllers worked on. The fire took the voices.
-The screens were already in question.
+Nobody died. The fire had taken away the voices of the controllers, and
+their screens were already in question.
 
 ## The screens
 
@@ -46,10 +47,10 @@ going.[^ch06-thisday18] By 2026 the network was in its sixteenth year.
 "The airspace is at risk of losing surveillance
 service."[^ch17-timebomb]
 
-When radar fails, aircraft do not fall. Controllers go back to an older
-method, in which pilots report where they are by radio and are kept a
-long way apart. It is slow, and it leaves more to memory and to the
-quality of the radio.[^ch17-timebomb]
+When radar fails controllers go back to an older method, in which pilots
+report where they are by radio and are kept a long way apart. That is
+slow, and it leaves more to memory and to the quality of the
+radio.[^ch17-timebomb]
 
 In April the union of air traffic controllers said that it could no
 longer guarantee the safety of the airspace, given the state of the
@@ -67,12 +68,12 @@ believed the French system could have been upgraded for less. The same
 report described a landing system for very poor visibility, bought for
 Lagos and Abuja in 2019 at a cost of 7.58 billion naira so that the
 harmattan dust would stop closing the airports at Christmas. The lights
-and the uninterrupted power that it depends on were never provided. It
-has not been used.[^ch17-ils]
+and the uninterrupted power that it depends on were never provided, and
+it has not been used.[^ch17-ils]
 
 ## The score
 
-In the middle of all this Nigeria sat an examination and did very well.
+In the middle of all this Nigeria sat an examination, and did very well.
 
 In 2023 inspectors from the International Civil Aviation Organization
 had given the country 70.12 percent.[^ch17-icvm] For the part that
@@ -84,8 +85,9 @@ figure was read out in Abuja. It was 91.45 percent. The director
 general, Chris Najomo, noted that it had still to pass a further review
 inside the organization.[^ch17-icvm]
 
-It is a real achievement, won by tedious work. It measures the laws,
-procedures, people and records that a government can show to a visitor.
+It is a real achievement, won by tedious work, although what it measures
+is the laws, procedures, people and records that a government can show
+to a visitor.
 
 The inspectors behind the score are another matter. The trade press
 reported this year that the authority was desperately short of them,
@@ -93,9 +95,9 @@ that senior pilots would have to take a pay cut of 60 to 70 percent to
 join, and that airlines hired away the young ones once they were
 trained.[^ch16-inspectors] By October the staff unions were saying that
 training for the year had been halted. The authority blamed late budgets
-and debts owed by the airlines. An analyst quoted in the same report put
-the risk well. A mark like this one shows that corrections have been
-made. Only time shows whether they last.[^ch17-training]
+and debts owed by the airlines. A mark like this one, said an analyst
+quoted in the same report, shows that corrections have been made, and
+only time shows whether they last.[^ch17-training]
 
 ## The passengers
 
@@ -112,8 +114,8 @@ Set beside that the forecast for people. The United Nations estimates
 that Nigeria had 232.7 million inhabitants in 2024 and projects 359.2
 million by 2050.[^ch17-un] The airports handled 16.9 million passengers
 in 2024. If Nigerians in 2050 flew exactly as rarely as they did then,
-the airports would still have to handle about 26 million a year. That is
-a sum of my own and not a forecast.[^ch17-pax][^ch17-un]
+the airports would still have to handle about 26 million a year, by a
+sum of my own.[^ch17-pax][^ch17-un]
 
 Those who sell aircraft are more confident. Boeing expects passenger
 traffic in Africa to grow by nearly 6 percent a year until 2045 and the
@@ -174,28 +176,26 @@ born.
 
 ## Benin City, 23 July 2026
 
-A book about air accidents should end on evidence. The most recent I
-have is a report of 33 pages published in August 2026.[^ch17-nsib] It is
-a preliminary report on one landing, and it cannot stand for a whole
-industry. But it was made by the people, the rules and the airports that
-Nigeria has now.
+The most recent evidence I have is a report of 33 pages published in
+August 2026.[^ch17-nsib] It is a preliminary report on one landing, and
+it cannot stand for a whole industry, but it was made by the people, the
+rules and the airports that Nigeria has now.
 
 On Thursday 23 July an Embraer 170 of Enugu Air left Lagos for Benin
-City. It was Flight 4264. The airline had been founded the year before
-and had held its certificate for four months. On board were 63
-passengers and five crew. The captain was 41 and had flown more than
-7,000 hours, of them 86 on this type of aircraft. The first officer, who
-was 35, was flying. The briefing before the descent mentioned that the
-automatic brakes were not working and that they would have to brake by
-foot.[^ch17-nsib]
+City. It was Flight 4264, with 63 passengers and five crew. The airline
+had been founded the year before and had held its certificate for four
+months. The captain was 41 and had flown more than 7,000 hours, of them
+86 on this type of aircraft. The first officer, who was 35, was flying.
+The briefing before the descent mentioned that the automatic brakes were
+not working and that they would have to brake by foot.[^ch17-nsib]
 
 It was raining at Benin. The screen that should have shown the tower the
 current weather was out of order, and the last official report supplied
 to the controller was nearly an hour old by the time of the landing. The
 tower told the crew that the approach from the other end of the runway
 looked better. They acknowledged and carried on. The tower told them
-that the runway was wet. It did not give them the coded measure of how
-slippery it was, which international practice now provides
+that the runway was wet. What it did not give them was the coded measure
+of how slippery it was, which international practice now provides
 for.[^ch17-nsib]
 
 The aircraft came over the start of the runway at about 93 feet, with a
@@ -218,7 +218,7 @@ located" and said that it "poses a real danger to
 aircraft".[^ch17-sosoliso] At Ilorin in 1987 the report on a burned
 DC-10 had blamed the solid supports of the approach lights.[^ch03-baaa]
 
-At Benin the fuselage held. There was no fire. The fire service was
+At Benin the fuselage held, and there was no fire. The fire service was
 already standing by because of the weather, and it came. The slide
 opened at the back door on the left, and 63 passengers and five crew
 went down it. When they were counted, there were 68. None of them was
@@ -233,7 +233,7 @@ ninth.[^ch17-guardian] It does not name a cause. It says that the
 investigation is still going on.[^ch17-nsib]
 
 It also lists what had been waiting at the airport that day. A radio
-beacon was out of service. So was the rotating light that marks the
+beacon was out of service, and so was the rotating light that marks the
 field. The weather screen in the tower was dead. An unfinished building
 blocked the view of the controller to the very end of the runway where
 the aircraft came to grief. And there was the concrete.[^ch17-nsib]
@@ -252,4 +252,4 @@ airports authority removes the blocks.[^ch17-nsib]
 
 I am finishing this book on 23 December 2026, five months to the day
 after the landing.[^ch17-nsib] I have looked for a public statement that
-the concrete is gone. I have not found one.
+the concrete is gone, and I have not found one.

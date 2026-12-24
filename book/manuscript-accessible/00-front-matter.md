@@ -54,9 +54,9 @@ still moving that week.
 The first is a form filled in at Accra in July 1991. A specialist had
 measured the tyres of an old jet that was carrying Nigerian pilgrims
 home from Mecca. He wrote down 160 for one tyre and 155 for another, in
-blue ink. Both were too low. Some time later another hand went over the
-numbers in black and made them look right. The investigators found no
-sign that anybody had put air in the tyres. Four days after the
+blue ink, and both were too low. Some time later another hand went over
+the numbers in black and made them look right. The investigators found
+no sign that anybody had put air in the tyres. Four days after the
 measurement the aircraft took off from Jeddah on them and caught fire,
 and all 261 people on board died.[^ch04-report]
 
@@ -76,7 +76,7 @@ to answer for.
 ## What broke
 
 People who hear the title of this book sometimes expect a story about
-machines. There are machines in it, and some of them failed. But behind
+machines. There are machines in it, and some of them failed, but behind
 one crash after another the files hold a warning that had been written
 down, or should have been, before the aircraft left the ground. A figure
 had been changed, a page was blank, a stamp stood where a check should
@@ -98,13 +98,12 @@ with their accident rates. Where a country was weak at licensing, at
 inspection and at following up known dangers, the relationship with
 accidents was "very strong".[^fm-wp24]
 
-That is a hopeful finding, though it may not look like one. Metal that
-breaks without warning is frightening, because nothing can be done. A
-blank page can be filled in. Nigeria has shown that some of this can be
-done. Its regulator won the highest American grade in 2010. The grade
-did not prevent the Dana crash 21 months later, but no scheduled
-passenger airliner is known to have had a fatal accident in the country
-since.[^ch09-journey][^ch10-digest]
+I find that hopeful. Metal that breaks without warning is frightening,
+because nothing can be done. A blank page can be filled in. Nigeria has
+shown that some of this can be done. Its regulator won the highest
+American grade in 2010. The grade did not prevent the Dana crash 21
+months later, but no scheduled passenger airliner is known to have had a
+fatal accident in the country since.[^ch09-journey][^ch10-digest]
 
 The armed forces are another matter. On 5 October 2026, while this book
 was being written, 25 people died in an air force transport at Igbokoda.
@@ -137,12 +136,12 @@ famous paper by George Akerlof in 1970, at least finds out.[^fm-lemons]
 
 So he relies on strangers. Some of them work for insurers, leasing
 companies and manufacturers, who have their own money at risk but do not
-answer to him. The rest work for the state. An inspector looks at the
-form because he cannot. An investigator explains the last crash so that
-the next captain will know about it. Each of them holds something in
-trust for a person they will never meet. When the inspector stamps what
-he has not read, he does more than break a rule. He tells the passenger
-that somebody has looked, when nobody has.
+answer to him, and the rest work for the state. An inspector looks at
+the form because he cannot. An investigator explains the last crash so
+that the next captain will know about it. Each of them holds something
+in trust for a person they will never meet. When the inspector stamps
+what he has not read, he tells the passenger that somebody has looked,
+when nobody has.
 
 ## How the book runs
 
@@ -186,7 +185,7 @@ qualified and that the record is true.
 ## The wing
 
 Four forces act on an aircraft in the air. The engines push it forwards,
-which is called thrust. The air holds it back, which is called drag.
+which is called thrust, and the air holds it back, which is called drag.
 Weight pulls it down and lift holds it up. When it is flying level at a
 steady speed, each pair is in balance.[^fm-phak5]
 
@@ -252,7 +251,7 @@ ground is hard to rescue.[^fm-afh16]
 
 If the approach is not right, the crew climb away and try again. This is
 called a go around.[^fm-afhg] It costs fuel and time and it may alarm
-the passengers. It is also exactly what a careful pilot is supposed to
+the passengers, and it is exactly what a careful pilot is supposed to
 do.
 
 At Abuja the passengers collect their bags. The pilots write down

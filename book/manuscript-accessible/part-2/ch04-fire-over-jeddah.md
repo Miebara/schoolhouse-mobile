@@ -2,32 +2,32 @@
 
 # Chapter 4. Fire Over Jeddah
 
-At ten minutes to five on the morning of 10 July 1991 a DC-8 jet from
-Montreal landed at Accra, in Ghana. Two of its mechanics were already at
-the airport waiting for it. They had a job planned. The aircraft was due
-to stay on the ground for four hours, and in that time they meant to
-change both nose wheels and three of the eight main wheels, numbers 1, 2
-and 4.[^ch04-report]
-
-The job went badly from the start. The spare wheels were in locked
-storage and the mechanics could not get at them. By the time the wheels
-were brought out, a fax had arrived from Jeddah. It was from the project
-manager, the man who ran the schedule. It was headed "TOP URGENT". It
-asked them to do everything possible to bring the aircraft back by 11
-that morning, Jeddah time. "Situation with Nigerian Airways critical,"
-it said. Passengers were being given to other carriers because of the
+The fax from Jeddah was headed "TOP URGENT". It was addressed to the
+mechanics of a DC-8 jet from Montreal that had landed at Accra, in
+Ghana, at ten minutes to five on the morning of 10 July 1991. It came
+from the project manager, the man who ran the schedule, and it asked
+them to do everything possible to bring the aircraft back by 11 that
+morning, Jeddah time. "Situation with Nigerian Airways critical," it
+said. Passengers were being given to other carriers because of the
 delay. Then came the instruction. "Do not let maint change wheels in
 Acc."[^ch04-report]
+
+Changing wheels was exactly what they had planned to do. The aircraft
+was due to stay on the ground for four hours, and in that time two
+mechanics who were already at the airport waiting for it meant to change
+both nose wheels and three of the eight main wheels, numbers 1, 2 and 4.
+The job had gone badly from the start. The spare wheels were in locked
+storage and the mechanics could not get at them, and by the time the
+wheels were brought out the fax had arrived.[^ch04-report]
 
 The mechanics, the flight engineers and the aircrew talked it over.
 Witnesses later said that everyone agreed the change could wait. The
 spare wheels were loaded into the hold, and the aircraft left at
 7.30.[^ch04-report]
 
-There was something that at least some of them knew and that nobody had
-told the managers in Canada. Three days before, in the same city, a
-specialist had put a gauge on those tyres. Two of them were
-low.[^ch04-report]
+At least some of them knew something that nobody had told the managers
+in Canada. Three days before, in the same city, a specialist had put a
+gauge on those tyres, and two of them were low.[^ch04-report]
 
 ## The gauge
 
@@ -41,9 +41,9 @@ Africa.[^ch04-report]
 The gauge reading came about through another delay. On 6 July the
 weather radar failed and the aircraft was stuck in Accra for 34 hours.
 An avionics specialist used the time to begin a routine inspection
-early. It included the tyres. The company standard was 180 pounds per
-square inch. On number 2 he found 160. On number 4 he found 155. He
-wrote the figures on the form in blue ink, put a mark in the margin
+early, and it included the tyres. The company standard was 180 pounds
+per square inch. On number 2 he found 160, and on number 4 he found 155.
+He wrote the figures on the form in blue ink, put a mark in the margin
 beside each, and did not sign for them. He said afterwards that he had
 told the lead mechanic and a flight engineer.[^ch04-report]
 
@@ -53,7 +53,7 @@ the figure of 180 for tyre number 2 the examiners found the original
 160. Tyre number 4 had been altered as well, probably to 185. The new
 figures were in black ink, over the initials of a second mechanic who
 had not been in Accra when the readings were taken. He acknowledged his
-initials. He could not say when or why he had made them. The
+initials, but he could not say when or why he had made them. The
 investigators found no evidence that anyone added gas to any tyre at any
 time during the whole deployment.[^ch04-report]
 
@@ -61,19 +61,19 @@ They did not claim to know the motive. Their best guess was that the men
 simply did not understand what a low tyre could do, and knew that new
 wheels were coming soon anyway.[^ch04-report]
 
-The danger was one that most people in the business had got wrong. The
-investigators asked a cross section of airline staff about soft tyres
-and heard about uneven wear and shorter life. Most of them also believed
-that a low tyre could be spotted by eye. So the investigators took a
-DC-8 and let the air out of tyre number 2 in steps, photographing as
-they went. At the level where the danger begins there was no difference
-to see. Even at 40 pounds there was no clear visual sign.[^ch04-report]
+Most people in the business had got the danger wrong. The investigators
+asked a cross section of airline staff about soft tyres and heard about
+uneven wear and shorter life. Most of them also believed that a low tyre
+could be spotted by eye. So the investigators took a DC-8 and let the
+air out of tyre number 2 in steps, photographing as they went. At the
+level where the danger begins there was no difference to see, and even
+at 40 pounds there was no clear visual sign.[^ch04-report]
 
-What happens instead is hidden. The wheels sit in pairs on an axle. When
-one tyre goes soft, its partner takes the extra load and bends further
-than it was made to. The bending makes heat inside the rubber. A
-shortfall of about 15 percent in one tyre can be enough to bring its
-partner to a critical temperature.[^ch04-report]
+What happens instead is hidden from view. The wheels sit in pairs on an
+axle. When one tyre goes soft, its partner takes the extra load and
+bends further than it was made to. The bending makes heat inside the
+rubber. A shortfall of about 15 percent in one tyre can be enough to
+bring its partner to a critical temperature.[^ch04-report]
 
 ## Forget it
 
@@ -87,24 +87,24 @@ mechanic that the tyre pressures must be checked before the next
 flight.[^ch04-report]
 
 The crew were woken at three in the morning. The captain was William
-Allan. The first officer was Kent Davidge, and the flight engineer was
-Victor Fehr.[^ch04-cvr] Allan was 47 and had spent 21 years as a
-military pilot in Canada. Fehr had 24 years in the military behind
+Allan, the first officer Kent Davidge and the flight engineer Victor
+Fehr.[^ch04-cvr] Allan, who was 47, had spent 21 years as a military
+pilot in Canada, and Fehr had 24 years in the military behind
 him.[^ch04-report] Kay Smith led the cabin crew.[^ch04-memorial]
 
 The pilgrims boarded, 247 of them. A little before eight, with every
 seat filled and about half an hour left on the ground, the lead mechanic
 told a coordinator at the ramp that he needed nitrogen for a tyre. A
-supervisor drove him to a workshop that served other airlines. The
-bottles there were empty. The only other supply was with the Saudi
-national carrier, and asking for it would take time.[^ch04-report]
+supervisor drove him to a workshop that served other airlines, where the
+bottles were empty. The only other supply was with the Saudi national
+carrier, and asking for it would take time.[^ch04-report]
 
-They drove back. The lead mechanic told the project manager. The
+They drove back, and the lead mechanic told the project manager. The
 coordinator was standing near enough to hear the answer, and he repeated
 it to the investigators. The project manager, he said, consulted nobody.
-He said, "Forget it."[^ch04-report] Those words rest on one memory. The
-coordinator also remembered the soft tyre as number 6, and the
-investigators found nothing to support that.[^ch04-report]
+What he said was, "Forget it."[^ch04-report] Those words rest on one
+memory. The coordinator also remembered the soft tyre as number 6, and
+the investigators found nothing to support that.[^ch04-report]
 
 The official report leaves out the names of the two men, and this book
 will follow it. By the account of the investigators neither had been
@@ -112,9 +112,9 @@ prepared for the choice that fell to him that morning. The project
 manager had come from passenger services and had only recently joined
 the planning department. The vice president he worked for told
 investigators that he had recognised the lack of operational experience,
-and had arranged for an experienced captain to be sent out as well. That
-captain was given no authority over anyone. The lead mechanic did not
-yet hold a Canadian maintenance licence.[^ch04-report]
+and had arranged for an experienced captain to be sent out as well,
+although that captain was given no authority over anyone. The lead
+mechanic did not yet hold a Canadian maintenance licence.[^ch04-report]
 
 Under Canadian rules the flight engineers were the only people on the
 team who could sign the aircraft as fit to fly. They signed, but took no
@@ -167,7 +167,7 @@ hydraulics.[^ch04-report]
 Allan called the tower and asked to stop climbing. He was flying as
 Nigerian 2120 that day, but he gave the name of his own airline and said
 "Nationair Two One Two Zero". The controller asked him to confirm who he
-was. He got no reply. By chance a Saudi airliner was coming back to the
+was. No reply came. By chance a Saudi airliner was coming back to the
 same airport with a pressure problem of its own, and the controller took
 the voice for that one. For about three minutes the two men talked past
 each other. Allan told him that he was losing hydraulics, that he
@@ -200,7 +200,7 @@ Allan was by now apparently both flying the aircraft and working the
 radio. Three times the controller called and got no answer. Then the
 voice came back. "Nigeria Two One Two Zero declaring an emergency, we
 are on fire, we are on fire, we are returning to base
-immediately."[^ch04-report] He asked for emergency vehicles. He said
+immediately."[^ch04-report] He asked for emergency vehicles, and said
 they would be evacuating on the ground. About 40 seconds before the end
 he said that they were lined up with the centre runway. The controller
 cleared him to land on any runway he liked.[^ch04-report]
@@ -212,14 +212,14 @@ died.[^ch04-report][^ch04-fsf]
 ## Whose fault
 
 The Presidency of Civil Aviation of Saudi Arabia led the inquiry and
-issued its report in June 1993.[^ch04-fsf] It was blunt about the
-ground. The aircraft had left the ramp unfit to fly. The mechanics had
-known of the low tyres and had not dealt with them. The only record of
-the true pressures had been altered. The project manager knew that a
-tyre was low, was not qualified to judge what that meant, and "directed
-that the aircraft depart without servicing the tyre". The lead mechanic,
-who did know that the tyre needed attention, did not overrule
-him.[^ch04-report]
+issued its report in June 1993.[^ch04-fsf] It was blunt about what had
+been done on the ground. The aircraft had left the ramp unfit to fly.
+The mechanics had known of the low tyres and had not dealt with them,
+and the only record of the true pressures had been altered. The project
+manager knew that a tyre was low, was not qualified to judge what that
+meant, and "directed that the aircraft depart without servicing the
+tyre". The lead mechanic, who did know that the tyre needed attention,
+did not overrule him.[^ch04-report]
 
 Elsewhere in the report the investigators called the project manager "a
 totally unqualified person in terms of aircraft safety" who had been
@@ -240,24 +240,22 @@ and the captain had not reacted. Had they left the wheels down after
 takeoff, "the accident might have been averted". The American worry was
 that the report would send the wrong message to other crews.[^ch04-fsf]
 
-Allan did what he had been taught, and what he had been taught was not
-enough. The Saudi report recommended that every public transport
-aircraft carry fire detectors in the wheel wells and pressure sensors on
-the tyres, that crews be trained in how tyres fail, and that anyone
-taking a decision about airworthiness be qualified to take
-it.[^ch04-report]
+The Saudi report recommended that every public transport aircraft carry
+fire detectors in the wheel wells and pressure sensors on the tyres,
+that crews be trained in how tyres fail, and that anyone taking a
+decision about airworthiness be qualified to take it.[^ch04-report]
 
 ## The chain of contracts
 
-To ask who was responsible for Flight 2120 is to follow the paper. The
-report sets the contracts out one by one. The Nigerian Pilgrim Board
-hired a Nigerian company, Holdtrade, to carry its pilgrims. Holdtrade
-hired a Saudi company, Al Rajhi, to find aircraft. Al Rajhi went to a
-broker, and the broker went to the parent company of Nationair. One term
-of the deal was that flights would be operated "under the auspices of
-Nigerian Airways", which supplied its name and flight number, permission
-to cross borders and support on the ground. The ground handling it
-passed to another firm in Jeddah.[^ch04-report]
+Behind Flight 2120 lay a pile of paper, and the report sets the
+contracts out one by one. The Nigerian Pilgrim Board hired a Nigerian
+company, Holdtrade, to carry its pilgrims. Holdtrade hired a Saudi
+company, Al Rajhi, to find aircraft. Al Rajhi went to a broker, and the
+broker went to the parent company of Nationair. One term of the deal was
+that flights would be operated "under the auspices of Nigerian Airways",
+which supplied its name and flight number, permission to cross borders
+and support on the ground. The ground handling it passed to another firm
+in Jeddah.[^ch04-report]
 
 So the pilgrims flew under a national name with a crew the national
 airline had not chosen, on an aircraft it had not hired. Nigeria Airways
@@ -268,15 +266,14 @@ cope with the numbers.[^ch04-deseret2]
 
 Canada, which had licensed the operator, did not know the operation
 existed. Its transport department examined foreign charters only if they
-lasted more than 21 days. This one was for 20. Nobody had to tell the
-inspectors, and nobody did.[^ch04-report]
+lasted more than 21 days, and this one was for 20. Nobody had to tell
+the inspectors, and nobody did.[^ch04-report]
 
 ![Canada held the operating certificate, Saudi Arabia held the runway, Nigeria held the passengers and the brand.](figures/fig-07-triangle.png)
 
 Nothing in the report suggests that the contract was cut to 20 days in
-order to avoid attention.[^ch04-report] It did not need to be. A review
-of papers in Canada might never have reached the tyres, but that single
-day shows how the duties had been divided. Whether the tyres were safe
+order to avoid attention.[^ch04-report] A review of papers in Canada
+might never have reached the tyres in any case. Whether they were safe
 was left in practice to a man with a schedule and a man without a
 licence.
 
@@ -285,18 +282,18 @@ licence.
 Nigerian state radio carried the news late in the afternoon, hours after
 the crash. In Sokoto hundreds of people went to the offices of Nigeria
 Airways and Holdtrade. The airport in Lagos was overrun. Officials had
-no list of names to give. Around 10,000 Nigerians had made the
-pilgrimage that year, and any of their families might have been waiting
-for someone on that aircraft. President Ibrahim Babangida declared a day
-of national mourning, and the radio asked people to go to the mosques
-and pray.[^ch04-deseret][^ch04-deseret2]
+no list of names to give, and since around 10,000 Nigerians had made the
+pilgrimage that year, any of their families might have been waiting for
+someone on that aircraft. President Ibrahim Babangida declared a day of
+national mourning, and the radio asked people to go to the mosques and
+pray.[^ch04-deseret][^ch04-deseret2]
 
 At the crash site it was so hot that the remains were collected at once,
 without a plan of where each had lain. Nine of the crew were identified.
 About the pilgrims the report has one sentence. "No attempt was made to
 identify the passengers."[^ch04-report] I have not been able to name one
 of them either. The crew can be named because their colleagues kept a
-page for them. I found no such page for the 247.
+page for them, and I found no such page for the 247.
 
 The Nigerian magazine Newswatch asked in its issue of 29 July whether
 the civil aviation authority had ever certified the DC-8 to operate in
@@ -315,11 +312,11 @@ that Nationair never sent "even an apology".[^ch04-citynews]
 Four months after the crash the airline locked out its cabin crew in a
 dispute that ran for more than a year. It went bankrupt in 1993 owing
 the Canadian government over 60 million dollars. Its founder, Robert
-Obadia, had always rejected claims that his airline was unsafe. He later
-pleaded guilty to eight counts of fraud connected with the business and
-was ordered to pay 234,000 dollars to creditors. In 1998, seven years
-after the fire, the federal government declared that there had been
-deficiencies at Nationair, especially in
+Obadia, who had always rejected claims that his airline was unsafe,
+later pleaded guilty to eight counts of fraud connected with the
+business and was ordered to pay 234,000 dollars to creditors. In 1998,
+seven years after the fire, the federal government declared that there
+had been deficiencies at Nationair, especially in
 maintenance.[^ch04-citynews][^ch04-simple][^ch04-wiki]
 
 The flight attendants of the Toronto base raised money among themselves

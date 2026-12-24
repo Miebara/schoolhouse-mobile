@@ -1,45 +1,43 @@
 # Chapter 14. The Culture of Silence
 
-On 22 October 2010 Esther Ekene, a civil servant, took her two children
-to a village in Ogun State called Lisa. The boy was eight and the girl
-was five. They did not know why they were there. Five years earlier to
-the day their father, Andrew Uwandi Ekene, had died in that field, when
-a Bellview Airlines jet fell out of the night with 117 people aboard.
-Their mother had been afraid of how they would take it, and she had put
-it off for five years. At the crash site her elder sister told them for
-her. She gave this account to a Nigerian newspaper in 2015.[^ch14-ekene]
+The boy was eight and the girl was five, and they did not know why they
+were there. Their mother, Esther Ekene, a civil servant, had brought
+them to a village in Ogun State called Lisa. It was 22 October 2010.
+Five years earlier to the day their father, Andrew Uwandi Ekene, had
+died there, when a Bellview Airlines jet fell out of the night with 117
+people aboard. She had been afraid of how they would take it, and had
+put it off for all of those five years. At the crash site her elder
+sister told them for her. She gave this account to a Nigerian newspaper
+in 2015.[^ch14-ekene]
 
 On the day the Ekene children were told that their father was dead, the
 official report on how he died had been finished for about twenty
-months. It had not been published. It came out in February
+months. It was not published until February
 2013.[^ch14-avherald][^ch14-africanmanager]
 
 ## Two clocks
 
-The rule is international, and it is not hard to follow. Annex 13 to the
-Chicago Convention says that the only purpose of an accident
-investigation is to prevent the next one, and not to apportion
-blame.[^ch14-annex13]
+The rule is international. Annex 13 to the Chicago Convention says that
+the only purpose of an accident investigation is to prevent the next
+one, and not to apportion blame.[^ch14-annex13]
 
-That can sound like an excuse for letting people off. It is meant to
-work the other way. A court asks who should pay or be punished, and it
-has to end with a name. An investigator asks what should be changed, and
-a name is of little use to him, because the next crew will have
-different names. At Port Harcourt a court could have weighed the fault
-of two dead pilots. The investigators could also ask why the runway
-lights were kept off to save money and why a concrete drain stood open
-beside a runway. Those are things that can be put right by people who
-are still alive. There is a practical reason too. Witnesses who expect
-to be prosecuted for what they say tend to say less.[^ch11-just] None of
-this puts anybody above the law. It only keeps the two kinds of question
-apart.
+That can sound like an excuse for letting people off. But a court asks
+who should pay or be punished, and it has to end with a name. An
+investigator asks what should be changed, and a name is of little use to
+him, because the next crew will have different names. At Port Harcourt a
+court could have weighed the fault of two dead pilots. The investigators
+could also ask why the runway lights were kept off to save money and why
+a concrete drain stood open beside a runway. Those are things that can
+be put right by people who are still alive. There is a practical reason
+too, which is that witnesses who expect to be prosecuted for what they
+say tend to say less.[^ch11-just]
 
 The country in charge must make its final report public as soon as
 possible and, if it can, within twelve months. If it cannot, it must
 publish a statement on every anniversary to say how far it has
-got.[^ch14-annex13] The reason for the hurry is plain. A report is
-written for the people who are flying tomorrow in the same kind of
-aircraft, with the same company, into the same airport.
+got.[^ch14-annex13] A report is written for the people who are flying
+tomorrow in the same kind of aircraft, with the same company, into the
+same airport.
 
 Two clocks measure Nigeria against that rule, one for finishing a report
 and one for publishing it. The old system inside the ministry was quick
@@ -66,9 +64,9 @@ Association looked at the accidents of the five years to 2023 and found
 that 63 percent of the reports due worldwide had been completed as the
 convention requires. For Africa the figure was 19 percent.[^ch14-iata]
 
-I had expected to write that Nigeria did not investigate its crashes. It
-is not so. It investigated them, sometimes quickly. What it did next was
-put the findings in a drawer.
+I had expected to write that Nigeria did not investigate its crashes. In
+fact it investigated them, sometimes quickly, and then it put the
+findings in a drawer.
 
 ## Probably they are still in the shelf
 
@@ -93,9 +91,8 @@ spokesman at the ministry explained the route they had to travel. The
 bureau sent its reports to the minister, and the minister sent them to
 the president. The minister herself, Stella Oduah, said that they would
 come out "when we get the proper approval to release to the
-public".[^ch14-sundaypunch] A finding about why people had died was
-treated as a paper addressed to the head of state, to be released if he
-chose.
+public".[^ch14-sundaypunch] So a finding about why people had died was a
+paper addressed to the head of state, to be released if he chose.
 
 Eight months later the bureau released a batch of old reports. One
 account counted eight and another more than
@@ -116,10 +113,10 @@ duty roster of the pilots and the technical log of the aircraft. The
 bureau objected. Its lawyer, Babatunde Irukera, said that international
 and local law made such papers confidential while the investigation was
 going on, and that foreign partners would stop cooperating if they were
-read out in court. The coroner refused.[^ch14-coroner] There is a real
-principle there. Annex 13 does protect the raw evidence of an inquiry,
-so that witnesses will go on talking to investigators.[^ch14-annex13]
-But the principle assumes that the report will follow.
+read out in court. The coroner refused.[^ch14-coroner] Annex 13 does
+protect the raw evidence of an inquiry, so that witnesses will go on
+talking to investigators.[^ch14-annex13] But it assumes that the report
+will follow.
 
 A year passed, and another. The bureau did put out a preliminary report
 and four short statements, as Annex 13 asks.[^ch14-dana] On 1 June 2016
@@ -166,9 +163,9 @@ given.[^ch14-airside]
 In May 2011 Nigeria acquired a Freedom of Information Act.[^ch14-foia]
 One attempt to use it on an aviation agency was about the armoured cars.
 In October 2013 the Media Rights Agenda wrote to the regulator asking
-for the budget, the tender papers and the invoices. It did not get them
-and went to court. A year later Justice Ibrahim Buba dismissed the suit
-at the Federal High Court in Lagos. The information, he ruled, fell
+for the budget, the tender papers and the invoices. When it did not get
+them it went to court. A year later Justice Ibrahim Buba dismissed the
+suit at the Federal High Court in Lagos. The information, he ruled, fell
 under an exception for material already published, since the allocation
 was in the federal budget.[^ch14-icirfoi] The House of Representatives
 had said, ten months before, that the purchase was not in the
@@ -188,9 +185,9 @@ elsewhere.[^ch14-nnorom]
 
 The airline said that he had been dismissed, that he was facing trial
 for theft, and that he knew nothing about the maintenance of
-aircraft.[^ch14-ynaija] He said that he had resigned. In 2013 the police
-withdrew the charge, and a magistrate struck out the case and discharged
-and acquitted him.[^ch14-nnoromfree]
+aircraft.[^ch14-ynaija] He said that he had resigned, and in 2013 the
+police withdrew the charge, and a magistrate struck out the case and
+discharged and acquitted him.[^ch14-nnoromfree]
 
 Nine days after his letter the regulator stopped the airline from flying
 while it checked the aircraft.[^ch14-foxair] Its own letter to the
@@ -235,9 +232,9 @@ what the reports achieved. Of the safety recommendations the bureau had
 made since it began, 62 percent had been carried out and 18 percent
 partly carried out.[^ch14-olateru]
 
-That leaves the rest, and the bureau has no power to compel anybody. On
-30 November 2026 Alex Badeh, the head of the new bureau, presented 14
-final reports in one day, five of them on aviation, with 81
+The bureau has no power to compel anybody about the rest. On 30 November
+2026 Alex Badeh, the head of the new bureau, presented 14 final reports
+in one day, five of them on aviation, with 81
 recommendations.[^ch14-arise][^ch16-nsib81] Earlier in the year it had
 promised to open an office to follow up on whether its advice is taken,
 and had warned that a planned cut to its funds could affect its
@@ -247,4 +244,4 @@ One of the five reports concerned an Air Peace Boeing 737 that lost an
 engine soon after leaving Owerri in November 2021. All 101 people aboard
 landed safely at Port Harcourt.[^ch14-nsib227] The report on it had
 taken five years. The law says that a finished report must be published
-at once. It does not say when an investigation must be finished.
+at once, but it does not say when an investigation must be finished.

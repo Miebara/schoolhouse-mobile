@@ -2,8 +2,8 @@
 
 At 11.21 on the morning of Sunday 29 October 2006 the pilots of ADC
 Airlines flight 053 were given permission to roll towards runway 22 at
-Abuja. They asked the control tower for the wind. The answer was a light
-one, eight knots and variable. A little later the tower gave it as
+Abuja. They asked the control tower for the wind, and the answer was a
+light one, eight knots and variable. A little later the tower gave it as
 fifteen knots from the southwest. Then it warned of gusts, first of 35
 knots, then of 28, within the space of one minute.[^ch09-report]
 
@@ -18,8 +18,8 @@ At 11.25 the aircraft stood at the holding point, the painted line short
 of the runway. The tower gave the wind once more as fifteen knots. A
 second crew, on Virgin Nigeria flight 042, was listening on the same
 frequency and looking at the same sky. Their captain spoke up. "It looks
-like 35 kts to me," he said. He added that he was going to wait for the
-weather to improve, and he waited.[^ch09-report]
+like 35 kts to me," he said, and he added that he was going to wait for
+the weather to improve. He waited.[^ch09-report]
 
 Inside the ADC cockpit the captain told his first officer that they
 should be ready for windshear. Then the crew asked for clearance to take
@@ -42,18 +42,18 @@ A pilot who is sinking wants to raise the nose, and up to a point that
 works. The wing meets the air at a steeper angle and makes more lift.
 But every wing has a limit. On most aircraft it comes when the angle
 between the wing and the oncoming air is somewhere from 16 to 20
-degrees. Past it the air can no longer follow the top of the wing. It
-breaks away, and the lift falls sharply. This is a stall. It can happen
-at any speed, and with both engines running perfectly. The cure is to
-lower the nose, which is the last thing a frightened person wants to do
-with the ground so close.[^fm-phak5]
+degrees. Past it the air can no longer follow the top of the wing, and
+it breaks away, and the lift falls sharply. This is a stall. It can
+happen at any speed, and with both engines running perfectly. The cure
+is to lower the nose, which is the last thing a frightened person wants
+to do with the ground so close.[^fm-phak5]
 
 ![A wing below its limit and a wing past it. The limit depends on the angle at which the wing meets the air and not on the engines.](figures/fig-12-stall.png)
 
 So the crew of a jet in windshear have a narrow path to fly. The nose
 must be high enough to climb and not so high that the wing gives up.
-Nobody works that out for the first time in the few seconds available.
-It has to have been practised.
+Nobody works that out for the first time in the few seconds available,
+so it has to have been practised.
 
 ## Seventy six seconds
 
@@ -63,10 +63,10 @@ second.[^ch09-report]
 
 The rain grew heavy during the takeoff run. The first sign of trouble
 came two seconds after the first officer called 80 knots. The captain
-should have answered with the word "checked". He said "AH" instead. They
-lifted off a little below the proper speed. The first officer called the
-safe climbing speed, and two seconds after that call the windshear alarm
-sounded.[^ch09-report]
+should have answered with the word "checked", and said "AH" instead.
+They lifted off a little below the proper speed. The first officer
+called the safe climbing speed, and two seconds after that call the
+windshear alarm sounded.[^ch09-report]
 
 The speed had reached 162 knots and now began to fall quickly. The nose
 was pushed down, and the speed came back, but the climb was lost. Four
@@ -82,35 +82,48 @@ into a farm. From start to finish the flight had lasted 76
 seconds.[^ch09-report]
 
 The tower tried three times to hand the flight to the next controller
-and heard nothing. It asked the other aircraft on the ground to call. It
-asked Kano and Lagos to call. It could not look for the flight on a
-screen, because the radar at Abuja was off the air for
+and heard nothing. It asked the other aircraft on the ground to call,
+and it asked Kano and Lagos to call. It could not look for the flight on
+a screen, because the radar at Abuja was off the air for
 maintenance.[^ch09-report] At 11.38, eight minutes after impact, word
 came from a village called Tungar Madaki. Somebody had walked in to say
 that a plane had come down there.[^ch09-report]
 
-Ten firefighters set out. Their vehicle stuck on the way, and they went
-on with extinguishers carried by hand. They used twenty of them. By
-11.53 they had put out some of the fire.[^ch09-report]
+Ten firefighters set out. When their vehicle stuck on the way they went
+on with extinguishers carried by hand, twenty of them, and by 11.53 they
+had put out some of the fire.[^ch09-report]
 
 ## The tail
 
 Ninety six people died and nine lived. Eight of the nine were passengers
 and one was a member of the cabin crew who had been seated at the back.
-The report says why. Around their seats, and almost nowhere else, the
-body of the aircraft kept its shape.[^ch09-report]
+Around their seats, the report says, and almost nowhere else, the body
+of the aircraft had kept its shape.[^ch09-report]
 
 Esther Jeyibo was 24, a ticketing clerk for ADC who was in Sokoto for
 her year of national service. She had been put in the last rows because
 the flight out of Lagos was full. At Abuja another young woman on
 national service came aboard, also called Esther, and Jeyibo called her
 over to the empty seat beside her. In 2021 she described what she saw
-from there. The front rows dropped below her. She shouted a prayer and
-blacked out. When she came round it was dark and silent and a bag had
-fallen across her back. The two of them walked out of the only part of
-the cabin that was still whole. Then, in shock, she climbed back in to
-look for her handbag, found it, and telephoned her father. "Daddy,
+from there. The front rows dropped below her, and she shouted a prayer
+and blacked out. When she came round it was dark and silent and a bag
+had fallen across her back. The two of them walked out of the only part
+of the cabin that was still whole. Then, in shock, she climbed back in
+to look for her handbag, found it, and telephoned her father. "Daddy,
 Daddy, the plane has crashed!" she told him.[^ch09-esther]
+
+The other Esther has told it too, and not in quite the same way. She was
+Esther Amoda then, aged 21, and is Esther Longe now. In October 2026, on
+the twentieth anniversary, she said that she never lost consciousness.
+She looked in front of her for the inside of an aircraft and saw grass.
+As she remembers it, the woman beside her was screaming for help, and it
+was she who helped her out. Another passenger, whose hands and legs were
+badly broken, was caught by her wrapper in the seat belt. Longe freed
+her. "At least you're alive," she told her. "They can fix your body." On
+the Wednesday she had to fly home to Lagos, and she cried at the back of
+the aircraft all the way.[^ch09-longe] She went on to take a doctorate
+in marketing. For ten years, she told Vanguard, she did not want to be
+known for the crash. "I ran and hid."[^ch09-longevan]
 
 Three sisters also survived. One of them, Aisha Ilyasu Kaoje, was a
 student at university and the daughter of a state governor. She told the
@@ -155,13 +168,13 @@ crew to override advice from the tower" for past accidents as well, and
 said the regulator would be told to curb it.[^ch09-ap]
 
 The pilots union said it was too early to judge.[^ch09-sacked] When the
-report came, it settled the matter in a more exact way. The tower had
-passed on the wind, again and again, and had warned of gusts. The
-history of the flight records no instruction to wait. As long as the
-weather was within limits, the investigators wrote, the decision to go
-"rested with the captain".[^ch09-report] On Thursday, four days after
-the crash, the minister was removed. He exchanged jobs with the minister
-of culture, Femi Fani-Kayode.[^ch09-sacked]
+report came, it was more exact. The tower had passed on the wind, again
+and again, and had warned of gusts. The history of the flight records no
+instruction to wait. As long as the weather was within limits, the
+investigators wrote, the decision to go "rested with the
+captain".[^ch09-report] On Thursday, four days after the crash, the
+minister was moved, and exchanged jobs with the minister of culture,
+Femi Fani-Kayode.[^ch09-sacked]
 
 ## The other aircraft
 
@@ -180,10 +193,10 @@ said that no official cause had ever been published.[^ch09-digest]
 
 A boy of 13 named Detimbir Chia had been working on a farm near the
 hill. He ran to the wreck, borrowed the mobile phone of a surviving
-officer and called his father. Five people were brought down alive. One
-of them was an officer named Nuhu Angbazo, who later paid for the
-schooling of the boy. Chia is now a captain in the army. In April 2026
-Angbazo stood beside him at his wedding.[^ch09-chia]
+officer and called his father. Five people were brought down alive, and
+one of them, an officer named Nuhu Angbazo, later paid for the schooling
+of the boy. Chia is now a captain in the army. In April 2026 Angbazo
+stood beside him at his wedding.[^ch09-chia]
 
 ## The empty page
 
@@ -207,10 +220,9 @@ The simulator training of the first officer had not included the
 condition or the recovery from it. The captain had been given some, on a
 device that did not match his aircraft. One instructor had trained the
 captain for command and had then examined him too, in the simulator and
-in the aircraft, and the regulator knew it. The flying hours recorded in
-the file of the first officer went down instead of up on several
-occasions, which is not a thing that flying hours can do, and the
-licensing office had let it pass.[^ch09-report]
+in the aircraft, and the regulator knew it. In the file of the first
+officer the recorded flying hours went down instead of up on several
+occasions, and the licensing office had let it pass.[^ch09-report]
 
 Then the investigators opened the operations manual of the airline.
 Section 8.3.8 was headed "adverse and potentially hazardous atmospheric

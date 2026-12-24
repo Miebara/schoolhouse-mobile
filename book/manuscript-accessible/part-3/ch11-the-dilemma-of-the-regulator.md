@@ -2,16 +2,16 @@
 
 # Chapter 11. The Dilemma of the Regulator
 
-In December 2005, the month of the crash at Port Harcourt, President
-Olusegun Obasanjo gave the Nigerian Civil Aviation Authority to an
-engineer. Harold Demuren was 60. He had gone to school in Ijebu Ode, won
-a Soviet scholarship in 1965, learned Russian in Moscow and taken a
-degree in aeronautical engineering in Kiev. The Massachusetts Institute
-of Technology gave him a doctorate for work on turbine blades for jet
-engines. He joined the aviation ministry as an airworthiness surveyor in
-1976, rose to be its director of safety services, and was retired in a
-reorganisation in 1995. Then he founded a cargo airline, and he was
-running it when Obasanjo called.[^ch09-nation][^ch09-wiki] The new
+Harold Demuren was 60, and running a cargo airline that he had founded
+himself, when President Olusegun Obasanjo put him in charge of the
+Nigerian Civil Aviation Authority in December 2005, the month of the
+crash at Port Harcourt. He had gone to school in Ijebu Ode, won a Soviet
+scholarship in 1965, learned Russian in Moscow and taken a degree in
+aeronautical engineering in Kiev. The Massachusetts Institute of
+Technology gave him a doctorate for work on turbine blades for jet
+engines. He had joined the aviation ministry as an airworthiness
+surveyor in 1976, risen to be its director of safety services, and been
+retired in a reorganisation in 1995.[^ch09-nation][^ch09-wiki] The new
 regulator came from the industry he had to police.
 
 He had no illusions about what he was taking over. "There has been a
@@ -47,7 +47,7 @@ helicopter operators.[^ch09-recap]
 The second test would be marked by foreigners. The American Federal
 Aviation Administration grades other countries on eight points, among
 them their laws, their inspectors, their licensing and their follow up
-of safety problems. It looks at the state and not at single
+of safety problems. What it looks at is the state and not single
 airlines.[^ch09-iasa] A pass is called Category 1, and it allows the
 airlines of a country to apply to fly to the United States with their
 own aircraft.[^ch09-faa]
@@ -55,9 +55,9 @@ own aircraft.[^ch09-faa]
 He nearly lost it over a consultant. In the autumn of 2008 the American
 agency learned that the Nigerians had also been taking advice from a
 Boeing contractor on writing their regulations. It cancelled a visit and
-prepared to end its help. The ambassador, Robin Sanders, told Demuren
-that she was really disappointed. He flew to Washington, held a meeting
-on 5 November and saved the programme.[^ch09-cancel]
+prepared to end its help, and the ambassador, Robin Sanders, told
+Demuren that she was really disappointed. He flew to Washington, held a
+meeting on 5 November and saved the programme.[^ch09-cancel]
 
 The ambassador came to think that a great deal rested on him. In March
 2009 she reported to Washington that he was the driver and pace setter
@@ -72,15 +72,15 @@ by the account of the authority, and a month later Demuren was elected
 to preside over the assembly of the International Civil Aviation
 Organization.[^ch09-journey]
 
-Did the reform make flying safer? The record cannot prove it. Bellview,
+Whether the reform made flying safer the record cannot prove. Bellview,
 Sosoliso and ADC had killed 321 people on board in 53 weeks, and a count
 that begins at the worst moment is likely to improve. Between then and
 the start of June 2012, one survey of fatal accidents finds a single
 Nigerian airliner lost, a small turboprop flown without passengers in
 2008.[^ch09-digest] But there had been a lull of five and a half years
 before Kano too, under the weaker regulator. I think that money,
-inspectors and a man willing to say no made a difference. So may the
-closing of the weakest airlines. I cannot separate the two.
+inspectors and a man willing to say no made a difference, but so may the
+closing of the weakest airlines, and I cannot separate the two.
 
 ## Looking for the next one
 
@@ -88,8 +88,8 @@ There is a limit to what any regulator can do. An inspector sees an
 airline on the days he visits it, and the airline sees itself every day.
 So the idea behind modern regulation is that the company must look for
 its own dangers, and the inspector must check that it is really looking.
-The name for this is a safety management system. The phrase sounds like
-something from an office, but the thing itself is simple. Find what
+The name for this is a safety management system, a phrase that sounds
+like something from an office, but the thing itself is simple. Find what
 could hurt people before it does. Decide how bad it could be and how
 likely. Do something about it, and then go back to see whether that
 worked.[^ch11-sms]
@@ -111,15 +111,14 @@ made long before, by managers and designers, and have been waiting. We
 cannot change the human condition, he wrote, "but we can change the
 conditions under which humans work".[^ch11-reason]
 
-The crashes in this book show what he meant. They came before the
-present rules, and it would be unfair to mark them against a law not yet
-written. But the idea can still be tried on them.
+The crashes in this book came before the present rules, and it would be
+unfair to mark them against a law not yet written, but the idea can
+still be tried on them.
 
 At Accra in 1991 a specialist found two soft tyres and wrote the figures
-down. That was a hazard found, on paper, four days before the fire at
-Jeddah. By his own account he told two people. Nothing in the company
-then made anybody answer him, and the figures were
-changed.[^ch04-report]
+down. That was four days before the fire at Jeddah. By his own account
+he told two people, but nothing in the company then made anybody answer
+him, and the figures were changed.[^ch04-report]
 
 At Kano in 2002 the usual runway was closed and a shorter one was in
 use. A notice to pilots had said so for more than a month. The bureau
@@ -132,29 +131,26 @@ catch or miss.[^ch11-part20]
 
 On Dana flight 992 the two pilots knew that an engine was failing and
 told nobody on the ground. The captain talked of being
-investigated.[^ch10-report] That is the hardest of the three. A
-reporting system runs on trust. If people think that they will be
-punished for speaking they will not speak, and the company will learn of
-the danger from the wreck. Nor can everything be forgiven. The usual
-answer is that an honest mistake should be safe to report, and
-recklessness should not be protected.[^ch11-just]
+investigated.[^ch10-report] If people think that they will be punished
+for speaking they will not speak, and the company will learn of the
+danger from the wreck. Nor can everything be forgiven. The usual answer
+is that an honest mistake should be safe to report, while recklessness
+should not be protected.[^ch11-just]
 
 It is possible to have the system on paper and not in life. In 2021 the
 regulator suspended the Boeing 737s of Azman Air after three incidents
 in about six weeks, two of them with burst tyres, and sent in
-auditors.[^ch11-azmanncaa] Their findings reached the press that April.
-The safety department of the airline had no staff at all. An outside
-company was reading the flight recorders and sending reports of what it
-saw, and the reports "stop at reception".[^ch11-azmanaudit] The airline
-had at first told the regulator that the suspension was not based on
-fact.[^ch11-azmansun] It then changed some of its senior managers and
-carried out the corrections it was asked for, and the ban was lifted at
-the start of May.[^ch11-azmanguardian][^ch11-azmanlifted]
+auditors.[^ch11-azmanncaa] By the findings that reached the press that
+April, the safety department of the airline had no staff at all. An
+outside company was reading the flight recorders and sending reports of
+what it saw, and the reports "stop at reception".[^ch11-azmanaudit] The
+airline had at first told the regulator that the suspension was not
+based on fact.[^ch11-azmansun] It then changed some of its senior
+managers and carried out the corrections it was asked for, and the ban
+was lifted at the start of May.[^ch11-azmanguardian][^ch11-azmanlifted]
 
-Nobody was killed. The danger was found and something was done, which is
-how the thing is supposed to work, although it was the regulator that
-did the finding. A passenger who bought a ticket the month before had no
-means of knowing that the reports were lying at the front desk.
+Nobody was killed. But a passenger who bought a ticket the month before
+had no means of knowing that the reports were lying at the front desk.
 
 ## The night of 11 March
 
@@ -189,7 +185,7 @@ know why the aircraft fell.[^ch11-csac]
 On the night of Monday 11 March 2013 a statement three paragraphs long
 came out of the office of the Secretary to the Government in Abuja.
 President Goodluck Jonathan had approved the removal of Demuren. The
-reason took one sentence. It was the "unsatisfactory response to the
+reason took one sentence, and it was the "unsatisfactory response to the
 numerous concerns of stakeholders in the aviation sector" by the man
 being removed. The president wished him well in his future
 endeavours.[^ch11-nation][^ch11-channels] Concerns of stakeholders is
@@ -199,9 +195,9 @@ not say so, and no court is known to have been asked.
 
 The investigators published four years later. They found that the
 aircraft had been airworthy when it left Abuja, and that the engines had
-lost power and the crew had mishandled it.[^ch11-dana][^ch11-premium]
-The House had demanded the head of the regulator over a theory that the
-official report did not support.
+lost power and the crew had mishandled it.[^ch11-dana][^ch11-premium] So
+the theory on which the House had demanded the head of the regulator was
+one that the official report did not support.
 
 But the same report did not clear his agency. It turned to the captain,
 an American whom the aviation agency of his own country had suspended in
@@ -222,7 +218,7 @@ years.
 The acting head after Demuren was Joyce Nkemakolam, one of his
 directors.[^ch11-voicecars][^ch11-cable2017] Within five weeks a letter
 dated 15 April 2013 was on the desk of the Minister of Aviation, Stella
-Oduah, asking approval to buy vehicles. She approved it. In her own
+Oduah, asking approval to buy vehicles. She approved it, and in her own
 later words the instruction was "Kindly do the needful."[^ch11-trust]
 
 The National Assembly had voted the authority 240 million naira for
@@ -251,11 +247,11 @@ until her suit against them was decided.[^ch11-guardiancars] No report
 shows that the matter of the cars ever came to trial, and no court has
 found that she did wrong in it.
 
-What the episode shows about the agency needs no verdict. A body that
-exists to keep aircraft safe took on a loan to buy cars that the House
-said its budget did not contain. A federal judge later said that the
-budget did provide for them.[^ch14-icirfoi] The ministry above it had
-approved the purchase, and it had no confirmed head at the time.
+A body that exists to keep aircraft safe had taken on a loan to buy cars
+that the House said its budget did not contain. A federal judge later
+said that the budget did provide for them.[^ch14-icirfoi] The ministry
+above it had approved the purchase, at a time when the authority had no
+confirmed head.
 
 ## The chair
 
@@ -324,12 +320,12 @@ regulate."[^ch11-thecable] The audit he spoke of has not been published,
 and nobody who ran the authority at the time is quoted in reply.
 
 If the minister was right about the audit, the regulator had let an
-unfit airline fly. If the round table was right about the law, the cure
-was the disease. A minister who can ground an airline can also free one.
-One morning in June 2010, in the summer of the American grade, the
-authority grounded Arik Air and IRS Airlines over unpaid charges. The
-order was lifted at about ten, after the minister of the day stepped
-in.[^ch11-proshare]
+unfit airline fly. If the round table was right about the law, the
+minister had taken a power that was not his. And a minister who can
+ground an airline can also free one. One morning in June 2010, in the
+summer of the American grade, the authority grounded Arik Air and IRS
+Airlines over unpaid charges. The order was lifted at about ten, after
+the minister of the day stepped in.[^ch11-proshare]
 
 ## Five percent
 
