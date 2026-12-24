@@ -3,6 +3,7 @@
 - `build_interior.py` typesets the interior, 6 x 9 in, from `manuscript-accessible`.
 - `build_cover.py [spine in inches]` draws the cover wrap. The spine defaults to 224 pages of cream book paper at 0.0025 in a page.
 - `build_cover_green.py` draws the earlier green cover, which is kept but not used.
+- `jet_model.py` models and lights the falling jet in Blender (`pip install bpy scikit-image scipy`) and writes `figures/jet.json`, which `build_cover.py` places. Set `JET_RES=2800`. Run it only to change the drawing.
 - `finish.py` writes the three files in `../print`. It reads the spine from the same argument, for example `python3 design/finish.py 0.45`.
 
 Needs `pip install typst pikepdf shapely matplotlib fonttools`. The typefaces in `fonts/` are open licence.
