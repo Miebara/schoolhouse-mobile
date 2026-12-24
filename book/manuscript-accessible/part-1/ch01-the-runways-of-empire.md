@@ -2,332 +2,264 @@
 
 # Chapter 1. The Runways of Empire
 
-The airplane arrived in Nigeria before the idea of Nigeria had
-settled.
+On the first day of November 1925 a very large crowd stood on a polo
+ground outside the walls of Kano and waited for something that many of
+them did not believe would come.[^ch01-rafweb]
 
-On the first day of November 1925 a formation of Royal Air Force
-biplanes came out of the dusty haze and circled the walls of Kano.
-The city below was a thousand years old. Its walls had seen caravans
-from Tripoli and armies from Sokoto. Only twenty two years earlier
-they had seen British guns. Now the city gained a new kind of gate.
-The aircraft had crossed Africa in stages to prove that the British
-Empire could move through African skies. Crowds gathered to watch
-them land on a cleared strip. The emir received the airmen with
-ceremony. And a precedent was set that would shape Nigerian aviation
-for a century. The airplane came to Nigeria as an instrument of
-somebody else. It landed on Nigerian soil but answered to
-institutions an ocean away.
+Three aircraft of the Royal Air Force had left Helwan, near Cairo, on 27
+October and were due at about ten in the morning.[^ch01-orange] The hour
+passed. The British Resident told the crowd that the machines would now
+arrive at about five in the afternoon. It was a rash promise, because he
+had no way of keeping it.[^ch01-orange] Many people went home. Squadron
+Leader Arthur Coningham, who led the flight, wrote in his report that
+"the great majority of the people were doubters, and went away convinced
+that the white man was simply telling a tale".[^ch01-rafweb]
 
-Hold that image. This book returns to it in forms those first
-watchers could not imagine. A Canadian crewed charter burning over
-Saudi Arabia with Nigerian pilgrims aboard. A British built jet
-falling into a Kano neighborhood seventy seven years later. The
-history of aviation in Nigeria is a history of imported systems.
-Machines, rules, routes, and expectations designed elsewhere and
-grafted onto local institutions that were starved or improvised.
-Where the graft took, Nigerians flew safely. Where it did not, they
-fell. This chapter asks what exactly was planted in those early
-decades. The shape of the roots explains the shape of the tree.
+What the crowd could not know was that the delay came down to one faulty
+carburettor. The day before, Coningham had flown over the landing strip
+at Fort Lamy, in what is now Chad, meaning to press on to Maiduguri. He
+noticed more smoke than usual behind the aircraft of Flight Lieutenant
+Herbert Rowley and turned back. On the ground they found that Rowley had
+lost most of his fuel. Had they kept going, he would have come down in
+thick forest twenty miles further on.[^ch01-orange]
 
-## An empire discovers the shortcut
+At ten past five the three biplanes came down on the polo ground. Troops
+held back at least 20,000 people. The Royal Air Force later put the
+crowd at between 20,000 and 30,000. The Resident told Coningham that the
+airmen had saved British prestige.[^ch01-orange][^ch01-rafweb]
 
-Aviation came to Africa in the 1920s for the same reason railways
-came in the 1890s. Imperial logistics. The journey from London to
-Lagos by sea took two weeks. Aircraft promised to collapse the
-distance and to police the empire cheaply.
+Kano has been remembered ever since as the place where aviation reached
+Nigeria. In strict fact it was second. Earlier the same day the three
+aircraft had landed at Maiduguri, so that Coningham could apologise for
+not having come the night before. They sank into soft yellow earth and
+it took forty five minutes of engine power and human muscle to get them
+out.[^ch01-orange] The historian Tunde Decker, who went through the
+competing accounts, found Nigerian writers still divided over which town
+came first.[^ch01-decker]
 
-The route of those 1925 flights tells you their purpose. They did
-not begin in Lagos or follow the population. They ran across the dry
-belt, linking British possessions along the old caravan lines. A
-corridor drawn for the convenience of the map of the colonizer. When
-civil aviation followed in the 1930s it obeyed the same logic. The
-airline routes of empire worked down the edges of the continent
-toward Cape Town, with West Africa as a branch. Kano became one of
-the busiest aviation crossroads in Africa. Not because northern
-Nigeria produced traffic but because it sat on the way to somewhere
-else.
+## What the flight was for
 
-Three features of colonial aviation proved very durable.
+The Air Ministry in London had said in advance what it wanted. The
+flight was to gain experience of long journeys over tropical countries
+with few facilities on the ground, "with the object of allowing Nigeria
+to see the capabilities of British aircraft".[^ch01-eveningpost] It was
+a survey and it was a demonstration, and the ministry admitted both.
 
-First, the network pointed outward. The routes that received money
-connected Nigeria to London. Internal connections were an
-afterthought. At independence Nigeria inherited a few good
-international airports and a thin scatter of domestic strips. Sixty
-years later the pattern persists. The Lagos to London route remains
-among the most valuable in Africa while domestic aviation, where
-nearly all the crashes happened, stayed the neglected child.
+A different story has circulated in Nigeria for years. In that version
+the aircraft were sent to watch over a riot in Kano. Decker set the
+claim beside the other evidence and concluded that the real mission was
+to prepare air routes.[^ch01-decker] The published notice supports him.
+A London correspondent was describing the plan, with its refuelling
+stops, on 7 October, more than three weeks before anyone
+landed.[^ch01-eveningpost]
 
-Second, regulation lived abroad. Standards, licensing, and accident
-investigation were run from Britain by British staff. In the short
-run this was a kind of gift. Colonial Nigeria was overseen by one of
-the most competent systems in the world. But it meant that when the
-flag came down Nigeria inherited the activity of aviation without
-the organs of aviation. The regulator, the investigator, and the
-training pipeline were branch offices of institutions headquartered
-elsewhere. The institutional memory sailed home with the
-expatriates.
+The airmen stayed for eleven days. They flew on to Kaduna, where a
+grandstand had been built for the occasion, and gave rides. Coningham
+took up the Emir of Zaria. Rowley took up a sergeant major of police who
+looked thoughtful as he climbed in. "Once in the air he broke into a
+great smile," Rowley wrote, "and then sang at the top of his deep voice
+until we landed".[^ch01-orange] On 19 November they were back at Helwan.
+The Air Ministry announced the first crossing of Africa from east to
+west by air and the first appearance of aircraft in
+Nigeria.[^ch01-orange] A New Zealand newspaper gave the return journey a
+few lines from Cairo.[^ch01-herald]
 
-Third, aviation was fused with prestige from the start. The 1925
-landings were staged as theater. Flight arrived in Nigeria as a
-show of power, not as a utility, and it never fully lost that
-character. Every later government treated aviation partly as a
-stage. The cost of treating a safety critical industry as a stage
-fills much of this book.
+## The trumpet at the runway
 
-## The Kano crossroads
+For ten years very little followed that an ordinary resident would have
+noticed. By the account of Decker the Royal Air Force came back about
+once a year and carried some mail. In 1930 a delegation from the Air
+Ministry toured Nigeria to choose landing grounds.[^ch01-decker]
 
-Between the wars Kano became a true node of world traffic. The long
-range aircraft of the day needed a stop in the dry belt, and Kano
-had the airfield, the fuel, and the rest house. Its guest lists in
-the 1930s read like a gazette of the imperial world in motion.
-Governors, engineers, correspondents heading to wars, aristocrats on
-tour. For the city the airfield meant contracts, jobs, and pride.
-The caravan city now had a runway. Aviation reached the north first,
-and the northern relationship with flight, above all the pilgrimage
-traffic to Mecca, grew its own history and its own tragedies. Kano
-in 1973. Jeddah in 1991. Kano again in 2002.
+The first scheduled commercial flight is dated to 1936, although some
+sources put the start of regular service in 1935. The aircraft was a de
+Havilland DH86 of Imperial Airways, the company that carried the mails
+of the British Empire. The Emir of Kano met it with a durbar of four
+hundred men.[^ch01-decker] A passenger from London in those years flew
+to Paris, took a train to Brindisi in Italy, crossed to Alexandria by
+flying boat, flew up the Nile to Khartoum and changed there for the
+smaller aircraft that crossed the Sudan to Kano and Lagos.[^ch01-decker]
 
-The crossroads era also taught a first lesson in aviation economics
-that Nigeria forgot and relearned expensively. Hub traffic is
-rented, never owned. Kano mattered only while aircraft needed a
-Sahel stop. The long range airliners after the war flew over it, and
-the transit traffic vanished in a decade. A windfall position had
-been mistaken for a permanent endowment, and nothing was invested in
-the system beneath it while the rent flowed. The same mistake would
-be repeated at national scale with oil. The final chapter of this
-book asks whether Lagos can win the West African hub of this
-century. That is the Kano question returned after a hundred years.
-Traffic goes where the system is, and stays only as long as the
-system deserves it.
+On the ground the new thing had to be fitted into an old city. People
+were used to walking across the open land where the runway now lay. One
+man was struck and killed by an aircraft. After a second death a British
+officer went to the Emir, who stationed a herald beside the field. When
+an aircraft was sighted the herald mounted his camel, rode to the
+parking area and blew a trumpet six feet long to warn people off. It was
+the same signal that had once announced the caravans from across the
+Sahara. The herald was given a hut and a salary, and the upkeep of the
+camel went into the budget. When the animal died in 1958 public money
+was approved for another.[^ch01-decker]
 
-## The world that was watching
+It is a charming story, and it is also a record of a safety system. Two
+people had died, a cause was understood, a man was given a duty and a
+budget line kept him there. Later chapters of this book will describe
+airports with far more equipment that could not say as much.
 
-Widen the lens to the world of 1925. Aviation was barely a
-technology and mostly a promise. The Atlantic had been flown nonstop
-only six years earlier. Navigation was by railway line and river
-bend. Yet every serious government had concluded that the promise
-was strategic. The Paris Convention of 1919, the first air law,
-established that every state has full sovereignty over the airspace
-above it. In a colonized Africa that meant the skies belonged to the
-empires. The Chicago Convention of 1944 kept the principle. What
-changed in 1960 was only the flag to which Nigerian air sovereignty
-attached.
+In 1937 the Public Works Department was told to build a chain of
+aerodromes, beginning with twenty four. Few were finished before the
+war. The main runways were about 3,000 feet long and some fields were
+lit at night by oil lamps in clay pots.[^ch01-decker]
 
-Note the mismatch buried in that law. It assigns every state the
-duties of a strong state. Oversight, investigation, enforcement.
-It never asks whether the state can afford them. Nigeria inherited
-the responsibilities of France with the leftover capacities of a
-colony. Nobody designed that gap. Everyone in this book lives
-inside it.
+## The road to Cairo
 
-One more thing about that era. Aviation in 1925 was deadly
-everywhere. The airlines of Europe and America consumed pilots at
-rates that would horrify a modern reader. No country started safe.
-What distinguished the next century was that some societies built,
-decade by decade, the machinery that turned a stunt into a utility.
-The gap between a maintenance hangar in Atlanta and one in Lagos in
-1995 was manufactured by choices, year by year. In 1925 the ledger
-stood at zero everywhere. Hold that against every temptation to
-read what follows as destiny.
+The war finished what the Public Works Department had begun. In June
+1940 Italy entered the war and the Mediterranean became too dangerous
+for British supply ships. The other sea route, around the Cape of Good
+Hope, took three to four months.[^ch01-fpif] So the Royal Air Force
+turned to the line that Coningham had flown.
 
-## The war that built the runways
+On 5 September 1940 the first crated Hurricanes and Blenheims reached
+Takoradi in the Gold Coast, now Ghana. They were unpacked, bolted
+together and flown to Cairo in stages. The first batch left on 20
+September. The journey took about six days, with a stop at Lagos, and
+some pilots steered by the burned wrecks of aircraft that had gone
+before them.[^ch01-fpif] An anniversary statement by the Royal Air
+Force, issued in about 1950, said that more than 5,000 aircraft had used
+the route.[^ch01-rafweb] Another account counts over 4,500 British
+machines assembled at Takoradi by June 1943, and 2,200 more arriving
+from the United States.[^ch01-fpif]
 
-The Second World War gave Nigeria an aviation infrastructure, and
-built it for reasons that had nothing to do with Nigeria. From 1940
-Britain needed to deliver aircraft to its armies in Egypt without
-sailing past enemy airpower. The answer ran through West Africa.
-Crated fighters were shipped to the coast, assembled, and flown
-across the continent in stages. Lagos to Kano, Kano onward to Sudan
-and Cairo. At its peak the route moved hundreds of aircraft a month.
-The Americans arrived after 1941 and enlarged everything.
+From 1941 the Americans came too. Pan American Airways was contracted to
+run a transport line across Africa, with stations at Lagos, Kano and
+Maiduguri. Kano became the scheduled overnight stop between Khartoum and
+Accra. The company put up staff houses, a diesel power plant and a camp
+for 500 soldiers there.[^ch01-decker] By the end of the war the main
+Nigerian aerodromes had longer runways and better radio, none of it
+built for Nigerians and all of it useful afterwards.[^ch01-decker]
 
-The war left three legacies. The first was concrete. Extended
-runways, hangars, fuel farms, radios. A physical plant that carried
-Nigerian civil aviation for a generation. The second was human.
-Thousands of Nigerians worked the route as fitters, loaders, and
-clerks. A few flew. Peter Thomas of Lagos became the first Nigerian
-commissioned into the Royal Air Force, and his example planted an
-idea. The cockpit could be Nigerian too.
+West Africans did much of the work. In the first years of the war the
+Royal Air Force recruited 10,000 of them across the four British
+colonies for duties on the ground.[^ch01-fpif] Very few were allowed to
+fly. Early in the war it was policy to steer black volunteers towards
+the army.[^ch01-ibcc] One who got through was Emanuel Peter John Adeniyi
+Thomas, born in Lagos in 1914. On 17 September 1942 he was commissioned
+as an officer and qualified as a pilot, the first West African to do so.
+He died in an air crash on 12 January 1945.[^ch01-thomas]
 
-The third legacy was subtler. The wartime system worked brilliantly
-because it was run as a closed loop by organizations that owned
-every link. Their aircraft, their mechanics, their fuel testers,
-their discipline. When the war ended the organizations left and took
-the loop with them. What remained was hardware. From the very start
-Nigeria experienced world class aviation as something that happened
-on Nigerian soil without passing into Nigerian hands. The
-difference between owning the artifacts of aviation and owning its
-institutions is the oldest theme in this story.
+## Four governments and one airline
 
-## The aerodrome at the water edge
+Peace left West Africa with runways and no airline. On 15 May 1946 an
+order was signed in London creating a joint air authority for the four
+colonies, and from it came the West African Airways Corporation. Nigeria
+held 68 percent of the corporation, the Gold Coast 29.5 percent, Sierra
+Leone 2 percent and the Gambia the rest.[^ch01-waac] The first aircraft,
+a small de Havilland Dove, arrived in September 1947, and the first
+scheduled service flew from Lagos to Calabar the next month.[^ch01-waac]
+On the side of each aircraft was a green elephant with wings, whose name
+was Skypower.[^ch01-waac]
 
-The early Lagos air station was a world of corrugated iron and
-whitewash. A windsock, a radio hut, fuel in drums rolled by hand.
-The mail was the true paying passenger. It seems quaint until you
-see what it meant. For the first time a schedule connected Lagos to
-London in days rather than weeks. The colonial paperwork economy
-reorganized around it. Aviation served the map of extraction and
-administration, and no Nigerian community was consulted.
+The new corporation did something the empire routes had not done. It
+connected Nigerian towns to one another at a price that some Nigerians
+could pay. In 1951 a cheap service from Lagos to Kano took four hours,
+against almost two days by rail, and cost three pounds less than the
+train.[^ch01-waac] The airline carried 13,813 passengers in its year to
+1949 and 73,473 in its year to 1958.[^ch01-decker]
 
-The labor deserves its own paragraph. Runways were cleared and
-graded by Nigerian hands at colonial wages. The fuel, the baggage,
-the endless grass cutting, all Nigerian labor under a thin
-expatriate layer that held every certified trade. A Nigerian could
-fuel the aircraft but not sign for it. He could fix the engine under
-supervision but not certify the fix. The line between doing aviation
-work and holding aviation authority was the deepest transfer of the
-colonial system to its successor. Decades later, when the American
-regulator finally certified Nigerian oversight as an equal in 2010,
-the professionals felt it as a second independence. This chapter is
-where that feeling was born.
+A common view of colonial aviation is that it only looked outward and
+left nothing for the interior. The passenger figures do not support
+that.
 
-## What the first accidents taught and whom
+## The wing in the forest
 
-Colonial aviation was dangerous and nobody pretended otherwise.
-Aircraft went down along the African routes with grim regularity.
-The response to each crash followed a fixed ritual, and the details
-matter.
+At four minutes past ten on the morning of 5 February 1955 a Bristol
+Freighter of the corporation was at about 4,000 feet on its way from
+Enugu to Calabar when it went into a steep dive and struck a wooded
+hillside. It carried nine passengers and four crew. All thirteen
+died.[^ch01-asn1955][^ch01-ce]
 
-When an aircraft crashed in colonial Nigeria an inspector
-investigated under British rules. The findings went to London, were
-filed in London, and changed standards kept in London. The system
-was good for its time. Britain understood early that the purpose of
-investigation is prevention, not punishment. But note what it meant
-here. The colony experienced the crashes. The metropole collected
-the learning. The feedback loop that turns accidents into safety ran
-through Nigeria without ever touching down.
+The inquiry was quick. On 10 February the government of the Federation
+of Nigeria convened a board. It included the Director of Civil Aviation
+in West Africa, an officer from the accidents branch in London and a
+surveyor of the British Air Registration Board, the body that certified
+aircraft as fit to fly.[^ch01-hansard] They found the left wing three
+quarters of a mile from the rest of the wreck. Rivets inside it had
+failed, then a main beam, and the wing had come off in the
+air.[^ch01-waac]
 
-The deeper habit was about publicity. Colonial accident findings
-were internal papers, released to the public rarely and partially.
-The idea that a report is owed to the public, that the state must
-explain a disaster to the people it fell on, was not part of the
-inheritance. When independent Nigeria later sat on reports for years
-or forever it was not innovating. It was continuing an
-administrative tradition. Institutions pass their reflexes to their
-successors. Secrecy is a reflex.
+On 3 May the Colonial Secretary, Alan Lennox-Boyd, answered a question
+in the House of Commons. The board had found that neither the airline
+nor the crew were in any way to blame. Every aircraft of the same type
+in the fleet had been withdrawn until it was modified. The failed parts
+had gone to the Royal Aircraft Establishment at Farnborough. Then he
+added a sentence that matters for the rest of this book. The government
+in Nigeria "has decided to publish the Report of the Board of
+Investigation, and this will be done as soon as
+possible".[^ch01-hansard]
 
-## The corporation years
+It was published within months.[^ch01-waac] The idea that secrecy about
+crashes was simply inherited from the British does not survive this
+case. In 1955 a crash in Nigeria was investigated in days, explained in
+public and followed by the grounding of every sister aircraft.
 
-After the war Britain merged its West African air services into one
-body worth remembering. The West African Airways Corporation, WAAC,
-founded in 1946 to serve Nigeria, the Gold Coast, Sierra Leone, and
-the Gambia. It was a public corporation on the model of the BBC.
-Jointly owned by four governments, run from Lagos by professionals,
-overseen from Britain.
+The same answer also showed what the system rested on. For eight years,
+Lennox-Boyd said, a surveyor of the British board had been employed in
+Lagos to make sure the aircraft were kept to the standards of the United
+Kingdom.[^ch01-hansard] The oversight was real. The man who carried it
+out belonged to an institution in another country.
 
-Judged on its own terms WAAC worked. It flew small airliners on a
-web of West African routes. It trained the first generation of
-Nigerian ground staff and eventually aircrew. It ran on schedule.
-And its structure was everything its successors would not be. It
-answered to four governments, which meant no single politician could
-raid it. Its safety oversight sat in an external system too far away
-to be lobbied.
+## Five men go to Hamble
 
-Watch how it worked on an ordinary morning in 1952. The engineer
-signed the daily inspection in a bound log. The load sheet was
-computed and countersigned. If an engine check failed at start the
-flight canceled. And here is the point. Nobody called anybody. There
-was nobody to call. The decision belonged to the system, not to a
-negotiation. Passengers grumbled and waited for the afternoon
-service. The airplane did not crash. Multiply that uncancelled phone
-call across a decade and you have a safety record built out of pure
-governance, on 1950s technology, in the same skies that fill Part
-Two of this book with wreckage. The variable was never the
-continent, the weather, or the century.
+In 1952 members of the legislature in Lagos argued that Africans should
+be taught to fly the aircraft that now crossed their skies. Hundreds
+applied for the scholarships that followed. An interview board of four
+Nigerians and four Britons cut the list, and the medical examination cut
+it again.[^ch01-decker]
 
-Who flew in those years? Colonial officers, expatriate businessmen,
-and in growing numbers the Nigerian elite of the independence
-generation. Lawyers to constitutional talks. Traders to Accra.
-Politicians to Lagos. The airplane was where the future felt real.
-The nationalist press covered flight with passion, and one day
-Nigerians will fly these planes became a line of the platform
-speeches. The ambition was honest and honorable. But note its
-object. The ambition was to fly the planes. To hold the visible
-seats. Nobody campaigns to inherit the airworthiness inspectorate.
-The invisible seats went unclaimed for decades. Glory was
-nationalized at once. Drudgery was deferred indefinitely. That
-asymmetry is as close as this book comes to a single theory of what
-followed.
+On 12 August 1953 Samuel Ohiomah, Robert Hayes and Joseph Ajaikaiye flew
+out of Lagos. Two men from the Gold Coast joined them at Kano. Their
+school was at Hamble, near Southampton. Ohiomah left a memoir, and
+Decker, who interviewed him, relies on it. The instructors began with
+junior arithmetic. After two weeks one of them remarked that he was
+wasting his time, because he had discovered that all five held school
+certificates.[^ch01-decker] Another Nigerian, Rufus Orimoloye, came
+later and passed the instrument flying test at Stansted at his first
+attempt, something the students were told nobody had done
+before.[^ch01-decker]
 
-As the Gold Coast moved to independence its leader pulled his
-country out of WAAC to found a national airline of its own. The
-logic of the shared corporation collapsed. Nigeria followed, and the
-Nigerian operations became a company that would carry the new
-national name and its hopes. The regional corporation dissolved into
-national fragments within two years. A professionally run airline
-owned by four states, too big for any one government to raid, was
-exactly the kind of institution West Africa would spend the next
-half century failing to build. It existed. It was dismantled for the
-flag. Ghana Airways died in 2004. Nigeria Airways died in 2003. The
-little planes of WAAC were carrying more than passengers.
+The harder test was at home. By the account of Ohiomah the new pilots
+were made to repeat examinations they had already passed. No official
+housing was provided for them. Trained to fly, they were put to work as
+radio officers in a room by a staircase at Airways House. The airline
+printed one rule book for Africans and another for Europeans. "There was
+no single African holding the rank of a senior staff," he wrote. They
+had been told by deeds and actions "that we African pilots were not
+wanted".[^ch01-decker]
 
-## The decade of handover
+Which of these men was the first Nigerian pilot is still argued over.
+Hayes held the earliest licence. Some colleagues counted Orimoloye
+instead, because the father of Hayes was Welsh.[^ch01-decker]
 
-Decolonization ran faster than any plan. Institutions that assumed a
-generation to train Nigerians were given five years. In aviation the
-arithmetic was brutal. A pilot took roughly a decade to reach
-command. An engineer took as long. An airworthiness surveyor, the
-person who inspects the inspectors, took longer still. There was no
-Nigerian cohort in the pipeline in 1950 because the pipeline had
-been closed to Nigerians. So there was none ready in 1960 regardless
-of money or goodwill.
+## What independence inherited
 
-The new state faced the standard menu. Keep expatriates. Hire
-international agencies. Promote the available Nigerians faster than
-the ladders were built for and hope experience caught up. Nigeria
-did all three in proportions set by budget crises.
+The regional airline ended before the empire did. Ghana, independent
+since 1957, set up its own carrier in 1958 and withdrew its share on 30
+September. The corporation was dissolved the same
+day.[^ch01-decker][^ch01-waac] On 1 October 1958 a new company began to
+fly in its place, with the Nigerian government holding 51 percent and
+British shipping and airline interests the rest.[^ch01-nigeriaairways]
 
-Oversight fared worst because it was invisible. Political attention
-went to the visible transfers. The first Nigerian captain was
-celebrated like a boxing champion. The airline was bought out fully
-by 1961 so the flag would be clean. Meanwhile the expatriate
-surveyors ran down their contracts and were replaced slowly or
-nominally. The British airworthiness system stopped covering
-Nigerian aircraft with no equivalent built in Lagos. Nobody decided
-this in a memo. It happened by the sum of attention paid elsewhere.
-It set the pattern this book traces to 2006. Operating roles
-Nigerianized quickly and well. Oversight roles did not. Operations
-had glamour and a wage market. Oversight had neither. States staff
-what they love.
+So by 1 October 1960 a good deal was already in Nigerian hands or close
+to it. There were two major airports, at Lagos and Kano, and twenty six
+other aerodromes of consequence. A school for air traffic control
+assistants was running at Ikeja, and so was one for airport firemen,
+opened in 1951.[^ch01-decker] The airline carried tens of thousands of
+people a year. There was a working example of how to investigate a
+crash.
 
-## The archive speaks
+What was missing was people in authority. Until the late 1950s, Decker
+found, no Nigerian had held any administrative or professional post in
+aviation.[^ch01-decker] A federal flying school opened in Lagos in 1961
+with one instructor, who was British. Nineteen candidates took its
+aptitude test and seven passed.[^ch01-decker] Regulation belonged to a
+department inside a ministry and would stay there until
+1990.[^ch01-ncaa] The British surveyor who had certified the fleet since
+the 1940s answered to London.[^ch01-hansard]
 
-A note on evidence closes the chapter. The colonial era left an
-exhaustive paper record. The files in London and in the Nigerian
-archives hold the monthly equipment returns, the land disputes, the
-labor musters, the incident inquiries of every airstrip. The record
-is imperial and partial. But it exists, indexed and retrievable,
-because that system treated documentation as the substance of
-administration.
-
-Set beside it the record of the Nigerian 1980s and 1990s. Vanished
-registries. Unfindable reports. A historian can reconstruct the
-aviation administration of 1935 more completely than that of 1985.
-That inversion carries the institutional lesson of this chapter in
-its purest form. Record keeping is the load bearing habit. It is the
-floor under oversight, accountability, and memory. States that write
-things down can be audited, reformed, and understood. States that
-stop cannot. Not even by themselves.
-
-## What was planted
-
-By the first of October 1960, when the green and white flag rose
-over Lagos, the deep structure of the next sixty years was in place.
-
-The physical inheritance was real. Runways at Kano, Lagos, and Port
-Harcourt. Trained ground staff. Membership in the world system built
-at Chicago. The institutional inheritance was hollower than it
-looked. Regulation had been an imported service, now withdrawn. The
-airline was three parts symbol to one part system. The network faced
-outward. And the political meaning of aviation, as spectacle and
-sovereignty, had been set by the empire in 1925 and adopted without
-revision by the nationalists who replaced it.
-
-None of this made disaster inevitable. Ethiopia alone proves that
-the institutions of flight can be built deliberately, even in
-poverty, when a state decides to want them. But inheritance sets the
-default, and defaults govern whenever attention fails. Nigeria began
-with defaults set by an empire that needed runways, not
-institutions, and with a political class that needed a flag in the
-sky. The next chapter is about that flag. How brightly it flew, and
-what was quietly not built beneath it.
+I read that inheritance as better than the bitter version of the story
+allows and more fragile than the proud one admits. The runways, the
+schools and the habits were there. The question was who would keep them,
+and with what authority to refuse. On 1 May 1961 the government bought
+out its British partners and owned the airline outright.[^ch01-decker]
+The body that would have to tell that airline no was a department of the
+same government.[^ch01-ncaa]

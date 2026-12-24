@@ -1,377 +1,346 @@
 # Chapter 9. The Last Flight of the Sultan
 
-Reform in Nigeria has usually required a funeral. In October 2006 it
-received a royal one.
+At 11.21 on the morning of Sunday 29 October 2006 the pilots of ADC
+Airlines flight 053 were given permission to roll toward runway 22 at
+Abuja. They asked the control tower for the wind. The answer was a
+light one, eight knots and variable. A little later the tower gave it
+as fifteen knots from the southwest. Then it warned of gusts, first of
+35 knots, then of 28, within the space of one
+minute.[^ch09-report]
 
-The morning of Sunday 29 October 2006 brought violent weather to
-Abuja. A mature line of thunderstorms was working across the
-capital, the kind of squall that West African pilots learn early to
-respect. At the airport, ADC Airlines Flight 053 boarded for Sokoto.
-The same ADC of Chapter 6, survivor of the lagoon, recently returned
-to the skies after a suspension. Among the passengers was the Sultan
-of Sokoto, Muhammadu Maccido. Spiritual head of the Nigerian
-Muslims, and by common consent among the most beloved holders of
-that throne in living memory. With him traveled his son, a senator,
-and others of the Sokoto establishment, returning home after the
-Ramadan festivities.
+The passengers for Sokoto had boarded in the dry. After that it began
+to rain hard enough that the crew shut the doors with ground staff
+still inside. When the rain eased, the doors were opened again to let
+the workers off, and the crew asked to start the
+engines.[^ch09-report] There were 105 people on board, a hundred
+passengers and five crew.[^ch09-report]
 
-The weather information that morning was unambiguous, and other
-operations at the field treated it as such. Flight 053 took off into
-the storm. Within roughly a minute, at low altitude, in the heart of
-the shear, the aircraft lost the fight for climb. It came down in
-scrub and farmland minutes from the runway and burned. Ninety six of
-the 105 aboard died. The Sultan was among them. Nine survived.
+At 11.25 the aircraft stood at the holding point, the painted line
+short of the runway. The tower gave the wind once more as fifteen
+knots. A second crew, on Virgin Nigeria flight 042, was listening on
+the same frequency and looking at the same sky. Their captain spoke
+up. "It looks like 35 kts to me," he said. He added that he was going
+to wait for the weather to improve, and he
+waited.[^ch09-report]
 
-Nigeria had now lost three airliners full of its people in fourteen
-months. The businessman crash, the children crash, and the king
-crash, as the terrible popular taxonomy had it. What followed the
-third is why this chapter stands at the center of the book. It is
-the only chapter in Part Two whose aftermath is a success story.
+Inside the ADC cockpit the captain told his first officer that they
+should be ready for windshear.[^ch09-report] The word means a wind that
+changes speed or direction over a very short distance. An aircraft
+that has just left the ground is slow and low, and a headwind that
+turns suddenly into a tailwind takes away speed and lift together, at
+the one moment when there is no height to trade for
+either.[^ch09-shear] The captain had named the danger. Then the crew
+asked for clearance to take off, and the tower gave
+it.[^ch09-report]
 
-## The weather that morning
+## Seventy six seconds
 
-The West African squall line is not a storm in the temperate sense.
-It is a moving wall. Organized lines of thunderstorms, sometimes
-hundreds of kilometers long, that build along the seasonal contest
-between Sahara air and Atlantic air and sweep across the country
-with the reliability of a timetable. Inside them live the phenomena
-that weather science ranks among the most lethal in aviation. The
-downburst, a column of rain cooled air collapsing from the storm and
-splashing outward along the ground. And its concentrated form the
-microburst, whose signature is exactly the trap that killed 1145 and
-053. An aircraft entering at low altitude meets first a rising
-headwind. Performance improves. The trap is baited. Then within
-seconds the core downdraft and a tailwind shear strip away speed and
-lift faster than any engine can replace them.
+The aircraft left the ground at 11.29. The recorders were later read in
+Washington, and they give what follows almost second by
+second.[^ch09-report]
 
-The escape maneuver is trained and the survivable envelope is
-narrow. The real answer, written in American blood at Dallas in
-1985, is avoidance. Doppler weather radar at airports. Windshear
-alerting. Dispatch cultures that treat an active cell over the field
-as a closed door. By 2006 that apparatus was two decades mature in
-the systems that built it. Abuja that morning had the forecast and
-the eyes of its pilots, and none of the alerting infrastructure. The
-atmosphere of the Gulf of Guinea is not more hostile than Texas. It
-is identically hostile on a more regular schedule, to a system that
-had priced its warnings at zero.
+The rain grew heavy during the takeoff run. The first sign of trouble
+came two seconds after the first officer called 80 knots. The captain
+should have answered with the word "checked". He said "AH" instead.
+They lifted off a little below the proper speed. The first officer
+called the safe climbing speed, and two seconds after that call the
+windshear alarm sounded.[^ch09-report]
 
-## Timeline
+The speed had reached 162 knots and now began to fall quickly. The
+nose was pushed down, and the speed came back, but the climb was lost.
+Four seconds later the control column was pulled the other way. The
+nose rose to between 30 and 35 degrees, far beyond the angle at which a
+wing can hold an aircraft up. The first officer was calling for the
+captain to pull up. The air entering the engines was so disturbed that
+both of them faltered for a moment. A synthetic voice in the cockpit
+was saying "terrain, terrain" and "pull up".[^ch09-report] The aircraft
+stalled, rolled more than 90 degrees to the left and fell into a farm.
+From start to finish the flight had lasted 76
+seconds.[^ch09-report]
 
-The reconstruction, per the final report. The crew received the
-aerodrome weather. Thunderstorm activity, gusting winds, the squall
-essentially overhead. They elected to depart. The takeoff was normal
-until, seconds into the climb, the aircraft entered the shear. The
-737, heavy and low and slow, sank beyond arrest, struck the ground
-substantially level but unrecoverable, and broke up. The
-investigation found the aircraft airworthy and the engines
-delivering power. It found the windshear detectable and forecast.
-And it found that the decision to depart into known conditions, and
-the handling of the encounter, were the operative causes, with
-contributing factors reaching into dispatch practice, training, and
-the absence of low level windshear alerting at the field.
+The tower tried three times to hand the flight to the next controller
+and heard nothing. It asked the other aircraft on the ground to call.
+It asked Kano and Lagos to call. It could not look for the flight on a
+screen, because the radar at Abuja was off the air for
+maintenance.[^ch09-report] A year earlier, on the night the Bellview
+flight disappeared, the radar at Lagos had been off for the same
+reason.[^ch09-bellview] At 11.38, eight minutes after impact, word
+came from a village called Tungar Madaki. Somebody had walked in to say
+that a plane had come down there.[^ch09-report]
 
-Behind the findings, familiar economics. ADC had returned from
-suspension into a market where every canceled rotation bled cash.
-The passenger list carried the kind of eminence that makes delay
-socially expensive. The industry decision culture still priced the
-risk of a storm against the certainty of a schedule in the old way.
-The crash of 053 was among the most conventional in this book. No
-mystery. No missing recorder. A trained crew flew a working aircraft
-into weather everyone could see, under pressures everyone
-understood, past a regulatory system that had not yet grown the
-teeth to forbid it. Its very conventionality made it, politically,
-the last straw. There was nothing left to blame but the system
-itself.
+Ten firefighters set out. Their vehicle stuck on the way, and they went
+on with extinguishers carried by hand. They used twenty of them. By
+11.53 they had put out some of the fire.[^ch09-report]
 
-![Why a microburst is a trap. The first thing it does is make the instruments look good.](figures/fig-05-microburst.png)
+![A general diagram of the windshear trap. Speed rises first, then collapses. The official report on flight 053 records a headwind that shifted to a tailwind just after liftoff.](figures/fig-05-microburst.png)
 
-## The nine
+## The tail
 
-Nine people survived Flight 053, seated mostly in one region of the
-cabin that the breakup happened to spare. Several were pulled from
-the margins of the wreck by farmers and airport workers before the
-fire consolidated. Their later accounts supplied the human record of
-the approach to disaster. The ordinary boarding. The visible storm.
-The prayer and unease that Nigerian passengers of the era carried as
-standard equipment.
+Ninety six people died and nine lived. Eight of the nine were
+passengers and one was a member of the cabin crew who had been seated
+at the back. The report says why. Around their seats, and almost
+nowhere else, the body of the aircraft kept its
+shape.[^ch09-report]
 
-Their aftermath supplied one more audit of the state. Burn and
-trauma care sourced by family means. Psychological care essentially
-absent. Compensation processes that did not distinguish between the
-bereaved and the maimed. The survivor of a Nigerian crash inherited,
-along with the injuries, a lifetime administrative project.
-Survivors are the most underused witnesses in aviation safety.
-Mature systems interview them within days under survival protocols
-that have redesigned exits, seats, and cabin materials generation by
-generation. The nine of 053 were heard mostly by God and the
-newspapers.
+Esther Jeyibo was 24, a ticketing clerk for ADC who was in Sokoto for
+her year of national service. She had been put in the last rows because
+the flight out of Lagos was full. At Abuja another young woman on
+national service came aboard, also called Esther, and Jeyibo called her
+over to the empty seat beside her. In 2021 she described what she saw
+from there. The front rows dropped below her. She shouted a prayer and
+blacked out. When she came round it was dark and silent and a bag had
+fallen across her back. The two of them walked out of the only part of
+the cabin that was still whole. Then, in shock, she climbed back in to
+look for her handbag, found it, and telephoned her father. "Daddy,
+Daddy, the plane has crashed!" she told him.[^ch09-esther]
 
-## The reaction. The funeral of the old regime
+Three sisters also survived. One of them, Aisha Ilyasu Kaoje, was a
+student at university and the daughter of a state governor. She told
+the BBC from her hospital bed that they had held on to one another and
+prayed with their seatbelts still fastened, and that farmers had come
+running and dragged them clear.[^ch09-sisters]
 
-The death of a Sultan of Sokoto is an event without close parallel
-in Nigerian public life. The throne is the deepest institution in
-the north, older than Nigeria itself. The funeral drew the entire
-state apparatus to Sokoto within a day. And it did something
-subtler. It collapsed the social distance that had insulated the
-decision making class from the decay of the system. The elite had
-responded to 1996 and 2002 and even 2005 by exiting. Charters.
-Private jets. Road convoys. The death of the Sultan announced that
-the exit was an illusion. The reach of the system included kings.
-Every powerful man at that funeral knew he had boarded a Flight 053
-of his own within the year.
+The survivors and the official account do not agree about the fire.
+Peter Onuka, who was also in the tail, has said that many people in the
+wreck were alive, that about an hour passed before help came from the
+airport, and that the explosion that killed them came
+late.[^ch09-onuka] The report has firefighters called out at 11.38 and
+working by 11.53. It says that the victims died of their injuries and of
+burns suffered after the impact.[^ch09-report] It also says something
+that supports the survivor more than the state. A working radar, the
+investigators wrote, could have found the site sooner "and probably save
+more lives".[^ch09-report]
 
-President Obasanjo, an engineer by training, in the final year of
-his term, already carrying the wounds of 2005, responded with the
-speed of a man handed both a catastrophe and a mandate. The
-aftermath compressed into months what previous disasters had failed
-to produce in decades. The ledger deserves itemizing, because it is
-the principal evidence of this book that the Nigerian state can,
-under pressure, repair an institution.
+## The passenger
 
-The law. The Civil Aviation Act 2006 was completed and signed within
-weeks of the crash. Its core provision answered the oldest defect in
-Part One. The regulator became legally autonomous. Its head
-protected by tenure. Its funding drawn from statutory levies on
-tickets and cargo rather than ministerial allocation. The Act also
-created the Accident Investigation Bureau as a separate body,
-dividing for the first time the investigation of accidents from the
-regulation of the industry that has them.
+The Sultan of Sokoto was among the dead. Muhammadu Maccido was the
+spiritual leader of a community put at about 70 million Muslims, and the
+nineteenth holder of a throne founded in the nineteenth century by
+Uthman dan Fodio.[^ch09-newsultan][^ch09-family] His family says he had gone to
+Abuja for a presidential forum on education.[^ch09-family] His son
+Badamasi, a senator, died with him, and so did a
+grandson.[^ch09-family] The deputy governor of Sokoto State was killed,
+and the state commissioner for education, and a second
+senator.[^ch09-bbc29] So was a son of the former president Shehu
+Shagari.[^ch09-esther][^ch09-sacked]
 
-The man. Harold Demuren became Director General of the regulator. A
-Nigerian aeronautical engineer of international formation, with the
-two qualifications that mattered. Technical credibility the industry
-could not condescend to. And presidential cover to spend it.
+The Sultan was buried in Sokoto within hours. President Olusegun
+Obasanjo went there the next day. "The sultan was a man of peace who
+lived and died for peace," he said. Shops were shut across the city,
+and the motorcycle taxis stood parked.[^ch09-bbc30]
 
-The purge. Through 2006 and 2007 the regulator recertified the
-entire industry from zero. Every airline examined against the
-regulations as written, with the waiver culture suspended. Roughly
-half the operating fleet and a swath of carriers did not survive the
-audit. The industry screamed. Legislators were lobbied. The
-historical novelty was that the screaming did not work. For the
-first time since the directorate era, the answer to the question do
-you know who I am was, institutionally, yes, and your aircraft
-remains grounded.
+In Abuja the government had already reached its conclusion. The
+aviation minister, Babalola Borishade, told reporters on the Monday
+that the pilot "refused to take advantage of the weather advice and the
+opinion of the (control) tower to exercise patience and allow the
+weather to clear for a safe takeoff." He blamed "the discretionary power
+of the air crew to override advice from the tower" for past accidents
+as well, and said the regulator would be told to curb
+it.[^ch09-ap]
 
-The infrastructure. The long promised systems finally arrived. Full
-radar coverage commissioned in 2010. Landing systems upgraded.
-Weather technology at the major fields. Funded by the levies of the
-new Act.
+The pilots union said it was too early to judge.[^ch09-sacked] When the
+report came, it settled the matter in a more exact way. The tower had
+passed on the wind, again and again, and had warned of gusts. The
+history of the flight records no instruction to wait. As long as the
+weather was within limits, the investigators wrote, the decision to go
+"rested with the captain".[^ch09-report] On Thursday, four days after
+the crash, the minister was removed. He exchanged jobs with the
+minister of culture, Femi Fani-Kayode.[^ch09-sacked]
 
-The verdict. External auditors recorded the change. The ICAO audit
-scores rose from alarming to respectable. The industry operational
-audit became a condition of scheduled operation. And in August 2010
-the American authority assessed Nigeria as Category 1. Oversight
-meeting world standards. Direct flights to America authorized.
-Whatever your cynicism about symbols, and this book has earned
-plenty, Category 1 was not a ribbon cutting. It was an adversarial
-technical examination, passed.
+## The empty page
 
-And the skies answered. The accident rate of Nigerian scheduled
-aviation fell to a fraction of its historic norm. The mass casualty
-drumbeat stopped. Correlation deserves caution, and Chapter 10
-stress tests it. But no honest reading of the sequence escapes the
-inference. The machine had been fixable all along.
+The finding of the Accident Investigation Bureau fits in one sentence.
+The cause was the decision of the pilot to take off in weather he knew
+to be bad, and his failure to carry out the proper recovery when the
+wind turned.[^ch09-report] The storm itself had grown from nothing in
+little more than an hour, to a height above 45,000
+feet.[^ch09-report]
+
+Boeing took the recorded data and flew it again in a simulator. The
+aircraft appeared to have had enough energy to get
+through.[^ch09-report] The crew did not know how. That is where the
+report becomes something other than the story of one bad decision.
+
+The training device in Brussels in which both men had practiced could
+not reproduce windshear. The Nigerian regulator had approved it anyway.
+The first officer had never been taught to recognize the condition or
+to recover from it. One instructor had trained the captain for command
+and had then examined him too, in the simulator and in the aircraft,
+and the regulator knew it.[^ch09-report] The flying hours recorded in
+the file of the first officer went down instead of up on several
+occasions, which is not a thing that flying hours can do. Nobody at the
+licensing office had noticed.[^ch09-report]
+
+Then the investigators opened the operations manual of the airline.
+Section 8.3.8 was headed "adverse and potentially hazardous atmospheric
+conditions". It was the page that should have told a captain what to do
+in front of a storm. It was blank. The regulator had approved the
+manual with the page blank.[^ch09-report]
+
+The report was released to the public on 16 February 2013, six years
+and three months after the crash. The report on Bellview came out the
+same day.[^ch09-release]
+
+## The other aircraft
+
+Another crash that season had already killed men close to the center of
+the state. On 17 September 2006 an Air Force Dornier left Abuja with
+eighteen people, most of them senior army officers, bound for a retreat
+at Obudu. It descended through low cloud and struck a hill in Benue
+State.[^ch09-dornier] The BBC reported the next day that ten generals
+were dead, eight major generals and two brigadiers, along with two
+other officers.[^ch09-generals] The final toll was
+thirteen.[^ch09-dornier]
+
+A boy of 13 named Detimbir Chia was working on a farm near the hill.
+He ran to the wreck, borrowed the mobile phone of a surviving officer
+and called his father. Five people were brought down alive. One of them was
+an officer named Nuhu Angbazo, who later paid for the schooling of the
+boy. Chia is now a captain in the army. In April 2026 Angbazo
+stood beside him at his wedding.[^ch09-chia]
+
+President Obasanjo ordered an investigation.[^ch09-generals] An
+independent archive of accidents lists the cause as a descent begun too
+early, below the safe height.[^ch09-dornier] A Nigerian survey in 2026
+said that no cause had ever been published.[^ch09-digest] I have not
+found a report by the Air Force. The laws described in the rest of this
+chapter did not reach that aircraft, and the ones that replaced them
+still keep civil investigators away from aircraft like it unless the
+armed forces ask for them in writing.[^ch09-nsib42]
+
+## The law
+
+It is usually said that the death of the Sultan gave Nigeria its modern
+aviation law. The dates do not support it.
+
+The legal database of the World Intellectual Property Organization
+lists the Civil Aviation Act as adopted on 10 October 2006, nineteen
+days before the crash.[^ch09-wipo] Harold Demuren, the man who would
+use it, had been running the Nigerian Civil Aviation Authority since the
+previous December, when Obasanjo appointed him after the Bellview and
+Sosoliso disasters.[^ch09-nation] Airlines had been grounded for checks
+and an overhaul had been announced before flight 053 left the
+ground.[^ch09-bbc29] What the funeral changed was the speed. On 9
+November the government approved 148 million dollars for control towers
+and weather equipment, which a committee had recommended after the
+crashes of 2005.[^ch09-cash] A week later the Act was law. The
+statute gives its commencement as 14 November.[^ch09-act] The American
+embassy reported the signature on 16 November, and noted that officials
+admitted almost none of the recommendations made after Bellview and
+Sosoliso had been carried out.[^ch09-roundup]
+
+Two clauses of the Act matter more than the rest. The first is about
+money. Section 12 says that there "shall continue to be a 5% air ticket"
+charge, collected by the airlines, and it divides the proceeds by a
+fixed formula. The regulator takes 58 percent. The agency that runs the
+airspace takes 23, the weather service 9, the aviation college 7 and
+the accident investigators 3.[^ch09-act] The word "continue" is
+important. The levy was not new. What the law did was to fix the shares,
+so that the income of the regulator did not have to be requested from a
+minister each year.
+
+The second clause is about the job. Section 8 gives the
+director general a term of five years, renewable once, and lists
+the grounds on which a president may remove him. He must have "demonstrated
+inability to effectively perform the duties of his office", or been
+absent from five board meetings, or been guilty of serious misconduct,
+or lost his professional standing, or had a conflict of interest. Then
+the law adds a sentence with no exceptions in it. The director general
+"shall not be removed from office except in accordance with the
+provisions of this Act".[^ch09-act]
+
+Section 29 turned the accident investigators, until then a unit of the
+ministry, into an autonomous bureau. It still reported to the president
+"through the Minister".[^ch09-act]
 
 ## The engineer
 
-Institutional history resists biography, but the Demuren tenure is
-the hinge of this book and earns the paragraphs.
+Demuren was 60 when he was appointed. He had gone to school in Ijebu
+Ode, won a Soviet scholarship in 1965, learned Russian in Moscow and
+taken a degree in aeronautical engineering in Kiev in 1972. Three years
+later the Massachusetts Institute of Technology gave him a doctorate
+for work on turbine blades for jet engines. He joined the aviation
+ministry as an airworthiness surveyor in 1976 and rose to be
+its director of safety services. In 1995 he was retired in a
+reorganization.[^ch09-nation][^ch09-wiki]
 
-He arrived with a resume built almost provocatively outside the
-system he would reform. Doctorate from MIT. Decades in
-airworthiness. Standing in the international technical community. He
-was, by the testimony of colleagues and adversaries alike, difficult
-in exactly the dimension the job required. A man for whom a
-regulation was a technical fact rather than an opening position. The
-stories from the recertification years share a structure. The owner
-arrives with the customary escort of influence. The senator call.
-The governor letter. He leaves with a checklist. The same checklist.
-Everyone checklist.
+He then did something the usual portrait of him leaves out. In 1998 he
+founded a cargo airline, Afrijet, and he was running it when Obasanjo
+called.[^ch09-nation][^ch09-wiki] The new regulator came from the
+industry he had to police.
 
-The system tested him with its full repertoire. Political pressure.
-Legislative summons. Press campaigns funded by grounded operators.
-At least one formal attempt at removal, turned back by presidential
-cover. The cover held because the politics had changed. Organized
-grief and a royal coffin had made it more expensive to be seen
-removing him than to endure him. Reform survived on that arbitrage.
-Its later plateau began in the year the arbitrage quietly reversed.
+He had no illusions about what he was taking over. "There has been a
+long decay in the system," he told reporters in the month after the
+crash. Some airlines, he said, could not afford proper maintenance, and
+the government itself was short of trained people.[^ch09-roundup]
 
-His methods were institutional, not heroic. He recruited back, at
-real salaries under the new levy funding, Nigerian inspectors from
-the diaspora, holding American and European credentials,
-unimpeachable in the technical conversations where the old regulator
-had been condescended to. He brought the international agencies
-inside the building as witnesses. He published. The registers, the
-suspensions, the directives. A documented decision is a defensible
-one. And he aimed the whole apparatus at one external, dated,
-adjudicated target. Category 1. That converted a thousand internal
-battles into one legible national campaign that ministers could take
-credit for and therefore had to protect. It was institutional
-engineering in the strict sense. Arranging incentives so the system
-holds itself up.
+The next test was financial. The government gave every airline until 30
+April 2007 to show that it had enough capital, 500 million naira to fly
+at home, one billion to fly within Africa and two billion to fly
+further. When the day came, a report in This Day listed thirteen
+carriers that had passed and seven that had lost their licenses. ADC and
+Sosoliso were among the seven.[^ch09-recap] Four days later the
+government cleared seven more, several of them charter and helicopter
+companies.[^ch09-recap]
 
-## The purge, from the ramp
+The exercise is often remembered as a purge that cut the industry in
+half. The list does not show that. Some of the airlines struck off had
+already stopped flying, and a contributor to the pilots forum where the
+report was copied asked what the point had been if nearly all the active
+companies had come through.[^ch09-recap] One of the thirteen that passed
+was a small company called Associated Airlines.[^ch09-recap] It returns
+in the next chapter.
 
-Reform histories written from the desk of the regulator acquire a
-sterile inevitability. The recertification is better understood from
-the industry floor, where it was experienced as an earthquake with
-paperwork.
+Independence on paper also had to live with ministers. In May 2007 the
+American consulate in Lagos sent Washington the complaints of a board
+member of Virgin Nigeria, who said the new aviation minister had pressed
+the regulator to find a reason to ground the airline. The head of the
+airspace agency was said to have refused an order to ground it, since
+that decision belonged by law to the regulator. The accounts were second
+hand and came from an interested party. The consulate thought they
+showed the limits of the autonomy granted by the new
+law.[^ch09-virgin] When cables of this kind were leaked, Fani-Kayode
+wrote that the stories told about him and Virgin were fabrications and
+had never happened.[^ch09-ffk]
 
-For a serious operator the process was brutal and clarifying at
-once. Every manual reopened against the rules as written. Every
-aircraft record audited back through its import history, an
-archaeology some airframes could not survive. Every pilot license
-reverified. The financial fitness of the airline, the item the old
-regime never examined, modeled against its schedule. Operators
-describe the signature experience of the period. The inspector who
-could not be made to go away. Not by delay. Not by hospitality. Not
-by the customary calls. His checklist was now also the checklist of
-Montreal and Washington, and his chief answered the calls with a
-checklist of his own. For professionals long humiliated by the
-reputation of their system, the experience carried an unfamiliar
-emotion beneath the irritation. Being regulated seriously is a form
-of being taken seriously.
+## Category 1
 
-For the marginal operator the process was terminal, and the
-terminations were the true signal. The certificate count fell
-roughly by half. Famous names among the fallen made the point that
-fame was no longer collateral. The lobbying counterattack ran
-through 2007 and broke against a wall. A regulator whose decisions
-were documented, published, and internationally witnessed could not
-be quietly reversed, and reversing it loudly meant owning the next
-crash. The surviving carriers discovered the economic postscript.
-Consolidation raised load factors and made the survivors, for the
-first time in the history of the industry, occasionally financeable.
-The purge was not a trade of safety against commerce. Below a
-certain floor they are the same variable.
+Demuren had chosen a target that foreigners would judge. The American
+Federal Aviation Administration assesses other countries on eight
+points, among them their laws, the training of their inspectors, their
+licensing and their follow up of safety problems. It looks at the
+state, not at single airlines.[^ch09-iasa] A pass is called Category 1.
+It allows the airlines of a country to apply to fly to the United
+States with their own aircraft.[^ch09-faa]
 
-## The other October aircraft
+He nearly lost it over a consultant. In the autumn of 2008 the American
+agency learned that the Nigerians had also been taking advice from a
+Boeing contractor on writing their regulations. It cancelled a visit
+and prepared to end its help. The ambassador, Robin Sanders, told
+Demuren that she was really disappointed. He flew to Washington, held a
+meeting on 5 November and saved the program.[^ch09-cancel] At the end of
+the following January the embassy reported that officials in Abuja were
+counting on a pass in half of the eight points by March.[^ch09-ppp]
 
-Six weeks before Flight 053, in September 2006, a military transport
-crashed in the hills of Benue State carrying a delegation of senior
-army officers. The dead included a concentration of generals that
-made the loss, within the military, an Ejigbo in miniature. The
-event is nearly absent from civilian memory, overwhelmed within
-weeks by the death of the Sultan. Its absence is why it belongs
-here.
+The final review took place in July 2010. On 23 August the American
+government announced that Nigeria had reached Category 1. Only five
+other African countries held it.[^ch09-journey] Sanders handed over the
+document in Abuja and called it "a rating
+well-deserved".[^ch09-journey] A month later Demuren was elected
+president of the general assembly of the International Civil Aviation
+Organization, the first African to hold that chair.[^ch09-journey] On
+18 October the president, Goodluck Jonathan, commissioned a radar
+network meant to cover the whole country, seven years after the contract
+was signed.[^ch09-tracon][^ch09-defenceweb]
 
-Consider the timing. The civil system was in the most intense reform
-ferment of its history. The military system, six weeks before the
-crowning catastrophe of that reform, suffered its own decapitating
-crash and processed it through the unmodified 1992 protocol. Inquiry
-convened. Condolences issued. Findings sealed. No provision of the
-new Act reached it. No audit would ever score it. The two Octobers
-of 2006 ran the controlled experiment of this book within a single
-season. One aviation system entering the strongest accountability
-field ever built around it. The other in the zero field it had
-always inhabited. The next fifteen years scored the experiment. The
-civil accident curve bent to the floor. The military curve did not
-bend, through the twin disasters of 2021. No finding in this book is
-better controlled. None makes the case for military airworthiness
-reform more unanswerable.
+Did the reform make flying safer? The record after 2006 is suggestive.
+Bellview, Sosoliso and ADC had killed 321 people on board in 53 weeks.
+Between then and the start of June 2012, one survey of fatal accidents
+finds a single Nigerian airliner lost, a small turboprop
+flown without passengers in 2008 with three or four crew on
+board.[^ch09-digest] I read that as the result of money, inspectors and
+a man willing to say no, though the timing alone cannot prove it.
 
-## The examination
-
-The American assessment deserves demystifying, because Category 1
-carried such symbolic weight.
-
-The program does not audit airlines and does not audit outcomes. It
-audits the state. Can this civil aviation authority actually perform
-the oversight it claims. The examiners read files. Inspector
-qualifications. Surveillance schedules against completions.
-Enforcement actions against their outcomes. The genius of the
-instrument is that it cannot be performed for. A minister can stage
-a terminal opening. No one can stage five years of inspector
-training records over a weekend. When the team certified Nigeria in
-August 2010, the real content was archival. The paper trail of a
-functioning regulator existed, was internally consistent, and had
-been maintained under scrutiny through a change of government.
-
-The reward structure explains why the campaign held political
-attention. Category 1 unlocked direct flights to America, with
-everything that implied for the diaspora corridor and national
-pride. It repriced Nigerian risk for lessors and insurers. And it
-conferred the intangible Chapter 1 flagged as the deepest wound of
-the profession. The most demanding aviation authority in the world
-stating in a public register that Nigerian oversight was oversight.
-The professionals of the era describe the announcement as
-vindication rather than achievement. We were always capable. Now it
-is countersigned. The distinction matters for everything after.
-Capability was never the variable. The certificate certified the
-arrangement, and arrangements can be unwound. Category 1 is
-reassessed continuously. The FAA has downgraded richer countries
-than Nigeria for letting the files thin.
-
-## Holding through the handover
-
-Reforms in presidential systems die most often at the succession.
-The survival of this one through the 2007 transfer of power deserves
-examination, because it is the most transferable political
-engineering in the story.
-
-Obasanjo left office in May 2007, months into the purge, with the
-enemies of the reform waiting for his exit. Every precedent
-predicted reversal. It did not come, for reasons worth listing.
-First, the reform had been legislated, not merely decreed. Statutory
-funding and tenure meant that unwinding it required public
-parliamentary action with the graves of 2005 still fresh. Second,
-the external witnesses were mid examination. The audit cycle and the
-Category 1 campaign were underway, and the new government inherited
-them as national projects whose abandonment would be internationally
-legible failure. Third, the reform was staffed by people whose
-reputations were their own capital. They did not depend on the new
-president for standing. Only for protection, which is cheaper to
-grant. The cautious successor granted it. Category 1 arrived under
-the president after him.
-
-The origins of the plateau acquire their exact date range here. The
-arrangement held while its costs were low and its trophies pending.
-It began to erode once the trophy cabinet was full. In 2013, weeks
-after a crash, the government removed Demuren months from the end of
-his term. The signal traveled the system at once. Tenure protection
-held only until tested by embarrassment. The general lesson is
-uncomfortable and precise. Reforms survive successions on borrowed
-motives. Legal friction. International examination. Reputational
-hostages. These buy time, not permanence. Time is what they buy for.
-The maturing of a domestic constituency that makes the reform self
-enforcing. The Nigerian reform used its borrowed decade to build
-superb machinery and almost no constituency. The plateau is the
-interest on that omission.
-
-## 1958 and the uses of catastrophe
-
-The American parallel completes itself here. The Federal Aviation
-Act of 1958, independent agency, unified airspace authority, funded
-modernization, was driven through Congress by the Grand Canyon
-collision and a run of midair crashes. The same mechanism. Disaster
-converting diffuse risk into concentrated politics. Nigeria 2006 is
-the same play with a harder degree of difficulty. Fourteen months of
-catastrophe rather than one, and a royal coffin as the final gavel.
-Indonesia ran it again in 2007 with a European ban as its Sultan.
-The pattern generalizes into the nearest thing this book offers to a
-law. Aviation safety reform is purchased with concentrated elite
-grief. The corollary is the standing challenge of Part Four. Whether
-a state can ever learn to buy the reform before the funeral. The
-record says almost never. The exceptions are the most valuable case
-studies in the field.
-
-## Reflection
-
-The last flight of the Sultan lasted less than two minutes, and its
-consequences have outlasted most of the institutions this book has
-buried. That is the paradox to carry out of the darkest stretch of
-Part Two. Flight 053 was at once the most damning failure of the
-system, banal, foreseeable, foretold that very morning by the
-weather service the state had starved, and the proximate cause of
-its redemption. Nigerians sometimes say that nothing changes. The
-years 2006 to 2010 are the empirical answer. Everything changed,
-measurably, quickly, and by design, when and only when the cost of
-the status quo landed on those with the power to alter it.
-
-What the reform had not yet faced was time. The turnover of its
-champions. The fading of its funerals. The reversion pressure of the
-system it had interrupted. Reforms are not events. They are
-maintenance schedules. The next chapter, a Sunday afternoon in June
-2012, a neighborhood in Lagos, and an airliner with both engines
-failing, is the story of the first great examination of the reformed
-system, and of the uncomfortable grade it earned.
+One other fact belongs beside it. The law said that Demuren could be
+dismissed on five stated grounds and on no others.[^ch09-act] That
+promise had not yet been tested by a crash.

@@ -1,365 +1,291 @@
 # Chapter 2. A Flag in the Sky
 
-Every new nation buys three things first. A flag, an anthem, and an
-airline. The flag is cheap. The anthem is free. The airline is the
-most expensive symbol a poor country can own.
+At half past seven on the morning of 20 November 1969 the control tower
+at Lagos had a small decision to make. A DC-9 was waiting to take off. A
+Vickers VC10 of Nigeria Airways, flight 925 from London, was somewhere
+to the north on its way in. If the VC10 was still far enough out, the
+smaller jet could go first. The tower called and asked for its distance.
+There was no reply.[^ch02-vc10net]
 
-On the morning of independence, the first of October 1960, the
-aircraft of the new national carrier flew overhead as part of the
-ceremony. Nigeria Airways had been created two years earlier from
-the dissolving West African corporation, at first in partnership
-with British firms until it could be fully Nigerian. Its planes
-would carry the green and white to London and New York. Its logo in
-time would be a flying elephant. A creature chosen for majesty
-rather than aerodynamics, though history would have its joke either
-way.
+The aircraft was the pride of the young airline and had been in its
+colours for a matter of weeks or months, depending on which account one
+follows.[^ch02-vc10net][^ch02-wiki] To understand what was lost that
+morning, and what was learned from it, it helps to begin eleven years
+earlier with the airline itself.
 
-It is easy to condescend to the founding dream. This chapter will
-not. The dream had hard logic. Nigeria was a natural aviation
-market. Fifty five million people at independence, spread across a
-huge territory with poor roads. A national carrier promised
-connection, foreign exchange, training, and presence. In 1960 an
-airline was how a new state introduced itself to the world. And
-state ownership was normal. Nearly every airline on earth outside
-America belonged to a government.
+## The elephant changes hands
 
-But the normal model hid a fork in the road. A state airline could
-be owned by the nation and run as an enterprise, disciplined by its
-books, with the government as shareholder. Or it could be run as an
-annex of the state itself. Its jobs part of patronage. Its routes
-part of diplomacy. Its management appointed and removed like
-ministers. Ethiopian Airlines was built deliberately on the first
-model and defended by every regime as too valuable to raid. Nigeria
-Airways drifted onto the second. Not at once, and never
-irreversibly, but steadily. That drift is the story of this
-chapter.
+Nigeria Airways was born from a breakup. When Ghana left the West
+African Airways Corporation in 1958 the Nigerian government decided to
+carry on alone. It brought in two British partners, the state airline
+BOAC and the shipping line Elder Dempster, and kept 51 percent for
+itself. The new company began flying on 1 October 1958, two years to the
+day before independence.[^ch02-wiki][^ch02-decker]
 
-## The boom
+On that first day the long route to London was flown for it by a BOAC
+Stratocruiser. Douglas DC-3s flew the services at home. The winged
+elephant called Skypower, inherited from the old regional airline,
+stayed on the aircraft.[^ch02-wiki][^ch02-decker]
 
-For its first decade the airline could claim success. The 1960s
-fleet was modern for the continent. Nigerian pilots trained in
-Britain and Canada. Nigerian engineers earned licenses recognized
-abroad. The airline even survived the civil war of 1967 to 1970,
-when airports became targets and the Biafran airlift wrote its own
-strange chapter in the night skies.
+The minister who pushed hardest for full ownership was Samuel Ladoke
+Akintola, who held the aviation and communications portfolio. Decker
+writes that he was moved by the example of Kwame Nkrumah in Ghana. On 1
+May 1961 the government bought the remaining shares, and according to
+Decker the name Nigeria Airways dates from then. Other references say
+the formal change of name came only in 1971.[^ch02-decker][^ch02-wiki]
 
-Then came the boom. The oil price explosions of the 1970s
-transformed the treasury faster than any society absorbs well.
-Nigeria Airways expanded with the mood. Wide body jets for the
-intercontinental routes. New aircraft for a thickening domestic
-network. By the late 1970s the airline carried over a million
-passengers a year and flew to four continents. Lagos airport,
-renamed for the murdered head of state Murtala Muhammed, gained a
-new international terminal copied from Amsterdam. The most modern
-in Africa, it was said at the ribbon cutting.
+The early growth was cautious. Fokker Friendships replaced the DC-3s on
+regional routes in 1963. The jets to London belonged to BOAC and were
+flown on behalf of the Nigerian company. When a link to New York opened
+in October 1964 the aircraft and crews were those of Pan American, and
+Nigeria Airways simply sold a share of the seats.[^ch02-wiki]
 
-The reader who learned the lesson of Chapter 1 will ask the right
-question. The fleet was growing. Was the system? Three numbers
-answer it.
+## The school at Zaria
 
-First, the count of aircraft types. By 1980 the airline operated
-roughly a dozen distinct types in a fleet of about thirty. Every
-extra type meant separate spares, separate training, separate
-certifications. Fleets grow that way when purchases are decided as
-diplomacy and theater rather than planning. Complexity was bought at
-boom prices to be maintained later at bust prices.
+The country also built a school. Talks with the International Civil
+Aviation Organization, the United Nations agency that sets the rules for
+flying, had begun in 1959. In 1964 the Nigerian Civil Aviation Training
+Centre opened at Zaria as a joint venture of the federal government,
+that agency and the United Nations Development Programme.[^ch02-decker]
 
-Second, management tenure. The airline ran through more than twenty
-chief executives in its life, many lasting months. Each owed his
-seat to a patron. Each froze the plans of his predecessor. No
-maintenance program survives churn like that. Churn is what
-patronage looks like on an organization chart.
+It trained pilots, aircraft engineers, air traffic controllers and the
+technicians who looked after radios and beacons, for Nigeria and for
+other countries. The international support lasted ten years and ended in
+December 1974, after which the federal government paid for everything.
+By the count Decker gives, the school turned out more than 3,000 people
+over the years, about 400 of them pilots.[^ch02-decker] Chinyere Kalu,
+who appears in Chapter 3, learned to fly there. It was not glamorous,
+and it may have been the soundest aviation investment the First Republic
+made.
 
-Third, the payroll. The workforce grew to several times the industry
-norm per aircraft. The airline had become an employment program with
-a flying division. The individuals were not the problem. The
-arithmetic was. An airline that exists partly to distribute jobs
-cannot shrink to its revenue and cannot say no. An airline that
-cannot say no stores its risk in the hangar.
+## Pilots who had been left on the ground
 
-What did the boom look like from inside a cockpit? The first
-generation of Nigeria Airways captains lived a career their
-successors recall as a golden age and they themselves experienced as
-a daily argument with decay. The flying was world standard. The
-salaries were princely. But the veterans all describe the same
-scenes. The trip flown with a defect list that would have grounded
-the plane on a neighboring registry. The roster torn up overnight
-for a VIP charter. The training postponed for budget seasons. Every
-senior pilot ran a private calculation at the head of the jetway.
-Which compromises would he carry into the air and which would he
-refuse at the cost of a summons to headquarters. The safety of the
-company became a private subscription service run by its
-professionals against the drift of their employer. When the exodus
-began in the 1980s its first recruits were exactly these people.
-Institutions do not only lose people to better pay. They lose them
-to the exhaustion of winning the same argument ten thousand times.
+The trainees of the 1950s, who had come home to find themselves sitting
+in a radio room, waited years for the cockpit. The civil war opened the
+door. When fighting began in 1967 the British pilots of the airline
+refused to fly to the war front and many withdrew their services. The
+government turned to the Nigerians it had neglected. Others of the same
+generation flew for Biafra, and at least four of them were
+killed.[^ch02-decker]
 
-None of this was secret and none was uniquely Nigerian. It was the
-standard sickness of state enterprises everywhere. The difference is
-what failure costs. When a state grain board fails the grain rots.
-When a state airline fails the failure arrives at several hundred
-miles per hour.
+Captain Samuel Ohiomah found himself flying the British Prime Minister,
+Harold Wilson, who asked to be shown Uli, the strip of road on which the
+Biafran enclave received its supplies at night. Ohiomah told the officer
+in charge, Major General Hassan Katsina, that unless the federal troops
+below were warned they would take the aircraft for a trick and fire on
+it. Katsina thought about it, told Wilson it was too risky and had the
+aircraft turned back to Lagos.[^ch02-decker]
 
-## War in the air and the first jet grave
+By 1968 Rufus Orimoloye was in the left seat of a VC10. On 30 July that
+year he flew from London on a BOAC service, under the eye of a British
+captain, as the last stage of qualifying for command. Near Lagos the
+next morning he met storms. He tried an approach, could not see enough
+and went back to Kano. On the second attempt he sighted the runway late,
+found it awash and climbed away again. One engine began to run rough. He
+took the aircraft to Accra and landed. On the way Lagos radioed that
+another jet had just slid off the end of the runway he had
+refused.[^ch02-vc10net] The British captain reported that he had passed
+with flying colours.[^ch02-vc10net]
 
-Two events of the first decade complicate the story and deserve
-rescue from the footnotes.
+Orimoloye had twice looked at Lagos and gone somewhere else. Sixteen
+months later a different crew came to the same runway.
 
-The first is the civil war. While the blockaded east starved, its
-supply line became a nightly shuttle of chartered transports flying
-blacked out into a strip of reinforced road, relief on one channel
-and arms on another. The moral history of the airlift belongs to
-other books. Its institutional deposit belongs here. The war
-normalized, at scale and under the highest sanction, exactly the
-aviation the rules forbid. Unregistered aircraft. False manifests.
-Night landings on unlicensed strips. Some of that repertoire flowed
-after 1970 into the regional gray charter market, and the gray
-market never fully closed. When a funeral charter falls out of the
-Lagos sky in 2013 with paperwork that should have grounded it, the
-lineage runs back, step by step, to the exemptions of the war.
+## Flight 925
 
-The second event is the crash of November 1969. The airline
-flagship, a VC10 inbound from London, descended into forest short of
-the Lagos runway in the early morning of 20 November and was
-destroyed with all 87 aboard. It was the first great jet loss of the
-nation, and it is the most completely forgotten disaster in this
-book. No memorial. No annual journalism. No public report that any
-Nigerian reader could consult. The war was ending and the state had
-no machinery for public technical accounting. What the crash
-established was the national grammar for aviation catastrophe.
-Mourn intensely. Investigate opaquely. Publish nothing. Remember
-privately. Proceed. Every element of the grammar was in place before
-the boom began. The boom merely bought bigger aircraft to apply it
-to.
+The captain was Valentine Moore, a 56 year old New Zealander who had
+flown bombers in the war and then two decades of airliners. He had
+joined Nigeria Airways a month before. He had 15,173 hours in the air,
+more than 3,300 of them in command of VC10s. A check that May had called
+him "unorthodox but competent". The first officer, John Wallis, had
+joined a few days before the flight.[^ch02-vc10net]
 
-## Zaria. The institution that worked
+They left London on the evening of 19 November and flew through the
+night by way of Rome and Kano. At Kano Moore heard that there had been
+disturbances near Lagos airport the day before. He took on an extra
+30,000 kilograms of fuel so that he could return if he had to. They took
+off at 6.24 in the morning.[^ch02-vc10net]
 
-Fairness requires this section. The independence generation built
-one aviation institution on the right model, and its fate is as
-instructive as the airline.
+The weather report for Lagos gave visibility of five kilometres in mist.
+Shortly before 7.18 the crew of a Fokker going the other way saw the
+VC10 pass. Moore asked to come straight in to runway 19 and was cleared.
+At 7.29 he reported again and was told to call at eight miles. A minute
+later came the question about distance that nobody answered. At 7.35 the
+tower raised the alarm. The DC-9 that had been waiting was asked to look
+for the missing aircraft after it took off and saw only cloud. It was
+past nine before rescue parties set out.[^ch02-vc10net]
 
-In 1964, with United Nations and ICAO support, Nigeria opened the
-Civil Aviation Training Centre at Zaria. A school for pilots,
-controllers, and engineers. Zaria was everything the airline was
-not. Technically governed. Internationally supervised. Selective.
-It trained students from across Africa. For a generation of African
-aviation professionals the name Zaria carried weight, and its
-alumni run through every institution in this book, usually on the
-creditable side.
+The airfield itself was clear. The fog began a mile to the north of it
+and lay from the treetops to at least 1,000 feet. Inside it the VC10,
+wheels down, had struck a tree about thirteen kilometres short of the
+runway while descending at 1,800 feet a minute. All 76 passengers and 11
+crew died. Some had survived the impact and were killed by the fire that
+followed.[^ch02-vc10net][^ch02-asnvc10]
 
-Zaria matters twice. First it disproves in advance the lazy claim
-that Nigeria could not do aviation. Nigeria could, wherever design
-insulated competence from politics. An entrance exam instead of a
-patron. A curriculum audited from Montreal instead of a budget
-negotiated in Lagos. Second, the later history of Zaria proves the
-other half of the theorem. Decades of underfunding. Obsolete
-training aircraft. Instructors lost to airline pay. Founding design
-protects an institution for a while. Only a political constituency
-protects it forever. The airline had a constituency, everyone who
-could extract from it. The training college had none. Where the
-extraction was, the money went. A national budget is the actual
-aviation policy, whatever the gazette says.
+Rumours started at once. Three automatic weapons had been found in the
+wreck, there was a war on, and people said that a prisoner and his
+guards had fought on the flight deck. An expert examined the guns and
+found that none had been fired recently.[^ch02-vc10net] The engines had
+been giving power and the structure had been whole.
 
-The pattern deserves one more sentence because it recurs in every
-decade of this book. The institutions that produced excellence were
-the ones designed to be boring. The institutions that produced
-disaster were the ones designed to be seen.
+The investigators wrote a report of fourteen pages, numbered
+CA/04/151/C.[^ch02-vc10net][^ch02-asnvc10] They could not be sure of the
+cause. The accident was "most probably due to the Commander being
+unaware" of his actual height on the final approach, and letting the
+aircraft come below a safe height when he could not see the
+ground.[^ch02-asnvc10] They had little to go on, because there was no
+usable flight recorder. One account says none was fitted, another that
+it was not working.[^ch02-vc10net][^ch02-wiki925]
 
-## The airline as mirror of the state
+It has been said that Nigeria never produced a report on its first great
+air disaster. It did. What I have not been able to establish is how many
+Nigerians were ever shown it.
 
-The first two decades of the airline track the constitutional
-history of Nigeria so closely that it can serve as a seismograph.
+## The money arrives
 
-The airline of the First Republic was the federation in miniature.
-Board seats balanced across regions like the cabinet. Routes drawn
-to the regional capitals. When the federation broke in 1966 the
-airline broke along the same seams. Eastern staff withdrew or were
-withdrawn. Aircraft became war assets. The airline of the 1970s was
-the airline of the unitary military state. Run from the center on
-oil money, its purchases were procurement politics and its payroll
-was employment politics. Its management changed with each coup.
+The airline that ordered replacements after 1969 was still small. In
+March 1970 it had 2,191 employees and owned eight aircraft, none of them
+a jet.[^ch02-wiki] Then came the oil years. By July 1980 it had 26
+aircraft of seven different types, from a light twin to two large
+McDonnell Douglas DC-10s that had been bought for cash.[^ch02-wiki] The
+pilgrim flights to Saudi Arabia had their own 300 seat jet.[^ch02-wiki]
 
-Nothing about this correspondence is accidental. A wholly state
-owned enterprise in a personalized state cannot have a character
-different from the state. Its governance is the state applied to
-aircraft. That is why the Ethiopian comparison keeps its force. The
-founding bargain in Addis Ababa built a firewall between the
-character of the state and the character of the airline. And that is
-why every plan to revive a Nigerian flag carrier without first
-reforming the grip of the state is a plan to rerun this chapter with
-newer aircraft. The airline was never the patient. It was the
-thermometer.
+On 15 March 1979 the head of state, General Olusegun Obasanjo, opened a
+new international terminal at Lagos. It was built by the Dutch, modelled
+on Schiphol at Amsterdam and named after the murdered head of state
+Murtala Muhammed.[^ch02-faan][^ch02-decker] It had cost 300 million
+naira.[^ch02-decker]
 
-## Kano. January 1973
+Ownership had its price. Through the 1970s, Decker writes, the transport
+ministry controlled the airline directly. Aircraft were bought on
+ministry decisions, sometimes against the advice of technical experts.
+Services had to run to every airport in the country whether or not there
+were passengers. Pay followed the civil service. Boards and chief
+executives were chosen with an eye to politics.[^ch02-decker]
 
-The Hajj is the largest annually recurring movement of people on
-earth, and by the early 1970s Nigeria was among its largest sources.
-Hajj transport was the strangest market in aviation. A huge demand
-spike, a few weeks long, in one direction at a time. No airline
-could keep a fleet sized for it. The universal answer was the
-charter. Hire aircraft and crews from wherever capacity could be
-found and surge the pilgrims across.
+The clearest case is Luanda. In the mid 1970s the government promised
+newly independent Angola a direct air service. Joe Garba, the foreign
+minister of the time, later described the result without embarrassment.
+"The aircraft flew almost empty every time," he wrote. The airline
+begged for permission to pick up traffic in Zambia on the way back.
+Angola refused. The flights went on losing money until the government
+let them stop in 1978.[^ch02-decker] One may think that a debt of
+solidarity was worth paying. The difficulty is that nobody wrote it down
+as a cost of foreign policy. It was entered as a loss of the airline.
 
-On 22 January 1973 a Boeing 707 chartered from a Jordanian carrier
-for the Nigerian Hajj approached Kano at the end of a flight from
-Jeddah. Visibility was poor in the dry season haze. The approach
-went wrong. The aircraft came down hard, broke, and burned. One
-hundred and seventy six people died. At that moment it was the
-deadliest crash in the history of civil aviation.
+## Monday at Kano
 
-Sit with that fact. The deadliest crash the world had seen involved
-Nigerian passengers on Nigerian soil, and it is barely remembered
-today. Part of the forgetting is general. The 1970s were the
-bloodiest decade of world aviation. But part is specific. The
-aircraft was Jordanian. The crew was foreign. The charter had been
-arranged through the Hajj apparatus rather than the airline. In the
-seams between jurisdictions, accountability bled out. Kano buried
-the dead in long trenches and the north mourned through the spring.
-But there was no reckoning. No public report Nigerians could read.
-No named institutional failure. No reform with a date on it. The
-official conclusion, as far as the record shows, was that a foreign
-airline had crashed a foreign plane in bad weather. An act of God
-with a Jordanian registration.
+The worst day of the decade had come early in it.
 
-The other conclusion was available even then. Nigeria had built a
-system in which the most dangerous flying its citizens did, the mass
-charters, was exactly the flying its institutions oversaw least. A
-state whose citizens board aircraft it does not oversee has not
-escaped responsibility. It has only deferred it. Eighteen years
-later at Jeddah the deferred bill arrived with 261 names on it.
-Institutions that ignore their first warning are not granted gentler
-second ones.
+On Monday 22 January 1973 the pilgrims were coming home. About 30,000
+Nigerians had gone to Mecca that season. Nigeria Airways hired aircraft
+from abroad to help carry them. One was a Boeing 707, two years old,
+belonging to the Royal Jordanian airline Alia. It left Jeddah with 202
+people on board, bound for Lagos.[^ch02-nyt73][^ch02-asnkano]
 
-## After Kano. The anatomy of a non response
+There was already a large crowd at Kano airport. Word had gone round
+that eighty pilgrims had died during the season in Saudi Arabia, and
+none had been named. Hundreds of soldiers and policemen were there to
+manage the relatives and friends who had come to wait.[^ch02-nyt73]
 
-What a functioning system does after such a disaster has a
-checklist, and the checklist existed in 1973. Open an investigation
-with international participation. Publish findings. Track
-recommendations. Then ask the deeper question. What class of
-operation produced this, and does the class need redesign?
+The weather at Lagos was bad, so the 707 turned for Kano.[^ch02-asnkano]
+Kano was in the grip of the harmattan, the dry wind that carries dust
+off the Sahara and can hide a runway. The captain was John Waterman, 53,
+an American from Fresno with a family in Beirut who had flown in the
+Middle East for twenty years. His first approach failed. He came round
+again.[^ch02-time][^ch02-nyt73]
 
-The public record of what followed is thin to the point of
-transparency. No published Nigerian report. No reform of the charter
-system. The government, months from an oil windfall, processed the
-event through the two frames available. The religious frame,
-martyrdom in pilgrimage, a consolation with deep legitimacy. And the
-diplomatic frame, a Jordanian aircraft handled state to state. The
-third frame, the systemic one, had no constituency to insist on it.
-The Hajj airlift continued on the same architecture into the 1990s,
-where Chapter 4 collects the consequence.
+The nose wheel hit first and hard, with the main wheels barely touching.
+It collapsed. The rest of the landing gear broke and pierced the wings,
+where the fuel was. The aircraft spun round and
+burned.[^ch02-asnkano][^ch02-baaakano] The crowd of relatives saw it
+happen. People jumped from the emergency exits and were caught in the
+flames around them. "It was a pathetic, ghastly sight," an airport
+worker told the New York Times.[^ch02-nyt73]
 
-The non response of 1973 sets the baseline against which the
-response of 2006 must be measured. Same country. Same class of
-shock. Opposite outcomes, thirty three years apart. What changed was
-not the people or the faith. It was the presence, by 2006, of a free
-press, an organized constituency of victims, and a reform design
-waiting on the shelf. History rarely runs so clean a trial on a
-single nation. This book is the report of that trial.
+The official toll was 176 dead and 26 saved.[^ch02-asnkano] At the time
+a Soviet crash near Moscow three months before was also believed to have
+killed 176, and Time called it a tie.[^ch02-time] The Moscow figure now
+accepted is 174.[^ch02-asnil62] So for fourteen months, until a Turkish
+jet crashed near Paris, the landing at Kano was the deadliest accident
+in the history of aviation.[^ch02-wikikano] The dead were buried in a
+common grave.[^ch02-time]
 
-## The elephant
+## The runway or the pilot
 
-The emblem of the airline earned its place in the imagery of this
-history. The flying elephant was chosen from the same register as
-everything else in the founding era. The elephant as African
-grandeur. The wings as the new age. Nigerians embraced it and teased
-it. By the 1980s the joke had turned proverbial. Elephants, the
-market wits observed, do not fly. The airline died narrated under
-elephant metaphors of increasing cruelty.
+Before that day was over there were two explanations.
 
-The emblem outlived the fleet. It survives in memorabilia and in the
-memory of the older diaspora, for whom the elephant on a London
-bound jet remains a pride with no replacement. And it survives as a
-standing caution. When a new national carrier livery was unveiled at
-an air show in 2018, commentators reached at once for the
-comparison. Another symbol procured before the system beneath it.
-Symbols are not the enemy in this history. Nations need them. The
-enemy is the sequence. A symbol that crowns a working system
-compounds its worth. A symbol procured in place of one becomes its
-epitaph. The wings on the elephant were at least honest. They were
-painted on.
+The government of Jordan announced that the runway had collapsed under
+the aircraft.[^ch02-nyt73] Its version was that a depression in the
+surface had snapped the landing gear. Nigerian officials denied it. They
+said Waterman had ignored an order from the tower not to land. Experts
+consulted by Time suggested that both might be partly right, and that a
+heavy load of extra fuel might have made matters worse.[^ch02-time]
 
-## The routes as foreign policy
+The Nigerian government set up a tribunal. It took more than two and a
+half years. On 17 September 1975 its findings were made public in Lagos
+and carried around the world by Reuters. The aircraft, the tribunal
+said, had been flown in a manner that was tantamount to recklessness. It
+recommended that Waterman be prosecuted for culpable homicide and banned
+from ever flying into Nigeria again. The government accepted the
+findings.[^ch02-nyt75]
 
-One boom era habit compounded quietly for fifty years. The route
-network was spent as diplomatic currency. Routes to fellow African
-capitals as statement. Frequencies granted to partners as summit
-courtesy. The airline flew the statements at a loss and the treasury
-absorbed it.
+I have found no record that he was ever tried, and a tribunal is not a
+criminal court. The report on which all this rests is not in the public
+archives I could search. Even the figures wobble. The Reuters account in
+1975 gave 157 pilgrims dead and 33 survivors, which does not match the
+toll announced in 1973.[^ch02-nyt75] One specialist archive still lists
+the exact cause as unclear and suggests turbulent air.[^ch02-baaakano] A
+later study by the British aviation authority looked at something else.
+It recorded an assessment that the fire, and not the impact, had killed
+everyone who died, after a prolonged pause before people began to leave
+the cabin.[^ch02-wikikano]
 
-The true price emerged later in two forms. Routes flown for
-diplomacy could not be cut without incident, so the dying airline
-bled longest where it earned least. And the treaty book, negotiated
-for symbolism, underpriced the real asset, access to the Nigerian
-market itself. Foreign carriers accumulated rights into Lagos on
-terms no commercial negotiator would have granted. Those terms
-outlived the airline they were traded against. Later Nigerian
-carriers found them arrayed like a mortgage signed by their
-grandparents. When a state spends the commercial assets of an
-institution as diplomacy, the cost is invisible until the
-institution must live on what remains.
+It is often said that Nigeria shrugged off the Kano disaster and held no
+inquiry. That is wrong, and the truth is more interesting. There was an
+inquiry and it found a man to blame. A verdict of recklessness answers
+the question of who. The other questions are harder to find answered in
+anything I have been able to read. Why was a flight with 202 people
+aboard sent into the harmattan, what state was the runway in, and who in
+Nigeria was responsible for approving the foreign aircraft that carried
+its pilgrims? Two days after the crash another chartered jet bringing
+pilgrims home clipped the top of a tree while trying to land at
+Lagos.[^ch02-time]
 
-## The terminal and the mirror
+The charters went on. The next great disaster of the pilgrim flights is
+the subject of Chapter 4.
 
-One more scene from the boom, because it captures the self
-understanding of the era better than any statistic.
+## The other airline
 
-In the late 1970s Nigeria opened the new international terminal at
-Lagos, copied consciously from the most admired airport building in
-Europe. The opening was a national event. Here was the boom made
-walkable. Proof in glass and terrazzo that Nigeria had arrived.
+There was a control in this experiment, two thousand miles to the east,
+and it is the reason nobody should say that an African state could not
+run an airline.
 
-Anyone who used both buildings over the next twenty years received a
-tutorial in the difference between a structure and a system. The
-original in Amsterdam stayed excellent because a dense web of dull
-institutions renewed it continuously. Its Lagos twin began dying on
-opening day. Air conditioning that failed and stayed failed.
-Escalators that became staircases. Generators coughing through the
-power cuts. By the 1990s the terminal was a byword among travelers,
-and foreign regulators cited Lagos for security failures. Same
-blueprint. Same decade. Divergent institutions. Two buildings ran
-the whole argument of this book as an experiment in concrete.
+Ethiopian Airlines was founded in December 1945 with five surplus
+American transports. The government owned all of it and hired an
+American company, TWA, to run it.[^ch02-newafrican] In 1953 a new
+contract stated the purpose in one line. "The ultimate aim" was that the
+airline "shall eventually be operated entirely by Ethiopian
+personnel".[^ch02-newafrican] An aviation academy opened in 1956 and a
+pilot school in 1964, the same year as Zaria. In 1971 Colonel Semret
+Medhane became the first Ethiopian to head the airline. TWA was reduced
+to giving advice and in 1975 it left.[^ch02-newafrican]
 
-The terminal was a mirror and it foretold. What happened to the
-building was about to happen to the airline, the regulator, and the
-whole boom bought apparatus of Nigerian flight. It required only
-that the money stop. In 1981 it stopped.
+Nigeria tried something similar late and fast. In September 1979 it
+hired the Dutch airline KLM to manage Nigeria Airways for two years and
+train its people. Opinion about the result is divided. Some histories
+place the best days of the airline just before the Dutch
+departed.[^ch02-wiki] Decker records that the debt stood at 5 million
+naira when they arrived and 22 million when they left.[^ch02-decker]
 
-## What the flag concealed
+The comparison should not be pushed too far. Ethiopia had never been a
+colony with a shared airline to break up, and it did not have oil money.
+Yet a study from the School of Oriental and African Studies in London
+points to something that any veteran of Nigeria Airways would notice. In
+Ethiopia the state stayed the owner, and managers were allowed to "get
+on with the job".[^ch02-soas]
 
-The comparative lens earns its keep here, because the 1970s ran a
-live experiment nobody knew they were running.
-
-In Addis Ababa, Ethiopian Airlines spent the decade doing unglamorous
-things. Its American management contract had ended with the
-Ethiopianization it was designed to produce. The airline kept the
-systems, the academy, the maintenance culture. When revolution came
-in 1974 and a Marxist junta seized the state, the new rulers left
-the airline alone, having grasped that it was one of the only
-reliable hard currency machines the state owned. It flew through
-terror, famine, and war, and made money. The lesson is
-uncomfortable and simple. Institutional protection is a political
-choice available even to poor states, even to bad states, the moment
-the state decides an institution is worth more functioning than
-raided.
-
-Nigeria ran the opposite protocol with ten times the money. The
-airline was raided continuously, in jobs, tickets, contracts, and
-appointments. The regulator scarcely existed as an independent
-force. Civil aviation was a directorate inside a ministry, budgeted
-as an afterthought, structurally unable to say no to a national
-carrier that outranked it in every currency Nigerian life
-recognized. The referee was on the payroll of the home team.
-
-The 1970s were the years when this arrangement was affordable,
-because oil paid for the slack. Boom era institutions are never
-tested by booms. The test comes when the money stops and the
-deferred maintenance, training, and regulation must be paid from an
-empty account. In 1981 the oil price broke. What the long emergency
-did to Nigerian aviation, one unordered spare part at a time, is the
-next chapter. It is the reason the crashes of Part Two should be
-read not as lightning strikes but as invoices.
-
-The flag kept flying through all of it. That was the trouble with
-the flag. It flew whether or not anything beneath it worked. A
-symbol that cannot fail is the perfect roof under which everything
-else can.
+Ethiopia took twenty five years to prepare one local chief executive and
+then kept the institution steady behind him. By 1981 Nigeria Airways had
+been through thirteen chief executives in twenty one years. Eleven of
+them were foreigners. The two Nigerians had held the post for a combined
+three years.[^ch02-decker]
