@@ -42,7 +42,8 @@ flew on towards Lagos.[^ch10-report]
 At 15.31 they agreed that the left throttle was dead, and the captain
 took the controls. The right engine still answered. They told nobody on
 the ground. The captain said that declaring an emergency would bring the
-regulator down on them. At 15.35 he spoke of being "investigated by the
+regulator down on them. At 15.35 he spoke of the regulator, the Nigerian
+Civil Aviation Authority, and of being "investigated by the
 NCAA".[^ch10-report] Investigators later wrote of an "unexplained fear"
 of the regulator, and said that it had made everything that followed
 worse.[^ch10-report]
@@ -58,12 +59,14 @@ had stopped responding too. The first officer asked if he should declare
 an emergency, and this time the answer was yes.[^ch10-report]
 
 "Mayday mayday mayday," he called at 15.42 and ten seconds. "Dual engine
-failure." The controller asked how he read him. The first officer said
-that he read him well, repeated the message and asked for a direct
-approach. The controller told him that he was ten miles from landing and
-should change to the frequency of the tower. The call to the tower was
-never made. The investigators thought that the controller should have
-kept him and guided him in.[^ch10-report]
+failure." By the reckoning of the report, twenty seven minutes had
+passed since the left engine first lost power. The controller asked how
+he read him. The first officer said that he read him well, repeated the
+message and asked for a direct approach. The controller told him that he
+was ten miles from landing and should change to the frequency of the
+tower. The call to the tower was never made. The investigators thought
+that the controller should have kept him and guided him
+in.[^ch10-report]
 
 The first officer told the cabin to prepare for landing. The captain saw
 the runway. The speed was dropping. He had the flaps and the wheels
@@ -246,7 +249,8 @@ another came down in bad weather at Kaduna with the head of the army,
 Lieutenant General Ibrahim Attahiru, and ten others. None
 survived.[^ch10-kaduna] In August 2023 a helicopter sent to bring out
 soldiers from an ambush in Niger State crashed with seven wounded men,
-four crew and fourteen of the dead.[^ch10-chukuba]
+four crew and fourteen of the dead. The military counted all eleven of
+the living among its losses.[^ch10-chukuba]
 
 On the morning of Monday 5 October 2026 an air force ATR 42 left Benin
 City for Lagos. Controllers lost contact with it at 9.13. It had gone
@@ -259,12 +263,13 @@ was the worst air accident in Nigeria since flight 992.[^ch10-digest]
 That same day the civilian investigators explained why they were not on
 their way. The bureau "does not investigate military accidents unless
 formally invited", it said, and it offered its laboratory.[^ch10-cannot]
-The law is plain. Section 42 of the Act of 2022 says that it "shall not
-investigate any transportation occurrences relating to any military
-carrier without a written request" from the armed forces.[^ch10-s42]
-That in itself is not unusual. The international convention on civil
-aviation does not cover state aircraft either.[^ch10-chicago] What the
-families of the dead lack is any published account at all.
+The law is plain. Section 42 of the Act of 2022 that created the present
+bureau says that it "shall not investigate any transportation
+occurrences relating to any military carrier without a written request"
+from the armed forces.[^ch10-s42] That in itself is not unusual. The
+international convention on civil aviation does not cover state aircraft
+either.[^ch10-chicago] What the families of the dead lack is any
+published account at all.
 
 The air force set up a board of its own, which included people from the
 bureau and from the regulator.[^ch10-board] Sonar teams searched the

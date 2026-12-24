@@ -241,10 +241,10 @@ def fig_microburst():
     a2.axhline(100, color=BASE, linewidth=1.0, linestyle=(0, (3, 2)), zorder=2)
     a2.text(0.15, 107, "target speed", fontsize=7.4, color=MUTED,
             va="bottom")
-    a2.annotate("the bait", xy=(3.4, 116), xytext=(2.0, 124), fontsize=7.6,
+    a2.annotate("speed rises", xy=(3.4, 116), xytext=(2.0, 124), fontsize=7.6,
                 color=INK2,
                 arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.8))
-    a2.annotate("nothing left to trade", xy=(7.4, 64), xytext=(5.0, 52),
+    a2.annotate("speed is lost", xy=(7.4, 64), xytext=(5.0, 52),
                 fontsize=7.6, color=INK2,
                 arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.8))
     a2.set_xlim(0, 10.2)
@@ -280,14 +280,8 @@ def fig_pyramid():
         ax.text(5, (y0 + y1) / 2 - 0.22, note, fontsize=7.3, color=c2,
                 ha="center", va="center", zorder=4)
 
-    ax.annotate("airworthiness\nlives here", xy=(6.0, 2.62), xytext=(8.4, 3.15),
-                fontsize=8, color=INK, ha="center", va="center",
-                linespacing=1.35,
-                arrowprops=dict(arrowstyle="-|>", color=INK2, linewidth=0.9,
-                                mutation_scale=9))
     ax.text(0.0, -0.55,
-            "Deferring the top tier does not skip a formality. It spends the margin\n"
-            "the engineers reserved for the inspection that misses something.",
+            "The lower the tier, the more often the work is done.",
             fontsize=7.6, color=INK2, linespacing=1.5, va="top")
     ax.set_xlim(-0.2, 10.2)
     ax.set_ylim(-1.5, 3.5)
@@ -326,7 +320,7 @@ def fig_triangle():
 
     ax.text(5.0, 4.4, "261 people", fontsize=11.5, color=INK, ha="center",
             weight="bold")
-    ax.text(5.0, 3.7, "sovereign to nobody", fontsize=8, color=INK2,
+    ax.text(5.0, 3.7, "on board", fontsize=8, color=INK2,
             ha="center")
     ax.set_xlim(0, 10)
     ax.set_ylim(-0.6, 10.4)

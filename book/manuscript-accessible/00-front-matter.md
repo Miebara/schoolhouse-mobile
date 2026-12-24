@@ -53,17 +53,18 @@ home from Mecca. He wrote down 160 for one tyre and 155 for another, in
 blue ink. Both were too low. Some time later another hand went over the
 numbers in black and made them look right. The investigators found no
 sign that anybody had put air in the tyres. Four days after the
-measurement the aircraft took off from Jeddah on them, and 261 people
-died in the fire.[^ch04-report]
+measurement the aircraft took off from Jeddah on them and caught fire,
+and all 261 people on board died.[^ch04-report]
 
 The second never went near an aircraft. In June 2026 four elderly people
 who had worked for Nigeria Airways travelled to Abuja to ask for money
 that they had been owed since the airline closed 23 years before. They
 were told that nothing could be done, because the document bearing the
 approval of the president could not be
-found.[^ch03-guardianjun][^ch03-guardianaug]
+found.[^ch03-guardianjun][^ch03-guardianaug] Two months later it was
+reported to have turned up.[^ch03-journal]
 
-One paper was false and the other was lost. Between them lies the
+One paper was false and the other went missing. Between them lies the
 subject of this book, which is what happens when the people who fly, and
 the people who keep them flying, depend on records that nobody is made
 to answer for.
@@ -112,11 +113,11 @@ The twelve accidents in the chart killed more than 1,400 people, by the
 lowest official or standard count for each. They are the ones told at
 length here and not a complete list. Sixty of them were pupils of one
 school, on their way home.[^ch08-sosreport] The figures are less solid
-than bars on a page make them look. The count at Kano in 2002 may be too
-low or the popular one too high, and Chapter 7 sets out the reasons for
-preferring the lower.[^ch07-report][^ch07-irin7] Nobody can say how many
-officers were on the aircraft at Ejigbo in 1992, because by more than
-one account there was no list.[^ch05-omoigui][^ch05-asn]
+than bars on a page make them look. At Kano in 2002 the official count
+may be too low, or the popular one too high, and Chapter 7 sets out the
+reasons for preferring the lower.[^ch07-report][^ch07-irin7] Nobody can
+say how many officers were on the aircraft at Ejigbo in 1992, because by
+more than one account there was no list.[^ch05-omoigui][^ch05-asn]
 
 ![Twelve accidents told in this book and the people they killed, in the air and on the ground. Kano 2002 uses the official report, and the Red Cross counted 149. Ejigbo 1992 uses the figure in accident databases, and the government of the day said 163.](figures/fig-01-toll.png)
 

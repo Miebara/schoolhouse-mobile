@@ -27,12 +27,12 @@ written for the people who are flying tomorrow in the same kind of
 aircraft, with the same company, into the same airport.
 
 Two clocks measure Nigeria against that rule, one for finishing a report
-and one for publishing it. The old bureau inside the ministry was quick
-by the first. It completed its report on the ADC jet lost in November
-1996 in three months, the one on Kano in 2002 in six, and the one on
-Sosoliso in seven months and ten
-days.[^ch14-asn086][^ch14-asn4226][^ch14-sosoliso] But finishing is not
-publishing, and the report on the 1996 crash stayed out of sight for
+and one for publishing it. The old system inside the ministry was quick
+by the first. The panel on the ADC jet lost in November 1996 finished in
+less than four months, and the old bureau took six on Kano in 2002 and
+seven months and ten days on
+Sosoliso.[^ch06-report][^ch14-asn4226][^ch14-sosoliso] But finishing is
+not publishing, and the report on the 1996 crash stayed out of sight for
 years.[^ch14-r2k]
 
 The new Accident Investigation Bureau was set up after 2006 to be more
@@ -72,14 +72,15 @@ among them, and wrote to four offices of government to ask for
 them.[^ch14-r2k]
 
 That same June a newspaper put the question to Captain Muhtar Usman, who
-ran the bureau. The Bellview and ADC reports were ready, he said, and
-would soon be on the website. A spokesman at the ministry explained the
-route they had to travel. The bureau sent its reports to the minister,
-and the minister sent them to the president. The minister herself,
-Stella Oduah, said that they would come out "when we get the proper
-approval to release to the public".[^ch14-sundaypunch] A finding about
-why people had died was treated as a paper addressed to the head of
-state, to be released if he chose.
+then ran the bureau and would later run the regulator. The Bellview and
+ADC reports were ready, he said, and would soon be on the website. A
+spokesman at the ministry explained the route they had to travel. The
+bureau sent its reports to the minister, and the minister sent them to
+the president. The minister herself, Stella Oduah, said that they would
+come out "when we get the proper approval to release to the
+public".[^ch14-sundaypunch] A finding about why people had died was
+treated as a paper addressed to the head of state, to be released if he
+chose.
 
 Eight months later the bureau released a batch of old reports. One
 account counted eight and another more than
@@ -128,12 +129,10 @@ spend.[^ch14-premium][^ch14-guardian2017][^ch03-wbfx]
 ## Uniforms
 
 For the armed forces even that much does not apply. No report on the
-Hercules at Ejigbo has been published, and later accounts do not agree
-on whether there was an inquiry at
-all.[^ch14-newswatch][^ch14-thisdaynaf]
+Hercules at Ejigbo has been published, although the president of the day
+has since written that there were two investigations.[^ch05-ibb]
 
-On 21 May 2021 an air force aircraft crashed at Kaduna and killed
-General Attahiru, the head of the army, and ten others. This time the
+After the crash at Kaduna that killed General Attahiru in May 2021, the
 air force asked the civilian bureau to help. The bureau sent it an
 interim report within months, with 27 findings and eight
 recommendations. They were not published. In May 2022 Olateru said that

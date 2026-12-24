@@ -31,8 +31,9 @@ ambulance, no fast rescue vehicle and no radios. It was meant to have
 report said, "only because there was no fire outbreak".[^ch03-ph87]
 
 The report went to the minister on 16 February 1988.[^ch03-ph87] The
-airport had been told. Seventeen years later another jet would come down
-in the rain beside the same runway, and this time there would be a fire.
+airport had been told. Eighteen years after the crash another jet would
+come down in the rain beside the same runway, and this time there would
+be a fire.
 
 ## A company paid in the wrong money
 
@@ -100,9 +101,9 @@ ministry. In that year it became the Federal Civil Aviation Authority.
 At the end of 1995 the authority was scrapped and its safety work
 returned to the ministry. A new regulator, the Nigerian Civil Aviation
 Authority, began work only on 1 January 2000.[^ch03-ncaa] Chris Aligbe,
-a former Nigeria Airways manager who has written about that period, says
-that ministers took decisions on airworthiness without asking their own
-inspectors.[^ch03-aligbe] His is one account and some of those he
+a former spokesman of Nigeria Airways who has written about that period,
+says that ministers took decisions on airworthiness without asking their
+own inspectors.[^ch03-aligbe] His is one account and some of those he
 criticises may dispute it. In the busiest ten years private aviation had
 yet seen, Nigeria changed its regulator three times.
 
@@ -169,9 +170,9 @@ false about the petrol. They had brought it aboard in kegs hidden in
 raffia bags. The metal detector at the domestic terminal in Lagos had
 broken down in 1987 and had never been repaired.[^ch03-archivi]
 
-Ten weeks earlier, on 11 August, the United States had stopped direct
-flights to and from Lagos because the airport did not meet its standards
-of security.[^ch03-state]
+Less than eleven weeks earlier, on 11 August, the United States had
+stopped direct flights to and from Lagos because the airport did not
+meet its standards of security.[^ch03-state]
 
 A voice that was not the captain spoke to the cabin. "Ladies and
 gentlemen, this plane has been taken over by the Movement for the
@@ -300,7 +301,8 @@ administration".[^ch03-guardian18b] In October the old staff queued at
 the airport in batches of up to 600 a day with their letters of
 appointment, confirmation, promotion and retirement. Relatives of the
 dead came too. Seun Wright, whose mother had been an engineer with the
-airline, said that more than 150 names had been left off the list.
+airline, said that more than 150 names had been left off the
+list.[^ch03-punch18]
 
 In September 2021 the government side declared the matter closed, and
 Nzene agreed. "We have been cleared," he said.[^ch03-metric21] Many of
@@ -340,11 +342,6 @@ have given totals from about 600 to more than 2,000, and in September
 2026 one union chairman said over
 3,000.[^ch03-sun26][^ch03-guardian17][^ch03-guardian22][^ch03-leadership]
 There is no official count.
-
-An engineer who signs for an aircraft is trusting that the institution
-behind the signature will keep its word to him. For more than twenty
-years everyone who worked at a Nigerian airport could see on the airport
-road what the word of the state had been worth.
 
 At the end of October 2026 families of the dead were still standing in
 line at Lagos airport to prove who they were.[^ch03-guardianoct]

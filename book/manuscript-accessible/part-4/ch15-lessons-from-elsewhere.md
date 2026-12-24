@@ -26,8 +26,8 @@ regulator says, no Nigerian airline had flown to the United States under
 the required conditions in the two years before.[^ch15-ncaadelist] In
 July 2026 its officials met the Americans in Cairo and said that the
 country was ready to be assessed again.[^ch16-cat1] This chapter looks
-at four other countries that were judged from outside, and at what each
-of them did next. None of the four is a simple success.
+at four other countries, three of them judged from outside, and at what
+each of them did next. None of the four is a simple success.
 
 ## Korea, and the partner that walked away
 
@@ -42,8 +42,8 @@ contributed. So did the American agency itself, which had deliberately
 restricted a warning system at Guam that might have alerted the
 controllers.[^ch15-ntsb]
 
-Two years later, on 15 April 1999, a Korean Air cargo jet crashed just
-after leaving Shanghai. It was the twelfth serious accident at the
+Twenty months later, on 15 April 1999, a Korean Air cargo jet crashed
+just after leaving Shanghai. It was the twelfth serious accident at the
 airline since 1990. Delta Air Lines and Air Canada, which sold seats on
 Korean flights to their own customers, stopped putting those customers
 on Korean aircraft at once. The founder and chairman, Cho Choong-Hoon,
@@ -160,8 +160,8 @@ pilots had not noticed in time what it was doing.[^ch15-sriwijaya]
 
 An entry repeated 65 times in a logbook is not a failure of law. The act
 was on the statute book and the audit score was good.[^ch15-icaowp]
-Indonesia had done almost everything this book will ask of Nigeria, and
-an old aircraft with a known defect still went flying.
+Indonesia had passed the law and passed the audit, and an old aircraft
+with a known defect still went flying.
 
 ## Ghana, and the airline it stopped trying to save
 

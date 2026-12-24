@@ -13,17 +13,17 @@ back to Lagos. He decided instead to visit the governor and his host,
 and then to travel on to Abuja by road in a borrowed
 jeep.[^ch07-thisday]
 
-Behind him the aircraft was preparing to leave again. Forty seven people
-stayed aboard for Lagos. Twenty two more passengers joined them, and so
-did a ground engineer from the airline, whose name was not at first on
-the passenger list. That made 77 people, eight of them
+Behind him the aircraft was preparing to leave again. Forty seven
+passengers stayed aboard for Lagos. Twenty two more passengers joined
+them, and so did a ground engineer from the airline, whose name was not
+at first on the passenger list. That made 77 people, eight of them
 staff.[^ch07-report] One of the passengers was Ishaya Mark Aku, the
 minister of sports, on his way to watch the national football team play
 Kenya in a warm up match for the World Cup.[^ch07-irin6]
 
 The aircraft was a BAC 1-11, a twin engine British jet built in November
-1980. It had been flying again for two days, after 52 days on the
-ground.[^ch07-report]
+1980. It had been flying again for two days, after nearly eight weeks on
+the ground.[^ch07-report]
 
 ## The borrowed engine
 
@@ -227,13 +227,12 @@ by the seller, without checking serial numbers against the aircraft. Of
 the 26 field inspectors responsible for the airworthiness of more than
 160 aircraft, ten had no background in aviation. At EAS a single
 certifying engineer had once worked 34 days without a break. The bureau
-found no evidence of a maintenance error behind the crash, and added
-that the same slackness over logbooks could be found at most Nigerian
-airlines. It asked for an end to the practice of keeping one grounded
-aircraft as a store of parts for the others.[^ch07-report]
+added that the same slackness over logbooks could be found at most
+Nigerian airlines. It asked for an end to the practice of keeping one
+grounded aircraft as a store of parts for the others.[^ch07-report]
 
-The bureau did not say that any of this caused the crash. It did mean
-that when the crash came, the state had no way of knowing why.
+The bureau did not say that any of this caused the crash. But when the
+crash came, the state had no recording to tell it why.
 
 ## The rule that came first
 
@@ -251,8 +250,7 @@ existing proposal the force it had lacked. Nor would the rule have kept
 this aircraft out. It was 21 years old. Harro Ranter of the Aviation
 Safety Network told Reuters that age should not really matter if an
 aircraft was well maintained,[^ch07-bbc9] and Nigerian investigators
-have since said much the same. In 2018 Akin Olateru, then head of the
-investigation bureau, called the restriction overkill.[^ch07-metric]
+have since said much the same.[^ch07-metric]
 
 There is a fair defence of it. A regulator with too few qualified
 inspectors can at least read a date of manufacture. That defence holds

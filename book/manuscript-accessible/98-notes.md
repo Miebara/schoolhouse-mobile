@@ -28,11 +28,11 @@ commission and on the memoir of the man who was head of state. The
 article in Newswatch that first set out the findings was available to me
 only in a summary.[^ch05-omoigui][^ch05-ibb][^ch05-newswatch]
 
-I have read two judgments only through the press. One is the 2009 ruling
-on the ADC crash, quoted in a newspaper column. The other is the 2024
-ruling that stopped Nigeria Air.[^ch06-randle][^ch16-cablecourt] A
-lawyer should compare what is said about them here with certified
-copies, and should check whether either was appealed.
+I have read the court rulings in this book only through the press. Two
+matter most. One is the 2009 ruling on the ADC crash, quoted in a
+newspaper column. The other is the 2024 ruling that stopped Nigeria
+Air.[^ch06-randle][^ch16-cablecourt] I do not know whether either was
+appealed.
 
 The list of airlines that passed the test of 2007 comes from a newspaper
 report preserved on a pilots forum.[^ch09-recap] Some figures for the
@@ -41,13 +41,13 @@ elsewhere, come through Wikipedia.[^ch03-wiki] A few facts were seen
 only in a search result or an abstract, and the source list says so each
 time.
 
-Chris Aligbe, whose columns are used in Chapters 3, 11, 12 and 16, was
-the spokesman of Nigeria Airways. He was a player in the events he
-describes and has strong views about the ministers. American diplomatic
-cables record what officials were told, which is not always what was so.
-The statement that no scheduled airliner has had a fatal accident since
-2012 rests on a survey by The Atlantic Digest, which is a newspaper
-article and not a complete census.[^ch10-digest]
+Chris Aligbe, whose columns are used in Chapters 3, 12 and 16, was the
+spokesman of Nigeria Airways. He was a player in the events he describes
+and has strong views about the ministers. American diplomatic cables
+record what officials were told, which is not always what was so. The
+statement that no scheduled airliner has had a fatal accident since 2012
+rests on a survey by The Atlantic Digest, which is a newspaper article
+and not a complete census.[^ch10-digest]
 
 Where naira are turned into dollars I have used the average official
 rate of the year from the World Bank. The street rate was often much

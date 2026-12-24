@@ -176,8 +176,8 @@ Investigation, and this will be done as soon as
 possible".[^ch01-hansard]
 
 It was published within months.[^ch01-waac] A crash in Nigeria had been
-investigated in days, explained in public and followed by the grounding
-of every sister aircraft.
+investigated within three months, explained in public and followed by
+the grounding of every sister aircraft.
 
 Openness did not mean that every warning was taken up. On 24 June 1956
 an Argonaut of the British Overseas Airways Corporation took off from
@@ -187,8 +187,8 @@ on board 32 died. The Nigerian board asked for an international
 committee to study the danger of taking off and landing near
 thunderstorms. London answered that a great deal was known already and
 that "the real problem is to apply the known lessons".[^ch01-argonaut]
-Half a century later a storm at the end of a Nigerian runway would kill
-the Sultan of Sokoto.
+Half a century later an airliner would take off into a storm at Abuja,
+and the Sultan of Sokoto would die in it.
 
 The answer in the Commons also showed what the system rested on. For
 eight years, Lennox-Boyd said, a surveyor of the British board had been

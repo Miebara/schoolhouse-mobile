@@ -9,8 +9,8 @@ There was no reply.[^ch02-vc10net]
 
 The aircraft was the pride of the young airline and had been in its
 colours for a matter of weeks or months, depending on which account one
-follows.[^ch02-vc10net][^ch02-wiki] It had taken eleven years, and a
-good deal of pride, to get it there.
+follows.[^ch02-vc10net][^ch02-wiki] It had taken eleven years to get it
+there.
 
 ## The elephant changes hands
 
@@ -27,18 +27,19 @@ Decker the name Nigeria Airways dates from then. Other references say
 the formal change of name came only in 1971.[^ch02-decker][^ch02-wiki]
 
 The early growth was cautious. Fokker Friendships replaced the DC-3s on
-regional routes in 1963. The jets to London belonged to BOAC and were
-flown on behalf of the Nigerian company. When a link to New York opened
-in October 1964 the aircraft and crews were those of Pan American, and
-Nigeria Airways simply sold a share of the seats.[^ch02-wiki]
+regional routes in 1963. The jets to London belonged to the British
+Overseas Airways Corporation, known as BOAC and were flown on behalf of
+the Nigerian company. When a link to New York opened in October 1964 the
+aircraft and crews were those of Pan American, and Nigeria Airways
+simply sold a share of the seats.[^ch02-wiki]
 
 ## The school at Zaria
 
 The country also built a school. Talks with the International Civil
-Aviation Organization, the United Nations agency that sets the rules for
-flying, had begun in 1959. In 1964 the Nigerian Civil Aviation Training
-Centre opened at Zaria as a joint venture of the federal government,
-that agency and the United Nations Development Programme.[^ch02-decker]
+Aviation Organization had begun in 1959. In 1964 the Nigerian Civil
+Aviation Training Centre opened at Zaria as a joint venture of the
+federal government, that agency and the United Nations Development
+Programme.[^ch02-decker]
 
 It trained pilots, aircraft engineers, air traffic controllers and the
 technicians who looked after radios and beacons, for Nigeria and for

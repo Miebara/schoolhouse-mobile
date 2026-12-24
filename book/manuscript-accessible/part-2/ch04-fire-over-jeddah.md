@@ -230,7 +230,7 @@ reported to one company office, the operations officer to another and
 the project manager to a third. Head office was told by telephone that
 all was going well.[^ch04-report]
 
-On the pilots, the investigators disagreed among themselves. The Saudi
+On the pilots, the Saudi and American investigators disagreed. The Saudi
 report found that the captain had not been given enough warning to
 justify stopping, and noted that his airline had never trained him to
 stop for a tyre. The National Transportation Safety Board of the United

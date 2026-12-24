@@ -128,14 +128,14 @@ title Yuguda had wanted six years before. In June 2010 a new majority
 owner, the businessman Jimoh Ibrahim, renamed it Air Nigeria, the title
 Chikwe had wanted nine years before.[^ch16-wiki]
 
-In June 2012 the regulator suspended it over its finances. On 10
-September it stopped flying. Ibrahim blamed "staff disloyalty and
-environmental challenges" and dismissed more than 500 people, whose
-unions protested over unpaid wages. "Corporations are like individuals,
-who can naturally get sick," he said, and he hoped to revive the company
-in a year.[^ch16-shutdown] It did not come back. Aligbe puts the debts
-left behind at about 35 billion naira, and says much of that was carried
-from the Virgin years.[^ch16-aligbe]
+In June 2012 the regulator stopped it from flying while it checked the
+aircraft.[^ch14-foxair] On 10 September it closed. Ibrahim blamed "staff
+disloyalty and environmental challenges" and dismissed more than 500
+people, whose unions protested over unpaid wages. "Corporations are like
+individuals, who can naturally get sick," he said, and he hoped to
+revive the company in a year.[^ch16-shutdown] It did not come back.
+Aligbe puts the debts left behind at about 35 billion naira, and says
+much of that was carried from the Virgin years.[^ch16-aligbe]
 
 ![Attempts at a successor to Nigeria Airways. Air Nigeria was blocked in 2002 and Nigerian Global was rejected in 2003. Virgin Nigeria flew from 2005 and closed as Air Nigeria in 2012. Nigeria Air was unveiled in 2018, shown in 2023, and voided by a court in 2024.](figures/fig-09-successors.png)
 
@@ -267,9 +267,8 @@ apologised for the delay.[^ch16-workers]
 The idea has not gone away. A few months later, at a conference in
 Lagos, Harold Demuren, the former head of the regulator, called for a
 new national carrier, professionally managed and protected from
-politics.[^ch16-furor] When a man with his record wants one, the idea is
-not foolish. The question his own career raises is what should come
-first.
+politics.[^ch16-furor] His own career raises the question of what should
+come first.
 
 Keyamo has not abandoned a carrier either. In February 2026 he said the
 idea remained open. "However, the FG will not invest in such a venture,"

@@ -41,7 +41,8 @@ four million and sixteen million dollars.[^ch03-wbfx] When the day came
 thirteen carriers had passed and seven had lost their licences. ADC and
 Sosoliso were among the seven. One of the thirteen was Associated
 Airlines, the company of the funeral flight. Four days later the
-government cleared seven more.[^ch09-recap]
+government cleared seven other companies, several of them charter and
+helicopter operators.[^ch09-recap]
 
 The second test would be marked by foreigners. The American Federal
 Aviation Administration grades other countries on eight points, among
@@ -58,7 +59,7 @@ prepared to end its help. The ambassador, Robin Sanders, told Demuren
 that she was really disappointed. He flew to Washington, held a meeting
 on 5 November and saved the programme.[^ch09-cancel]
 
-The ambassador came to think that everything rested on him. In March
+The ambassador came to think that a great deal rested on him. In March
 2009 she reported to Washington that he was the driver and pace setter
 of the reform, and then she added a warning. "If he were to get caught
 up in some political intrigue and be removed from office the forward
@@ -102,10 +103,14 @@ same dismissal the next month, and in the same resolutions it asked that
 the authority be left free of interference from the
 ministry.[^ch10-senate]
 
-The answer came from a pressure group, the Civil Society Aviation
-Coalition. The authority did have inspectors trained on the type, it
-wrote. And the investigators had not finished their work, so the House
-could not yet know why the aircraft fell.[^ch11-csac]
+The authority had answered the House the day after the vote. Its
+spokesman said that the reasons given were "based on falsehood,
+fallacies and misrepresentation of facts". It did have inspectors
+trained on the type, he said, and Demuren had taken over at a time when
+the safety record of the country was at its lowest.[^ch11-ncaareply] A
+pressure group, the Civil Society Aviation Coalition, added that the
+investigators had not finished their work, so the House could not yet
+know why the aircraft fell.[^ch11-csac]
 
 On the night of Monday 11 March 2013 a statement three paragraphs long
 came out of the office of the Secretary to the Government in Abuja.
@@ -193,9 +198,9 @@ ground.
 The authority counts its history from January 2000. Its first head was
 sacked in May 2002, eleven days after the crash at Kano, before any
 inquiry had reported. The third left in the month of Port Harcourt.
-Demuren was removed nine months after Dana, and the man who followed him
-was gone within a year, when the president dismissed the heads of nearly
-all the aviation agencies
+Demuren was removed nine months after Dana, and Folayele Akinkuotu, who
+took over that July, was gone by the following March, when the president
+dismissed the heads of nearly all the aviation agencies
 together.[^ch11-ncaa20][^ch11-voa][^ch11-africanmanager] Muhtar Usman,
 who came next, served to within a week of his five years. Below the top
 the axe fell as well. In February 2017 the government removed all the
@@ -224,7 +229,7 @@ and in February 2025 Najomo was confirmed in his place.[^ch11-najomo]
 The Senate was asked to approve the new man. I have found no record that
 it was ever asked to approve the removal of the old one.
 
-## The telephone line
+## The letter
 
 Then came the test of the other clause. On 24 April 2024, the day after
 the Dana Air aircraft ran off the runway at Lagos, the ministry wrote to
@@ -246,11 +251,11 @@ and nobody who ran the authority at the time is quoted in reply.
 
 If the minister was right about the audit, the regulator had let an
 unfit airline fly. If the round table was right about the law, the cure
-was the disease. A telephone call that grounds an airline travels down
-the same wire as a telephone call that frees one. One morning in June
-2010, in the summer of the American grade, the authority grounded Arik
-Air and IRS Airlines over unpaid charges. The order was lifted at about
-ten, after the minister of the day stepped in.[^ch11-proshare]
+was the disease. A minister who can ground an airline can also free one.
+One morning in June 2010, in the summer of the American grade, the
+authority grounded Arik Air and IRS Airlines over unpaid charges. The
+order was lifted at about ten, after the minister of the day stepped
+in.[^ch11-proshare]
 
 ## Five percent
 
@@ -266,5 +271,6 @@ and paid well enough to lower the risk that they could be compromised.
 In December an official of the same authority explained the other half
 of the arrangement at a meeting in Lagos. The airlines were in such
 financial trouble that many could not hand over what they owed. "NCAA is
-in operation because of the airlines," said Goodwin Ameh. He meant it as
-a plea for the airlines.[^ch11-arise]
+in operation because of the airlines," said Goodwin Ameh. The authority
+lives on money collected by the companies it may have to ground, and
+they were behind with it.[^ch11-arise]

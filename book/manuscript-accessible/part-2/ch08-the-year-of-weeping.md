@@ -103,8 +103,8 @@ before the crash a warning light came on in flight for the left thrust
 reverser, the device that turns the push of an engine forward to slow
 the aircraft after landing, and the entry says the switch was "being
 looked into".[^ch08-belreport] An aircraft may fly with some defects and
-not with others. Any one of the first three should have kept this one on
-the ground.[^ch08-avherald]
+not with others. By the analysis in the report, any one of the first
+three should have kept this one on the ground.[^ch08-avherald]
 
 There was paper on the captain as well. He had been out of active flying
 for 12 years when he trained on the 737 in Florida in August 2004. He
@@ -262,9 +262,9 @@ ground.[^ch08-sosreport]
 
 On Tuesday 13 December the president grounded Sosoliso and a second
 airline and ordered every aircraft in the country checked. On live
-television he told the head of the civil aviation authority, Fidelis
-Onyeyiri, who was listing his duties, "If you have nothing to say go and
-sit down".[^ch08-bbcshake]
+television Fidelis Onyeyiri, the head of the civil aviation authority,
+began to list his duties. The president told him, "If you have nothing
+to say go and sit down".[^ch08-bbcshake]
 
 On the Friday about 200 women dressed in black gathered in Lagos to
 carry a letter to the government. They had written to the police
@@ -316,11 +316,11 @@ goodbye. In the fourth month her family told her that no other pupil had
 lived.[^ch08-sun]
 
 In 2019 she put the number of her operations at about 125 or 130. The
-only other survivor, she said, was a woman named Bunmi, who had not been
-burned but who remembered everything, and whom she thought the more
-heavily burdened of the two.[^ch08-punch] Okwuchi finished school, took
-a degree with first class honours in Texas, and in 2017 sang her way to
-the final of an American television contest.[^ch08-legit]
+only other survivor, she said, was a woman named Bunmi Amusan, who had
+not been burned but who remembered everything, and whom she thought the
+more heavily burdened of the two.[^ch08-punch] Okwuchi finished school,
+took a degree with first class honours in Texas, and in 2017 sang her
+way to the final of an American television contest.[^ch08-legit]
 
 She calls the pupils who died the 60 Angels. Asked in 2018 why she had
 worked so hard, she spoke of the people they had left behind. "I needed

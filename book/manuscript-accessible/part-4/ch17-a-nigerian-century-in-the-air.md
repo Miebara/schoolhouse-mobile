@@ -84,9 +84,8 @@ figure was read out in Abuja. It was 91.45 percent. The director
 general, Chris Najomo, noted that it had still to pass a further review
 inside the organization.[^ch17-icvm]
 
-It is a real achievement, won by tedious work of the kind this book has
-asked for. It measures the laws, procedures, people and records that a
-government can show to a visitor.
+It is a real achievement, won by tedious work. It measures the laws,
+procedures, people and records that a government can show to a visitor.
 
 The inspectors behind the score are another matter. The trade press
 reported this year that the authority was desperately short of them,
@@ -111,18 +110,17 @@ has spent the years since getting back to it.[^ch17-stagnant]
 
 Set beside that the forecast for people. The United Nations estimates
 that Nigeria had 232.7 million inhabitants in 2024 and projects 359.2
-million by 2050.[^ch17-un] If Nigerians in 2050 flew exactly as rarely
-as they did in 2024, the airports would still have to handle about 26
-million passengers a year. That is a sum of my own and not a
-forecast.[^ch17-pax][^ch17-un]
+million by 2050.[^ch17-un] The airports handled 16.9 million passengers
+in 2024. If Nigerians in 2050 flew exactly as rarely as they did then,
+the airports would still have to handle about 26 million a year. That is
+a sum of my own and not a forecast.[^ch17-pax][^ch17-un]
 
 Those who sell aircraft are more confident. Boeing expects passenger
 traffic in Africa to grow by nearly 6 percent a year until 2045 and the
 number of airliners to rise from 755 to 1,625. It says the continent
 will need 22,000 more pilots and 25,000 more technicians.[^ch17-boeing]
-Boeing has aircraft to sell. But if it is even half right, the
-inspectors that Nigeria cannot now recruit will be needed several times
-over.
+Boeing has aircraft to sell. But if it is even half right, Nigeria will
+need many more of the inspectors it cannot now recruit.
 
 ## The open sky
 

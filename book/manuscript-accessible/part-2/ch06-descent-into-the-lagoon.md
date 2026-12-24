@@ -132,11 +132,11 @@ Six seconds later the machine in the cockpit spoke. "Traffic,
 Traffic."[^ch06-report]
 
 Sama took the controls. "I have it," he said. By the transcript of the
-voice recorder it was 5.02 and 58 seconds. He had two instructions to
-choose between, the one from the ground and the one from his own eyes.
-He told the controller that he had the traffic, and that he would keep
-turning, to 330, to avoid it. The controller did not object. He said
-that was better.[^ch06-report]
+voice recorder it was 5.02 and 58 seconds. He had an instruction from
+the ground, and he had what he could see for himself. He told the
+controller that he had the traffic, and that he would keep turning, to
+330, to avoid it. The controller did not object. He said that was
+better.[^ch06-report]
 
 Then the device gave its real order. It was to reduce the descent and
 climb.[^ch06-report] A system of this kind can only tell a crew to go up
@@ -223,11 +223,11 @@ moment that mattered. The controller himself described how the label of
 Flight 086 dropped off his screen as the two aircraft
 crossed.[^ch06-report]
 
-The radar was not dead that evening. What had failed was everything
-around it. A flight had been handed over too soon, two desks did not
-talk, a weather report ran through the radio, pilots could not be relied
-on to say where they were, and a service that had stopped retraining its
-controllers left one of them to decide in seconds.
+What had failed was everything around it. A flight had been handed over
+too soon, two desks did not talk, a weather report ran through the
+radio, pilots could not be relied on to say where they were, and a
+service that had stopped retraining its controllers left one of them to
+decide in seconds.
 
 ## Negligent in the extreme
 

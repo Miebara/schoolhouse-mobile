@@ -201,9 +201,9 @@ petitioners "as soon as it is received by the Chief of Air Staff from
 the manufacturers of the C-130 Hercules aircraft".[^ch05-oputa]
 
 That was nine years after the crash. If the magazine was right, a report
-had been in the hands of the ruling council since early 1993. If the
-ministry was right, the air force was still waiting for Lockheed. The
-commission recorded the promise without comment.[^ch05-oputa]
+had been in the hands of the ruling council since May 1993 or earlier.
+If the ministry was right, the air force was still waiting for Lockheed.
+The commission recorded the promise without comment.[^ch05-oputa]
 
 In 2021 the widows went to see the minister of defence. He asked them to
 bring him updated facts and figures.[^ch05-blueprint] In January 2024,
@@ -234,9 +234,11 @@ and in "oversights by those responsible for ensuring that the fleet was
 airworthy".[^ch05-ibb]
 
 The former president and the magazine agree that the aircraft had not
-been properly looked after. If the report was disclosed, as he wrote, it
-was not disclosed to the families, whose government was still promising
-it to them eight years after he left office.[^ch05-oputa]
+been properly looked after. They do not agree about the load. He counted
+it as a cause, and the people the magazine spoke to did not. If the
+report was disclosed, as he wrote, it was not disclosed to the families,
+whose government was still promising it to them eight years after he
+left office.[^ch05-oputa]
 
 My own view is that the silence did more lasting harm than any
 embarrassment it prevented. The finding he described was ordinary. An

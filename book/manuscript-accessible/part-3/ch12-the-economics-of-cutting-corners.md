@@ -12,14 +12,14 @@ The manufacturer gave the cure a low urgency code and did not issue it
 as an alert. No authority had made it compulsory. The Nigerian
 investigators later wrote that it should have been both.[^ch12-dana]
 
-Two of these engines came to hang on the same Dana Air jet, 5N-RAM. Both
-had been overhauled in 2011 by the same workshop in Miami, Millenium
-Engine Associates, which had the approval of the American and the
-Nigerian authorities. One left the shop on 2 December with the new tube
-already in it, because a Volvo workshop in Sweden had fitted it in 2005.
-The other left on 3 August without it. The records said that the
-bulletin "was not accomplished on this engine during all the shop
-visits."[^ch12-dana]
+Two of these engines came to hang on 5N-RAM, the Dana Air jet that would
+fly as flight 992. Both had been overhauled in 2011 by the same workshop
+in Miami, Millenium Engine Associates, which had the approval of the
+American and the Nigerian authorities. One left the shop on 2 December
+with the new tube already in it, because a Volvo workshop in Sweden had
+fitted it in 2005. The other left on 3 August without it. The records
+said that the bulletin "was not accomplished on this engine during all
+the shop visits."[^ch12-dana]
 
 On 3 June 2012 both failed. The first to go was the engine with the old
 tube, but the second, the one with the better metal, lost power as well.
@@ -91,9 +91,8 @@ put at about 20 billion naira by one account and 32 billion by
 another.[^ch12-aero][^ch12-aeroniche] On 31 August 2016 Aero stopped its
 scheduled services. Three of its eleven aircraft were airworthy. The man
 running it by then, long after the debts were made, was Folayele
-Akinkuotu. He had been head of the regulator until 2014, when the
-president replaced the heads of nearly all the aviation agencies
-together.[^ch12-aeroniche][^ch12-ncaa20]
+Akinkuotu. He was the former head of the regulator met in the last
+chapter.[^ch12-aeroniche][^ch12-ncaa20]
 
 Before Aero there was Air Nigeria, once called Virgin Nigeria. In June
 2012, in the weeks after the Dana crash, the regulator wrote it a letter
@@ -120,7 +119,7 @@ The Minister of Aviation in the time of General Sani Abacha, Air
 Commodore Nsikak Eduok, is said to have called the aircraft of the
 domestic airlines "flying coffins".[^ch12-aligbe] They were certainly
 old. The six airliners lost in the main civil crashes of this book
-between 1996 and 2012 were from 22 to 32 years old, and the average was
+between 1996 and 2012 were from 21 to 32 years old, and the average was
 25.[^ch12-asn086][^ch12-asn4226][^ch12-sosoliso][^ch12-asn210][^ch12-asn053][^ch12-asn992]
 I have no figure for the average age of the aircraft that did not crash,
 so the list proves nothing by itself. The reports did not blame age for
@@ -190,18 +189,18 @@ been cleared, though the airlines had lost heavily on the way, because
 the naira had been devalued.[^ch12-iata]
 
 A leasing company looks at a country in the same way. If it lends an
-aircraft, can it get it back? Chris Aligbe, an aviation consultant,
-dates the damage to the early 1990s, when a leasing company placed three
-Boeing 737s with a Nigerian airline called Barnax. By his account the
-airline neither operated them nor released them, and gave them up only
-after a lawsuit. The cost of insuring against such a loss doubled, he
-wrote, and domestic airlines "could no longer bear the cost of leasing
-healthy aircraft."[^ch12-aligbe] I have not found the court papers.
-There is a treaty meant to prevent that sort of thing, the Cape Town
-Convention of 2001. A body that speaks for makers and lenders scored
-Nigeria at 49 percent for how well it kept the treaty. After new
-directions to judges in September 2024, and new rules from the regulator
-in October, the score rose to 75.5 and Nigeria came off its
+aircraft, can it get it back? Chris Aligbe dates the damage to the early
+1990s, when a leasing company placed three Boeing 737s with a Nigerian
+airline called Barnax. By his account the airline neither operated them
+nor released them, and gave them up only after a lawsuit. The cost of
+insuring against such a loss doubled, he wrote, and domestic airlines
+"could no longer bear the cost of leasing healthy
+aircraft."[^ch12-aligbe] I have not found the court papers. There is a
+treaty meant to prevent that sort of thing, the Cape Town Convention of
+2001. A body that speaks for makers and lenders scored Nigeria at 49
+percent for how well it kept the treaty. After new directions to judges
+in September 2024, and new rules from the regulator in October, the
+score rose to 75.5 and Nigeria came off its
 watchlist.[^ch12-fmino26][^ch12-fmino24] A better score does not
 maintain an aircraft. It lets a careful airline rent a younger one.
 
