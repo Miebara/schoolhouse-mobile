@@ -1,13 +1,13 @@
 # Chapter 14. The Culture of Silence
 
 The boy was eight and the girl was five, and they did not know why they
-were there. Their mother, a civil servant, had brought them to a village
-in Ogun State called Lisa. It was 22 October 2010. Five years earlier
-their father, Andrew Uwandi Ekene, had died there, when a Bellview
-Airlines jet fell out of the night with 117 people aboard. She had been
-afraid of how they would take it, and had put it off all that time. At
-the crash site her elder sister told them for her. She gave this account
-to a Nigerian newspaper in 2015.[^ch14-ekene]
+were there. Their mother, Esther Ekene, a civil servant, had brought
+them to a village in Ogun State called Lisa. It was 22 October 2010.
+Five years earlier their father, Andrew Uwandi Ekene, had died there,
+when a Bellview Airlines jet fell out of the night with 117 people
+aboard. She had been afraid of how they would take it, and had put it
+off all that time. At the crash site her elder sister told them for her.
+She gave this account to The Nation in October 2015.[^ch14-ekene]
 
 On the day the children were told that their father was dead, the
 official report on how he died had been finished for about twenty
@@ -33,18 +33,18 @@ less.[^ch11-just]
 The country in charge must make its final report public as soon as
 possible and, if it can, within twelve months. If it cannot, it must
 publish a statement on every anniversary to say how far it has
-got.[^ch14-annex13] A report is written for the people who are flying
+got.[^ch14-annex13] A report is written for the people who will fly
 tomorrow in the same kind of aircraft, with the same company, into the
 same airport.
 
-Two clocks measure Nigeria against that rule, one for finishing a report
-and one for publishing it. The old system inside the ministry was quick
-by the first. The panel on the ADC jet lost in November 1996 finished in
-less than four months, and the old bureau took six on Kano in 2002 and
-seven months and ten days on
-Sosoliso.[^ch06-report][^ch14-asn4226][^ch14-sosoliso] But finishing is
-not publishing, and the report on the 1996 crash stayed out of sight for
-years.[^ch14-r2k]
+Two clocks measure Nigeria against that rule, one for how soon a report
+is finished and one for how soon it is published. The old system inside
+the ministry was quick by the first. The panel on the ADC jet lost in
+November 1996 finished in less than four months, and the old bureau took
+six on Kano in 2002 and seven months and ten days on
+Sosoliso.[^ch06-report][^ch14-asn4226][^ch14-sosoliso] But a finished
+report is not a published one, and the report on the 1996 crash stayed
+out of sight for years.[^ch14-r2k]
 
 The new Accident Investigation Bureau was set up after 2006 to be more
 independent. It finished its report on Bellview in a little over three
@@ -52,9 +52,9 @@ years, and it was then four more before the public saw it. Its report on
 the crash that killed the Sultan of Sokoto carries a number from 2008.
 Both were released on Saturday 16 February
 2013.[^ch14-africanmanager][^ch14-asn053] For the next three I can give
-only the time to release. The aircraft lost in the hills in March 2008
-took seven years and two months, Dana four years and nine months, and
-Associated Airlines four and a half
+only the time to release. The Wings Aviation Beechcraft lost in the
+Obudu hills in March 2008 took seven years and two months, Dana four
+years and nine months, and Associated Airlines four and a half
 years.[^ch14-wings][^ch14-asn992][^ch14-blueprint] Other countries are
 slow as well. The International Air Transport Association looked at the
 accidents of the five years to 2023 and found that 63 percent of the
@@ -81,25 +81,24 @@ it could find no report at all, Bellview, the second ADC crash and Kano
 among them, and wrote to four offices of government to ask for
 them.[^ch14-r2k]
 
-That same June a newspaper put the question to Captain Muhtar Usman, who
-then ran the bureau and would later run the regulator. The Bellview and
-ADC reports were ready, he said, and would soon be on the website. A
-spokesman at the ministry explained the route they had to travel. The
-bureau sent its reports to the minister, and the minister sent them to
-the president. The minister herself, Stella Oduah, said that they would
-come out "when we get the proper approval to release to the
-public".[^ch14-sundaypunch] So a finding about why people had died was a
-paper addressed to the head of state, to be released if he chose. Days
-later another man, Captain Yusuf Lawal, was quoted as head of the same
-bureau. He told the National Assembly that the two investigations were
-not finished.[^ch08-notready]
+That same June the Sunday Punch put the question to Captain Muhtar
+Usman, who then ran the bureau and would later run the regulator. The
+Bellview and ADC reports were ready, he said, and would soon be on the
+website. Joe Obi, the spokesman at the ministry, explained the route
+they had to travel. The bureau sent its reports to the minister, and the
+minister sent them to the president. The minister herself, Stella Oduah,
+said that they would come out "when we get the proper approval to
+release to the public".[^ch14-sundaypunch] So a finding about why people
+had died was a paper addressed to the head of state, to be released if
+he chose. Days later another man, Captain Yusuf Lawal, was quoted as
+head of the same bureau. He told the National Assembly that the two
+investigations were not finished.[^ch08-notready]
 
-Eight months later the bureau released a batch of old reports. One
-account counted eight and another more than
-twenty.[^ch14-africanmanager][^ch10-timeline] The bureau has since said
-that the two big ones had been on its website from
-2012.[^ch14-vanguard2015] Neither the campaigners nor the newspaper
-could find them there that June.
+Eight months later the bureau released a batch of old reports, eight of
+them by the count of African Manager.[^ch14-africanmanager] The bureau
+has since said that the two big ones had been on its website from
+2012.[^ch14-vanguard2015] Neither the Right to Know Initiative nor the
+Sunday Punch could find them there that June.
 
 ## The chairman
 
@@ -107,17 +106,17 @@ Paul Okwulehie, who had lost his wife on Dana 992, became chairman of
 the families, and they set up a foundation called Safer Skies
 Nigeria.[^ch14-dailypost][^ch14-punchokw]
 
-Their first attempt was in the courts, where on 22 May 2013 a lawyer for
-the Lagos state government asked a coroner to make the accident bureau
-hand over the duty roster of the pilots and the technical log of the
-aircraft. The bureau objected. Its lawyer, Babatunde Irukera, said that
-international and local law made such papers confidential while the
-investigation was going on, and that foreign partners would stop
-cooperating if they were read out in court. The coroner
-refused.[^ch14-coroner] Annex 13 does protect the raw evidence of an
-inquiry, so that witnesses will go on talking to
-investigators.[^ch14-annex13] But it assumes that the report will
-follow.
+Their first attempt was in the courts, where on 22 May 2013 Akinjide
+Bakare, a lawyer for the Lagos state government, asked the coroner,
+Oyetade Komolafe, to make the accident bureau hand over the duty roster
+of the pilots and the technical log of the aircraft. The bureau
+objected. Its lawyer, Babatunde Irukera, said that international and
+local law made such papers confidential while the investigation
+continued, and that foreign partners would no longer cooperate if they
+were read out in court. The coroner refused.[^ch14-coroner] Annex 13
+does protect the raw evidence of an inquiry, so that witnesses will go
+on talking to investigators.[^ch14-annex13] But it assumes that the
+report will follow.
 
 A year passed, and another, in which the bureau did put out a
 preliminary report and four short statements, as Annex 13
@@ -145,15 +144,16 @@ shown.
 ## A request in writing
 
 One attempt to use the Freedom of Information Act, which Nigeria
-acquired in May 2011, on an aviation agency was about the armoured
-cars.[^ch14-foia] In October 2013 the Media Rights Agenda wrote to the
-regulator asking for the budget, the tender papers and the invoices.
-When it did not get them it went to court. A year later Justice Ibrahim
-Buba dismissed the suit at the Federal High Court in Lagos. The
-information, he ruled, fell under an exception for material already
-published, since the allocation was in the federal
-budget.[^ch14-icirfoi] The House of Representatives had said, ten months
-before, that the purchase was not in the budget.[^ch14-voicecars]
+acquired in May 2011, on an aviation agency was about the two armoured
+BMW cars described in Chapter 12.[^ch14-foia] In October 2013 the Media
+Rights Agenda wrote to the regulator and asked for the budget, the
+tender papers and the invoices. When it did not get them it went to
+court. A year later Justice Ibrahim Buba dismissed the suit at the
+Federal High Court in Lagos. The information, he ruled, fell under an
+exception for material already published, since the allocation was in
+the federal budget.[^ch14-icirfoi] The House of Representatives had
+said, ten months before, that the purchase was not in the
+budget.[^ch14-voicecars]
 
 The difference may lie in the question. The budget held a sum for
 vehicles, and the House had found that this purchase went beyond it.
@@ -197,15 +197,15 @@ log. The investigators confirmed some of what they said. Then they
 pointed out that the pilots had taken part in it, and had told nobody at
 the time.[^ch14-dana]
 
-Twelve years later the bureau met the habit again, at the company whose
-helicopter flew into the sea off Bonny in October 2024. Pilots there
-were discouraged from writing defects in the log themselves. They told
-the engineers, who made the entries. The manager said this was because
-some entries by pilots could not be read, and the bureau called the
-practice unsafe. It also found that the helicopter had no flight data
-recorder, although the law required one. A test report sent to the
-regulator had described the recorders as working, but it dated from the
-time of an earlier owner.[^ch10-eastwind]
+Twelve years later the bureau met the habit again, at Eastwind Aviation,
+the company whose helicopter flew into the sea off Bonny in October
+2024. Pilots there were discouraged from any entry of defects in the log
+by their own hand. They told the engineers, who made the entries. The
+manager said this was because some entries by pilots could not be read,
+and the bureau called the practice unsafe. It also found that the
+helicopter had no flight data recorder, although the law required one. A
+test report sent to the regulator had described the recorders as
+working, but it dated from the time of an earlier owner.[^ch10-eastwind]
 
 In April 2018, at the end of the report on Associated Airlines, the
 bureau asked the regulator for a confidential system through which
@@ -216,13 +216,13 @@ identity of those who use it.[^ch14-caa]
 John Nnorom had not waited for any such system. On 4 June 2012, the day
 after the Dana crash, a public letter began to circulate from him. He
 had been finance director of another airline, Air Nigeria, until that
-April. Its aircraft were not being maintained, he wrote, and its
-engineers had struck because they were told to sign for aircraft that
-were not fit to fly. He also wrote that money lent by the government for
-the airline had gone elsewhere.[^ch14-nnorom]
+April. Its aircraft were not maintained, he wrote, and its engineers had
+struck because they were told to sign for aircraft that were not fit to
+fly. He also wrote that money lent by the government for the airline had
+gone elsewhere.[^ch14-nnorom]
 
-The airline said that he had been dismissed, that he was facing trial
-for theft, and that he knew nothing about the maintenance of
+The airline said that he had been dismissed, that he faced trial for
+theft, and that he knew nothing about the maintenance of
 aircraft.[^ch14-ynaija] He said that he had resigned, and in 2013 the
 police withdrew the charge, and a magistrate struck out the case and
 discharged and acquitted him.[^ch14-nnoromfree]
@@ -235,8 +235,9 @@ ThisDay reported that the committee cleared him of
 diversion.[^ch14-cleared] No court ruling on the dispute has been
 traced.
 
-Nine days after the letter the regulator stopped the airline from flying
-while it checked the aircraft.[^ch14-foxair] Its own letter to the
-airline, as published by SaharaReporters, said that what had made it act
-was a text message from someone inside, listing unpaid bills. It ended
-with the words "Pls help if you can."[^ch14-sahara]
+Nine days after the letter from Nnorom the regulator stopped Air Nigeria
+from flying while it checked the aircraft.[^ch14-foxair] Its own letter
+to the airline, as published by SaharaReporters, said that what had made
+it act was a text message from someone inside, whose name it did not
+give, with a list of unpaid bills. It ended with the words "Pls help if
+you can."[^ch14-sahara]

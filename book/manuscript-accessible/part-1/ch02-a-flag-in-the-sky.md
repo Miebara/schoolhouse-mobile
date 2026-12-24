@@ -2,15 +2,15 @@
 
 At half past seven on the morning of 20 November 1969 the control tower
 at Lagos had a small decision to make. A DC-9 was waiting to take off. A
-Vickers VC10 of Nigeria Airways, flight 925 from London, was somewhere
-to the north on its way in. If the VC10 was still far enough out, the
-smaller jet could go first. So the tower called and asked for its
-distance. There was no reply.[^ch02-vc10net]
+Vickers VC10 of Nigeria Airways, flight 925 from London, was expected
+from the north. If the VC10 was still far enough out, the smaller jet
+could go first. So the tower called and asked for its distance. There
+was no reply.[^ch02-vc10net]
 
-The aircraft had been in the colours of the airline for a matter of
-weeks or months, depending on which account one
-follows.[^ch02-vc10net][^ch02-wiki] It had taken eleven years to get it
-there.
+The VC10 had worn the colours of the airline for only weeks or months.
+The history kept at vc10.net and the published fleet histories do not
+agree on the date of its delivery.[^ch02-vc10net][^ch02-wiki] It had
+taken eleven years to get it there.
 
 ## The elephant changes hands
 
@@ -24,8 +24,9 @@ Akintola, who had held the aviation and communications portfolio before
 he became premier of the Western Region. Decker writes that he was moved
 by the example of Kwame Nkrumah in Ghana. On 1 May 1961 the government
 bought the remaining shares, and according to Decker the name Nigeria
-Airways dates from then. Other references say the formal change of name
-came only in 1971.[^ch02-decker][^ch02-wiki]
+Airways dates from then. The Guardian of Nigeria and other later
+histories say that the formal change of name came only in
+1971.[^ch02-decker][^ch02-wiki]
 
 The early growth was cautious. The jets to London belonged to the
 British Overseas Airways Corporation, known as BOAC, and were flown on
@@ -48,13 +49,12 @@ years, about 400 of them pilots.[^ch02-decker]
 
 ## Pilots who had been left on the ground
 
-The trainees of the 1950s, who had come home to find themselves sitting
-in a radio room, waited years for the cockpit. The civil war opened the
-door. When fighting began in 1967 the British pilots of the airline
-refused to fly to the war front and many withdrew their services. The
-government turned to the Nigerians it had neglected. Others of the same
-generation flew for Biafra, and at least four of them were
-killed.[^ch02-decker]
+The trainees of the 1950s, who had come home from Hamble to desks in a
+radio room, waited years for the cockpit. The civil war opened the door.
+When fighting began in 1967 the British pilots of the airline refused to
+fly to the war front and many withdrew their services. The government
+turned to the Nigerians it had neglected. Others of the same generation
+flew for Biafra, and at least four of them were killed.[^ch02-decker]
 
 Captain Samuel Ohiomah found himself flying the British Prime Minister,
 Harold Wilson, who asked to be shown Uli, the strip of road on which the
@@ -97,10 +97,10 @@ him "unorthodox but competent". The first officer, John Wallis, had
 joined a few days before the flight.[^ch02-vc10net]
 
 They left London on the evening of 19 November and flew through the
-night by way of Rome and Kano. At Kano Moore heard that there had been
-disturbances near Lagos airport the day before, and he took on an extra
-30,000 kilograms of fuel so that he could return if he had to. They took
-off at 6.24 in the morning.[^ch02-vc10net]
+night by way of Rome and Kano. At Kano Moore heard of disturbances near
+Lagos airport the day before, and he took on an extra 30,000 kilograms
+of fuel so that he could return if he had to. They took off at 6.24 in
+the morning.[^ch02-vc10net]
 
 The weather report for Lagos gave visibility of five kilometres in mist.
 Shortly before 7.18 the crew of a Fokker going the other way saw the
@@ -121,17 +121,19 @@ fire that followed.[^ch02-vc10net][^ch02-asnvc10]
 Three automatic weapons had been found in the wreck, there was a war on,
 and rumours started at once. People said that a prisoner and his guards
 had fought on the flight deck. An expert examined the guns and found
-that none had been fired recently.[^ch02-vc10net] The engines had been
-giving power and the structure had been whole.
+that none had been fired recently.[^ch02-vc10net] The engines had
+delivered power to the end and the structure had been whole.
 
 In a report of fourteen pages, numbered CA/04/151/C, the investigators
 said that they could not be sure of the
 cause.[^ch02-vc10net][^ch02-asnvc10] The accident was "most probably due
 to the Commander being unaware" of his actual height on the final
-approach, and letting the aircraft come below a safe height when he
+approach, and had let the aircraft come below a safe height when he
 could not see the ground.[^ch02-asnvc10] They had little to go on,
-because there was no usable flight recorder. One account says none was
-fitted, another that it was not working.[^ch02-vc10net][^ch02-wiki925]
+because there was no usable flight recorder. The history at vc10.net and
+the accounts drawn from Flight International do not agree on the reason.
+One says that none was fitted, the other that it did not
+work.[^ch02-vc10net][^ch02-wiki925]
 
 ## The money arrives
 
@@ -172,7 +174,7 @@ The worst day of the decade had come early in it.
 The pilgrims were coming home on Monday 22 January 1973. Nigeria Airways
 had hired aircraft from abroad to help carry the 30,000 or so Nigerians
 who had gone to Mecca that season. One was a Boeing 707, two years old,
-belonging to the Royal Jordanian airline Alia. It left Jeddah with 202
+owned by the Royal Jordanian airline Alia. It left Jeddah with 202
 people on board, bound for Lagos.[^ch02-nyt73][^ch02-asnkano]
 
 At Kano airport there was already a large crowd, because word had gone
@@ -197,11 +199,12 @@ worker told the New York Times.[^ch02-nyt73]
 
 The toll in the accident databases is 176 dead and 26
 saved,[^ch02-asnkano] although a report from Lagos in 1975 said
-157.[^ch02-nyt75] A Soviet crash near Moscow three months before had
-killed 174.[^ch02-asnil62] So for just over thirteen months, until a
-Turkish jet crashed near Paris, the landing at Kano was the deadliest
-accident in the history of aviation.[^ch02-wikikano] The dead were
-buried in a common grave.[^ch02-time]
+157.[^ch02-nyt75] The crash of Aeroflot Flight 217 near Moscow in
+October 1972, three months before, had killed 174.[^ch02-asnil62] So for
+just over thirteen months, until Turkish Airlines Flight 981 crashed
+near Paris in March 1974, the landing at Kano was the deadliest accident
+in the history of aviation.[^ch02-wikikano] The dead were buried in a
+common grave.[^ch02-time]
 
 ## The runway or the pilot
 
@@ -224,19 +227,20 @@ from ever flying into Nigeria again. The government accepted the
 findings.[^ch02-nyt75]
 
 I have found no record that he was ever tried, and a tribunal is not a
-criminal court. The report itself is not in the public archives, and one
-specialist archive still lists the exact cause as
-unclear.[^ch02-baaakano] A later study by the British aviation authority
-looked at something else. It recorded an assessment that the fire, and
-not the impact, had killed everyone who died, after a prolonged pause
-before people began to leave the cabin.[^ch02-wikikano]
+criminal court. The report itself is not in the public archives, and the
+Bureau of Aircraft Accidents Archives in Geneva still lists the exact
+cause as unclear.[^ch02-baaakano] A later study by the Civil Aviation
+Authority of the United Kingdom, published in 2002, looked at something
+else. It recorded an assessment that the fire, and not the impact, had
+killed everyone who died, after a prolonged pause before people began to
+leave the cabin.[^ch02-wikikano]
 
 The tribunal had found a man to blame, but other questions are not
 answered in anything I have read. Why was a flight with 202 people
 aboard sent into the harmattan, what state was the runway in, and who in
 Nigeria was responsible for approving the foreign aircraft that carried
-its pilgrims? Two days after the crash another chartered jet bringing
-pilgrims home clipped the top of a tree while trying to land at
+its pilgrims? Two days after the crash a chartered jet of Ethiopian
+Airlines clipped the top of a tree on its way in to land at
 Lagos.[^ch02-time]
 
 ## The other airline
@@ -248,11 +252,11 @@ tells how that turned out.[^ch15-soas]
 
 Nigeria tried something similar, late and fast, when in September 1979
 it hired the Dutch airline KLM to manage Nigeria Airways for two years
-and train its people. Opinion about the result is divided. Some
-histories place the best days of the airline just before the Dutch
-departed.[^ch02-wiki] Decker records that the debt stood at 5 million
-naira when they arrived and 22 million when they left, or roughly 8
-million dollars and 36 million.[^ch02-decker][^ch03-wbfx]
+and train its people. Opinion about the result is divided. Several
+published histories of the airline place its best days just before the
+Dutch departed.[^ch02-wiki] Decker records that the debt stood at 5
+million naira when they arrived and 22 million when they left, or
+roughly 8 million dollars and 36 million.[^ch02-decker][^ch03-wbfx]
 
 By 1981 Nigeria Airways had been through thirteen chief executives in
 twenty one years. Eleven of them were foreigners, and the two Nigerians

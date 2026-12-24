@@ -18,11 +18,12 @@ tale".[^ch01-rafweb]
 
 What the crowd could not know was that the delay came down to one faulty
 carburettor. The day before, Coningham had flown over the landing strip
-at Fort Lamy, in what is now Chad, meaning to press on to Maiduguri. He
-noticed more smoke than usual behind the aircraft of Flight Lieutenant
-Herbert Rowley and turned back, and on the ground they found that Rowley
-had lost most of his fuel. Had they kept going, he would have come down
-in thick forest twenty miles further on.[^ch01-orange]
+at Fort Lamy, in what is now Chad, with the plan of pressing on to
+Maiduguri. He noticed more smoke than usual behind the aircraft of
+Flight Lieutenant Herbert Rowley and turned back, and on the ground they
+found that Rowley had lost most of his fuel. Had they kept going, he
+would have come down in thick forest twenty miles further
+on.[^ch01-orange]
 
 At ten past five the three biplanes came down on the polo ground.
 Doubters or not, at least 20,000 people had to be held back by troops,
@@ -50,9 +51,11 @@ a survey and it was a demonstration, and the ministry admitted both.
 In a version that has circulated in Nigeria for years, the aircraft were
 sent to watch over a riot in Kano. Decker set the claim beside the other
 evidence and concluded that the real mission was to prepare air
-routes.[^ch01-decker] The published notice supports him. A London
-correspondent was describing the plan, with its refuelling stops, on 7
-October, more than three weeks before anyone landed.[^ch01-eveningpost]
+routes.[^ch01-decker] The published notice supports him. The London
+correspondent of the Evening Post, a newspaper in Wellington, New
+Zealand, had described the plan and its refuelling stops in a letter
+dated 7 October, more than three weeks before anyone
+landed.[^ch01-eveningpost]
 
 During the eleven days of their stay the airmen flew on to Kaduna, where
 a grandstand had been built for the occasion, and gave rides. Coningham
@@ -62,7 +65,7 @@ great smile," Rowley wrote, "and then sang at the top of his deep voice
 until we landed".[^ch01-orange] On 19 November they were back at Helwan.
 The Air Ministry announced the first crossing of Africa from east to
 west by air and the first appearance of aircraft in
-Nigeria.[^ch01-orange] A New Zealand newspaper gave the return journey a
+Nigeria.[^ch01-orange] The New Zealand Herald gave the return journey a
 few lines from Cairo.[^ch01-herald]
 
 ## The trumpet at the runway
@@ -83,14 +86,15 @@ smaller aircraft that crossed the Sudan to Kano and Lagos.[^ch01-decker]
 
 On the ground the new thing had to be fitted into an old city. People
 were used to walking across the open land where the runway now lay, and
-one man was struck and killed by an aircraft. After a second death a
-British officer went to the Emir, who stationed a herald beside the
-field. When an aircraft was sighted the herald mounted his camel, rode
-to the parking area and blew a trumpet six feet long to warn people off,
-the same signal that had once announced the caravans from across the
-Sahara. The herald was given a hut and a salary, and the upkeep of the
-camel went into the budget. When the animal died in 1958 public money
-was approved for another.[^ch01-decker]
+one man was struck and killed by an aircraft. After a second death the
+British divisional officer went to the Emir. Decker names neither the
+dead nor the officer. The Emir stationed a herald beside the field. When
+an aircraft was sighted the herald mounted his camel, rode to the
+parking area and blew a trumpet six feet long to warn people off, the
+same signal that had once announced the caravans from across the Sahara.
+The herald was given a hut and a salary, and the upkeep of the camel
+went into the budget. When the animal died in 1958 public money was
+approved for another.[^ch01-decker]
 
 ## The road to Cairo
 
@@ -101,7 +105,7 @@ Force turned to the line that Coningham had flown.
 
 On 5 September 1940 the first crated Hurricanes and Blenheims reached
 Takoradi in the Gold Coast, now Ghana. They were unpacked, bolted
-together and flown to Cairo in stages, the first batch leaving on 20
+together and flown to Cairo in stages, and the first batch left on 20
 September. The journey took about six days, with a stop at Lagos, and
 some pilots steered by the burned wrecks of aircraft that had gone
 before them.[^ch01-fpif] An anniversary statement by the Royal Air
@@ -129,7 +133,7 @@ He died in an air crash on 12 January 1945.[^ch01-thomas]
 ## Four governments and one airline
 
 The runways were there before the airline was. On 15 May 1946 an order
-was signed in London creating a joint air authority for the four
+was signed in London that created a joint air authority for the four
 colonies, and from it came the West African Airways Corporation. Nigeria
 held 68 percent of the corporation, the Gold Coast 29.5 percent, Sierra
 Leone 2 percent and the Gambia the rest.[^ch01-waac] The first aircraft,
@@ -232,11 +236,10 @@ the rest.[^ch01-nigeriaairways]
 
 So by 1 October 1960 a good deal was already in Nigerian hands or close
 to it. There were two major airports, at Lagos and Kano, and twenty six
-other aerodromes of consequence. A school for air traffic control
-assistants was running at Ikeja, and so was one for airport firemen,
-opened in 1951.[^ch01-decker] The airline carried tens of thousands of
-people a year. There was a working example of how to investigate a
-crash.
+other aerodromes of consequence. Ikeja had a school for air traffic
+control assistants and another for airport firemen, opened in
+1951.[^ch01-decker] The airline carried tens of thousands of people a
+year. There was a working example of how to investigate a crash.
 
 But until the late 1950s, Decker found, no Nigerian had held any
 administrative or professional post in aviation.[^ch01-decker] A federal
@@ -247,8 +250,9 @@ ministry and would stay there until 1990.[^ch01-ncaa] The British
 surveyor who had certified the fleet since the 1940s answered to
 London.[^ch01-hansard]
 
-It was not yet settled who would keep all this up, and who would have
-the authority to ground an aircraft that was not fit. In 1961 the
-government bought out its British partners and owned the airline
-outright.[^ch01-decker] The body that would have to say no to that
-airline was a department of the same government.[^ch01-ncaa]
+It was not yet settled who would keep up these runways, schools and
+inspections, and who would have the authority to ground an aircraft that
+was not fit. In 1961 the government bought out its British partners and
+owned the airline outright.[^ch01-decker] The body that would have to
+say no to that airline was a department of the same
+government.[^ch01-ncaa]

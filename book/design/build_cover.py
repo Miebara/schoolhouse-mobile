@@ -118,11 +118,11 @@ TPL = f'''
   #v(.2in)
   #set text(size: 11.2pt)
   #set par(leading: .66em, spacing: 1.05em)
-  In July 1991 an old jet carrying Nigerian pilgrims took off from Jeddah on soft tyres and caught fire. All 261 on board died.
+  In July 1991 an old DC-8 hired to carry Nigerian pilgrims home took off from Jeddah on soft tyres and caught fire. All 261 on board died.
 
   That was one of the twelve accidents told in this book. Together they killed more than 1,400 people, from the fog at Lagos in 1969 to a swamp at Igbokoda in October 2026. {AUTHOR} follows the paper they left behind, in accident reports, court rulings and diplomatic cables, and sets beside it the words that survivors, widows and ministers spoke in public.
 
-  Around the crashes runs another story, of a national airline that was closed owing its workers their pensions, of regulators who won an international pass and then had to keep it, and of reports that families are still waiting to read.
+  Around the crashes runs another story, of Nigeria Airways, closed in 2003 with its workers still unpaid, of a regulator that won the highest American safety grade in 2010 and had to defend it, and of crash reports, like the one on the Hercules lost at Ejigbo in 1992, that families have never been allowed to read.
 
   Every fact that matters carries a source. Where the trail stops, the book says so.
 ])

@@ -29,7 +29,7 @@ def inline(t, cited):
             for s in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*)", tok):
                 if s.startswith("**"): out.append("#strong[" + esc(s[2:-2]) + "]")
                 elif s.startswith("*") and len(s) > 2: out.append("#emph[" + esc(s[1:-1]) + "]")
-                else: out.append(re.sub(r"\b([A-Z][a-z\u2019]{4,})\b", r"#nh[\1]", esc(s)))
+                else: out.append(re.sub(r"\b([A-Z][a-z\u2019]{4,})\b(?!\.[a-z])", r"#nh[\1]", esc(s)))   # not before ".ng", which would read as a field
     return "".join(out)
 def lead(t, cited):
     """Open a chapter with its first words in small tracked capitals."""
@@ -111,7 +111,7 @@ TPL = r'''
 #let sans = "Barlow"
 #let label(b, size: 8.2pt) = text(font: sans, size: size, weight: 500, tracking: .12em, upper(b))
 #let running = state("running", none)
-#set text(font: serif, size: 10.2pt, lang: "en", region: "gb", stretch: 75%, fill: ink, hyphenate: true)
+#set text(font: serif, size: 10.15pt, lang: "en", region: "gb", stretch: 75%, fill: ink, hyphenate: true)
 #set smartquote(enabled: false)
 #set par(justify: true, leading: .66em, spacing: .66em, first-line-indent: 1.25em)
 #let nh(b) = text(hyphenate: false, b)
@@ -170,7 +170,7 @@ TPL = r'''
     par(justify: false, first-line-indent: 0pt, leading: .5em, text(font: sans, size: 9pt, hyphenate: false, [#text(weight: 600)[Figure #n.] #cap])) }))
   if pos == none { b } else { place(pos, float: true, clearance: 1.5em, b) }
 }
-#let cell(b, w: 400) = par(justify: false, first-line-indent: 0pt, leading: .45em, text(font: sans, size: 9pt, weight: w, hyphenate: false, b))
+#let cell(b, w: 400) = block(breakable: false, par(justify: false, first-line-indent: 0pt, leading: .45em, text(font: sans, size: 9pt, weight: w, hyphenate: false, b)))
 #let tbl4(..c) = { v(.6em); table(columns: (1.05fr, 1.25fr, 1.35fr, 1.1fr), inset: (x: 4pt, y: 5pt), stroke: none, align: left + top,
   table.hline(stroke: .8pt), table.header(..c.pos().slice(0, 4).map(b => cell(b, w: 600))), table.hline(stroke: .5pt),
   ..c.pos().slice(4).chunks(4).map(r => (cell(r.at(0), w: 600), ..r.slice(1).map(cell), table.hline(stroke: .3pt + luma(55%)))).flatten()); v(.6em) }
@@ -181,8 +181,8 @@ TPL = r'''
 #let srcs(b) = b
 #let srchead(t) = block(above: 1.6em, below: .7em, sticky: true, text(font: serif, size: 9.6pt, weight: 600, t))
 #let url(u) = link(u, text(size: .96em, u.replace(regex("([/?&=._%-])"), m => m.captures.at(0) + "\u{200B}")))
-#let src(n, b) = block(below: .42em, breakable: true, grid(columns: (1.75em, 1fr), text(font: sans, size: 7.9pt, weight: 500, str(n)),
-  par(justify: false, first-line-indent: 0pt, leading: .46em, text(font: serif, size: 7.5pt, hyphenate: false, b))))
+#let src(n, b) = block(below: .36em, breakable: true, grid(columns: (1.75em, 1fr), text(font: sans, size: 7.9pt, weight: 500, str(n)),
+  par(justify: false, first-line-indent: 0pt, leading: .42em, text(font: serif, size: 7.5pt, hyphenate: false, b))))
 
 // ---------- preliminaries
 #set par(first-line-indent: 0pt)

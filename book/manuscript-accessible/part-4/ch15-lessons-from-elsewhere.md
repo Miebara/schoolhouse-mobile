@@ -22,9 +22,9 @@ Nigeria, which has its own history with that grade, was awarded Category
 its regulator says, no Nigerian airline had flown to the United States
 under the required conditions in the two years before.[^ch15-ncaadelist]
 In July 2026 its officials met the Americans in Cairo and said that the
-country was ready to be assessed again.[^ch16-cat1] Four other countries
-have faced the same judgment or the same problem. None is a simple
-success.
+country was ready to be assessed again.[^ch16-cat1] Four other
+countries, South Korea, Indonesia, Ghana and Ethiopia, have faced the
+same judgment or the same problem. None is a simple success.
 
 ## Korea, and the partner that walked away
 
@@ -33,23 +33,24 @@ Korean Air Flight 801, a Boeing 747 from Seoul, flew into a hill three
 miles short of the runway at Guam with 254 people aboard. The dead
 numbered 228. The American investigators found that the captain had not
 properly briefed or flown the approach, and that the first officer and
-the flight engineer had failed to monitor him and challenge what he was
-doing. The fatigue of the captain and inadequate training by the airline
+the flight engineer had failed to monitor him and challenge what he did.
+The fatigue of the captain and inadequate training by the airline
 contributed. So did the American agency itself, which had deliberately
 restricted a warning system at Guam that might have alerted the
 controllers.[^ch15-ntsb]
 
 Twenty months later, on 15 April 1999, a Korean Air cargo jet crashed
-just after leaving Shanghai. It was the twelfth serious accident at the
+just after it left Shanghai. It was the twelfth serious accident at the
 airline since 1990. Delta Air Lines and Air Canada, which sold seats on
-Korean flights to their own customers, stopped putting those customers
-on Korean aircraft at once. The founder and chairman, Cho Choong-Hoon,
+Korean flights to their own customers, at once ceased to put those
+customers on Korean aircraft. The founder and chairman, Cho Choong-Hoon,
 resigned, "taking the entire responsibility", in the words the airline
 used. President Kim Dae-Jung said publicly that the family style of
 management was at fault and that control should pass to "professional
 managers". The accidents, he said, had dealt a "serious blow" to the
 image of the country. Some months earlier he had refused to fly with the
-airline and had taken its rival instead.[^ch15-upheaval]
+airline and had taken its rival, Asiana Airlines,
+instead.[^ch15-upheaval]
 
 The new chairman was the son of the old one,[^ch15-upheaval] but the
 list of changes that the airline published that July was specific, and
@@ -57,8 +58,8 @@ it cost 200 million dollars. Time in the simulator would be doubled.
 More than 100 additional foreign training captains were to be hired.
 Pilots would be taught English. A new course in how crews should speak
 up and share decisions was written with the University of Texas and
-Delta. Most unusually, the airline signed a five year contract handing
-the training and checking of its pilots to an outside company,
+Delta. Most unusually, the airline signed a five year contract that
+handed the training and testing of its pilots to an outside company,
 FlightSafety Boeing, whose instructors would test every crew every six
 months.[^ch15-reforms]
 
@@ -117,11 +118,11 @@ regulations.[^ch15-aljazeera07]
 The audit was read outside the country as well, and in April 2007 the
 American agency lowered Indonesia to Category 2.[^ch15-faaindo] On 28
 June the European Commission announced that all 51 Indonesian airlines
-would be barred from Europe, although none of them was flying there at
-the time.[^ch15-dawn] The regulation, dated 4 July, quoted the audit
-back at its authors. It found verified evidence of "serious safety
-deficiencies" in every carrier, and said the authorities in Jakarta "did
-not reply adequately and in a timely manner" when Brussels had raised
+would be barred from Europe, although none of them flew there at the
+time.[^ch15-dawn] The regulation, dated 4 July, quoted the audit back at
+its authors. It found verified evidence of "serious safety deficiencies"
+in every carrier, and said the authorities in Jakarta "did not reply
+adequately and in a timely manner" when Brussels had raised
 concerns.[^ch15-eureg]
 
 By late June four small operators had lost their licences and five more
@@ -131,7 +132,7 @@ parliament passed a new aviation act to replace the law of
 a time. Garuda and a handful of others came off the list from 2009
 onward. Lion Air, Batik Air and Citilink waited until
 2016.[^ch15-jakpost] In August of that year the United States restored
-Category 1, nine years and four months after taking it
+Category 1, nine years and four months after it was taken
 away.[^ch15-faaindo] On 14 June 2018 the Commission cleared every
 remaining airline in the country.[^ch15-jakpost] The Indonesian
 government reported that its score in the audit of the International
@@ -147,15 +148,15 @@ design of new flight control software by Boeing and its approval by the
 American agency near the centre of the chain. They also found fault with
 the maintenance of the airline and the actions of the crew.[^ch15-lion]
 
-In January 2021 a Sriwijaya Air Boeing 737 crashed minutes after leaving
+In January 2021 a Sriwijaya Air Boeing 737 crashed minutes after it left
 Jakarta and killed all 62 aboard. In that case the investigators found
 that trouble with the system that sets engine power had been written up
 in the maintenance logs 65 times since 2013 and was still not fixed. The
-pilots had not noticed in time what it was doing.[^ch15-sriwijaya]
+pilots had not noticed in time what it did.[^ch15-sriwijaya]
 
 The act was on the statute book and the audit score was
-good,[^ch15-icaowp] and an old aircraft with a known defect still went
-flying.
+good,[^ch15-icaowp] and an old aircraft with a known defect was still
+flown.
 
 ## Ghana, and the airline it stopped trying to save
 
@@ -169,30 +170,32 @@ it on arrival. On the Tuesday the Department of Transportation informed
 the airline that its licence to serve the United States had expired
 about two weeks before. According to the embassy cable that records all
 this, officials of the airline did not seem to know what the licence
-was. They said the fax confirming the ban had come too late. Passengers
-were stranded on both sides of the Atlantic.[^ch15-accra] The embassy
-did not hide its opinion. "Unfortunately, GA management is currently
-spending more time avoiding blame than addressing the problems," the
-cable said. It predicted that "Business as usual will likely result in
-the death of the airline."[^ch15-accra] By one account the airline
-failed in December 2004.[^ch15-gia] The country had got through 39 chief
-executives in about 40 years of running it.[^ch15-soas]
+was. They said the fax that confirmed the ban had come too late.
+Passengers were stranded on both sides of the Atlantic.[^ch15-accra] The
+embassy did not hide its opinion. "Unfortunately, GA management is
+currently spending more time avoiding blame than addressing the
+problems," the cable said. It predicted that "Business as usual will
+likely result in the death of the airline."[^ch15-accra] By the account
+of the Daily Nation of Kenya the airline failed in December
+2004.[^ch15-gia] The country had got through 39 chief executives in
+about 40 years.[^ch15-soas]
 
-The comparison with Lagos is close. Nigeria Airways, a report of 2003
-noted, had used up 12 managing directors in 18 years.[^ch15-mg]
+The comparison with Lagos is close. Nigeria Airways, the news agency
+Sapa-AFP noted in 2003, had used up 12 managing directors in 18
+years.[^ch15-mg]
 
 In January 2008 the American agency was reported to have cut Ghana to
-Category 2, citing serious concerns about government
+Category 2 over serious concerns about government
 oversight.[^ch15-ghanacat2]
 
 What followed drew little attention because there was nothing to
 photograph. The Ghana Civil Aviation Authority worked through the ICAO
-audit questions one by one. In April 2019 an ICAO team spent its visit
-checking the answers, and the country came out with 89.89 percent, a
-provisional score that was reported as the highest in Africa. The
-chairman of the regional safety group said Ghana had moved from
-fifteenth place on the continent to first. He also warned his hosts not
-to relax, because South Africa had once been first and had
+audit questions one by one. In April 2019 an ICAO team came to check the
+answers, and the country came out with 89.89 percent, a provisional
+score that was reported as the highest in Africa. Levers Mabaso, the
+chairman of the regional safety group for Africa, said Ghana had moved
+from fifteenth place on the continent to first. He also warned his hosts
+not to relax, because South Africa had once been first and had
 relaxed.[^ch15-graphic]
 
 The American grade was slower to follow, for on the American list dated
@@ -205,21 +208,22 @@ neighbours.
 ## Ethiopia, and a condition of employment
 
 The fourth country is the one Nigerians mention most, and it was chosen
-to supply the national carrier that is the subject of the next chapter.
+to supply Nigeria Air, the national carrier that is the subject of the
+next chapter.
 
 Ethiopian Airlines was founded in December 1945 with five surplus
-military transports, by an emperor whose country had no aircraft
-technicians. An American company, TWA, was hired to run it. The contract
-of 1953 contained a sentence that bound the Americans to work themselves
-out of the job. "The ultimate aim is that Ethiopian Air Lines (EAL)
-shall eventually be operated by Ethiopian personnel." A maintenance and
-training academy opened in 1956 and a pilot school in 1964. In 1971,
-Semret Medhane became the first Ethiopian to run the
+military transports, by the emperor Haile Selassie, whose country had no
+aircraft technicians. An American company, TWA, was hired to run it. The
+contract of 1953 contained a sentence that bound the Americans to work
+themselves out of the job. "The ultimate aim is that Ethiopian Air Lines
+(EAL) shall eventually be operated by Ethiopian personnel." A
+maintenance and training academy opened in 1956 and a pilot school in
+1964. In 1971, Semret Medhane became the first Ethiopian to run the
 airline.[^ch15-soas]
 
-The soldiers who overthrew the emperor in 1974 put a general in charge
-of the airline.[^ch15-soas] What happened next will be familiar to
-anybody who has read the third chapter of this book. Staff were added
+The soldiers who overthrew Haile Selassie in 1974 put a general in
+charge of the airline.[^ch15-soas] What happened next will be familiar
+to anybody who has read the third chapter of this book. Staff were added
 until there were nearly 3,400 of them, the service collapsed, and the
 airline began to lose money.[^ch15-encyc]
 
@@ -229,8 +233,8 @@ gave way. It offered the post to a man who had spent his career in the
 company, Captain Mohammed Ahmed. He did not simply accept. He agreed on
 condition that interference by the state would stop and that the airline
 would be run by international practice.[^ch15-soas] Then he cut the
-staff by more than a tenth. A Marxist government allied to Moscow went
-on letting him buy Boeings.[^ch15-encyc] That bargain held through worse
+staff by more than a tenth. A Marxist government allied to Moscow still
+let him buy Boeings.[^ch15-encyc] That bargain held through worse
 things. In 1991, as a rebel army closed on Addis Ababa, the managers
 moved the fleet and the operation to Nairobi on their own
 authority.[^ch15-soas] The airline still made a profit.[^ch15-encyc]
@@ -240,11 +244,11 @@ sea off Beirut and all 90 people aboard died. The Lebanese report blamed
 the crew, and the airline rejected it as
 biased.[^ch15-et409][^ch15-et409reply] On 10 March 2019 Ethiopian
 Airlines Flight 302, a new Boeing 737 MAX, dived into the ground minutes
-after leaving Addis Ababa, and all 157 people aboard were
+after it left Addis Ababa, and all 157 people aboard were
 killed.[^ch15-et302dead] Ethiopian investigators blamed the same Boeing
 software that had figured in the Lion Air crash. American and French
 investigators agreed about the software, and took the rare step of
-publishing separate statements to say that the Ethiopian report had left
+separate published statements to say that the Ethiopian report had left
 out the performance of the crew.[^ch15-et302]
 
 ## What the four have in common
@@ -255,20 +259,21 @@ before it handed its training to outsiders.[^ch15-upheaval] Nigeria, as
 Part Two has shown, had crises enough.
 
 In three of the four there was somebody outside with the power to impose
-a cost. Delta took its passengers away, Brussels closed a continent, and
-Washington shut out an airline. In all four there was somebody inside
-with the authority to act on the complaint. Nigeria itself had both
-between 2006 and 2013, and what it lacked was a government that would
-leave the person inside alone. I chose these cases because they
-improved, so this is a pattern and not a rule. The improvement could
-also be lost. Indonesia passed its audit and lost two airliners in the
-next three years.[^ch15-lion][^ch15-sriwijaya] Korea won back its grade
-in 2001, and in 2024 it had a concrete mound at the end of a
-runway.[^ch15-muan]
+a cost. Delta took its passengers away from Korean Air, Brussels closed
+Europe to the airlines of Indonesia, and Washington shut out Ghana
+Airways. In all four there was somebody inside with the authority to act
+on the complaint. Nigeria itself had both between 2006 and 2013, and
+what it lacked was a government that would leave the person inside
+alone. I chose these cases because they improved, so this is a pattern
+and not a rule. The improvement could also be lost. Indonesia passed its
+audit and lost two airliners in the next three
+years.[^ch15-lion][^ch15-sriwijaya] Korea won back its grade in 2001,
+and in 2024 it had a concrete mound at the end of a runway.[^ch15-muan]
 
-The bargain that has lasted longest was struck in 1980, when one man
-told a military government on what terms he would run its airline. For
-decades the governments that followed largely kept to them.[^ch15-soas]
-In June 2023 the chair of the board went to the commander of the air
-force, Yilma Merdassa. In November 2026 he was replaced by Adem Farah, a
-vice president of the ruling party.[^ch15-farah]
+The bargain that has lasted longest was struck in 1980, when Mohammed
+Ahmed told a military government on what terms he would run its airline.
+For decades the governments that followed largely kept to
+them.[^ch15-soas] In June 2023 the chair of the board went to the
+commander of the air force, Yilma Merdassa. In November 2026 he was
+replaced by Adem Farah, a vice president of the ruling
+party.[^ch15-farah]

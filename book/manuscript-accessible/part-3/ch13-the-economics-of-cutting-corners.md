@@ -30,25 +30,24 @@ later showed signs that the part had been badly fitted at the same
 workshop. What this proved about flight 992 the report could not settle.
 In one place it says that the damage led to leaks. In another it says
 that leaks could not be confirmed. The tube from the left engine showed
-no sign of having broken before the impact, and the one from the right
-engine was never tested, because it had not been sent back after the
-engines were taken apart.[^ch12-dana] Dana Air said that its engineers
-had no way of inspecting fuel lines inside an assembled
-engine.[^ch12-ap]
+no sign of a break before the impact, and the one from the right engine
+was never tested, because it had not been sent back after the engines
+were taken apart.[^ch12-dana] Dana Air said that its engineers had no
+way to inspect fuel lines inside an assembled engine.[^ch12-ap]
 
-No public reply from the workshop has been traced.
+No public reply from Millenium Engine Associates has been traced.
 
 The crash is often told as the story of an airline that ignored a
-warning, but the report does not say that any rule was broken by leaving
-the old tube where it was.
+warning, but the report does not say that any rule was broken when the
+old tube was left where it was.
 
 ## Nine of thirty
 
-On Thursday 9 February 2017 a state company that collects bad debts took
-over the largest airline in Nigeria. The Asset Management Corporation of
-Nigeria, known as AMCON, had been created to clean up after the banks.
-It now had Arik Air, which carried more than half of the domestic
-passengers in the country.[^ch12-arikrot][^ch12-ptarik]
+On Thursday 9 February 2017 the Asset Management Corporation of Nigeria,
+a state company created to collect the bad debts of the banks and known
+as AMCON, took over the largest airline in the country. It now had Arik
+Air, which carried more than half of the domestic passengers in the
+country.[^ch12-arikrot][^ch12-ptarik]
 
 Three days later its spokesman, Jude Nwauzor, described what the new
 managers had found. The airline had 30 aircraft and nine of them could
@@ -62,25 +61,27 @@ million dollars. With its debts to commercial banks and others the total
 came to 352.5 billion naira, about 1.15 billion
 dollars.[^ch12-ptarik][^ch03-wbfx] It owed 20 million dollars to
 Lufthansa Technik, the German company that maintained its
-aircraft.[^ch12-puncharik] By his own estimate the airline was earning
-about 7 billion naira a month.[^ch12-ptarik] At that rate the debt was
-more than four years of every naira it took in, with nothing left over
-for fuel.
+aircraft.[^ch12-puncharik] By his own estimate the airline earned about
+7 billion naira a month.[^ch12-ptarik] At that rate the debt was more
+than four years of every naira it took in, with nothing left over for
+fuel.
 
 The other side of this has reached a court, where in January 2025 Kuru
-himself was charged, together with a former receiver, the chief
-executive the corporation had installed at Arik, and Union Bank. The
-charges include conspiracy, stealing and abuse of office, and all the
-defendants pleaded not guilty. The petition came from the founders and
-shareholders of the airline. In October 2026 an investigator for the
-Economic and Financial Crimes Commission told the judge that the central
-debt had never been bad at all, and that Kuru had appointed the receiver
-alone. The defence answered with resolutions of the AMCON board, and the
-judge admitted them in evidence. In an earlier hearing the same witness
-had agreed that no money had been traced to the accounts of Kuru or the
-chief executive.[^ch12-ptcourt] AMCON, for its part, points to a
-judgment of the Court of Appeal that upheld its right to take the
-airline over.[^ch12-chav]
+himself was charged, together with Kamilu Omokide, a former receiver
+manager of Arik, Captain Roy Ilegbodu, the chief executive whom the
+corporation had installed there, Union Bank, and a company called Super
+Bravo Limited. The charges include conspiracy, stealing and abuse of
+office, and all the defendants pleaded not guilty.[^ch13-channelskuru]
+The petition came from the founders and shareholders of the airline. In
+October 2026 an investigator for the Economic and Financial Crimes
+Commission told the judge that the central debt had never been bad at
+all, and that Kuru had appointed the receiver alone. The defence
+answered with resolutions of the AMCON board, and the judge admitted
+them in evidence. In an earlier hearing the same witness had agreed that
+no money had been traced to the accounts of Kuru or the chief
+executive.[^ch12-ptcourt] AMCON, for its part, points to a judgment of
+the Court of Appeal that upheld its right to take the airline
+over.[^ch12-chav]
 
 The trial has not ended. The size of the debt is in dispute, and the
 count of nine aircraft in thirty comes from the corporation whose former
@@ -88,10 +89,10 @@ head is now on trial.
 
 A year before it moved on Arik, AMCON had dissolved the board of Aero
 Contractors, which has flown in Nigeria since 1959. The debt was put at
-about 20 billion naira by one account and 32 billion by
-another.[^ch12-aero][^ch12-aeroniche] On 31 August 2016 Aero stopped its
-scheduled services. Three of its eleven aircraft were airworthy. The man
-running it by then, long after the debts were made, was Folayele
+about 20 billion naira by The Punch and 32 billion by
+TheNiche.[^ch12-aero][^ch12-aeroniche] On 31 August 2016 Aero stopped
+its scheduled services. Three of its eleven aircraft were airworthy. The
+man in charge by then, long after the debts were made, was Folayele
 Akinkuotu, the former head of the regulator met in the last
 chapter.[^ch12-aeroniche][^ch12-ncaa20]
 
@@ -110,10 +111,10 @@ collapse, counted on their worst days, and they are not a picture of
 every fleet. None of the three, either, is among the airlines whose
 crashes are told in this book. Debt can ground an aircraft as well as
 endanger it. In December 2026 Allen Onyema, the chairman of Air Peace,
-told a conference that 79 of the 123 aircraft in the country had been
-reported grounded the year before. That would leave 44 to fly. He was
-arguing for relief, and I have not seen the list behind his
-figure.[^ch12-onyema]
+told a conference of the alumni of the Nigerian College of Aviation
+Technology that 79 of the 123 aircraft in the country had been reported
+grounded the year before. That would leave 44 to fly. He argued for
+relief, and I have not seen the list behind his figure.[^ch12-onyema]
 
 ## The register
 
@@ -129,17 +130,18 @@ Among the dead airlines he listed are Bellview, Sosoliso, ADC and EAS.
 There are more than twenty others, and the reasons offered for them were
 rules and money, not wreckage.[^ch12-pruned] In December 2026 the
 regulator held a meeting in Lagos on whether the survivors could pay
-their way. Its own audits showed many of them struggling, with bank
+their way. Its own audits showed that many of them struggled, with bank
 loans at up to 30 percent.[^ch12-arise] A company in that position has
 to decide, each month, which bill can wait.
 
 ## Twenty five years old
 
-The Minister of Aviation in the time of General Sani Abacha, Air
-Commodore Nsikak Eduok, is said to have called the aircraft of the
-domestic airlines "flying coffins".[^ch12-aligbe] They were certainly
-old. The six airliners lost in the main civil crashes of this book
-between 1996 and 2012 were from 21 to 32 years old, and the average was
+By the account of Chris Aligbe, Air Commodore Nsikak Eduok, the Minister
+of Aviation in the time of General Sani Abacha, called the aircraft of
+the domestic airlines "flying coffins".[^ch12-aligbe] They were
+certainly old. The six airliners lost in the main civil crashes of this
+book between 1996 and 2012 were from 21 to 32 years old, and the average
+was
 25.[^ch12-asn086][^ch12-asn4226][^ch12-sosoliso][^ch12-asn210][^ch12-asn053][^ch12-asn992]
 I have no figure for the average age of the aircraft that did not crash,
 so the list proves nothing by itself. The reports did not blame age for
@@ -151,10 +153,10 @@ What mattered, he said, was whether a company had the money and the
 habits to look after what it flew. "Older aircraft are too costly to
 maintain."[^ch12-olateru] An old aircraft is cheap to buy and expensive
 to keep, and it goes to the buyer who can afford the first and may not
-manage the second. A survey that year found that the average aircraft at
-Air Peace was 19 years old, and at Ethiopian Airlines under six. The
-youngest Nigerian fleet belonged to Arik, which had bought new, and
-which was also the airline with the largest known
+manage the second. A survey by Vanguard that year found that the average
+aircraft at Air Peace was 19 years old, and at Ethiopian Airlines under
+six. The youngest Nigerian fleet belonged to Arik, which had bought new,
+and which was also the airline with the largest known
 debt.[^ch12-vanguardage]
 
 ## Money that could not leave
@@ -174,12 +176,12 @@ operated them nor released them, and gave them up only after a lawsuit.
 The cost of insuring against such a loss doubled, he wrote, and domestic
 airlines "could no longer bear the cost of leasing healthy
 aircraft."[^ch12-aligbe] There is a treaty meant to prevent that sort of
-thing, the Cape Town Convention of 2001. A body that speaks for makers
-and lenders scored Nigeria at 49 percent for how well it kept the
-treaty. After new directions to judges in September 2024, and new rules
-from the regulator in October, the score rose to 75.5 and Nigeria came
-off its watchlist.[^ch12-fmino26][^ch12-fmino24] A better score lets a
-careful airline rent a younger aircraft.
+thing, the Cape Town Convention of 2001. The Aviation Working Group,
+which speaks for makers and lenders, scored Nigeria at 49 percent for
+how well it kept the treaty. After new directions to judges in September
+2024, and new rules from the regulator in October, the score rose to
+75.5 and Nigeria came off its watchlist.[^ch12-fmino26][^ch12-fmino24] A
+better score lets a careful airline rent a younger aircraft.
 
 ## What a check costs
 
@@ -204,8 +206,8 @@ heavy layers remain.[^ch12-acheck][^ch12-ccheck][^ch12-dcheck]
 A passenger cannot tell a jet that has just had its C check from one
 that is due for it, but an accountant can. For up to a month the
 aircraft earns nothing, while the workshop is paid. A D check can cost
-millions of dollars. As an aircraft ages, one reference library for the
-industry notes, the checks "can cost more than an aircraft is
+millions of dollars. As an aircraft ages, SKYbrary, a reference library
+for the industry, notes, the checks "can cost more than an aircraft is
 worth."[^ch12-dcheck]
 
 ![The layers of aircraft maintenance. The lighter the check, the more often it is done.](figures/fig-06-pyramid.png)
@@ -226,13 +228,12 @@ the aircraft of the commercial airlines were out of use, many of them
 held at workshops overseas.[^ch12-bdfx] By September 2023 more than
 forty were grounded, over thirty of them abroad, for lack of dollars.
 The managing director of Dana Air, Jacky Hathiramani, said four of his
-had been waiting for about two years for four million
-dollars.[^ch12-punchfx]
+had waited about two years for four million dollars.[^ch12-punchfx]
 
 These figures come from airlines that wanted cheaper dollars from the
 government. Even so they weaken the old charge that Nigerian airlines
 simply would not pay for maintenance. Many aircraft were on the ground
 because the airline had sent them for the check and could not pay to get
 them back. The harder question for an inspector, I think, is the
-condition of the aircraft that are still flying for an airline that
-cannot pay to bring the others home.
+condition of the aircraft that still fly for an airline that cannot pay
+to bring the others home.

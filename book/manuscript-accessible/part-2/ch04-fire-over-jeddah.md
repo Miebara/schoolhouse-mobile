@@ -8,17 +8,17 @@ Ghana, at ten minutes to five on the morning of 10 July 1991. It came
 from the project manager, the man who ran the schedule, and it asked
 them to do everything possible to bring the aircraft back by 11 that
 morning, Jeddah time. "Situation with Nigerian Airways critical," it
-said. Passengers were being given to other carriers because of the
-delay. Then came the instruction. "Do not let maint change wheels in
+said. Passengers had been given to other carriers because of the delay.
+Then came the instruction. "Do not let maint change wheels in
 Acc."[^ch04-report]
 
-Changing wheels was exactly what they had planned to do, for the
-aircraft was due to stay on the ground for four hours, and in that time
-two mechanics who were already at the airport waiting for it meant to
-change both nose wheels and three of the eight main wheels, numbers 1, 2
-and 4. The job had gone badly from the start. The spare wheels were in
-locked storage and the mechanics could not get at them, and by the time
-the wheels were brought out the fax had arrived.[^ch04-report]
+To change wheels was exactly what they had planned, for the aircraft was
+due to stay on the ground for four hours, and in that time two mechanics
+who had waited for it at the airport meant to change both nose wheels
+and three of the eight main wheels, numbers 1, 2 and 4. The job had gone
+badly from the start. The spare wheels were in locked storage and the
+mechanics could not get at them, and by the time the wheels were brought
+out the fax had arrived.[^ch04-report]
 
 The mechanics, the flight engineers and the aircrew talked it over.
 Witnesses later said that everyone agreed the change could wait. The
@@ -32,11 +32,11 @@ gauge on those tyres, and two of them were low.[^ch04-report]
 ## The gauge
 
 The aircraft was 23 years old and had flown more than 49,000 hours. It
-belonged to the business of Nationair, a charter airline based near
+was operated by Nationair, a charter airline based near
 Montreal.[^ch04-report] It had left Canada on 2 July with three full
-crews, three maintenance men and the project manager, to spend the
-season after the Hajj carrying pilgrims home from Jeddah to West
-Africa.[^ch04-report]
+crews, three maintenance men and the project manager, to carry pilgrims
+home from Jeddah to West Africa in the season after the
+Hajj.[^ch04-report]
 
 The gauge reading had come about through another delay, when on 6 July
 the weather radar failed and the aircraft was stuck in Accra for 34
@@ -60,15 +60,16 @@ deployment.[^ch04-report]
 
 They did not claim to know the motive. Their best guess was that the men
 simply did not understand what a low tyre could do, and knew that new
-wheels were coming soon anyway.[^ch04-report]
+wheels would come soon anyway.[^ch04-report]
 
 When the investigators asked a cross section of airline staff about soft
 tyres, they found that most people had got the danger wrong. They heard
 about uneven wear and shorter life. Most of them also believed that a
 low tyre could be spotted by eye. So the investigators took a DC-8 and
-let the air out of tyre number 2 in steps, photographing as they went.
-At the level where the danger begins there was no difference to see, and
-even at 40 pounds there was no clear visual sign.[^ch04-report]
+let the air out of tyre number 2 in steps, with a photograph taken at
+each one. At the level where the danger begins there was no difference
+to see, and even at 40 pounds there was no clear visual
+sign.[^ch04-report]
 
 The wheels sit in pairs on an axle, and what happens between them is
 hidden from view. When one tyre goes soft, its partner takes the extra
@@ -97,15 +98,15 @@ The pilgrims boarded, 247 of them. A little before eight, with every
 seat filled and about half an hour left on the ground, the lead mechanic
 told a coordinator at the ramp that he needed nitrogen for a tyre. A
 supervisor drove him to a workshop that served other airlines, where the
-bottles were empty. The only other supply was with the Saudi national
-carrier, and asking for it would take time.[^ch04-report]
+bottles were empty. The only other supply was with Saudia, the Saudi
+national carrier, and a request to it would take time.[^ch04-report]
 
 They drove back, and the lead mechanic told the project manager. The
-coordinator was standing near enough to hear the answer, and he repeated
-it to the investigators. The project manager, he said, consulted nobody.
-What he said was, "Forget it."[^ch04-report] Those words rest on one
-memory. The coordinator also remembered the soft tyre as number 6, and
-the investigators found nothing to support that.[^ch04-report]
+coordinator stood near enough to hear the answer, and he repeated it to
+the investigators. The project manager, he said, consulted nobody. What
+he said was, "Forget it."[^ch04-report] Those words rest on one memory.
+The coordinator also remembered the soft tyre as number 6, and the
+investigators found nothing to support that.[^ch04-report]
 
 The official report leaves out the names of the two men, and this book
 will follow it. By the account of the investigators neither had been
@@ -132,20 +133,19 @@ everyone else. They are both on the list of the dead.[^ch04-memorial]
 
 The DC-8 pushed back at about ten past eight and taxied for 11 minutes,
 just over five kilometres, on the soft tyre and its overloaded
-partner.[^ch04-report] At two minutes to 8.30 Davidge, who was flying,
-released the brakes.[^ch04-fsf]
+partner.[^ch04-report] At two minutes to 8.30 Davidge, who had the
+controls, released the brakes.[^ch04-fsf]
 
-By the record left on the runway, tyre number 1 began laying down
-patches of rubber 160 metres from the start. By 290 metres it was gone
-and the bare rim was on the concrete. Then number 2 began to
-fail.[^ch04-report]
+By the record left on the runway, tyre number 1 began to shed patches of
+rubber 160 metres from the start. By 290 metres it was gone and the bare
+rim was on the concrete. Then number 2 began to fail.[^ch04-report]
 
 In the cockpit, about 15 seconds into the roll, there was a flapping
 noise. Fehr asked what it was. "We gotta flat tyre, you figure?" said
 Davidge. Allan asked whether he was leaning on the brakes. Davidge said
-he was not.[^ch04-report] The aircraft was moving at around 50 knots
-when the noise began, and it would not reach the speed at which a pilot
-is committed to fly until 45 seconds after brake release.[^ch04-report]
+he was not.[^ch04-report] The aircraft had reached around 50 knots when
+the noise began, and it would not reach the speed at which a pilot is
+committed to fly until 45 seconds after brake release.[^ch04-report]
 There was still room to stop, though the crew did not know that they had
 a reason to. Nobody suggested it. Davidge remarked on "sort of a
 shimmy". Six seconds after the commitment speed, Allan called for the
@@ -161,33 +161,33 @@ out.[^ch04-report]
 
 The pilots had only a series of small puzzles to go on. Two minutes and
 16 seconds after the brakes came off, Fehr reported low pressure lights.
-Twelve seconds later he reported that they were losing cabin pressure.
-Then came a warning light for the spoilers, the panels on the wings that
-help an aircraft slow down, then a landing gear light, and then the
+Twelve seconds later he reported a loss of cabin pressure. Then came a
+warning light for the spoilers, the panels on the wings that help an
+aircraft slow down, then a landing gear light, and then the
 hydraulics.[^ch04-report]
 
-When Allan called the tower and asked to stop climbing he was flying as
-Nigerian 2120, but he gave the name of his own airline and said
-"Nationair Two One Two Zero". The controller asked him to confirm who he
-was. No reply came. By chance a Saudi airliner was coming back to the
-same airport with a pressure problem of its own, and the controller took
-the voice for that one. For about three minutes the two men talked past
-each other. Allan told him that he was losing hydraulics, that he
-believed he had blown tyres, that he was declaring an emergency. The
-controller offered him a runway that suited the other
+When Allan called the tower and asked to level off, the call sign of his
+flight was Nigerian 2120, but he gave the name of his own airline and
+said "Nationair Two One Two Zero". The controller asked him to confirm
+who he was. No reply came. By chance a Saudi airliner was on its way
+back to the same airport with a pressure problem of its own, and the
+controller took the voice for that one. For about three minutes the two
+men talked past each other. Allan told him that the hydraulics had begun
+to go and that he believed he had blown tyres, and he declared an
+emergency. The controller offered him a runway that suited the other
 aircraft.[^ch04-report]
 
 Five minutes into the flight Kay Smith came through the cockpit door.
 Her words are only partly clear on the tape. "Smoke in the back," she
 said, "real bad." The investigators believed that this was the first the
-pilots knew of a fire. Allan told her they were going back. Soon
+pilots knew of a fire. Allan told her they would go back. Soon
 afterwards Davidge reported that he had lost the ailerons, the surfaces
 that bank the wings. Allan answered that he had it. The cockpit recorder
 stopped there.[^ch04-report] On the tapes from the tower, which went on,
-the controller, still thinking of two separate problems, told Nigerian
-2120 to climb. "OK sir I cannot climb, I cannot climb," said Allan. "We
-are at two thousand feet now declaring an emergency, we have flight
-control problems."[^ch04-report]
+the controller, who still thought he had two separate problems, told
+Nigerian 2120 to climb. "OK sir I cannot climb, I cannot climb," said
+Allan. "We are at two thousand feet now declaring an emergency, we have
+flight control problems."[^ch04-report]
 
 Only then did the controller realise which aircraft was in trouble. He
 began to steer it home.[^ch04-report]
@@ -198,14 +198,14 @@ they thought the best explanation. The fire had burned through the floor
 above the wheel wells. The wheels were probably lowered at that point,
 and the air that rushed in destroyed more of the floor.[^ch04-report]
 
-Allan was by now apparently both flying the aircraft and working the
-radio. Three times the controller called and got no answer. Then the
-voice came back. "Nigeria Two One Two Zero declaring an emergency, we
-are on fire, we are on fire, we are returning to base
-immediately."[^ch04-report] He asked for emergency vehicles, and said
-they would be evacuating on the ground. About 40 seconds before the end
-he said that they were lined up with the centre runway. The controller
-cleared him to land on any runway he liked.[^ch04-report]
+By now Allan apparently both flew the aircraft and worked the radio.
+Three times the controller called and got no answer. Then the voice came
+back. "Nigeria Two One Two Zero declaring an emergency, we are on fire,
+we are on fire, we are returning to base immediately."[^ch04-report] He
+asked for emergency vehicles, and said they would be evacuating on the
+ground. About 40 seconds before the end he said that they were lined up
+with the centre runway. The controller cleared him to land on any runway
+he liked.[^ch04-report]
 
 The DC-8 came down at 8.38, some 2,875 metres short. Witnesses saw it
 pitch forward and break. All 261 people on board
@@ -230,7 +230,7 @@ structure for the deployment, no single person in charge of it, and a
 planning team that had been given four days to prepare. The mechanics
 reported to one company office, the operations officer to another and
 the project manager to a third. Head office was told by telephone that
-all was going well.[^ch04-report]
+all was well.[^ch04-report]
 
 On the pilots, the Saudi and American investigators disagreed. The Saudi
 report found that the captain had not been given enough warning to
@@ -260,11 +260,12 @@ and support on the ground. The ground handling it passed to another firm
 in Jeddah.[^ch04-report]
 
 So the pilgrims flew under a national name with a crew the national
-airline had not chosen, on an aircraft it had not hired. Nigeria Airways
-officials told reporters in private that week that they were angry about
-how this had come to be. Two years earlier the government had ended the
-monopoly of the airline on pilgrim traffic, saying that it could not
-cope with the numbers.[^ch04-deseret2]
+airline had not chosen, on an aircraft it had not hired. Officials of
+Nigeria Airways, whom the Deseret News quoted without their names, said
+that week that they were angry about how this had come to be. Two years
+earlier the government had ended the monopoly of the airline on pilgrim
+traffic, on the ground that it could not cope with the
+numbers.[^ch04-deseret2]
 
 Canada, which had licensed the operator, did not know the operation
 existed. Its transport department examined foreign charters only if they
@@ -296,25 +297,25 @@ page for them, and I found no such page for the 247.
 The Nigerian magazine Newswatch asked in its issue of 29 July whether
 the civil aviation authority had ever certified the DC-8 to operate in
 Nigeria, and reported that a team led by the head of that authority, Ado
-Dahiru, was investigating.[^ch04-newswatch] No report from that team has
-come to light, and neither has any public record of what the families of
-the 247 were paid.
+Dahiru, had begun an investigation.[^ch04-newswatch] No report from that
+team has come to light, and neither has any public record of what the
+families of the 247 were paid.
 
 In Canada, where the story lasted longer but not by much, Lina Colacci
 lost her sister Dolores, a flight attendant aged 23. She said later that
 Dolores had kept a journal, had written that the safety of the airline
-frightened her, and was getting ready to quit. She said that relatives
-had brought a lawsuit which came to nothing when the company failed, and
-that Nationair never sent "even an apology".[^ch04-citynews]
+frightened her, and had begun to prepare to quit. She said that
+relatives had brought a lawsuit which came to nothing when the company
+failed, and that Nationair never sent "even an apology".[^ch04-citynews]
 
 Four months after the crash the airline locked out its cabin crew in a
-dispute that ran for more than a year. It went bankrupt in 1993 owing
-the Canadian government over 60 million dollars. Its founder, Robert
-Obadia, who had always rejected claims that his airline was unsafe,
-later pleaded guilty to eight counts of fraud connected with the
-business and was ordered to pay 234,000 dollars to creditors. In 1998,
-seven years after the fire, the federal government declared that there
-had been deficiencies at Nationair, especially in
+dispute that ran for more than a year. It went bankrupt in 1993 with
+more than 60 million dollars owed to the Canadian government. Its
+founder, Robert Obadia, who had always rejected claims that his airline
+was unsafe, later pleaded guilty to eight counts of fraud connected with
+the business and was ordered to pay 234,000 dollars to creditors. In
+1998, seven years after the fire, the federal government declared that
+there had been deficiencies at Nationair, especially in
 maintenance.[^ch04-citynews][^ch04-simple][^ch04-wiki]
 
 The flight attendants of the Toronto base raised money among themselves
@@ -322,7 +323,7 @@ for a plaque and planted a cherry tree. It honours the crew and the
 pilgrims together.[^ch04-memorial]
 
 The spare wheels that had waited behind a locked door in Accra flew back
-to Jeddah unused. The lead mechanic was thinking of fitting them in
+to Jeddah unused. The lead mechanic had thought of fitting them in
 Sokoto, at the end of the next flight. When the investigators sorted the
 wreckage they could tell the spares from the other tyres at once. The
 tread was still full.[^ch04-report]

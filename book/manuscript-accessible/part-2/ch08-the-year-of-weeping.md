@@ -6,14 +6,13 @@ Benin, and the captain said he had met the same weather on his way down
 from Abuja. It was the evening of Saturday 22 October
 2005.[^ch08-belreport]
 
-He was Lambert Imasuen of Bellview Airlines,[^ch08-imasuen] and the
-aircraft waiting for him was a Boeing 737 built in 1981. It had been to
-Abidjan that day and come back through Accra, and had one leg left, to
-Abuja. On the way home its crew had noticed low pressure in the reserve
-that feeds the brakes. Engineers in Lagos traced it to a faulty part,
-consulted the list of defects with which an aircraft may legally fly,
-and released it as flight 210, with 117 people on
-board.[^ch08-belreport]
+He was Lambert Imasuen of Bellview Airlines,[^ch08-imasuen] and his
+aircraft was a Boeing 737 built in 1981. It had been to Abidjan that day
+and come back through Accra, and had one leg left, to Abuja. On the way
+home its crew had noticed low pressure in the reserve that feeds the
+brakes. Engineers in Lagos traced it to a faulty part, consulted the
+list of defects with which an aircraft may legally fly, and released it
+as flight 210, with 117 people on board.[^ch08-belreport]
 
 Just before 8.30 the pilot asked for a left turn after takeoff. A minute
 later he changed his mind. "And correction, Bellview 210, please we will
@@ -35,14 +34,14 @@ are three accounts of why. The official report states in a single line
 that the radar at Lagos was switched off "for routine weekend
 maintenance".[^ch08-belreport] An aviation consultant who had sat on a
 ministerial safety committee, John Ojikutu, later told a coroner that it
-was working and that nobody was on duty to look at it.[^ch06-ojikutu] A
-newspaper has said that there were no radar controllers at weekends
-because there was no radar.[^ch06-bday] The three cannot all be true,
-but in each of them nobody was watching a screen that night.
+was working and that nobody was on duty to look at it.[^ch06-ojikutu]
+The newspaper BusinessDay has said that there were no radar controllers
+at weekends because there was no radar.[^ch06-bday] The three cannot all
+be true, but in each of them nobody watched a screen that night.
 
-That night officials told reporters that the pilots had sent a distress
-call and that the aircraft had vanished from the radar over the sea,
-some 15 miles west of Lagos. Helicopters went out to search the
+That night officials told the Associated Press that the pilots had sent
+a distress call and that the aircraft had vanished from the radar over
+the sea, some 15 miles west of Lagos. Helicopters went out to search the
 water.[^ch08-ap] No distress call appears in the transcript printed in
 the report.[^ch08-belreport] The accident bureau was told of the
 disappearance at 9.53 in the evening, more than an hour after the last
@@ -50,13 +49,13 @@ contact. Aircraft carry an automatic beacon that should signal after a
 crash, but the search agency said it had picked up nothing from this
 one.[^ch08-belreport]
 
-On Sunday morning a police spokesman said the wreck had been found near
-Kishi, a town far to the north in Oyo State.[^ch08-ap] A spokesman for
-that state said more than half of the people on board had
-survived.[^ch08-ajfirst] So reporters set off for Kishi, and so did a
-team from the American embassy in Abuja.[^ch08-ajait][^ch08-cable1] At
-the Lagos airport hundreds of relatives were waiting for
-news.[^ch08-bbcfirst]
+On Sunday morning Bode Ojajuni, a spokesman for the police in Lagos,
+said the wreck had been found near Kishi, a town far to the north in Oyo
+State.[^ch08-ap] Abilola Oloko, the spokesman for that state, said more
+than half of the people on board had survived.[^ch08-ajfirst] So
+reporters set off for Kishi, and so did a team from the American embassy
+in Abuja.[^ch08-ajait][^ch08-cable1] At the Lagos airport hundreds of
+relatives waited for news.[^ch08-bbcfirst]
 
 The aircraft was nowhere near Kishi. It was in Ogun State, just 14
 nautical miles north of the runway it had left, on a plantation of cocoa
@@ -66,21 +65,22 @@ then a very big bang, and had taken it for a bomb.[^ch08-abc] By the
 account that one villager gave the investigators, people went to the
 place early on Sunday and the police arrived at about
 nine.[^ch08-belreport] The country, however, learned the truth from a
-private television station. Reporters from African Independent
-Television found the site and broadcast it, and journalists on the road
-to Kishi turned round.[^ch08-ajait] The spokesman in Oyo withdrew his
-survivors and blamed confusion at the scene.[^ch08-ap] In the middle of
-the afternoon the American embassy cabled Washington with the correct
-location and called its team back.[^ch08-cable1]
+private television station, African Independent Television. Its
+reporters found the site and broadcast it, and journalists on the road
+to Kishi turned round.[^ch08-ajait] Oloko withdrew his survivors and
+blamed confusion at the scene.[^ch08-ap] In the middle of the afternoon
+the American embassy cabled Washington with the correct location and
+called its team back.[^ch08-cable1]
 
-On Monday the National Broadcasting Commission ordered the station off
-the air. It objected to pictures of bodies, and to the station having
-said that nobody survived before the government had said so. The
-broadcaster was back by evening, and the information minister said that
-the commission had acted without his clearance.[^ch08-cpj]
+On Monday the National Broadcasting Commission ordered African
+Independent Television off the air. It objected to pictures of bodies,
+and to the station having said that nobody survived before the
+government had said so. The broadcaster was back by evening, and the
+information minister said that the commission had acted without his
+clearance.[^ch08-cpj]
 
 There had never been anybody to save at Lisa, where the aircraft had
-struck at high speed and at a steep angle, leaving a crater 57 feet
+struck at high speed and at a steep angle, and left a crater 57 feet
 long, 54 feet wide and 30 feet deep. No whole body was recovered, and
 the report calls the accident not survivable.[^ch08-belreport] Yet for
 half a day officials had spoken of survivors, and had placed them in the
@@ -136,8 +136,8 @@ FBI laboratory found no trace of explosives, although it could not tell
 whether the fire had begun before the impact or after
 it.[^ch08-belreport] In 2012 a former aviation minister, Femi
 Fani-Kayode, said publicly that American findings pointed to something
-beyond the airline, which he declined to name. The newspaper that
-carried his remarks had not seen the documents he
+beyond the airline, which he declined to name. Vanguard, the newspaper
+that carried his remarks, had not seen the documents he
 described.[^ch08-doctoring]
 
 In the end the report gave no cause, because the bureau "could not
@@ -175,10 +175,10 @@ Seven weeks after Lisa, on Saturday 10 December 2005, the pupils of
 Loyola Jesuit College in Abuja went home for Christmas. They had sung
 carols the night before in a candlelit procession.[^ch08-america] Sixty
 one of them were booked to Port Harcourt on Sosoliso Airlines flight
-1145.[^ch08-jmc] They waited in the airport lounge, buying food and
-talking. Kechi Okwuchi, who was 16, spent the time with a close friend
-called Toke, and on the aircraft the two had seats across the aisle from
-each other, just behind first class.[^ch08-trust]
+1145.[^ch08-jmc] They waited in the airport lounge, where they bought
+food and talked. Kechi Okwuchi, who was 16, spent the time with a close
+friend called Toke, and on the aircraft the two had seats across the
+aisle from each other, just behind first class.[^ch08-trust]
 
 The DC-9 that carried them, with 110 people aboard, was 32 years old.
 Its papers were in order, and the report found that it had been
@@ -205,15 +205,15 @@ to go a little lower and look again.
 At 1.42 in the afternoon, by the account of the official report, from
 which what follows is taken, the approach controller at Port Harcourt
 read the crew what he called the 12.30 weather, which was in fact the
-noon weather. The real 12.30 report contained an extra line warning of a
-temporary thunderstorm, and the crew were never told of it. At two they
-asked whether it was raining at the airport. The answer was no, though
-there were scattered storm clouds. At 2.04, eight miles out, they
+noon weather. The real 12.30 report contained an extra line that warned
+of a temporary thunderstorm, and the crew were never told of it. At two
+they asked whether it was raining at the airport. The answer was no,
+though there were scattered storm clouds. At 2.04, eight miles out, they
 reported that they were lined up on the radio beams that guide an
-aircraft to the runway, and heard that rain was coming in from the
-direction of their approach. At 2.05 the tower cleared them to land and
-warned that the surface was slightly wet. It gave no wind, and they did
-not ask.[^ch08-sosreport]
+aircraft to the runway, and heard that rain had begun to come in from
+the direction of their approach. At 2.05 the tower cleared them to land
+and warned that the surface was slightly wet. It gave no wind, and they
+did not ask.[^ch08-sosreport]
 
 Between two and 2.08 the wind swung right round, and an aircraft that
 should have been helped by a headwind now had the wind behind it, in
@@ -226,13 +226,13 @@ At 307 feet above sea level the crew had to see the runway or climb
 away. The recorder shows the aircraft going through 307 feet and
 levelling off at about 204, which is 117 feet above the ground, where it
 stayed for some 14 seconds. The captain had probably handed the flying
-to the first officer, who had 920 hours in all, and was working the
-radio. Sixteen seconds before impact he called for a climb, with wheels
-and flaps up. By then it was too late, and the climb was not done in the
-right order. The aircraft sank.[^ch08-sosreport] People began to scream.
-Okwuchi reached across the aisle, took the hand of her friend and said
-that they "should pray". But before they could, she recalled, there was
-a loud screeching sound, and then the impact.[^ch08-trust]
+to the first officer, who had 920 hours in all, and worked the radio
+himself. Sixteen seconds before impact he called for a climb, with
+wheels and flaps up. By then it was too late, and the climb was not done
+in the right order. The aircraft sank.[^ch08-sosreport] People began to
+scream. Okwuchi reached across the aisle, took the hand of her friend
+and said that they "should pray". But before they could, she recalled,
+there was a loud screeching sound, and then the impact.[^ch08-trust]
 
 ## The culvert
 
@@ -244,29 +244,30 @@ long. The report said the drain was badly placed and a real danger to
 anything landing there, and listed it as a contributory
 factor.[^ch08-sosreport]
 
-Families who had come to collect their children were watching. "We
+Families who had come to collect their children saw it happen. "We
 watched it happen. It was terrible. We just watched our children burning
 without being able to help," said Ngozi Ugochukwu, whose son was
 13.[^ch08-bbcshake]
 
 Bodies lay on the grass outside one hospital, and relatives walked past
-them with companions holding them up. One mother found what she believed
-was her only child, a girl of sixteen. By Monday another family had
-claimed the same body, and I have not been able to find out how it was
-settled.[^ch13-nbc]
+them with companions holding them up. One mother, Valentina Chigbo,
+found what she believed was the body of her only child, Chinenye, a girl
+of sixteen. By Monday another family had claimed the same body, and I
+have not been able to find out how it was settled.[^ch13-nbc]
 
 Rescuers brought out seven people alive and 103 bodies, and five of the
 seven died in hospital.[^ch08-sosreport] Of the 108 dead, sixty were
-from the one school, among them three children of a single
-family.[^ch08-jmc] In the first days the newspapers printed other
-figures for the pupils, from 50 to 75, and some of them still circulate.
+from Loyola Jesuit College, among them all three children of Daniel
+Ilabor, a boy and two girls.[^ch13-nbc][^ch08-jmc] In the first days the
+newspapers printed other figures for the pupils, from 50 to 75, and some
+of them still circulate.
 
 The airport had lost power that day, and about the lights the report
 left little doubt. Officials of the airports authority said the fault
 had been repaired an hour before the crash, but controllers and firemen
 both said the runway lights were off. That was normal at Port Harcourt,
-where they were kept off by day to save the cost of running generators,
-unless a pilot asked for them or a controller saw the weather getting
+where they were kept off by day to save the cost of the generators,
+unless a pilot asked for them or a controller saw the weather turn
 worse. No notice had been issued to warn pilots of the practice, and in
 the failing light they stayed off.[^ch08-sosreport]
 
@@ -303,11 +304,11 @@ ground.[^ch08-sosreport]
 
 ## The mothers
 
-On Tuesday 13 December the president grounded Sosoliso and a second
-airline and ordered every aircraft in the country checked. On live
-television Fidelis Onyeyiri, the head of the civil aviation authority,
-began to list his duties. The president told him, "If you have nothing
-to say go and sit down".[^ch08-bbcshake]
+On Tuesday 13 December President Olusegun Obasanjo grounded Sosoliso and
+a second airline, Chanchangi, and ordered every aircraft in the country
+checked. On live television Fidelis Onyeyiri, the head of the civil
+aviation authority, began to list his duties. The president told him,
+"If you have nothing to say go and sit down".[^ch08-bbcshake]
 
 On the Friday about 200 women dressed in black gathered in Lagos to
 carry a letter to the government. They had written to the police
@@ -315,12 +316,12 @@ beforehand to ask for protection. Instead the police blocked the road,
 fired teargas and arrested 17 of them, among them Bola Belgore, who said
 they had come in solidarity with the mothers of the dead. The police
 first denied using gas, and then the inspector general, Sunday Ehindero,
-apologised for it, while maintaining that the rally had been
+apologised for it, although he maintained that the rally had been
 illegal.[^ch08-teargas]
 
-A few weeks later 557 pupils returned to a school that had held
-617.[^ch08-america] The bereaved parents formed a group, which they
-called the 1012 Parents after the date,[^ch08-guardian] and went to
+A few weeks later 557 pupils returned to Loyola Jesuit College, which
+had held 617.[^ch08-america] The bereaved parents formed a group, which
+they called the 1012 Parents after the date,[^ch08-guardian] and went to
 court, against the airline and against the federal government. Isaac
 Okemini, who had lost a daughter and led a committee of the parents,
 told the columnist Donu Kogbara ten years later how that had gone.
@@ -329,16 +330,17 @@ In the end they gave up on the state and settled with the airline, which
 he said was not properly insured. "We only got $35,000 each," he
 said.[^ch08-kogbara]
 
-The regulator said in December 2010 that the airline had sold its
-aircraft and that 2.1 million dollars would be shared
-out.[^ch08-demuren] But in 2012 Professor Charles Ofoegbu, who had lost
-his wife, Beatrice, said he had received nothing at all.[^ch08-ofoegbu]
-Six and a half years on, he added, there was still no report explaining
-the crash.[^ch08-ofoegbu] In fact one had been signed on 20 July 2006,
-seven months after the accident.[^ch08-sosreport] The bureau told the
-National Assembly in that same summer of 2012 that it had been released
-in 2006.[^ch08-notready] Yet a bereaved professor who had written to
-ministers and met the attorney general had never been told.
+The Nigerian Civil Aviation Authority said in December 2010 that the
+airline had sold its aircraft and that 2.1 million dollars would be
+shared out.[^ch08-demuren] But in 2012 Professor Charles Ofoegbu, who
+had lost his wife, Beatrice, said he had received nothing at
+all.[^ch08-ofoegbu] Six and a half years on, he added, there was still
+no report to explain the crash.[^ch08-ofoegbu] In fact one had been
+signed on 20 July 2006, seven months after the
+accident.[^ch08-sosreport] The bureau told the National Assembly in that
+same summer of 2012 that it had been released in 2006.[^ch08-notready]
+Yet Ofoegbu, a bereaved professor who had written to ministers and met
+the attorney general had never been told.
 
 At the request of the families there, the state of Rivers gave land and
 money for a second Jesuit school at Port Harcourt in memory of the
@@ -352,28 +354,29 @@ One of the seven people brought out alive was a doctor, Priscillia
 Alaigba. On the Monday she lay in intensive care at the University of
 Port Harcourt Teaching Hospital. "If she survives the next two weeks I
 think the battle has been won," the head of the hospital, Uriah Etawo,
-told a reporter.[^ch13-nbc] She did not.[^ch13-wiki]
+told the Associated Press.[^ch13-nbc] She did not.[^ch13-wiki]
 
 Okwuchi was first treated in a clinic run by the oil company Shell, and
 then flown to Johannesburg, where she spent seven months in
 hospital.[^ch13-trustkechi][^ch13-cnnkechi] In 2007 her family moved to
-Texas, to be near a charity hospital for burned
-children.[^ch13-cnnkechi] When a Nigerian newspaper asked how they had
-paid, she said that they had not paid for any of it, "because we have
-been blessed through the sheer generosity of others".[^ch13-trustkechi]
+Texas, to be near Shriners Hospitals for Children in Galveston, a
+charity hospital for burned children.[^ch13-cnnkechi] When Daily Trust
+asked how they had paid, she said that they had not paid for any of it,
+"because we have been blessed through the sheer generosity of
+others".[^ch13-trustkechi]
 
 It took an oil company, a South African hospital and an American charity
-to save her. A review of burn care published by two Nigerian surgeons in
-2010 suggests why. Until recently, it said, many Nigerian hospitals had
-no dedicated burn unit, and most patients had to pay for their own
-care.[^ch13-burns]
+to save her. A review of burn care published in 2010 by two Nigerian
+surgeons, A. O. Oladele and J. K. Olabanji, suggests why. Until
+recently, it said, many Nigerian hospitals had no dedicated burn unit,
+and most patients had to pay for their own care.[^ch13-burns]
 
 ## The hand across the aisle
 
 Kechi Okwuchi woke in Milpark Hospital in South Africa about five weeks
 after the crash.[^ch08-trust][^ch08-punch][^ch08-essence] For months she
-believed that her friends were alive. At first she dreamed of them,
-walking with her around the school at her own slow pace and then waving
+believed that her friends were alive. At first she dreamed that they
+walked with her around the school at her own slow pace and then waved
 goodbye. In the fourth month her family told her that no other pupil had
 lived.[^ch08-sun]
 
@@ -382,7 +385,8 @@ only other survivor, she said, was a woman named Bunmi Amusan, who had
 not been burned but who remembered everything, and whom she thought the
 more heavily burdened of the two.[^ch08-punch] Okwuchi finished school,
 took a degree with first class honours in Texas, and in 2017 sang her
-way to the final of an American television contest.[^ch08-legit]
+way to the final of the American television contest "America's Got
+Talent".[^ch08-legit]
 
 She calls the pupils who died the 60 Angels. Asked in 2018 why she had
 worked so hard, she spoke of the people they had left behind. "I needed
@@ -390,5 +394,6 @@ to show them that this life that had been saved that day had not been
 saved in vain," she said.[^ch08-sun]
 
 On the twentieth anniversary, in December 2025, she spoke again about
-the last moments on the aircraft and the friend whose hand she had held.
-"I was thinking that this was the end for real," she said.[^ch08-legit]
+the last moments on the aircraft and about Toke, the friend whose hand
+she had held. "I was thinking that this was the end for real," she
+said.[^ch08-legit]

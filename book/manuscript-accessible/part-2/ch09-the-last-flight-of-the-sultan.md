@@ -16,10 +16,10 @@ crew.[^ch09-report]
 
 At 11.25 the aircraft stood at the holding point, the painted line short
 of the runway. The tower gave the wind once more as fifteen knots. A
-second crew, on Virgin Nigeria flight 042, was listening on the same
-frequency and looking at the same sky. Their captain spoke up. "It looks
-like 35 kts to me," he said, and he added that he was going to wait for
-the weather to improve. He waited.[^ch09-report]
+second crew, on Virgin Nigeria flight 042, heard the same frequency and
+saw the same sky. Their captain spoke up. "It looks like 35 kts to me,"
+he said, and he added that he would wait for the weather to improve. He
+waited.[^ch09-report]
 
 Inside the ADC cockpit the captain told his first officer that they
 should be ready for windshear. Then the crew asked for clearance to take
@@ -73,12 +73,12 @@ was pushed down, and the speed came back, but the climb was lost. Four
 seconds later the control column was pulled the other way. The nose rose
 to between 30 and 35 degrees above the horizon, about twice the 15
 degrees that the recovery calls for. The wing met the air at too steep
-an angle and stopped producing enough lift. The first officer was
-calling for the captain to pull up. The air entering the engines was so
-disturbed that both of them faltered for a moment. A synthetic voice in
-the cockpit was saying "terrain, terrain" and "pull up".[^ch09-report]
-The aircraft stalled, rolled more than 90 degrees to the left and fell
-into a farm.
+an angle and stopped producing enough lift. The first officer called for
+the captain to pull up. The air entering the engines was so disturbed
+that both of them faltered for a moment. A synthetic voice in the
+cockpit said "terrain, terrain" and "pull up".[^ch09-report] The
+aircraft stalled, rolled more than 90 degrees to the left and fell into
+a farm.
 
 From start to finish the flight had lasted 76 seconds.[^ch09-report]
 
@@ -117,13 +117,13 @@ The other Esther has told it too, and not in quite the same way. She was
 Esther Amoda then, aged 21, and is Esther Longe now. In October 2026, on
 the twentieth anniversary, she said that she never lost consciousness.
 She looked in front of her for the inside of an aircraft and saw grass.
-As she remembers it, the woman beside her was screaming for help, and it
-was she who helped her out. Another passenger, whose hands and legs were
-badly broken, was caught by her wrapper in the seat belt. Longe freed
-her. "At least you're alive," she told her. "They can fix your body." On
-the Wednesday she had to fly home to Lagos, and she cried at the back of
-the aircraft all the way.[^ch09-longe] She went on to take a doctorate
-in marketing.
+As she remembers it, Jeyibo screamed for help beside her, and it was she
+who helped Jeyibo out. Another passenger, a woman whom she did not name
+and whose hands and legs were badly broken, was caught by her wrapper in
+the seat belt. Longe freed her. "At least you're alive," she told her.
+"They can fix your body." On the Wednesday she had to fly home to Lagos,
+and she cried at the back of the aircraft all the way.[^ch09-longe] She
+went on to take a doctorate in marketing.
 
 For ten years, she told Vanguard, she did not want to be known for the
 crash. "I ran and hid."[^ch09-longevan]
@@ -131,8 +131,8 @@ crash. "I ran and hid."[^ch09-longevan]
 Aisha Ilyasu Kaoje, one of three sisters who also survived, was a
 student at university and the daughter of a state governor. She told the
 BBC from her hospital bed that they had held on to one another and
-prayed with their seatbelts still fastened, and that farmers had come
-running and dragged them clear.[^ch09-sisters]
+prayed with their seatbelts still fastened, and that farmers had run to
+the wreck and dragged them clear.[^ch09-sisters]
 
 The survivors and the official account do not agree about the fire.
 Peter Onuka, who was also in the tail, has said that many people in the
@@ -152,14 +152,15 @@ nineteenth holder of a throne founded in the nineteenth century by
 Uthman dan Fodio.[^ch09-newsultan][^ch09-family] His family says he had
 gone to Abuja for a presidential forum on education.[^ch09-family] His
 son Badamasi, a senator, died with him, and so did a
-grandson.[^ch09-family] The deputy governor of Sokoto State was killed,
-and the state commissioner for education, and a second
-senator.[^ch09-bbc29] So was a son of the former president Shehu
-Shagari.[^ch09-esther][^ch09-sacked] The Sultan was buried in Sokoto
-within hours. President Olusegun Obasanjo went there the next day. "The
-sultan was a man of peace who lived and died for peace," he said. Shops
-were shut across the city, and the motorcycle taxis stood
-parked.[^ch09-bbc30]
+grandson.[^ch09-family] Garba Mohammed, the deputy governor of Sokoto
+State, was killed, and so were Sanusi Junaidu, the state commissioner
+for education, and a second senator, Sule Yari
+Gandi.[^ch09-bbc29][^ch09-icir][^ch09-eagle] So was Abdulrahman Shagari,
+a son of the former president Shehu Shagari.[^ch09-esther][^ch09-sacked]
+The Sultan was buried in Sokoto within hours. President Olusegun
+Obasanjo went there the next day. "The sultan was a man of peace who
+lived and died for peace," he said. Shops were shut across the city, and
+the motorcycle taxis stood parked.[^ch09-bbc30]
 
 In Abuja, where the government had already reached its conclusion, the
 aviation minister, Babalola Borishade, told reporters on the Monday that

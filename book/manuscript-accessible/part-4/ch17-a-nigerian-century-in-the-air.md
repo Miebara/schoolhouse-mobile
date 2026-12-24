@@ -1,14 +1,14 @@
 # Chapter 17. A Nigerian Century in the Air
 
-The controllers, who could not get out, had been guiding aircraft into
-the busiest airport in Nigeria from a tower that stood on top of the old
+The controllers, who could not get out, had guided aircraft into the
+busiest airport in Nigeria from a tower that stood on top of the old
 international terminal at Lagos, and on the afternoon of Monday 23
 February 2026 the building beneath them filled with smoke. "There are
 roughly 10 people trapped at the control tower on the 6th floor and we
-are making efforts to get them to safety," an airport official told
-reporters. At a quarter past five a helicopter was circling the
-building, and nobody on the ground seemed to know what it was there to
-do.[^ch17-fmino]
+are making efforts to get them to safety," an airport official, whom the
+ministry of information did not name, told reporters. At a quarter past
+five a helicopter circled the building, and nobody on the ground seemed
+to know what it was there to do.[^ch17-fmino]
 
 The number turned out to be 14, and when a crane was brought up to the
 tower all of them were taken off alive. Six people were hurt. The first
@@ -19,9 +19,8 @@ The sky over Lagos was closed that afternoon. Farouk Umar, who runs the
 Nigerian Airspace Management Agency, went to look at the damage two days
 later. "The fire has affected our air to ground communication
 completely," he said. Flights bound for Lagos had been stopped because
-there had been no other choice.[^ch17-tower] What was keeping the
-airport open now was backup equipment carried in from
-elsewhere.[^ch17-sahara]
+there had been no other choice.[^ch17-tower] What kept the airport open
+now was backup equipment carried in from elsewhere.[^ch17-sahara]
 
 The controllers moved to the tower of the airport fire station. A mobile
 control tower was to follow within days. It took until 18 March, because
@@ -51,24 +50,27 @@ report where they are by radio and are kept a long way apart. That is
 slow, and it leaves more to memory and to the quality of the
 radio.[^ch17-timebomb]
 
-In April the union of air traffic controllers said that it could no
-longer guarantee the safety of the airspace, given the state of the
-equipment and the conditions of work. The agency replied that the
-airspace was safe, but it did not claim that the radar was modern. It
-said the system was out of date and that a replacement was being bought.
-In the meantime another system was being installed as a backup, in which
-each aircraft broadcasts its own position.[^ch17-natca] The union of
-engineers who maintain the equipment sided with the agency and said the
-concerns raised by the controllers were "uncalled for".[^ch17-naae]
+In April the Nigerian Air Traffic Controllers Association said that it
+could no longer guarantee the safety of the airspace, given the state of
+the equipment and the conditions of work. The Nigerian Airspace
+Management Agency replied that the airspace was safe, but it did not
+claim that the radar was modern. It said the system was out of date and
+that a replacement was on the way. In the meantime another system had
+begun to be installed as a backup, in which each aircraft broadcasts its
+own position.[^ch17-natca] The National Association of Air Traffic
+Engineers, whose members maintain the equipment, sided with the agency
+and said the concerns raised by the controllers were "uncalled
+for".[^ch17-naae]
 
 By September no contract had been announced, and I have found no report
 of one since. ThisDay reported that the agency had settled on a Spanish
-supplier, and that some of its own staff believed the French system
-could have been upgraded for less. The same report described a landing
-system for very poor visibility, bought for Lagos and Abuja in 2019 at a
-cost of 7.58 billion naira so that the harmattan dust would stop closing
-the airports at Christmas. The lights and the uninterrupted power that
-it depends on were never provided, and it has not been used.[^ch17-ils]
+supplier, Indra, and that some of its own staff believed the French
+system could have been upgraded for less. The same report described a
+landing system for very poor visibility, bought for Lagos and Abuja in
+2019 at a cost of 7.58 billion naira so that the harmattan dust would no
+longer close the airports at Christmas. The lights and the uninterrupted
+power that it depends on were never provided, and it has not been
+used.[^ch17-ils]
 
 ## The score
 
@@ -87,26 +89,26 @@ inside the organization.[^ch17-icvm]
 The mark was won by tedious work. What it measures is the laws,
 procedures, people and records that a government can show to a visitor.
 
-About the inspectors behind the score, the trade press reported this
-year that the authority was desperately short of them, that senior
-pilots would have to take a pay cut of 60 to 70 percent to join, and
-that airlines hired away the young ones once they were
-trained.[^ch16-inspectors] By October the staff unions were saying that
+About the inspectors behind the score, the trade journal Aviation Metric
+reported this year that the authority was desperately short of them,
+that senior pilots would have to take a pay cut of 60 to 70 percent to
+join, and that airlines hired away the young ones once they were
+trained.[^ch16-inspectors] By October the staff unions said that
 training for the year had been halted. The authority blamed late budgets
-and debts owed by the airlines. A mark like this one, said an analyst
-quoted in the same report, shows that corrections have been made, and
-only time shows whether they last.[^ch17-training]
+and debts owed by the airlines. A mark like this one, said Gbenga
+Onitilo, an analyst quoted in the same report in Leadership, shows that
+corrections have been made, and only time shows whether they
+last.[^ch17-training]
 
 ## The passengers
 
 About 17.9 million passengers used Nigerian airports in 2025, by the
 report of the Federal Airports Authority, and some 13.1 million of them
-were travelling inside the country.[^ch17-pax] The head of the same
-authority has given a different total of more than 18.8
-million.[^ch17-pax188] Because airports do the counting, a traveller
-from Lagos to Abuja can appear in the figures twice, once at each end.
-By one count the country had already reached 18.1 million in
-2019.[^ch17-stagnant]
+travelled inside the country.[^ch17-pax] The head of the same authority
+has given a different total of more than 18.8 million.[^ch17-pax188]
+Because airports do the counting, a traveller from Lagos to Abuja can
+appear in the figures twice, once at each end. By a count in ThisDay the
+country had already reached 18.1 million in 2019.[^ch17-stagnant]
 
 Set beside that the forecast for people. The United Nations estimates
 that Nigeria had 232.7 million inhabitants in 2024 and projects 359.2
@@ -167,8 +169,8 @@ been some movement. The airspace agency says that about 40 new
 controllers have graduated and 30 more are in training.[^ch17-natca] The
 engineers say that nearly all the controllers who had retired have been
 hired back on contract.[^ch17-naae] Read together, those statements
-describe a profession in which the old are holding a place until the
-young arrive.
+describe a profession in which the old hold a place until the young
+arrive.
 
 The median Nigerian is 18 years old.[^ch17-un] The people who will keep
 the aircraft of 2050 apart from one another are, most of them, already
@@ -186,8 +188,8 @@ City. It was Flight 4264, with 63 passengers and five crew. The airline
 had been founded the year before and had held its certificate for four
 months. The captain was 41 and had flown more than 7,000 hours, of them
 86 on this type of aircraft. The first officer, who was 35, was flying.
-The briefing before the descent mentioned that the automatic brakes were
-not working and that they would have to brake by foot.[^ch17-nsib]
+The briefing before the descent mentioned that the automatic brakes did
+not work and that they would have to brake by foot.[^ch17-nsib]
 
 It was raining at Benin, and the screen that should have shown the tower
 the current weather was out of order, and the last official report
@@ -204,7 +206,7 @@ wind of 12 knots behind it. It touched down 1,641 metres along a runway
 maximum reverse. Six seconds later the cockpit recorder picked up voices
 and a loud noise.[^ch17-nsib]
 
-Running off the end, the Embraer broke through the approach lights and
+The Embraer ran off the end, broke through the approach lights and
 struck two blocks of concrete. They had been the base of a landing aid
 that was no longer in use, and nobody had taken them away. The nose
 wheel was torn off, then the right main wheels, then the left. The
@@ -221,29 +223,30 @@ Lagos in heavy rain, ran off the end and hit a concrete culvert 500
 metres beyond it, and 16 of the 80 people aboard were
 killed.[^ch17-harka]
 
-At Benin the fuselage held, and there was no fire. The fire service was
-already standing by because of the weather, and it came. The slide
-opened at the back door on the left, and 63 passengers and five crew
-went down it. When they were counted, there were 68. None of them was
-hurt.[^ch17-nsib] The speeds and the angles were different, and luck had
-a part in it.
+At Benin the fuselage held, and there was no fire. The fire service had
+already been placed on standby because of the weather, and it came. The
+slide opened at the back door on the left, and 63 passengers and five
+crew went down it. When they were counted, there were 68. None of them
+was hurt.[^ch17-nsib] The speeds and the angles were different, and luck
+had a part in it.
 
 The two flight recorders were read at the laboratory of the Nigerian
 Safety Investigation Bureau in Abuja four days later.[^ch17-nsib] The
 director general, Alex Badeh, had promised a preliminary report within
 30 days,[^ch17-thirty] and it was in the newspapers on the twenty
 ninth.[^ch17-guardian] It does not name a cause. It says that the
-investigation is still going on.[^ch17-nsib]
+investigation continues.[^ch17-nsib]
 
-It also lists what had been waiting at the airport that day. A radio
-beacon was out of service, and so was the rotating light that marks the
-field. The weather screen in the tower was dead. An unfinished building
-blocked the view of the controller to the very end of the runway where
-the aircraft ran off. And there was the concrete.[^ch17-nsib]
+It also lists what was wrong at the airport that day. A radio beacon was
+out of service, and so was the rotating light that marks the field. The
+weather screen in the tower was dead. An unfinished building blocked the
+view of the controller to the very end of the runway where the aircraft
+ran off. And there was the concrete.[^ch17-nsib]
 
-At Muan in South Korea, 19 months before, an airliner that had landed on
-its belly hit a concrete mound that carried a landing aid, and 179
-people died. The cause of that crash has not been settled.[^ch17-muan]
+At Muan in South Korea, 19 months before, a Jeju Air Boeing 737 that had
+landed on its belly hit a concrete mound that carried a landing aid, and
+179 people died. The cause of that crash has not been
+settled.[^ch17-muan]
 
 More than twenty years separate the drain at Port Harcourt from the
 blocks at Benin. In that time Nigeria built a bureau that can read

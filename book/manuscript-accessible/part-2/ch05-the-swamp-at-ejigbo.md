@@ -1,12 +1,12 @@
 # Chapter 5. The Swamp at Ejigbo
 
-If anyone in Lagos should have known what had happened to the aircraft,
-it was Lieutenant Colonel Owoye Azazi, who commanded an intelligence
-group in the garrison. At about eight in the evening of Saturday 26
-September 1992 he took a long distance call from Lieutenant Colonel
-Kayode Are, an instructor at the Command and Staff College in Jaji, who
-wanted to know why the plane that was bringing his students home had not
-come. Azazi had heard nothing.[^ch05-omoigui]
+If anyone in Lagos should have known what had happened to the Hercules
+from Jaji, it was Lieutenant Colonel Owoye Azazi, who commanded an
+intelligence group in the garrison. At about eight in the evening of
+Saturday 26 September 1992 he took a long distance call from Lieutenant
+Colonel Kayode Are, an instructor at the Command and Staff College in
+Jaji, who wanted to know why the plane that should have brought his
+students home had not come. Azazi had heard nothing.[^ch05-omoigui]
 
 He rang other officers, who had heard nothing either, until in the end
 he reached the security chief of General Sani Abacha, the Chief of
@@ -67,18 +67,20 @@ impact to an earthquake.[^ch05-abiyamo]
 
 The control tower knew that something was wrong, but the accounts
 conflict on what was done about it. One says that a small air force
-plane went up before dark, another a helicopter, and they differ on
-whether it found the wreck. A few civilians and airmen got close to the
-place that night and turned back, because it was too dark and the swamp
-too deep.[^ch05-omoigui]
+plane went up before dark, another that it was a helicopter of the
+Bristow company, and they differ on whether it found the wreck. Nowa
+Omoigui, who reported both, could not say which was right. A few
+civilians and airmen got close to the place that night and turned back,
+because it was too dark and the swamp too deep.[^ch05-omoigui]
 
 The government said the crash was not confirmed until Sunday morning,
 when bodies were seen floating.[^ch05-independent] Hundreds of relatives
 had reached the swamp by then, and a reporter for the Associated Press
-heard women screaming. Clothes, shoes and toiletries were spread over
-the surface.[^ch05-latimes] The nose and one wing were buried in the
-mud. An airline pilot who had come to look was overheard telling a
-general that he thought it was engine failure.[^ch05-latimes]
+heard the screams of women. Clothes, shoes and toiletries were spread
+over the surface.[^ch05-latimes] The nose and one wing were buried in
+the mud. An airline pilot who had come to look, and whom the agency did
+not name, was overheard as he told a general that he thought it was
+engine failure.[^ch05-latimes]
 
 Local people went at the wreck with iron bars, axes and
 cutlasses.[^ch05-archivi] There was talk of a chain saw, but with
@@ -86,23 +88,25 @@ aviation fuel so close nobody dared. The dead had been thrown forward
 into the front of the aircraft, under the water. Omoigui wrote that they
 were taken out by canoe, two at a time.[^ch05-omoigui]
 
-The army is said to have considered asking the Americans for heavy
-helicopters, and to have decided that national pride forbade it. Omoigui
-reported that. He also repeated a published claim that Britain and the
-United States had offered help within hours and been refused, and he
-said plainly that he had not been able to verify it.[^ch05-omoigui] A
-foreign dredging company with a base in Lagos felled trees and laid a
-walkway across the swamp for the bodies to be carried over. That part is
-not in dispute. The last of them were lifted out in nets under
+By the account of Omoigui, an army intelligence officer in Lagos spoke
+to the American defence attache about heavy helicopters, and the high
+command of the army answered that national pride forbade it. He also
+repeated a published claim that Britain and the United States had
+offered help within hours and been refused, and he said plainly that he
+had not been able to verify it.[^ch05-omoigui] Westminster Dredging, a
+foreign company with a base in Lagos, felled trees and laid a walkway
+across the swamp for the bodies to be carried over. That part is not in
+dispute. The last of them were lifted out in nets under
 helicopters.[^ch05-omoigui]
 
-Whether anyone could have been saved is an old question. The newspaper
-archive of the time and the historian agree that no organised rescue
-came when it might have mattered.[^ch05-archivi][^ch05-omoigui] It has
-been said ever since that some of them lived for a time after the
-impact.[^ch05-omoigui][^ch05-newtelegraph] No document from the time
-supports this, and no official has confirmed or denied it, so the
-families have had to live with the question.
+Whether anyone could have been saved is an old question. The newspapers
+of the time, as collected by the website Archivi.ng, and the historian
+Omoigui agree that no organised rescue came when it might have
+mattered.[^ch05-archivi][^ch05-omoigui] It has been said ever since that
+some of them lived for a time after the
+impact.[^ch05-omoigui][^ch05-newtelegraph] No document from 1992 that I
+have seen supports this, and no official has confirmed or denied it, so
+the families have had to live with the question.
 
 ## How many
 
@@ -131,9 +135,9 @@ reporters therefore wrote down what military sources had told them.
 I know the issue only through a detailed summary, published on the
 anniversary in 2026, which sets out what it said. The panel had reported
 to the ruling military council. It put the crash down to the failure of
-engine number two, which was thought to be the best of the four, and
-which engineers had been working on that same day. The other engines had
-not given enough thrust. Maintenance methods were poor and some of the
+engine number two, which was thought to be the best of the four, and on
+which engineers had worked that same day. The other engines had not
+given enough thrust. Maintenance methods were poor and some of the
 manuals were out of date.[^ch05-nws]
 
 For about seven months, the summary goes on, the aircraft had been
@@ -164,13 +168,15 @@ flight recorder would be analysed in America, but the sources of the
 magazine said that military Hercules aircraft did not carry
 one.[^ch05-nws]
 
-The sources were unnamed. An accident archive offers a different cause
-altogether, that the fuel was contaminated with water and bacteria, and
-says only that this is what is believed.[^ch05-baaa]
+The sources were unnamed. The Bureau of Aircraft Accidents Archives in
+Geneva offers a different cause altogether, that the fuel was
+contaminated with water and bacteria, and says only that this is what is
+believed.[^ch05-baaa]
 
 ## Asking
 
-The hijackers of October 1993 had put the crash among their
+The four young men who hijacked a Nigeria Airways Airbus in October
+1993, whose story is in Chapter 3, had put the crash among their
 demands.[^ch05-hijack]
 
 The widows, many of them in their twenties, asked by
@@ -184,19 +190,20 @@ widow of a major, in 2012.[^ch05-nation12]
 
 After the return of civilian rule in 1999 the new government set up a
 commission under a retired judge, Chukwudifu Oputa, to hear complaints
-about the military years. Four people came to it for the families of the
+about the military years. Four people, Hadizar Pindar, Doshima Adaa,
+Franca Odache and Nwano Eze-Ukagha, came to it for the families of the
 C-130. Promises made at the graveside had not been kept, they said, and
 then they came to what the commission recorded as the most important
 matter. They "wondered why the report of the panel of inquiry that
 investigated the cause of the crash was not released and given to the
 families of the victims as promised".[^ch05-oputa]
 
-One other widow, whose husband was a civilian official, filed a petition
-of her own. She suspected that the passengers had been deliberately
-ordered on to a faulty plane. She did not appear on the day and the
-commission struck the petition out without hearing it.[^ch05-oputa] No
-evidence of sabotage or of a plot has ever been made public, and
-Babangida has called the idea a wicked rumour.[^ch05-ibb]
+One other widow, Adebukunola Oshodi, whose husband was a civilian
+official, filed a petition of her own. She suspected that the passengers
+had been deliberately ordered on to a faulty plane. She did not appear
+on the day and the commission struck the petition out without hearing
+it.[^ch05-oputa] No evidence of sabotage or of a plot has ever been made
+public, and Babangida has called the idea a wicked rumour.[^ch05-ibb]
 
 When the main petition was called, on 17 July 2001, the two sides asked
 for time to settle, and on 19 September they signed. The Ministry of
@@ -205,17 +212,18 @@ fourth and last clause concerned the report. It would be given to the
 petitioners "as soon as it is received by the Chief of Air Staff from
 the manufacturers of the C-130 Hercules aircraft".[^ch05-oputa]
 
-That was nine years after the crash. If the magazine was right, a report
+That was nine years after the crash. If Newswatch was right, a report
 had been in the hands of the ruling council since May 1993 or earlier.
 If the ministry was right, the air force was still waiting for Lockheed.
 The commission recorded the promise without comment.[^ch05-oputa]
 
-In 2021 the widows went to see the minister of defence. He asked them to
-bring him updated facts and figures.[^ch05-blueprint] In January 2024,
-at a ceremony in Port Harcourt where the wife of the Chief of Defence
-Staff was giving out rice and noodles, the widow of a naval officer took
-the microphone. "We the women, have not been given our entitlements
-after 31 years," said Folake Lasisi.[^ch05-guardian24]
+In 2021 the widows went to see the minister of defence, Bashir Magashi,
+a retired major general. He asked them to bring him updated facts and
+figures.[^ch05-blueprint] In January 2024, at a ceremony in Port
+Harcourt where Oghogho Musa, the wife of the Chief of Defence Staff, had
+come to give out rice and noodles, the widow of a naval officer took the
+microphone. "We the women, have not been given our entitlements after 31
+years," said Folake Lasisi.[^ch05-guardian24]
 
 ## What the president knew
 
@@ -238,25 +246,25 @@ report" that it was established that the cause lay in technical faults
 and in "oversights by those responsible for ensuring that the fleet was
 airworthy".[^ch05-ibb]
 
-The former president and the magazine agree that the aircraft had not
-been properly looked after. They do not agree about the load. He counted
-it as a cause, and the people the magazine spoke to did not. If the
-report was disclosed, as he wrote, it was not disclosed to the families,
-whose government was still promising it to them eight years after he
-left office.[^ch05-oputa]
+Babangida and Newswatch agree that the aircraft had not been properly
+looked after. They do not agree about the load. He counted it as a
+cause, and the people the magazine spoke to did not. If the report was
+disclosed, as he wrote, it was not disclosed to the families, whose
+government was still promising it to them eight years after he left
+office.[^ch05-oputa]
 
 Losing engines makes any fault in the load worse, because the power that
 goes is mostly the power the aircraft was using to climb.[^ch05-afh13] A
 Hercules is built to survive the loss of one. By the account of the
-accident archives this one lost three.[^ch05-asn]
+Aviation Safety Network this one lost three.[^ch05-asn]
 
 My own view is that the silence did more lasting harm than any
 embarrassment it prevented. The finding that Babangida described was
-ordinary. An air force without money had been stripping its own aircraft
-and flying what was left.[^ch05-ibb] Published in 1993, it would have
-embarrassed a military government in the year it annulled an election,
-which may be one reason it was not. Withheld, it left the field to
-rumours of murder, and he was among those they touched.
+ordinary. An air force without money had stripped its own aircraft and
+flown what was left.[^ch05-ibb] Published in 1993, that finding would
+have embarrassed a military government in the year it annulled an
+election, which may be one reason it was not. Withheld, it left the
+field to rumours of murder, and he was among those they touched.
 
 ## Igbokoda
 

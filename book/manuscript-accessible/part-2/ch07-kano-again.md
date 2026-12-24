@@ -3,7 +3,7 @@
 The flight was full, and Alex Ekwueme wanted to be on it. Ekwueme, who
 had been vice president of Nigeria in the Second Republic, was due to
 speak at a book launch in Kano, and on the morning of Saturday 4 May
-2002 the EAS Airlines service from Lagos to Jos was going on there. He
+2002 the EAS Airlines service from Lagos to Jos went on to that city. He
 told the newspaper ThisDay that staff walked him out to the aircraft,
 that the captain agreed to take him, and that he sat in the exit row
 where the cabin attendants normally sat, on a ticket marked "crew
@@ -14,17 +14,17 @@ back to Lagos, but he decided instead to visit the governor and his
 host, and then to travel on to Abuja by road in a borrowed
 jeep.[^ch07-thisday]
 
-Behind him, on the aircraft that was preparing to leave again, forty
-seven passengers stayed aboard for Lagos. Twenty two more passengers
-joined them, and so did a ground engineer from the airline, whose name
-was not at first on the passenger list. That made 77 people, eight of
-them staff.[^ch07-report] One of the passengers was Ishaya Mark Aku, the
+Behind him, on the jet that would soon leave again, forty seven
+passengers stayed aboard for Lagos. Twenty two more passengers joined
+them, and so did a ground engineer from the airline, whose name was not
+at first on the passenger list. That made 77 people, eight of them
+staff.[^ch07-report] One of the passengers was Ishaya Mark Aku, the
 minister of sports, on his way to watch the national football team play
 Kenya in a warm up match for the World Cup.[^ch07-irin6]
 
 The aircraft was a BAC 1-11, a twin engine British jet built in November
-1980. It had been flying again for two days, after nearly eight weeks on
-the ground.[^ch07-report]
+1980. It had been back in the air for two days, after nearly eight weeks
+on the ground.[^ch07-report]
 
 ## The borrowed engine
 
@@ -85,14 +85,14 @@ the same.[^ch07-ap]
 Adeshina, whose eyes had been closed all this time, opened them under
 the shelter of a building and saw Najeeb Ibrahim, a Lebanese passenger
 from the next seat, with hardly a mark on him. The two climbed a
-staircase and saw two boys beckoning. They jumped onto a lower roof and
-then to the ground, and the boys took them to hospital.[^ch07-report]
-Emmanuel Ikegwuoha, a retired brigadier general, had curled himself into
-a ball in his seat as people around him screamed and prayed. The next
-morning his brother in law drove four hours from Jos to identify his
-body, and thought to ask at the mortuary whether anyone had lived.
-Ikegwuoha had. He was one of four people on the aircraft who
-survived.[^ch07-smh]
+staircase and saw two boys who beckoned to them. They jumped onto a
+lower roof and then to the ground, and the boys took them to
+hospital.[^ch07-report] Emmanuel Ikegwuoha, a retired brigadier general,
+had curled himself into a ball in his seat as people around him screamed
+and prayed. The next morning his brother in law drove four hours from
+Jos to identify his body, and thought to ask at the mortuary whether
+anyone had lived. Ikegwuoha had. He was one of four people on the
+aircraft who survived.[^ch07-smh]
 
 Five emergency vehicles set out from the airport and arrived within ten
 minutes of the alert. They carried 27,100 litres of water between them.
@@ -100,9 +100,9 @@ The roads were bad and the crowd was already large. The report says the
 crews ran out of water and foam very quickly, found no supply nearby,
 and had to drive back to the airport to refill, which angered the people
 watching. It nevertheless judged the operation effective.[^ch07-report]
-A resident told reporters that people could be heard calling for help
-inside the wreck and died because the firemen had no
-water.[^ch07-thisday]
+One resident, whose name was not given in the reports collected from
+ThisDay, said that cries for help could be heard inside the wreck, and
+that people died because the firemen had no water.[^ch07-thisday]
 
 ## How many died
 
@@ -121,15 +121,16 @@ standard international database, follows the report.[^ch07-asn]
 
 The report also lists where the bodies were taken, and its figures for
 the hospitals lead to about 33 dead who had not been on the
-aircraft.[^ch07-report] A survey published in a Nigerian medical journal
-in 2004 points the same way. Its authors went to the 56 households
-affected by the crash and recorded 35 deaths among their
-members.[^ch07-survey] The survey counted residents and not worshippers
-or visitors who happened to be in the street. A state official said that
-the remains could not all be told apart, and that a combined burial
-could not wait, and a count made in such conditions could easily run too
-high.[^ch07-bbc7] I think the lower figure is nearer the truth, but no
-authority has ever publicly reconciled the two.
+aircraft.[^ch07-report] A survey published in the Highland Medical
+Research Journal in 2004 points the same way. Its authors, led by M.
+Kabir, went to the 56 households affected by the crash and recorded 35
+deaths among their members.[^ch07-survey] The survey counted residents
+and not worshippers or visitors who happened to be in the street.
+Mohammed Tahir Agamou, the state commissioner for religious affairs,
+said that the remains could not all be told apart and that a combined
+burial could not wait. A count made in such conditions could easily run
+too high.[^ch07-bbc7] I think the lower figure is nearer the truth, but
+no authority has ever publicly reconciled the two.
 
 Fifty six of the dead could not be identified. Six trucks carried them,
 wrapped in white cloth, from the prayers at the palace of the emir to
@@ -163,20 +164,20 @@ been inadequate.[^ch07-survey]
 Everyone had assumed engine failure, and ThisDay reported the next day
 that an engine had failed.[^ch07-thisday] The president said the
 aircraft had apparently lost power.[^ch07-ap] The United Nations news
-service IRIN cited air traffic control officials as saying that the
-pilot had reported trouble with an engine just before the
-crash.[^ch07-irin6] The recording did not support that. The last
-exchange was the takeoff clearance, and the crew never reported any
+service IRIN cited air traffic control officials, without their names,
+for a claim that the pilot had reported trouble with an engine just
+before the crash.[^ch07-irin6] The recording did not support that. The
+last exchange was the takeoff clearance, and the crew never reported any
 problem.[^ch07-report]
 
 The Accident Investigation and Prevention Bureau shipped both engines to
 the Rolls-Royce works at East Kilbride in Scotland, where they had been
 built. One arrived with a hole in its casing. A visiting expert
 nominated by the International Civil Aviation Organization had ordered
-it cut with a torch one morning in Kano without telling his colleagues.
-He said that he had been looking for soot on the blades inside. The
-bureau rejected the explanation, though it found that the evidence had
-survived.[^ch07-report]
+it cut with a torch one morning in Kano without a word to his
+colleagues. He said that he had wanted to look for soot on the blades
+inside. The bureau rejected the explanation, though it found that the
+evidence had survived.[^ch07-report]
 
 In a jet engine, which is a machine for moving air, blades at the front
 turn at great speed, draw the air in and squeeze it. Fuel is sprayed
@@ -191,8 +192,8 @@ When the engines were opened the investigators found dust, which had
 been sucked in as the wheels tore across the dry ground, and the
 compressors had packed it into a solid cake. The bureau concluded that
 neither engine had failed before the first impact, and took the straight
-tyre marks on the runway as a sign that both had been pushing equally.
-The weight was more than eight tonnes under the limit. Heat, height and
+tyre marks on the runway as a sign that both had pushed equally. The
+weight was more than eight tonnes under the limit. Heat, height and
 slope were all within what the aircraft could manage. The manual said it
 needed 2,347 metres, and it had 2,600.[^ch07-report] So the bureau
 turned to the crew. Its probable cause was "inability to get the
@@ -215,37 +216,36 @@ that it showed little or no rotation at impact and might not have been
 running at high power, and that laboratories in Germany would be asked
 to settle the matter. The report gives no answer. It says that the
 pilots failed to act "for some unknown reasons". Since they were dead,
-and there was no recording of what they had said, the bureau was
-reasoning about the state of mind of two men from tyre marks and
-dust.[^ch07-report]
+and there was no recording of what they had said, the bureau had to read
+the state of mind of two men from tyre marks and dust.[^ch07-report]
 
 ## The recorder that recorded nothing
 
 Of the two recorders the aircraft was supposed to carry, the one for
 cockpit sound was never found, in spite of radio appeals, a display on
 local television and the promise of a reward.[^ch07-report] The one for
-flight data was recovered within a day, and an official told reporters
-that it "will tell us what actually happened".[^ch07-ap] It was opened
-in England. The tape held takeoffs and landings on headings that match
-no runway in Nigeria, on flights longer than most Nigerian routes. The
-report called the device, which was not even the model listed in the
-aircraft papers, a "placebo". The bureau said that an aircraft engineer
-had made the logbook entry for the exchange, and it called the entry
-fictitious and fraudulent. The passage does not name the engineer, and
-it does not say that the management of the airline knew. The airline
-maintained throughout that a voice recorder had been
-fitted.[^ch07-report]
+flight data was recovered within a day, and Faminu Remi, an official of
+the aviation ministry, told the Associated Press that it "will tell us
+what actually happened".[^ch07-ap] It was opened in England. The tape
+held takeoffs and landings on headings that match no runway in Nigeria,
+on flights longer than most Nigerian routes. The report called the
+device, which was not even the model listed in the aircraft papers, a
+"placebo". The bureau said that an aircraft engineer had made the
+logbook entry for the exchange, and it called the entry fictitious and
+fraudulent. The passage does not name the engineer, and it does not say
+that the management of the airline knew. The airline maintained
+throughout that a voice recorder had been fitted.[^ch07-report]
 
-At the regulator, where the inquiry went next, it emerged that the
-official sent to Bucharest before the purchase had attached a list of
-equipment supplied by the seller, without checking serial numbers
-against the aircraft. Of the 26 field inspectors responsible for the
-airworthiness of more than 160 aircraft, ten had no background in
-aviation. At EAS a single certifying engineer had once worked 34 days
-without a break. The bureau added that the same slackness over logbooks
-could be found at most Nigerian airlines. It asked for an end to the
-practice of keeping one grounded aircraft as a store of parts for the
-others.[^ch07-report]
+At the Nigerian Civil Aviation Authority, where the inquiry went next,
+it emerged that the official sent to Bucharest before the purchase, whom
+the report does not name, had attached a list of equipment supplied by
+the seller, without checking serial numbers against the aircraft. Of the
+26 field inspectors responsible for the airworthiness of more than 160
+aircraft, ten had no background in aviation. At EAS a single certifying
+engineer had once worked 34 days without a break. The bureau added that
+the same slackness over logbooks could be found at most Nigerian
+airlines. It asked for an end to the practice of keeping one grounded
+aircraft as a store of parts for the others.[^ch07-report]
 
 The bureau did not say that any of this had caused the crash. But when
 the crash came, the state had no recording to tell it why.
@@ -255,7 +255,7 @@ the crash came, the state had no recording to tell it why.
 On Wednesday 8 May the aviation minister, Kema Chikwe, grounded every
 BAC 1-11 in the country. She said that aircraft more than 22 years old
 would no longer be registered and that owners had five years to phase
-out those already flying.[^ch07-irin9] Nigeria was building up its
+out those already flying.[^ch07-irin9] The country meant to build up its
 airlines, she said, and "we do not intend to do so with geriatric
 aircraft".[^ch07-bbc9]
 

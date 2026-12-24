@@ -1,12 +1,12 @@
 # Chapter 6. Descent into the Lagoon
 
-A man named Ogungbamila was fishing with his son in the lagoon near the
-village of Oriba, east of Lagos. Aircraft went over all the time and he
-paid no attention to the sound of one. It was the afternoon of 7
-November 1996. Without any warning the water around him heaved and his
-canoe almost turned over, and while he was fighting to keep it upright
-he heard an explosion, and then another, from a point about a hundred
-yards away.[^ch06-report]
+A man named Ogungbamila had gone out to fish with his son in the lagoon
+near the village of Oriba, east of Lagos. Aircraft went over all the
+time and he paid no attention to the sound of one. It was the afternoon
+of 7 November 1996. Without any warning the water around him heaved and
+his canoe almost turned over, and as he fought to keep it upright he
+heard an explosion, and then another, from a point about a hundred yards
+away.[^ch06-report]
 
 After a few seconds the water was calm again, with nothing on it, no
 wing and no tail. He told investigators that he suspected an aircraft
@@ -17,8 +17,8 @@ home.[^ch06-report]
 He was the nearest witness to the death of 144 people, and he had not
 seen it. Nobody in the villages had. The person who came closest to
 seeing was in a room at the airport in Lagos, 32 nautical miles away,
-where a radar controller was watching a label with the number of the
-flight beside it. He said that it dropped off his screen.[^ch06-report]
+where a radar controller watched a label with the number of the flight
+beside it. He said that it dropped off his screen.[^ch06-report]
 
 ## The best in the country
 
@@ -29,14 +29,15 @@ of the oil industry, and the route was popular with foreign oil staff.
 The British government thought that six of its citizens were on
 board.[^ch06-ap]
 
-One of the Nigerians was Claude Ake, 57, a political scientist who was
-teaching that term at Yale. The year before, he had resigned from a
-study of the Niger Delta set up by Shell, in protest at the execution of
-the activist Ken Saro-Wiwa. A colleague at Yale called him the leading
-political scientist in Africa "and its most courageous".[^ch06-yale]
-Another passenger was Feniobu Ajumogobia, who had once been acting
-principal of the Kings College school in Lagos. At 82, he was on his way
-to see his family.[^ch06-randle]
+One of the Nigerians was Claude Ake, 57, a political scientist who had
+been engaged to teach that term at Yale. The year before, he had
+resigned from a study of the Niger Delta set up by Shell, in protest at
+the execution of the activist Ken Saro-Wiwa. David Apter, who chaired
+the Council on African Studies at Yale, called him the leading political
+scientist in Africa "and its most courageous".[^ch06-yale] Another
+passenger was Feniobu Ajumogobia, who had once been acting principal of
+the Kings College school in Lagos. At 82, he was on his way to see his
+family.[^ch06-randle]
 
 In 1995 the airline had been rated the best in Nigeria, partly because
 nobody had ever died on it.[^ch06-ap] Its former spokesman, Utibe Ukim,
@@ -52,9 +53,9 @@ regulation required it.[^ch06-report] It works by itself, without any
 help from the ground.[^ch06-skybrary]
 
 Of the four men in the cockpit the captain was Dafe Sama, an instructor
-on the 727, and the first officer was Babajide Afonja. The man flying
-was Lawrence Usen, a former air force pilot in the last part of his
-training. The flight engineer was named
+on the 727, and the first officer was Babajide Afonja. The man at the
+controls was Lawrence Usen, a former air force pilot in the last part of
+his training. The flight engineer was Dapo
 Folorunsho.[^ch06-ukim][^ch06-report] The voice recorder caught Sama
 teasing a colleague from the cabin, who had come to say that there was
 no juice left.[^ch06-report]
@@ -82,24 +83,25 @@ care.[^ch06-report]
 That evening the recorded weather broadcast kept breaking into the
 channels the controllers were using, and the transcripts are full of
 notes about it.[^ch06-report] Pilots added to the trouble. A Kabo Air
-flight was following ADC along the same route and gave a position that
-was wrong. The panel of inquiry found that this was common. Most airline
+flight that followed ADC along the same route gave a position that was
+wrong. The panel of inquiry found that this was common. Most airline
 pilots, it said, were in the habit of giving false positions in order to
 get ahead of others in the queue.[^ch06-report]
 
 At about two minutes to five the radar controller finished with another
 727. This was Triax Airlines Flight 185, which had just left for Enugu,
 and he told it that it was ten miles east of the field, that radar
-service was ended, and that it should call approach. The Triax crew were
-still climbing, and still well inside the area that he was supposed to
-watch. The panel found that he had let them go too early.[^ch06-report]
+service was ended, and that it should call approach. The Triax jet had
+not finished its climb, and was still well inside the area that he was
+supposed to watch. The panel found that he had let them go too
+early.[^ch06-report]
 
-Triax was going out to the east and ADC was coming in from the south
-east, in opposite directions, on tracks that were only 24 degrees
+Triax was outbound to the east and ADC inbound from the south east, in
+opposite directions, on tracks that were only 24 degrees
 apart.[^ch06-report]
 
 Sama wanted to start down, but approach made him wait, because a small
-aircraft coming the other way was passing underneath. The equipment on
+aircraft on the opposite course had to pass underneath. The equipment on
 the ADC jet had seen it already, and the crew told the controller that
 they had it on their display.[^ch06-report] But the delay meant that by
 the time he was allowed to descend, he was so close in that he would
@@ -107,9 +109,9 @@ have to come down fast.[^ch06-report]
 
 In the next minute the controller on the approach channel called one
 aircraft by the wrong number, called again, and got no answer. The pilot
-of the Kabo flight broke in to complain that the traffic was being
+of the Kabo flight broke in to complain that the traffic had been
 muddled, and wanted to know how the crews could be sure that the right
-people were being given the right clearance.[^ch06-report]
+people had been given the right clearance.[^ch06-report]
 
 A steep turn is harder on a wing than it looks. When an aircraft leans
 over, part of its lift is spent on pulling it round, and the wing has to
@@ -121,11 +123,11 @@ speed that would be ample in straight flight.
 
 ## Seventy one seconds
 
-At 5.00 and 39 seconds ADC 086 called the radar controller, going down
-through 21,000 feet. He asked for its signal and found it, at 5.01 and
-57 seconds by the transcript, 41 miles out to the south east. He told
-the crew to steer 320 degrees, to go round other traffic, and to go down
-to 5,000 feet.[^ch06-report]
+At 5.00 and 39 seconds ADC 086 called the radar controller as it passed
+21,000 feet on the way down. He asked for its signal and found it, at
+5.01 and 57 seconds by the transcript, 41 miles out to the south east.
+He told the crew to steer 320 degrees, to go round other traffic, and to
+go down to 5,000 feet.[^ch06-report]
 
 To steer 320 the ADC jet had to turn right. Triax was on the
 right.[^ch06-report]
@@ -134,17 +136,17 @@ The error took the panel one sentence to state. "The Radar Controller
 should have turned ADK 086 left on initial contact but he turned him
 right thereby setting up a possible midair collision situation with TIX
 185."[^ch06-report] ADK was the code for ADC. Going left, or simply
-going straight on, would have been better.[^ch06-report] The two jets
-were also closing on each other in height. The panel worked out that at
-the moment they crossed ADC would have been near 16,000 feet on the way
-down and Triax near 15,000 on the way up, and that the distance between
-them was shrinking to nothing.[^ch06-report]
+going straight on, would have been better.[^ch06-report] The gap in
+height between the two jets had also begun to close. The panel worked
+out that at the moment they crossed ADC would have been near 16,000 feet
+on the way down and Triax near 15,000 on the way up, and that the
+distance between them would have shrunk to nothing.[^ch06-report]
 
-He saw it, and at 5.02 and 41 seconds he asked the crew what their
-heading was at that moment. They were at 315, turning to 320. "Maintain
-heading 300, maintain heading 300," he told them. The panel heard
-urgency in his voice.[^ch06-report] That would have taken them back to
-the left.
+The controller saw it, and at 5.02 and 41 seconds he asked the crew what
+their heading was at that moment. They were at 315, on their way to 320.
+"Maintain heading 300, maintain heading 300," he told them. The panel
+heard urgency in his voice.[^ch06-report] That would have taken them
+back to the left.
 
 Six seconds later the machine in the cockpit spoke. "Traffic,
 Traffic."[^ch06-report]
@@ -159,7 +161,7 @@ better.[^ch06-report]
 Then the device gave its real order, which was to reduce the descent and
 climb.[^ch06-report] A system of this kind can only tell a crew to go up
 or down, and has no way to tell them to turn.[^ch06-skybrary] In that
-second the 727 was in a turn, and the turn was getting steeper.
+second the 727 was in a turn, and the turn had begun to steepen.
 
 Sama spoke for the last time at 5.03 and 8 seconds, 71 seconds after the
 flight was found on the radar.[^ch06-report]
@@ -170,9 +172,9 @@ ten seconds. Then 65 degrees, then 68, then past 83, almost on edge. The
 panel concluded that it stalled at high speed and rolled over with its
 nose down.[^ch06-report] The 727 passed 490 knots. It pulled a load of
 8.4 times the force of gravity on a frame with a limit of 2.5, enough to
-damage it before it reached the water. The wings were coming level and
-the load was easing. The panel thought that the crew had been recovering
-and had run out of height. The tape ends at 5.03 and 40
+damage it before it reached the water. By the end the wings had come
+nearly level and the load had eased. The panel thought that the crew had
+begun to recover and had run out of height. The tape ends at 5.03 and 40
 seconds.[^ch06-report]
 
 The weather was not to blame. The official report for the hour gave a
@@ -191,12 +193,13 @@ cannot be determined. A little later the same pilot asks whether the
 controller does not have the aircraft on his radar. The controller
 answers that he had it last at 32 miles.[^ch06-report]
 
-At the airline Ukim was waiting for his own flight when an operations
-manager ran in and grabbed the radio.[^ch06-ukim] It took about 24 hours
-to find the wreck. Six helicopters searched, most of them lent by oil
-companies. The Associated Press pointed out that Nigeria had no agency
-for the job, and that people had been demanding one since a military
-transport was lost for a night in a swamp near Lagos in 1992.[^ch06-ap]
+At the airline Ukim had a flight of his own to catch when Godwin
+Aleoghene, an operations manager, ran in and grabbed the
+radio.[^ch06-ukim] It took about 24 hours to find the wreck. Six
+helicopters searched, most of them lent by oil companies. The Associated
+Press pointed out that Nigeria had no agency for the job, and that
+people had demanded one ever since the air force Hercules was lost for a
+night in the swamp at Ejigbo in 1992.[^ch06-ap]
 
 What was brought up from the lagoon could not be matched to individuals,
 and the remains were buried together beside the road at
@@ -218,22 +221,22 @@ months after the crash.[^ch06-report]
 
 The immediate cause, it found, was "the untidy traffic separation by the
 radar controller", who had steered ADC towards the track of the oncoming
-Triax. The remote cause was the error of judgement of the captain in
-carrying on to 330, and the manoeuvre that followed.[^ch06-report] The
-families of the crew would hear those words for years. The chairman of
-ADC, Captain Augustine Okon, put it his own way at a memorial in 2021.
-It was an air traffic control error, he said, and it might have cost two
-aircraft.[^ch06-radio]
+Triax. The remote cause was the error of judgement of the captain, who
+had carried on to 330, and the manoeuvre that followed.[^ch06-report]
+The families of the crew would hear those words for years. The chairman
+of ADC, Captain Augustine Okon, put it his own way at a memorial in
+2021. It was an air traffic control error, he said, and it might have
+cost two aircraft.[^ch06-radio]
 
 Then the panel wrote down what it had seen at the airport. The radar
 "breaks down more often than not due to the old age of the equipment".
 The last spare of one part had been used up. There was no tape to record
 what the screen had shown. There were too few controllers, they sat too
-long at their positions, and they were not being sent on refresher
-courses. There were no direct telephone lines to the operational rooms.
-The safety directorate that licensed the controllers did not employ
-anyone who was an expert in their work, and so the airports authority
-was left to judge itself.[^ch06-report]
+long at their positions, and they were not sent on refresher courses.
+There were no direct telephone lines to the operational rooms. The
+safety directorate that licensed the controllers did not employ anyone
+who was an expert in their work, and so the airports authority was left
+to judge itself.[^ch06-report]
 
 None of this is listed among the causes, and the radar was working at
 the moment that mattered. The controller himself described how the label
@@ -257,14 +260,15 @@ Judgment came on 10 November 2009, thirteen years after the crash.
 Justice Charles Archibong found that the government bodies he was
 dealing with had failed in their duties. He was hardest on the silence.
 To hold back the report after it was finished, he said, was "negligent
-in the extreme and reckless". That passage is quoted in a newspaper
-column, which is the only form in which I have been able to read the
-judgment, and I do not know whether it was appealed.[^ch06-randle]
+in the extreme and reckless". That passage is quoted by Bashorun J. K.
+Randle in his column in BusinessDay, which is the only form in which I
+have been able to read the judgment, and I do not know whether it was
+appealed.[^ch06-randle]
 
 The panel had asked for a national body to deal with
 disasters,[^ch06-report] and this recommendation at least was followed
-by a law. In March 1999 a decree set up the National Emergency
-Management Agency.[^ch06-nema]
+by a law. In March 1999 Act 12 of that year set up the National
+Emergency Management Agency.[^ch06-nema]
 
 ## The new screens
 
@@ -274,9 +278,10 @@ that President Goodluck Jonathan opened in October
 2010.[^ch06-vanguard10] The last chapter of this book looks at the state
 that network is in now.
 
-There is a memorial at Itoikin with the names on it. A reporter who went
-there in 2013 found it open to the road, overgrown and used as a
-toilet.[^ch06-vanguard13] In 2021 the widow of Babajide Afonja and his
-best friend had it repaired. She had been pregnant when he died, with a
-son who was not yet two.[^ch06-afonja] On the anniversary the families
-came and the names were read aloud.[^ch06-radio]
+There is a memorial at Itoikin with the names on it. A reporter for
+Vanguard who went there in 2013 found it open to the road, overgrown and
+used as a toilet.[^ch06-vanguard13] In 2021 Uloma Jide-Afonja, the widow
+of Babajide Afonja, and Lai Are, who had been his best friend, had it
+repaired. She had been pregnant when he died, with a son who was not yet
+two.[^ch06-afonja] On the anniversary the families came and the names
+were read aloud.[^ch06-radio]

@@ -8,10 +8,10 @@ sixth flight of the day for that aircraft. Captain John Idoko could see
 the airfield and flew the last part by eye.[^ch03-ph87]
 
 In the final minute the approach went out of shape, and the Airbus
-touched down 82 feet to the left of the centre of the runway, pointing
-slightly further left, and ran off the edge. The left wheels went into
-the trench and were torn off, and the aircraft came to rest on its wing.
-Everybody lived.[^ch03-ph87] "It killed the aeroplane," the
+touched down 82 feet to the left of the centre of the runway, with its
+nose turned slightly further left, and ran off the edge. The left wheels
+went into the trench and were torn off, and the aircraft came to rest on
+its wing. Everybody lived.[^ch03-ph87] "It killed the aeroplane," the
 investigators wrote of the trench. The probable cause, they said, was
 that the captain had not broken off the approach and gone round. But
 they also blamed the airline. He was overdue for refresher training, his
@@ -32,8 +32,9 @@ no fire outbreak".[^ch03-ph87]
 
 The report went to the minister on 16 February 1988.[^ch03-ph87] I do
 not know whether anybody at the airport was sent a copy. Eighteen years
-after the crash another jet would come down in the rain beside the same
-runway, and this time there would be a fire.
+after the crash, on 10 December 2005, a DC-9 of Sosoliso Airlines would
+come down in the rain beside the same runway, and this time there would
+be a fire. That is told in Chapter 8.
 
 ## A company paid in the wrong money
 
@@ -71,13 +72,13 @@ said.[^ch03-decker] In December 1988 another 3,000 people were
 dismissed, a third of the workforce.[^ch03-wiki] Four of the seven chief
 executives who came after 1983 lasted about a year each.[^ch03-decker]
 
-Aircraft were being lost as well as chief executives. On 1 March 1978 a
-Fokker jet of the airline and a fighter trainer of the air force
-collided as they came in to Kano, and all 18 people in the two aircraft
-were killed.[^ch03-kano78] On 28 November 1983 a Fokker of the airline
-went on down through fog at Enugu, below the height at which it should
-have turned away, with the landing aid reported out of service. Of the
-72 people on board 53 died. In January 1987 a DC-10 on a training flight
+Aircraft were lost as well as chief executives. On 1 March 1978 a Fokker
+jet of the airline and a fighter trainer of the air force collided as
+they came in to Kano, and all 18 people in the two aircraft were
+killed.[^ch03-kano78] On 28 November 1983 a Fokker of the airline went
+on down through fog at Enugu, below the height at which it should have
+turned away, with the landing aid reported out of service. Of the 72
+people on board 53 died. In January 1987 a DC-10 on a training flight
 ran off the end of the runway at Ilorin and burned. The nine crew got
 out. The report blamed the solidly built supports of the approach lights
 for the fire and spoke of the "shoddy performance of the airport fire
@@ -92,12 +93,12 @@ businessman Gabriel Igbinedion, in 1983, before the reforms of
 1986.[^ch03-okada] What changed in the later 1980s was the number. About
 twenty five operators were licensed in those years. By 1995 the number
 of licensed air operators of every kind had reached 144.[^ch03-decker]
-They were wanted. By 1989 private airlines were carrying about three
-quarters of domestic passengers. A study in 1993 credited Okada with 32
-aircraft, more than the national airline had left.[^ch03-okada]
+They were wanted. By 1989 private airlines carried about three quarters
+of domestic passengers. A study in 1993 credited Okada with 32 aircraft,
+more than the national airline had left.[^ch03-okada]
 
-The office that was supposed to watch them was being taken apart and put
-together at the same time. Until 1990 it was a department of the
+The office that was supposed to watch them was taken apart and put
+together again in the same years. Until 1990 it was a department of the
 ministry, and in that year it became the Federal Civil Aviation
 Authority. At the end of 1995 the authority was scrapped and its safety
 work returned to the ministry, and a new regulator, the Nigerian Civil
@@ -110,22 +111,22 @@ aviation had yet seen, Nigeria changed its regulator three times.
 
 ## One radar in six
 
-Of the six radar stations in the country, says Decker, writing from
+Of the six radar stations in the country, says Decker, who drew on
 industry sources, all but the one at Lagos were out of action between
 1980 and the late 1990s, and Lagos worked in fits, with three of its
 display screens faulty. In 1992 the distance and direction beacons at
 Lagos were out too.[^ch03-decker]
 
-In November 1996 the world association of airline pilots warned publicly
-about the skies over Africa. The United Nations aviation agency agreed
-that air traffic control was critically deficient in all but seven
-states on the continent, and Nigeria was not among the
-seven.[^ch03-flight96]
+In November 1996 the International Federation of Air Line Pilots
+Associations warned publicly about the skies over Africa. The
+International Civil Aviation Organization agreed that air traffic
+control was critically deficient in all but seven states on the
+continent, and Nigeria was not among the seven.[^ch03-flight96]
 
 ## The women in the cockpit
 
 On Fridays the flying school at Zaria handed brown envelopes to the
-students it was dismissing, and Chinyere Onyenucheya watched for hers
+students it had dismissed, and Chinyere Onyenucheya watched for hers
 every week. Until she applied she had never been inside an
 aircraft.[^ch03-kalu20] On 6 June 1978 she was sent up alone for the
 first time. Her instructor sent her off with the words "go, if you like,
@@ -156,7 +157,7 @@ reported.[^ch03-oboh][^ch03-obohville]
 
 On Monday 25 October 1993 the Nigeria Airways morning flight to Abuja
 was sixteen minutes from landing when a young man walked forward from
-the economy cabin holding a brown envelope.[^ch03-ogunderu]
+the economy cabin with a brown envelope in his hand.[^ch03-ogunderu]
 
 Richard Ogunderu, who was 19 and had just finished secondary school, had
 wanted to study aeronautical engineering in Canada. Three others were
@@ -185,35 +186,37 @@ airline himself, had been winning.[^ch03-concord] The military ruler,
 General Ibrahim Babangida, cancelled the result, stepped down in August
 and left an unelected civilian, Ernest Shonekan, in his
 place.[^ch03-archivi][^ch03-nyt26] The man behind the hijack, Jerry
-Yusuf, a cocoa trader, had introduced himself and his movement to a
-newspaper a week before. The interview appeared two days before the
-flight.[^ch03-archivi]
+Yusuf, a cocoa trader, had introduced himself and his movement to the
+Nigerian Tribune a week before. The interview appeared two days before
+the flight.[^ch03-archivi]
 
 They wanted Frankfurt, where the press would be, but Captain Anthony
 Makpo, a former air force pilot, told them he did not have the
-fuel.[^ch03-ogunderu][^ch03-makpo] Chad refused to let them land. By one
-account Gabon and Ghana refused as well. The Airbus came down at Niamey,
-the capital of Niger, and stopped there.[^ch03-nyt26][^ch03-archivi]
+fuel.[^ch03-ogunderu][^ch03-makpo] Chad refused to let them land. By the
+account of Archivi.ng, Gabon and Ghana refused as well. The Airbus came
+down at Niamey, the capital of Niger, and stopped
+there.[^ch03-nyt26][^ch03-archivi]
 
 On board, by choice or by luck, were senior Nigerian officials and Rong
 Yiren, the vice president of China. Within hours the hijackers let him
-go with most of the others. Reports at the time put 159 people on the
-aircraft at the start and 34 still held that night. Later records say
-149 were aboard.[^ch03-nyt26][^ch03-asn470]
+go with most of the others. The Associated Press at the time put 159
+people on the aircraft at the start and 34 still held that night. The
+database of the Aviation Safety Network says 149 were
+aboard.[^ch03-nyt26][^ch03-asn470]
 
 By radio from the tarmac they listed what they wanted. The interim
 government must resign and Abiola be named president. The murder of the
 editor Dele Giwa by a parcel bomb in 1986 must be explained. So must the
-crash of a military transport near Lagos in September 1992, which had
-killed about 160 people, most of them officers. If nothing was done
-within 72 hours they would set the aircraft on
-fire.[^ch03-archivi][^ch03-ap28] Abiola himself denounced the
-hijack.[^ch03-nyt26] Tuesday passed. The hijackers asked for breakfast
-and released a passenger who was ill.[^ch03-cayman] By Wednesday night
-they held twenty passengers and three crew. People on board had just
-eaten and were joking with their captors when commandos of the Niger
-army broke in through the rear hatch at about midnight, firing tear gas
-and bullets.[^ch03-ap28]
+crash of the air force Hercules at Ejigbo in September 1992, which had
+killed about 160 people, most of them officers, and which is the subject
+of Chapter 5. If nothing was done within 72 hours they would set the
+aircraft on fire.[^ch03-archivi][^ch03-ap28] Abiola himself denounced
+the hijack.[^ch03-nyt26] Tuesday passed. The hijackers asked for
+breakfast and released a passenger who was ill.[^ch03-cayman] By
+Wednesday night they held twenty passengers and three crew. People on
+board had just eaten and had begun to joke with their captors when, at
+about midnight, commandos of the Niger army broke in through the rear
+hatch with tear gas and gunfire.[^ch03-ap28]
 
 "They were caught completely by surprise," a passenger, Obi Ozoemena,
 said of the hijackers. He also said he had seen a male flight attendant
@@ -225,46 +228,53 @@ success.[^ch03-ap28]
 
 The four served nine years and four months in Niger.[^ch03-icir] Three
 weeks after the raid General Sani Abacha pushed Shonekan aside and
-Nigeria was under a soldier again.[^ch03-archivi] Captain Makpo told a
-reporter that he had been promised a cash reward and a national honour.
-He died on 18 March 2024, aged 84, and by his own account had received
-neither.[^ch03-makpo]
+Nigeria was under a soldier again.[^ch03-archivi] Captain Makpo said, in
+words published by the website Aviationline, that he had been promised a
+cash reward and a national honour. He died on 18 March 2024, aged 84,
+and by his own account had received neither.[^ch03-makpo]
 
 ## The last aircraft
 
 The rest of the story of Nigeria Airways can be told in numbers of
-aircraft. One count gives 32 in 1984. By October 2000 there were three,
-and in May 2003 one Boeing 737 was fit to fly.[^ch03-wiki]
+aircraft. The figure usually quoted for 1984 is 32. By October 2000
+there were three, and in May 2003 one Boeing 737 was fit to
+fly.[^ch03-wiki]
 
-In January 2002 the airline announced that it was dismissing 1,000 of
-its 2,300 employees and promised that they would have their money within
+In January 2002 the airline announced the dismissal of 1,000 of its
+2,300 employees and promised that they would have their money within
 three months.[^ch03-bbc02] In May 2003 the federal cabinet met for the
 last time before a new term. The information minister, Jerry Gana, came
 out and told reporters what it had decided. "Nigeria Airways is hereby
 liquidated," he said. Workers had obtained a court order against it, and
 the government went ahead. President Olusegun Obasanjo met union leaders
 afterwards and promised that labour matters would be sorted
-out.[^ch03-thisday03] Some records date the formal end to September
-2004.[^ch03-ind24]
+out.[^ch03-thisday03] The Daily Independent dates the formal end to
+September 2004.[^ch03-ind24]
 
 In November 2003 the government published the findings of a judicial
 commission on the airline under military rule from 1983 to 1999. More
 than 400 million dollars should be recovered, it said, from companies
-and former officials, among them two former ministers. The London
-headquarters had reportedly been sold for half its value. Some of those
-named had gone to court to stop publication. These were the findings of
-a commission, and those named were not convicted by
-it.[^ch03-bbc03][^ch03-iol] Even the size of the debt was unclear. The
-BBC gave 60 million dollars. Other reports gave 528
+and former officials. Two former ministers of aviation were named, Alabo
+Graham-Douglas and the retired admiral Patrick Koshoni. The London
+headquarters had reportedly been sold for half its value. Some of the
+people in the report had gone to court to stop its publication, although
+the news agency that said so did not give their names. These were the
+findings of a commission, and it convicted nobody. On 31 December 2003 a
+Nigerian press report carried by allAfrica said that the federal
+government had itself rejected the report of the
+commission.[^ch03-fgreject] I could read only the opening of that story.
+I have not found a published reply from either former
+minister.[^ch03-bbc03][^ch03-iol] Even the size of the debt was unclear.
+The BBC gave 60 million dollars. The Guardian of Nigeria gave 528
 million.[^ch03-bbc03][^ch03-guardian17]
 
 ## The people who were owed
 
-At the end the airline had 6,731 people on its books by one count, some
-still working and some already on pension.[^ch03-ind18] They were pilots
-and engineers, drivers, cabin crew, clerks. Colleagues in Europe and
-America were paid off almost at once, while in Nigeria nothing
-came.[^ch03-guardian22]
+At the end the airline had 6,731 people on its books by the count of the
+Daily Independent, some still at work and some already on
+pension.[^ch03-ind18] They were pilots and engineers, drivers, cabin
+crew, clerks. Colleagues in Europe and America were paid off almost at
+once, while in Nigeria nothing came.[^ch03-guardian22]
 
 In 2008 the government paid some of them pension arrears worth five
 years.[^ch03-guardian17] Then there was silence again. In December 2013
@@ -274,14 +284,15 @@ money to feed or sponsor my children's university education; I had to
 borrow," she said.[^ch03-iwasomi] The unions had negotiated a single
 final payment for each worker, calculated on twenty five years of
 salary, and put the total at 78 billion naira.[^ch03-sun26] In 2016 the
-audit office of the finance ministry examined the claims and arrived at
-almost the same total.[^ch03-guardian17][^ch03-guardian18b] In September
-2017 the cabinet approved 45 billion.[^ch03-guardian18a] Most of the
-arguments since then have been about that gap.
+Presidential Initiative on Continuous Audit, an office of the finance
+ministry, examined the claims and arrived at almost the same
+total.[^ch03-guardian17][^ch03-guardian18b] In September 2017 the
+cabinet approved 45 billion.[^ch03-guardian18a] Most of the arguments
+since then have been about that gap.
 
-In October 2017 the chairman of the Elders Forum of the former staff,
-who by then were counting their dead, gave reporters the names of
-colleagues who had died within a week. One was a Captain
+In October 2017 the former staff had begun to count their dead, and the
+chairman of their Elders Forum, Godwin Jibodu, gave reporters the names
+of colleagues who had died within a week. One was a Captain
 Akintaju.[^ch03-vanguard18] A Captain Akintaju had been in the first
 class of the federal flying school in 1961, one of seven chosen from
 nineteen.[^ch03-decker] They may be the same man.
@@ -289,10 +300,10 @@ nineteen.[^ch03-decker] They may be the same man.
 When the approved money did not come either, pensioners blocked the road
 to Lagos airport for hours on 6 February 2018. One of their colleagues
 had died that morning before the march began. The chairman of the
-pensioners, Sam Nzene, said over 900 had died waiting, counting only
-those reported to him.[^ch03-vanguard18] That July a former company
-secretary of the airline died in a hospital in Kano after his family
-could not raise the money for his bill.[^ch03-ind18]
+pensioners, Sam Nzene, said over 900 had died, and those were only the
+ones reported to him.[^ch03-vanguard18] On 28 July of that year Bello Da
+U, a former company secretary of the airline, died in a hospital in Kano
+after his family could not raise the money for his bill.[^ch03-ind18]
 
 On 24 September 2018 President Muhammadu Buhari approved 22.68 billion
 naira, half of the 45 billion. The new finance minister, Zainab Ahmed,
@@ -300,14 +311,15 @@ said that such a situation "cannot be allowed under a responsible
 administration".[^ch03-guardian18b] In October the old staff queued at
 the airport in batches of up to 600 a day with their letters of
 appointment, confirmation, promotion and retirement. Some were brought
-in wheelchairs, and a retired captain said that people who had come from
-far away had been sleeping there for three days. Eunice Nwanosike was
-89. She came with a walking stick, her letter of employment and her
-identity card. She had joined on 1 September 1956, she said. That was
-two years before Nigeria Airways existed, when the flying was done by
-the West African Airways Corporation. She had been put in charge of the
-printing press, and had retired in 1984. "I thank God for sparing my
-life to collect my money," she told a reporter.[^ch03-nwanosike]
+in wheelchairs, and Captain Sheriff Mohammed Badamasi, himself retired
+from the airline, said that people from far away had slept there for
+three days. Eunice Nwanosike was 89. She came with a walking stick, her
+letter of employment and her identity card. She had joined on 1
+September 1956, she said. That was two years before Nigeria Airways
+existed, when the flying was done by the West African Airways
+Corporation. She had been put in charge of the printing press, and had
+retired in 1984. "I thank God for sparing my life to collect my money,"
+she told the reporter from Aviation Metric.[^ch03-nwanosike]
 
 Relatives of the dead came too. Seun Wright, whose mother had been an
 engineer with the airline, said that more than 150 names had been left
@@ -316,17 +328,18 @@ off the list.[^ch03-punch18]
 In September 2021 the government side declared the matter closed, and
 Nzene agreed. "We have been cleared," he said.[^ch03-metric21] Many of
 those he spoke for did not agree. Seven months later a group of them
-asked the regulator to refuse a licence to the proposed new national
-airline until they were paid the 33 billion that lay between the 78
-billion they had claimed and the 45 billion the cabinet had
-approved.[^ch03-guardian22]
+asked the Nigerian Civil Aviation Authority to refuse a licence to
+Nigeria Air, the proposed new national airline, until they were paid the
+33 billion that lay between the 78 billion they had claimed and the 45
+billion the cabinet had approved.[^ch03-guardian22]
 
 In June 2025 President Bola Tinubu approved a final 36 billion
 naira.[^ch03-sun26] The reports do not say how the figure was reached. A
-year went by. Between 16 and 18 June 2026 four elderly former employees
-travelled to Abuja to ask why nobody had been paid. Officials at the
-finance ministry told them that the file could not be processed, because
-the document bearing the approval of the president was
+year went by. Between 16 and 18 June 2026 four elderly former employees,
+Ore Salako, Ayuba Kyari, Prex Porbeni and Chris Aligbe, travelled to
+Abuja to ask why nobody had been paid. Officials at the finance ministry
+told them that the file could not be processed, because the document
+bearing the approval of the president was
 missing.[^ch03-guardianjun][^ch03-guardianaug] In late August it was
 reported to have been found.[^ch03-journal]
 
@@ -337,12 +350,12 @@ the president had approved. "Some have grown old waiting," he said. It
 was an entitlement and not a favour, he told them, and he
 apologised.[^ch03-thisday26][^ch03-businessday26] Then he was asked
 about inflation. The sums would be paid as documented, he said, with
-nothing added for the years.[^ch03-thisday26] A newspaper abroad valued
-the whole payment at 13.6 million dollars.[^ch03-riotimes] By then the
-delay had eaten most of what was left. The half of the 45 billion that
-had not been paid was worth about 73 million dollars at the official
-rate of 2017. At the rate of September 2026 it was worth about 17
-million.[^ch03-wbfx]
+nothing added for the years.[^ch03-thisday26] The Rio Times, a newspaper
+in Brazil, valued the whole payment at 13.6 million
+dollars.[^ch03-riotimes] By then the delay had eaten most of what was
+left. The half of the 45 billion that had not been paid was worth about
+73 million dollars at the official rate of 2017. At the rate of
+September 2026 it was worth about 17 million.[^ch03-wbfx]
 
 By 19 October the number paid had reached
 3,300.[^ch03-finance][^ch03-punch26] The former workers have put the
@@ -350,10 +363,10 @@ number still waiting at anything from 4,000 to more than 6,000.
 BusinessDay asked the government to publish a
 figure.[^ch03-guardianoct][^ch03-guardianjun][^ch03-bdeditorial] Nor
 does anyone agree on the dead. Over the years the former workers have
-given totals from about 600 to more than 2,000, and in September 2026
-one union chairman said over
+given totals from about 600 to more than 2,000, and in September 2026 a
+union chairman, Ibekwe Festus Ezeala, said over
 3,000.[^ch03-sun26][^ch03-guardian17][^ch03-guardian22][^ch03-leadership]
 There is no official count.
 
-At the end of October 2026 families of the dead were still standing in
-line at Lagos airport to prove who they were.[^ch03-guardianoct]
+At the end of October 2026 families of the dead still stood in line at
+Lagos airport to prove who they were.[^ch03-guardianoct]

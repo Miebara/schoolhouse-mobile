@@ -23,25 +23,26 @@ who had read them, and on newspapers of the
 day.[^ch02-asnvc10][^ch02-nyt75]
 
 No report on the Hercules at Ejigbo has ever been published. The account
-in Chapter 5 leans on a military historian, on newspapers, on a national
-commission and on the memoir of the man who was head of state. The
-article in Newswatch that first set out the findings was available to me
-only in a summary.[^ch05-omoigui][^ch05-ibb][^ch05-newswatch]
+in Chapter 5 leans on the military historian Nowa Omoigui, on
+newspapers, on the Oputa commission and on the memoir of Ibrahim
+Babangida, who was head of state. The article in Newswatch that first
+set out the findings was available to me only in a summary on a public
+Facebook page.[^ch05-omoigui][^ch05-ibb][^ch05-newswatch]
 
 I have read the court rulings in this book only through the press. Two
-matter most. One is the 2009 ruling on the ADC crash, quoted in a
-newspaper column. The other is the 2024 ruling that stopped Nigeria
+matter most. One is the 2009 ruling on the ADC crash, quoted by J. K.
+Randle in BusinessDay. The other is the 2024 ruling that stopped Nigeria
 Air.[^ch06-randle][^ch16-cablecourt] I do not know whether either was
 appealed.
 
 The history of Nigeria Airways in Part One leans heavily on one book, by
 Tunde Decker, which I read in a scanned copy and could not check against
 the archives he used.[^ch01-decker] The list of airlines that passed the
-test of 2007 comes from a newspaper report preserved on a pilots
-forum.[^ch09-recap] Some figures for the fleet, staff and debts of
-Nigeria Airways, and a few dates and names elsewhere, come through
-Wikipedia.[^ch03-wiki] A few facts were seen only in a search result or
-an abstract, and the source list says so each time.
+test of 2007 comes from a ThisDay report of 1 May 2007 preserved on
+PPRuNe, a forum for pilots.[^ch09-recap] Some figures for the fleet,
+staff and debts of Nigeria Airways, and a few dates and names elsewhere,
+come through Wikipedia.[^ch03-wiki] A few facts were seen only in a
+search result or an abstract, and the source list says so each time.
 
 Chris Aligbe, whose columns are used in Chapters 3, 13 and 16, was the
 spokesman of Nigeria Airways. He was a player in the events he describes
@@ -66,5 +67,5 @@ event.
 The largest gap could still be filled. Hardly any of the engineers who
 sign for aircraft are heard in these pages, because hardly any have
 spoken in public. The widows of Ejigbo, the retired controllers, the
-engineers of Nigeria Airways and the families of Dana have been telling
-their stories to reporters for years. They could tell more.
+engineers of Nigeria Airways and the families of Dana have told their
+stories to reporters for years. They could tell more.

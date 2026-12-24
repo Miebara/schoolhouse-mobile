@@ -8,11 +8,11 @@ get the aircraft home, he said.[^ch10-report]
 
 He was Peter Waxtan, an American aged 55 with more than 18,000 hours in
 the air.[^ch10-report][^ch10-cnnvictims] He had joined the airline
-eleven weeks earlier and had been flying as a captain in Nigeria for one
-month. His first officer was an Indian aged 34 with 1,143 hours, whose
-first jet job was with Dana Air. The report would later fault the way
-the airline had hired and trained its captain, and the way the regulator
-had licensed him.[^ch10-report]
+eleven weeks earlier and had flown as a captain in Nigeria for one
+month. His first officer, whose name the report does not give, was an
+Indian aged 34 with 1,143 hours, whose first jet job was with Dana Air.
+The report would later fault the way the airline had hired and trained
+its captain, and the way the regulator had licensed him.[^ch10-report]
 
 The aircraft was an MD-83 built in 1990, a jet with both engines at the
 tail.[^ch10-asn] There were 153 people on board. It was the fourth
@@ -23,14 +23,14 @@ Something had already seemed odd on the ground, where the captain had
 ordered that the rear passenger door was not to be used, and nobody
 learned why. Twice the staff in Abuja asked for permission to board the
 passengers, and twice they were refused, once by each pilot, because the
-crew was holding a meeting whose subject was never
+crew had begun a meeting whose subject was never
 established.[^ch10-report]
 
 ## Twenty seven minutes
 
-One of the engineers of the airline was riding in the cabin, and the
-first officer asked if he should call him forward to look at the
-problem. The captain said no. They could work it out
+One of the engineers of the airline, whom the report does not name, was
+in the cabin, and the first officer asked if he should call him forward
+to look at the problem. The captain said no. They could work it out
 themselves.[^ch10-report]
 
 When an engine fails, the rules say, an aircraft is to land at the
@@ -42,15 +42,15 @@ towards Lagos.[^ch10-report]
 
 At 15.31 they agreed that the left throttle was dead, and the captain
 took the controls. The right engine still answered. They told nobody on
-the ground. The captain said that declaring an emergency would bring the
+the ground. The captain said that a declared emergency would bring the
 regulator down on them. At 15.35 he spoke of the regulator, the Nigerian
 Civil Aviation Authority, and of being "investigated by the
 NCAA".[^ch10-report] Investigators later wrote of an "unexplained fear"
 of the regulator, and said that it had made everything that followed
 worse.[^ch10-report]
 
-The first officer suggested staying high for as long as possible, since
-height is what a pilot can spend if the engines stop. The captain
+The first officer suggested that they stay high for as long as possible,
+since height is what a pilot can spend if the engines stop. The captain
 overruled him and went down.[^ch10-report]
 
 They lowered the wheels and part of the flaps, which slow an aircraft
@@ -70,7 +70,7 @@ thought that the controller should have kept him and guided him
 in.[^ch10-report]
 
 The first officer told the cabin to prepare for landing. The captain saw
-the runway. The speed was dropping. He had the flaps and the wheels
+the runway. The speed had begun to drop. He had the flaps and the wheels
 pulled up again, and said that he did not want to stall. Then he said,
 "we just lost everything, we lost an engine. I lost both
 engines."[^ch10-report] He asked for relight, for ignition, for
@@ -86,41 +86,42 @@ more buildings. One was a printing press stacked with paper. There were
 still about 18,000 pounds of fuel in the tanks. All 153 people on board
 died, and the report confirmed six deaths on the ground.[^ch10-report]
 
-Maria Okwulehie was the principal of a government girls school at Bwari,
-outside Abuja. Her husband, Paul Okwulehie, would become the chairman of
-the families and spend the next years asking the state for an
-explanation.[^ch14-dailypost][^ch14-punchokw] Maimuna Anyene, who had
-just gone back from maternity leave to her job in Connecticut, was
-travelling with her husband and their four children, the youngest a few
-months old, to the wedding of her brother. Josephine and Jennifer Onita,
-sisters from Texas aged 23 and 28, had just been to a wedding in Abuja.
-A cousin who had grown up with Jennifer, an engineer, used to tell his
-friends that he knew a rocket scientist.[^ch10-cnnvictims] On the
-ground, seven families lost their homes, among them that of Daniel
-Omowunmi, a pastor whose house and furniture factory were destroyed.
+Maria Okwulehie was the principal of the Federal Government Girls
+College at Bwari, outside Abuja. Her husband, Paul Okwulehie, would
+become the chairman of the families and spend the next years asking the
+state for an explanation.[^ch14-dailypost][^ch14-punchokw] Maimuna
+Anyene, who had just gone back from maternity leave to her job in
+Connecticut, was on her way with her husband and their four children,
+the youngest a few months old, to the wedding of her brother. Josephine
+and Jennifer Onita, sisters from Texas aged 23 and 28, had just been to
+a wedding in Abuja. A cousin who had grown up with Jennifer, an
+engineer, used to tell his friends that he knew a rocket
+scientist.[^ch10-cnnvictims] On the ground, seven families lost their
+homes, among them that of Daniel Omowunmi, a pastor whose house and
+furniture factory were destroyed.
 
-Four months later he was still living in his church, and the airline was
-saying that claims were being processed.[^ch10-tales]
+Four months later he still lived in his church, and the airline said
+that claims had yet to be processed.[^ch10-tales]
 
 Some of those on board did not die in the impact. The pathologists
 suspected carbon monoxide in 27 of the deaths, which would mean that
 those people had been alive and breathing in the fire. Laboratory
-results showed it in nine.[^ch10-report] The coroner later spoke of
-twelve.[^ch10-coroner] The fire service came promptly, by the official
-account, and then ran out of water. A bad road and a vast crowd kept the
-engines from refilling, and the recovery of the dead was interrupted by
-looting.[^ch10-report] The same crowd was also trying to help.
-Neighbours pulled a little girl from a damaged house, and a resident
-named Ajadi talked to a reporter while he was fetching water for the
-fire.[^ch13-sahara]
+results showed it in nine.[^ch10-report] Oyetade Komolafe, the
+magistrate who sat as coroner, later spoke of twelve.[^ch10-coroner] The
+fire service came promptly, by the official account, and then ran out of
+water. A bad road and a vast crowd kept the engines from refilling, and
+the recovery of the dead was interrupted by looting.[^ch10-report] The
+same crowd also tried to help. Neighbours pulled a little girl from a
+damaged house, and a resident named Ajadi talked to a reporter from
+SaharaReporters as he fetched water for the fire.[^ch13-sahara]
 
-The state teaching hospital in Lagos took samples from 323 relatives, in
-about 160 families, and sent them with those of the dead to a specialist
-company in Britain. By the end 148 people had been given a name with
-certainty and three bodies had not. The flight crew could not be
-identified at all, and the report does not explain why these numbers
-fall short of its own toll of 159. The list was put up on a wall for the
-families to read, and some were telephoned.[^ch13-dana]
+The Lagos State University Teaching Hospital took samples from 323
+relatives, in about 160 families, and sent them with those of the dead
+to a specialist company in Britain. By the end 148 people had been given
+a name with certainty and three bodies had not. The flight crew could
+not be identified at all, and the report does not explain why these
+numbers fall short of its own toll of 159. The list was put up on a wall
+for the families to read, and some were telephoned.[^ch13-dana]
 
 ## The paper behind the captain
 
@@ -163,8 +164,8 @@ passed.[^ch10-report] So why the engines failed was never proved. Thin
 tubes that carry fuel to the burners were found broken, bent or pinched
 in both of them, but the bureau was "unable to confirm" a leak or a
 blockage in either.[^ch10-report] Another Dana jet lost an engine at
-Port Harcourt sixteen months later, and Chapter 13 follows the history
-of the part they had in common.
+Port Harcourt in October 2013, sixteen months later, and Chapter 13
+follows the history of the part they had in common.
 
 ## What the families were told
 
@@ -176,8 +177,8 @@ blamed the rest on missing papers, rival claimants and
 lawsuits.[^ch10-bdcomp] At the memorial on the first anniversary Ben
 Anyene, who had lost Maimuna, her husband and their four children, was
 asked if he was satisfied. "I have not received compensation," he said.
-Then he told the reporter not to blame the airline. "I blame the
-system."[^ch10-trustcomp]
+Then he told the reporter from Daily Trust not to blame the airline. "I
+blame the system."[^ch10-trustcomp]
 
 Grace Adekunle, a widow who was among the people on the ground with
 claims of their own, owned a house on Popoola Street that the crash had
@@ -201,19 +202,21 @@ the airline did not comment, despite several calls.[^ch10-point]
 Over the next years the airline was stopped and started several times.
 Its licence was suspended two days after the crash and restored three
 months later, and it flew again in January 2013.[^ch10-timeline] It was
-grounded that March and once more in October, after the Port Harcourt
-engine failure.[^ch10-again] In July 2022 the regulator suspended it
-because it could no longer meet its bills and conduct safe flights, and
-let it back four months later. On 23 April 2024 one of its jets ran off
-the runway in Lagos with 83 people on board, and although nobody was
-hurt the minister ordered a suspension the next day.[^ch10-sanctions] As
-of late 2026 it had not flown since.[^ch10-digest]
+grounded that March and once more in October, after the engine failure
+at Port Harcourt.[^ch10-again] In July 2022 the Nigerian Civil Aviation
+Authority suspended it because it could no longer meet its bills and
+conduct safe flights, and let it back four months later. On 23 April
+2024 one of its jets ran off the runway in Lagos with 83 people on
+board, and although nobody was hurt the aviation minister, Festus
+Keyamo, ordered a suspension the next day.[^ch10-sanctions] As of late
+2026 it had not flown since.[^ch10-digest]
 
 A memorial garden stands on the ground where the aircraft fell. In June
-2015 a reporter found the woman who lives on the other side of its wall,
-a widow whom her neighbours called Alhaja. After the crash her children
-had been afraid to stay, and had told her to come away with them. She
-refused, and lived there alone for nine months until they came home. The
-man who kept the garden had complained of not being paid, she said, and
-had stopped cutting the grass. People told stories of ghosts and of
-voices at night. "That is a lie," she said.[^ch10-ojasope]
+2015 a reporter from Encomium magazine found the woman who lives on the
+other side of its wall, a widow whom her neighbours called Alhaja. After
+the crash her children had been afraid to stay, and had told her to come
+away with them. She refused, and lived there alone for nine months until
+they came home. The man who kept the garden had complained of not being
+paid, she said, and had stopped cutting the grass. People told stories
+of ghosts and of voices at night. "That is a lie," she
+said.[^ch10-ojasope]

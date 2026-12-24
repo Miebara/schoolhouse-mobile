@@ -11,9 +11,9 @@ families who are still asking.*
 
 # A Note from the Author
 
-Accident reports, court rulings, laws, diplomatic cables, medical papers
-and the work of newspaper reporters who were there are what this book is
-built from. Every fact that matters carries a small number, and the
+This book is built from accident reports, court rulings, laws,
+diplomatic cables, medical papers and the work of newspaper reporters
+who were there. Every fact that matters carries a small number, and the
 number leads to a source at the back of the book with an address where
 the reader can go and look.
 
@@ -24,11 +24,16 @@ words come from a recording that investigators transcribed. Nobody has
 been invented, and no scene has been filled in with weather or feelings
 that the record does not contain.
 
-Some of the people I would most like to have heard from left nothing
-behind that I could find, which is the cost of that rule. Some reports
-have never been released, and one of those concerns the deadliest crash
-of a Nigerian military aircraft. When the trail stops, the text says
-that it stops.
+Only words already spoken in public could be used under that rule, and
+some of the people I would most like to have heard from left none that I
+could find. Some reports have never been released either. The clearest
+case is the Hercules transport of the Nigerian Air Force, numbered NAF
+911, that crashed into a swamp at Ejigbo, on the edge of Lagos, on 26
+September 1992. It was the deadliest crash of a Nigerian military
+aircraft, with 163 dead by the count of the government of the day, and
+its report is still closed to the public.[^ch05-latimes][^ch05-oputa]
+Chapter 5 tells what is known. When the trail stops there, or anywhere
+else in the book, the text says that it stops.
 
 Where the sources disagree, the text gives the official or best
 supported figure, and says so when the disagreement matters. When I say
@@ -37,14 +42,16 @@ from a finding.
 
 Investigators write reports to prevent the next accident and not to
 settle guilt, and a finding is not a conviction. Several living people
-are named here in connection with allegations or charges. Where they
-have denied them the denial is in the text, and where a court has not
-ruled I have said so. For every person accused of something here I
-looked for a published reply, and where I found none the text usually
-says that too.
+are named here in connection with allegations or charges, among them the
+former aviation minister Hadi Sirika. Where they have denied them the
+denial is in the text, and where a court has not ruled I have said so.
+For every person accused of something here I looked for a published
+reply, and where I found none the text usually says that too.
 
-The book closes on 23 December 2026. Some of the stories in it were
-still moving that week.
+The book closes on 23 December 2026. Some of the stories in it had not
+ended by that date. One of the two trials of Hadi Sirika was adjourned
+to 4 February 2027, and some former workers of Nigeria Airways had still
+not been paid.[^ch16-efcc][^ch03-guardianoct]
 
 # The Places in This Book
 
@@ -53,75 +60,85 @@ still moving that week.
 # Introduction. Two Pieces of Paper
 
 The first is a form filled in at Accra in July 1991. A specialist had
-measured the tyres of an old jet that was carrying Nigerian pilgrims
-home from Mecca. He wrote down 160 for one tyre and 155 for another, in
-blue ink, and both were too low. Some time later another hand went over
-the numbers in black and made them look right. The investigators found
-no sign that anybody had put air in the tyres. Four days after the
-measurement the aircraft took off from Jeddah on them and caught fire,
-and all 261 people on board died.[^ch04-report]
+measured the tyres of an old DC-8, hired from the Canadian airline
+Nationair to carry Nigerian pilgrims home from Mecca. He wrote down 160
+for one tyre and 155 for another, in blue ink, and both were too low.
+Some time later another hand went over the numbers in black and made
+them look right. The investigators found no sign that anybody had put
+air in the tyres. Four days after the measurement, on 11 July, the
+aircraft took off from Jeddah on them as Nigeria Airways flight 2120 and
+caught fire, and all 261 people on board died.[^ch04-report]
 
 The second piece of paper never went near an aircraft, and it surfaced
 in June 2026, when four elderly people who had worked for Nigeria
 Airways travelled to Abuja to ask for money that they had been owed
-since the airline closed 23 years before. They were told that nothing
-could be done, because the document bearing the approval of the
-president could not be found.[^ch03-guardianjun][^ch03-guardianaug] Two
-months later it was reported to have turned up.[^ch03-journal]
+since the airline closed 23 years before. They were Ore Salako, Ayuba
+Kyari, Prex Porbeni and Chris Aligbe. Officials at the finance ministry
+told them that nothing could be done, because the document that bore the
+approval of President Bola Tinubu could not be
+found.[^ch03-guardianjun][^ch03-guardianaug] Two months later it was
+reported to have turned up.[^ch03-journal]
 
-One paper was false and the other went missing. Between them lies the
-subject of this book, which is what happens when the people who fly, and
-the people who keep them flying, depend on records that nobody is made
-to answer for.
+The tyre record was false and the letter of approval went missing.
+Between them lies the subject of this book, which is what happens when
+the people who fly, and the people who keep them flying, depend on
+records that nobody is made to answer for.
 
 ## What broke
 
 People who hear the title of this book sometimes expect a story about
 machines. There are machines in it, and some of them failed, but in most
 of the crashes that were explained something had gone wrong before the
-crew were tested. In several of them it was on paper.
+crew were tested. In several of them, the Jeddah fire above all, it had
+gone wrong on paper.
 
-Bad paper did not cause every crash, and over the lagoon in 1996 the
-errors were made in minutes by people who were qualified to be there. At
-Kano in 2002 the investigators did not link the disorder in the logbooks
-to the fall. The loss of the Bellview jet in 2005 was never explained at
-all. Slack records were so common that most of the flights made under
-them landed safely. But they hid the faults that could have been caught,
-and after a crash they hid the reason.[^ch07-report][^ch06-report]
+Bad paper did not cause every crash. When ADC Flight 086 fell into the
+lagoon at Ejirin in 1996, the errors had been made in minutes by people
+who were qualified to be there. When an EAS Airlines jet fell on Kano in
+2002, the investigators did not link the disorder in its logbooks to the
+fall. The loss of Bellview Flight 210 in October 2005 was never
+explained at all. Slack records were so common that most of the flights
+made under them landed safely. But they hid the faults that could have
+been caught, and after a crash they hid the
+reason.[^ch07-report][^ch06-report]
 
 In 2007 the International Civil Aviation Organization, the United
 Nations agency that sets the rules for flying, compared the results of
 its audits in 53 countries with their accident rates. Where a country
 was weak at licensing, at inspection and at following up known dangers,
-the relationship with accidents was "very strong".[^fm-wp24] In 2020 two
-researchers published a study of 70 accident reports issued in Nigeria
-for the years 2009 to 2019. Maintenance had played a part in 11. The
-factors that contributed most were weak oversight by the operator and
-the regulator, poor inspection and failure to follow
-procedures.[^fm-mdpi]
+the relationship with accidents was "very strong".[^fm-wp24] In 2020
+Khadijah Abdullahi Habib and Cengiz Turkoglu published in the journal
+Aerospace a study of 70 accident reports issued in Nigeria for the years
+2009 to 2019. Maintenance had played a part in 11. The factors that
+contributed most were weak oversight by the operator and the regulator,
+poor inspection and failure to follow procedures.[^fm-mdpi]
 
 I find that hopeful, because these are things a country can mend.
-Nigeria has shown that some of it can be done. Its regulator won the
-highest American grade in 2010. The grade did not prevent the Dana crash
-21 months later, but no scheduled passenger airliner is known to have
-had a fatal accident in the country since.[^ch09-journey][^ch10-digest]
+Nigeria has shown that some of it can be done. Its regulator, the
+Nigerian Civil Aviation Authority, won the highest American safety grade
+in 2010. The grade did not prevent the crash of Dana Air flight 992 at
+Lagos on 3 June 2012, 21 months later, but no scheduled passenger
+airliner is known to have had a fatal accident in the country
+since.[^ch09-journey][^ch10-digest]
 
 None of this covers the armed forces. On 5 October 2026, while this book
-was being written, 25 people died in an air force transport at Igbokoda.
-I have found no full report on any Nigerian military crash that the
-public can read.[^ch10-reuters]
+was still unfinished, 25 people died when an air force ATR 42 transport
+crashed at Igbokoda in Ondo State. I have found no full report on any
+Nigerian military crash that the public can read.[^ch10-reuters]
 
 ## The toll
 
 The twelve accidents in the chart killed more than 1,400 people, by the
 lowest official or standard count for each. They are the ones told at
-length here and not a complete list. Sixty of them were pupils of one
-school, on their way home.[^ch08-sosreport] The figures are less solid
-than bars on a page make them look. At Kano in 2002 the official count
-may be too low, or the popular one too high, and Chapter 7 sets out the
-reasons for preferring the lower.[^ch07-report][^ch07-irin7] Nobody can
-say how many officers were on the aircraft at Ejigbo in 1992, because by
-more than one account there was no list.[^ch05-omoigui][^ch05-asn]
+length here and not a complete list. Sixty of them were pupils of Loyola
+Jesuit College in Abuja, who were on their way home for Christmas when
+Sosoliso Flight 1145 crashed at Port Harcourt in December
+2005.[^ch08-sosreport] The figures are less solid than bars on a page
+make them look. At Kano in 2002 the official count may be too low, or
+the popular one too high, and Chapter 7 sets out the reasons for
+preferring the lower.[^ch07-report][^ch07-irin7] Nobody can say how many
+officers were on the Hercules at Ejigbo in 1992, because by more than
+one account there was no list.[^ch05-omoigui][^ch05-asn]
 
 ![Twelve accidents told in this book and the people they killed, in the air and on the ground. Kano 2002 uses the official report, and the Red Cross counted 149. Ejigbo 1992 uses the figure in accident databases, and the government of the day said 163.](figures/fig-01-toll.png)
 
@@ -150,11 +167,12 @@ it safe, for readers who have never been told. Part One goes from the
 polo ground at Kano in 1925 to the slow failure of Nigeria Airways and
 the people it left unpaid. Part Two takes the great crashes in order,
 from Jeddah to Lagos, gives a chapter to the aircraft of the armed
-forces and the people who died in them, and ends by setting twelve
-accidents side by side. Part Three looks across them for what repeats,
-in the office of the regulator, in the accounts of the airlines, and in
-silence. Part Four goes to four other countries that faced the same
-problem and follows the attempts to build a new national airline.
+forces and the people who died in them, and ends with twelve accidents
+set side by side. Part Three looks across them for what repeats, in the
+office of the regulator, in the accounts of the airlines, and in
+silence. Part Four goes to South Korea, Indonesia, Ghana and Ethiopia,
+which faced the same problem, and follows the attempts to build a new
+national airline.
 
 # Before Takeoff. How an Aircraft Stays Up
 
@@ -188,23 +206,23 @@ qualified and that the record is true.
 Of the four forces that act on an aircraft in the air, two run along its
 path and two run up and down. The engines push it forwards, which is
 called thrust, and the air holds it back, which is called drag. Weight
-pulls it down and lift holds it up. When it is flying level at a steady
-speed, each pair is in balance.[^fm-phak5]
+pulls it down and lift holds it up. In level flight at a steady speed,
+each pair is in balance.[^fm-phak5]
 
 ![The four forces on an aircraft in level flight. When the speed and height are steady, lift balances weight and thrust balances drag.](figures/fig-11-forces.png)
 
 It is the wing, and not the engines, that makes the lift. A wing is
 shaped and tilted so that it turns the air downwards as it passes, and
 the air pushes back. The air moving over the curved top also speeds up,
-and its pressure falls.[^fm-phak4] What the engines do is keep the wing
-moving through the air. The faster it moves, the more lift it can
+and its pressure falls.[^fm-phak4] What the engines do is drive the wing
+through the air. The faster it moves, the more lift it can
 make.[^fm-phak5]
 
 Two things follow, and they come up again and again in this book. The
 first is that loss of speed is dangerous, and most dangerous when the
 aircraft is near the ground. The second is that an aircraft whose
-engines stop does not drop like a stone. It can glide, because by coming
-down it lets its own weight pull it along.[^fm-phak5] Height is
+engines stop does not drop like a stone. It can glide, because on the
+way down it is pulled along by its own weight.[^fm-phak5] Height is
 therefore a kind of reserve. A pilot who has plenty of it has time to
 think.
 
