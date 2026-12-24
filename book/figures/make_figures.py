@@ -386,42 +386,39 @@ def fig_sorting():
 
 # ---------------------------------------------------------------- figure 9
 def fig_successors():
-    """Four attempts at a flag carrier, and one unpaid debt."""
-    fig, ax = plt.subplots(figsize=(6.4, 3.5))
+    """National carrier attempts. Dates and sources are in chapter 16."""
+    fig, ax = plt.subplots(figsize=(6.4, 3.3))
     rows = [
-        (1958, 2003, "Nigeria Airways", ACCENT, 4.6),
-        (2001, 2003, "Nigeria Global  (announced, never flew)", DEEMPH, 3.6),
-        (2005, 2012, "Virgin Nigeria, then Air Nigeria", ACCENT, 2.8),
-        (2010, 2016, "Paper carriers  (never reached a runway)", DEEMPH, 2.0),
-        (2016, 2023, "Nigeria Air  (suspended)", DEEMPH, 1.2),
+        (1958, 2003.4, "Nigeria Airways, 1958 to 2003", ACCENT),
+        (2001, 2002.75, "Air Nigeria, blocked 2002, never flew", DEEMPH),
+        (2002.75, 2003.4, "Nigerian Global, rejected 2003, never flew", DEEMPH),
+        (2003.5, 2004.7, "Nigerian Eagle, 2003 to 2004, never flew", DEEMPH),
+        (2005.5, 2012.7, "Virgin Nigeria, later Air Nigeria, 2005 to 2012", ACCENT),
+        (2018.55, 2024.6, "Nigeria Air, 2018 to 2024, never flew", DEEMPH),
     ]
-    for x0, x1, name, colour, y in rows:
-        ax.add_patch(Rectangle((x0, y - 0.19), x1 - x0, 0.38, facecolor=colour,
-                               edgecolor=SURFACE, linewidth=1.2, zorder=3))
-        ax.text(x1 + 0.8, y, name, fontsize=7.9, color=INK, va="center")
-
-    # the unpaid gap
-    ax.add_patch(Rectangle((2004, 0.15), 14, 0.30, facecolor=ACCENT2,
-                           edgecolor=SURFACE, linewidth=1.2, zorder=3))
-    ax.text(2018.8, 0.30, "Severance owed to about five thousand\n"
-                          "former staff, unpaid for fourteen years",
-            fontsize=7.6, color=INK, va="center", linespacing=1.4)
-
-    ax.set_xlim(1955, 2044)
-    ax.set_ylim(-0.35, 5.4)
+    for k, (x0, x1, name, colour) in enumerate(rows):
+        y = len(rows) - k
+        ax.add_patch(Rectangle((x0, y - 0.22), max(x1 - x0, 0.7), 0.44, facecolor=colour,
+                               edgecolor=MUTED if colour == DEEMPH else SURFACE,
+                               linewidth=0.7, zorder=3))
+        left = x0 > 1990
+        ax.text(x0 - 0.8 if left else x1 + 0.8, y, name, fontsize=7.9, color=INK,
+                va="center", ha="right" if left else "left",
+                bbox=dict(facecolor=SURFACE, edgecolor="none", pad=1.2), zorder=2)
+    ax.set_xlim(1955, 2027)
+    ax.set_ylim(0.4, len(rows) + 0.6)
     ax.set_xticks([1960, 1980, 2000, 2020])
     ax.set_yticks([])
     ax.xaxis.grid(True, color=GRID, linewidth=0.8)
     ax.set_axisbelow(True)
-    for s in ("top", "right", "left"):
-        ax.spines[s].set_visible(False)
+    for sp in ("top", "right", "left"):
+        ax.spines[sp].set_visible(False)
     ax.tick_params(length=0)
-    ax.set_title("Four attempts at a flag carrier, and one unsettled debt",
-                 fontsize=9.5, color=INK, loc="left", pad=10)
+    ax.set_title("Blue flew. Grey never did.", fontsize=9.5, color=INK, loc="left", pad=10)
     finish(fig, "fig-09-successors")
 
 
-for f in (fig_toll, fig_cumulative, fig_coverage, fig_chain, fig_microburst,
-          fig_pyramid, fig_triangle, fig_sorting, fig_successors):
-    f()
-print("done")
+if __name__ == "__main__":
+    for f in (fig_toll, fig_microburst, fig_pyramid, fig_triangle, fig_sorting,
+              fig_successors):
+        f()

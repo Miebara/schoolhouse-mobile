@@ -287,7 +287,11 @@ told a coroner what had been discovered about the radar that night. It
 was working, he said. There was nobody on duty to look at
 it.[^ch06-ojikutu] A newspaper has given another version, that there
 were no radar controllers at weekends because there was no
-radar.[^ch06-bday] Chapter 8 returns to that flight.
+radar.[^ch06-bday] The official report on the crash gives a third
+version, that the radar was switched off for routine weekend
+maintenance.[^ch06-belrep] The three cannot all be right. They agree on
+the point that mattered, which is that nobody was watching. Chapter 8
+returns to that flight.
 
 The new system took over in Lagos in August 2009, and the old radar
 was kept as a reserve.[^ch06-pprune] President Goodluck Jonathan

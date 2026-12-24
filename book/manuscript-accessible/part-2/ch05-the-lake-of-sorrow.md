@@ -1,4 +1,4 @@
-# Chapter 5. The Lake of Sorrow
+# Chapter 5. The Swamp at Ejigbo
 
 At about eight in the evening of Saturday 26 September 1992 Lieutenant
 Colonel Kayode Are, an instructor at the Command and Staff College in

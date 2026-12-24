@@ -32,7 +32,9 @@ him again after about ten minutes, and got no answer.[^ch08-belreport]
 
 The controller could not look for the aircraft on a screen. The
 official report states in a single line that the radar at Lagos was
-switched off "for routine weekend maintenance".[^ch08-belreport]
+switched off "for routine weekend maintenance".[^ch08-belreport] That is the
+official version. It has been disputed. Chapter 6 sets out the two
+others, one from an expert at the inquest and one from a newspaper.
 
 This matters because of what was announced that night. Officials told
 reporters that the pilots had sent a distress call and that the
