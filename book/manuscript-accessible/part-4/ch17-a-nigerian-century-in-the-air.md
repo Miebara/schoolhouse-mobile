@@ -62,14 +62,14 @@ each aircraft broadcasts its own position.[^ch17-natca] The union of
 engineers who maintain the equipment sided with the agency and said the
 concerns raised by the controllers were "uncalled for".[^ch17-naae]
 
-By September no contract had been announced. ThisDay reported that the
-agency had settled on a Spanish supplier, and that some of its own staff
-believed the French system could have been upgraded for less. The same
-report described a landing system for very poor visibility, bought for
-Lagos and Abuja in 2019 at a cost of 7.58 billion naira so that the
-harmattan dust would stop closing the airports at Christmas. The lights
-and the uninterrupted power that it depends on were never provided, and
-it has not been used.[^ch17-ils]
+By September no contract had been announced, and I have found no report
+of one since. ThisDay reported that the agency had settled on a Spanish
+supplier, and that some of its own staff believed the French system
+could have been upgraded for less. The same report described a landing
+system for very poor visibility, bought for Lagos and Abuja in 2019 at a
+cost of 7.58 billion naira so that the harmattan dust would stop closing
+the airports at Christmas. The lights and the uninterrupted power that
+it depends on were never provided, and it has not been used.[^ch17-ils]
 
 ## The score
 
@@ -85,9 +85,8 @@ figure was read out in Abuja. It was 91.45 percent. The director
 general, Chris Najomo, noted that it had still to pass a further review
 inside the organization.[^ch17-icvm]
 
-It is a real achievement, won by tedious work, although what it measures
-is the laws, procedures, people and records that a government can show
-to a visitor.
+The mark was won by tedious work. What it measures is the laws,
+procedures, people and records that a government can show to a visitor.
 
 The inspectors behind the score are another matter. The trade press
 reported this year that the authority was desperately short of them,
@@ -107,8 +106,8 @@ were travelling inside the country.[^ch17-pax] The head of the same
 authority has given a different total of more than 18.8
 million.[^ch17-pax188] Because airports do the counting, a traveller
 from Lagos to Abuja can appear in the figures twice, once at each end.
-By one count the country had already reached 18.1 million in 2019 and
-has spent the years since getting back to it.[^ch17-stagnant]
+By one count the country had already reached 18.1 million in
+2019.[^ch17-stagnant]
 
 Set beside that the forecast for people. The United Nations estimates
 that Nigeria had 232.7 million inhabitants in 2024 and projects 359.2
@@ -121,22 +120,24 @@ Those who sell aircraft are more confident. Boeing expects passenger
 traffic in Africa to grow by nearly 6 percent a year until 2045 and the
 number of airliners to rise from 755 to 1,625. It says the continent
 will need 22,000 more pilots and 25,000 more technicians.[^ch17-boeing]
-Boeing has aircraft to sell. But if it is even half right, Nigeria will
+Boeing has aircraft to sell, but if it is even half right, Nigeria will
 need many more of the inspectors it cannot now recruit.
 
 ## The open sky
 
-Much of that growth may be carried by airlines from somewhere else.
+Much of that growth may be carried by airlines from somewhere else,
+although the traffic can run the other way. On 30 March 2024 Air Peace,
+a private Nigerian airline, began flying from Lagos to London
+Gatwick.[^ch17-gatwick]
 
 In 2018 the African Union launched the Single African Air Transport
 Market, usually called SAATM. The idea is that an African airline should
 be able to fly between any two African cities without a separate treaty
-for each route. It was a second attempt at a promise first made in 1999.
-By early 2026, 38 of the 55 member states had signed the commitment, but
-only 26 had signed the document that puts it into effect. Nigeria was
-among 18 that volunteered to go first, but Nigerian airlines complain of
-high fees and slow permits when they try to fly to their
-neighbours.[^ch17-saatm]
+for each route. By early 2026, 38 of the 55 member states had signed the
+commitment, but only 26 had signed the document that puts it into
+effect. Nigeria was among 18 that volunteered to go first, but Nigerian
+airlines complain of high fees and slow permits when they try to fly to
+their neighbours.[^ch17-saatm]
 
 The scale of the competition explains the unease in Lagos. Ethiopian
 Airlines alone carried 20.7 million passengers in the year to July
@@ -156,11 +157,11 @@ open," he added.[^ch17-lome] The 24 months end in June 2028.
 Half the country is almost missing from the cockpit. In 2015 there were
 reported to be 127 women among the 2,958 licensed pilots.[^ch17-w2015]
 In 2017 a document from the regulator showed 107 among 2,673 active
-pilots, or 4 percent, and no later count has been traced.[^ch17-w2017]
-The president of the Nigerian chapter of Women in Aviation
-International, Rejoice Ndudinachi, said in June 2026 that girls are held
-back by the price of training, by the lack of scholarships, by shift
-work and by the scarcity of women to learn from.[^ch17-wai]
+pilots, or 4 percent.[^ch17-w2017] The president of the Nigerian chapter
+of Women in Aviation International, Rejoice Ndudinachi, said in June
+2026 that girls are held back by the price of training, by the lack of
+scholarships, by shift work and by the scarcity of women to learn
+from.[^ch17-wai]
 
 The price keeps out young men as well. In the control rooms there has
 been some movement. The airspace agency says that about 40 new
@@ -215,8 +216,11 @@ At Port Harcourt in December 2005 an airliner of Sosoliso Airlines came
 down beside the runway and hit a concrete drain. It broke up and burned,
 and 108 people died. The report on that crash called the drain "badly
 located" and said that it "poses a real danger to
-aircraft".[^ch17-sosoliso] At Ilorin in 1987 the report on a burned
-DC-10 had blamed the solid supports of the approach lights.[^ch03-baaa]
+aircraft".[^ch17-sosoliso] Another airliner had met such a drain ten
+years before that. On 24 June 1995 a Tupolev of Harka Air landed long at
+Lagos in heavy rain, ran off the end and hit a concrete culvert 500
+metres beyond it, and 16 of the 80 people aboard were
+killed.[^ch17-harka]
 
 At Benin the fuselage held, and there was no fire. The fire service was
 already standing by because of the weather, and it came. The slide
@@ -236,10 +240,11 @@ It also lists what had been waiting at the airport that day. A radio
 beacon was out of service, and so was the rotating light that marks the
 field. The weather screen in the tower was dead. An unfinished building
 blocked the view of the controller to the very end of the runway where
-the aircraft came to grief. And there was the concrete.[^ch17-nsib]
+the aircraft ran off. And there was the concrete.[^ch17-nsib]
 
-At Muan in South Korea, 19 months before, a concrete structure in much
-the same place had cost 179 lives.[^ch17-muan]
+At Muan in South Korea, 19 months before, an airliner that had landed on
+its belly hit a concrete mound that carried a landing aid, and 179
+people died. The cause of that crash has not been settled.[^ch17-muan]
 
 More than twenty years separate the drain at Port Harcourt from the
 blocks at Benin. In that time Nigeria built a bureau that can read

@@ -1,4 +1,4 @@
-# PART I. THE ASCENT 1925 TO 1990
+# PART I. BEFORE THE CRASHES
 
 # Chapter 1. The Runways of Empire
 
@@ -178,7 +178,7 @@ the Board of Investigation, and this will be done as soon as
 possible".[^ch01-hansard]
 
 It was published within months.[^ch01-waac] Few of the crashes in the
-rest of this book were investigated so fast, or explained so openly.
+rest of this book were explained so openly.
 
 Openness did not mean that every warning was taken up. On 24 June 1956
 an Argonaut of the British Overseas Airways Corporation took off from
@@ -188,15 +188,11 @@ aircraft lost its speed and it came down among trees, killing 32 of the
 committee to study the danger of taking off and landing near
 thunderstorms. London answered that a great deal was known already and
 that "the real problem is to apply the known lessons".[^ch01-argonaut]
-Half a century later an airliner would take off into a storm at Abuja,
-and the Sultan of Sokoto would die in it.
 
 The answer in the Commons also showed what the system rested on. For
 eight years, Lennox-Boyd said, a surveyor of the British board had been
 employed in Lagos to make sure the aircraft were kept to the standards
-of the United Kingdom.[^ch01-hansard] The man who carried out the
-oversight, in other words, belonged to an institution in another
-country.
+of the United Kingdom.[^ch01-hansard]
 
 ## Five men go to Hamble
 
@@ -243,8 +239,8 @@ opened in 1951.[^ch01-decker] The airline carried tens of thousands of
 people a year. There was a working example of how to investigate a
 crash.
 
-What was missing was people in authority. Until the late 1950s, Decker
-found, no Nigerian had held any administrative or professional post in
+There were few people in authority. Until the late 1950s, Decker found,
+no Nigerian had held any administrative or professional post in
 aviation.[^ch01-decker] A federal flying school opened in Lagos in 1961
 with one instructor, who was British. Nineteen candidates took its
 aptitude test and seven passed.[^ch01-decker] Regulation belonged to a
@@ -252,8 +248,8 @@ department inside a ministry and would stay there until
 1990.[^ch01-ncaa] The British surveyor who had certified the fleet since
 the 1940s answered to London.[^ch01-hansard]
 
-What nobody had yet settled was who would keep all this up, and with
-what authority to refuse. On 1 May 1961 the government bought out its
-British partners and owned the airline outright.[^ch01-decker] The body
-that would have to tell that airline no was a department of the same
-government.[^ch01-ncaa]
+It was not yet settled who would keep all this up, and who would have
+the authority to ground an aircraft that was not fit. In 1961 the
+government bought out its British partners and owned the airline
+outright.[^ch01-decker] The body that would have to say no to that
+airline was a department of the same government.[^ch01-ncaa]

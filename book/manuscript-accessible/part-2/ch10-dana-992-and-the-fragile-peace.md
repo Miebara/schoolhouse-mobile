@@ -23,8 +23,7 @@ Something had already seemed odd on the ground. The captain had ordered
 that the rear passenger door was not to be used, and nobody learned why.
 Twice the staff in Abuja asked for permission to board the passengers,
 and twice they were refused, once by each pilot, because the crew was
-holding a meeting. What was said in it was never
-established.[^ch10-report]
+holding a meeting whose subject was never established.[^ch10-report]
 
 ## Twenty seven minutes
 
@@ -87,19 +86,19 @@ still about 18,000 pounds of fuel in the tanks. All 153 people on board
 died, and the report confirmed six deaths on the ground.[^ch10-report]
 
 Maria Okwulehie was the principal of a government girls school at Bwari,
-outside Abuja. Her husband, Paul, would spend the next years asking the
-state for an explanation.[^ch14-dailypost][^ch14-punchokw] Maimuna
-Anyene, who had just gone back from maternity leave to her job in
-Connecticut, was travelling with her husband and their four children,
-the youngest a few months old, to the wedding of her brother. Josephine
-and Jennifer Onita, sisters from Texas aged 23 and 28, had just been to
-a wedding in Abuja. A cousin who had grown up with Jennifer, an
-engineer, used to tell his friends that he knew a rocket
-scientist.[^ch10-cnnvictims] On the ground, seven families lost their
-homes, among them that of Daniel Omowunmi, a pastor whose house and
-furniture factory were destroyed. Four months later he was still living
-in his church, and the airline was saying that claims were being
-processed.[^ch10-tales]
+outside Abuja. Her husband, Paul Okwulehie, would become the chairman of
+the families and spend the next years asking the state for an
+explanation.[^ch14-dailypost][^ch14-punchokw] Maimuna Anyene, who had
+just gone back from maternity leave to her job in Connecticut, was
+travelling with her husband and their four children, the youngest a few
+months old, to the wedding of her brother. Josephine and Jennifer Onita,
+sisters from Texas aged 23 and 28, had just been to a wedding in Abuja.
+A cousin who had grown up with Jennifer, an engineer, used to tell his
+friends that he knew a rocket scientist.[^ch10-cnnvictims] On the
+ground, seven families lost their homes, among them that of Daniel
+Omowunmi, a pastor whose house and furniture factory were destroyed.
+Four months later he was still living in his church, and the airline was
+saying that claims were being processed.[^ch10-tales]
 
 Some of those on board did not die in the impact. The pathologists
 suspected carbon monoxide in 27 of the deaths, which would mean that
@@ -112,6 +111,14 @@ looting.[^ch10-report] The same crowd was also trying to help.
 Neighbours pulled a little girl from a damaged house, and a resident
 named Ajadi talked to a reporter while he was fetching water for the
 fire.[^ch13-sahara]
+
+The state teaching hospital in Lagos took samples from 323 relatives, in
+about 160 families, and sent them with those of the dead to a specialist
+company in Britain. By the end 148 people had been given a name with
+certainty and three bodies had not. The flight crew could not be
+identified at all, and the report does not explain why these numbers
+fall short of its own toll of 159. The list was put up on a wall for the
+families to read, and some were telephoned.[^ch13-dana]
 
 ## The paper behind the captain
 
@@ -158,17 +165,9 @@ passed.[^ch10-report]
 Why the engines failed was never proved. Thin tubes that carry fuel to
 the burners were found broken, bent or pinched in both of them, but the
 bureau was "unable to confirm" a leak or a blockage in
-either.[^ch10-report] The report names the loss of power as a cause and
-does not say what caused the loss of power.
-
-A year later there was a second case. On 6 October 2013 another Dana jet
-took off from Port Harcourt, lost its left engine and turned back. This
-time there had been no impact to confuse matters, and a fuel tube had
-snapped at the same place. The engine had been overhauled that April by
-the same company in Florida that had worked on both engines of flight
-992, by then under a new name. In December the regulator ordered that
-every engine the shop had handled be overhauled somewhere
-else.[^ch10-report] Chapter 12 follows the history of those tubes.
+either.[^ch10-report] Another Dana jet lost an engine at Port Harcourt
+sixteen months later, and Chapter 13 follows the history of the part
+they had in common.
 
 ## What the families were told
 
@@ -178,9 +177,10 @@ said that 95 families had received an advance of 30,000 dollars and
 eleven the full amount, out of 125 that had filed their claims. It
 blamed the rest on missing papers, rival claimants and
 lawsuits.[^ch10-bdcomp] At the memorial on the first anniversary Ben
-Ayene, who had lost six of his family, was asked if he was satisfied. "I
-have not received compensation," he said. Then he told the reporter not
-to blame the airline. "I blame the system."[^ch10-trustcomp]
+Anyene, who had lost Maimuna, her husband and their four children, was
+asked if he was satisfied. "I have not received compensation," he said.
+Then he told the reporter not to blame the airline. "I blame the
+system."[^ch10-trustcomp]
 
 The people on the ground had their own claims. Grace Adekunle, a widow,
 owned a house on Popoola Street that the crash had damaged, and for a
@@ -201,10 +201,6 @@ his brother, whose wife was already dead, and the two children had gone
 to the village to be brought up by their grandparents. The spokesman of
 the airline did not comment, despite several calls.[^ch10-point]
 
-The politicians did not wait for the engineers, and in March 2013, nine
-months after the crash, the head of the regulator was
-dismissed.[^ch10-pmnews]
-
 The airline was stopped and started several times. Its licence was
 suspended two days after the crash and restored three months later, and
 it flew again in January 2013.[^ch10-timeline] It was grounded that
@@ -218,111 +214,9 @@ minister ordered a suspension the next day.[^ch10-sanctions] As of late
 
 A memorial garden stands on the ground where the aircraft fell. In June
 2015 a reporter found the woman who lives on the other side of its wall,
-a widow known in the street as Alhaja Ojasope. After the crash her
-children had been afraid to stay, and had told her to come away with
-them. She refused, and lived there alone for nine months until they came
-home. The man who kept the garden had complained of not being paid, she
-said, and had stopped cutting the grass. People told stories of ghosts
-and of voices at night. "That is a lie," she said.[^ch10-ojasope]
-
-## The funeral flight
-
-Three days before the Port Harcourt engine failure, on 3 October 2013, a
-small charter aircraft of Associated Airlines lined up in Lagos with 20
-people on board. It was carrying the body of Olusegun Agagu, a former
-governor of Ondo State, home to be buried.[^ch10-guardian]
-
-A gauge for the left engine was stuck, and the crew knew it. The captain
-was out of date on his simulator training, and the two pilots had agreed
-in advance to ignore the warning about the flaps if it came. As the
-takeoff began a recorded voice gave that warning, and then another, that
-the system which protects against a failed engine was not armed. The
-gauge for the right propeller showed about half the proper speed. "We
-are not getting it," the first officer said, and asked if they should
-stop. "No," said the captain, and told him to go on.[^ch10-assoc]
-
-The aircraft was lifted off at about 95 knots, before its decision
-speed. It rose to 118 feet, stalled and fell into the Joint Users
-Hydrant Installation beside the airport, killing sixteen people. Four
-lived. The report blamed the decision to go on and an unexplained fault
-in the right propeller. It also named the early liftoff, poor company
-culture and "inadequate regulatory oversight".[^ch10-assoc]
-
-## What has not happened since
-
-As far as the surveys show, no scheduled passenger airliner has had a
-fatal accident in Nigeria since flight 992, more than fourteen years
-ago.[^ch10-digest]
-
-World Bank figures, which depend on what airlines report, put the
-passengers carried by Nigerian airlines from 2013 to 2023 at about 55
-million, on about 687,000 flights.[^ch10-wbpsgr][^ch10-wbdprt] In the
-decade to 2007 scheduled flying in Africa had between four and five
-fatal accidents for every million departures.[^fm-wp24] At that rate so
-much flying would have brought about three. None came. That is unlikely
-to be luck alone, and yet these were years when ministers were still
-removing the people who ran the regulator. I cannot fully explain it.
-
-The helicopters have a worse story. In August 2015 one belonging to
-Bristow fell into the lagoon at Lagos after a worn part of its controls
-came apart, and six of the twelve on board died.[^ch10-bristow] In
-August 2020 a small one ran out of fuel over Lagos and crashed in the
-Opebi district, killing the three people in it.[^ch10-quorum] In October
-2024 one run by Eastwind Aviation, on its way to an oil platform with
-eight people, flew into the sea in worsening weather when its crew lost
-their sense of which way was up. All eight died.[^ch10-eastwind]
-
-The report on the last of these found that the law required a flight
-data recorder and that the helicopter had none. A test report sent to
-the regulator had described the recorders as working, but it dated from
-the time of an earlier owner. Pilots, the bureau also found, were
-discouraged from writing defects in the technical log themselves, and
-told the engineers, who made the entries. The manager said this was
-because some entries by pilots could not be read. The bureau called the
-practice unsafe and against the regulations.[^ch10-eastwind]
-
-## The soldiers
-
-The aircraft of the armed forces have a record of their own. On 15
-December 2012 a Navy helicopter crashed in Bayelsa State with the
-governor of Kaduna, Patrick Yakowa, and General Owoye Azazi, who had
-once searched for the Hercules at Ejigbo. Two aides, Dauda Tsoho and
-Mohammed Kamal, and the pilots, Muritala Mohammed Daba and Adeyemi
-Sowole, died with them. The president ordered an
-investigation.[^ch10-yakowa] In February 2021 an air force King Air
-turned back to Abuja after reporting engine failure and crashed near the
-airport, killing all seven on board.[^ch10-npr] Three months later
-another came down in bad weather at Kaduna with the head of the army,
-Lieutenant General Ibrahim Attahiru, and ten others. None
-survived.[^ch10-kaduna] In August 2023 a helicopter sent to bring out
-soldiers from an ambush in Niger State crashed with seven wounded men,
-four crew and fourteen of the dead. The military counted all eleven of
-the living among its losses.[^ch10-chukuba]
-
-On the morning of Monday 5 October 2026 an air force ATR 42 left Benin
-City for Lagos. Controllers lost contact with it at 9.13. It had gone
-into a swamp near the naval base at Igbokoda, in Ondo State. The
-aviation minister said that 32 people had been on board. The air force
-corrected the number the next day to 25, five crew and twenty
-passengers.[^ch10-reuters] Six of them were civilians. All were dead,
-and it was the worst air accident in Nigeria since flight
-992.[^ch10-digest]
-
-That same day the civilian investigators explained why they were not on
-their way. The bureau "does not investigate military accidents unless
-formally invited", it said, and it offered its laboratory.[^ch10-cannot]
-That is the law. Section 42 of the Act of 2022 that created the present
-bureau says that it "shall not investigate any transportation
-occurrences relating to any military carrier without a written request"
-from the armed forces.[^ch10-s42] That in itself is not unusual. The
-international convention on civil aviation does not cover state aircraft
-either.[^ch10-chicago] What the families of the dead lack is any
-published account at all.
-
-The air force set up a board of its own, which included people from the
-bureau and from the regulator.[^ch10-board] Sonar teams searched the
-swamp, and an amphibious excavator was brought
-in.[^ch10-digest][^ch10-wiki] On 6 November the cockpit voice recorder
-was found, intact.[^ch10-recorder] On 26 November, at the memorial
-service in Abuja, the head of the air force promised the families an
-investigation that would be thorough and impartial.[^ch10-memorial]
+a widow whom her neighbours called Alhaja. After the crash her children
+had been afraid to stay, and had told her to come away with them. She
+refused, and lived there alone for nine months until they came home. The
+man who kept the garden had complained of not being paid, she said, and
+had stopped cutting the grass. People told stories of ghosts and of
+voices at night. "That is a lie," she said.[^ch10-ojasope]

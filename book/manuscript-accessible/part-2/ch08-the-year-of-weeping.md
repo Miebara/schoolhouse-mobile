@@ -183,6 +183,24 @@ The DC-9 that carried them, with 110 people aboard, was 32 years old.
 Its papers were in order, and the report found that it had been
 maintained on schedule and was airworthy that day.[^ch08-sosreport]
 
+A pilot can come most of the way down without seeing anything. Two radio
+beams rise from the airport. One keeps the aircraft in line with the
+runway and the other brings it down a gentle slope, usually of about
+three degrees, which is roughly 300 feet for every nautical mile. But
+for an ordinary approach the beams do not take it all the way to the
+ground. For each runway there is a published height at which the crew
+must be able to see the runway or its lights. If they cannot, they must
+give up the landing and climb.[^ch08-iph]
+
+The height is fixed beforehand because it is not a matter of opinion.
+Above it the path for climbing away has been checked for hills, masts
+and buildings. Below it nobody promises that the way is
+clear.[^ch08-iph] It also spares the pilots an argument. A crew who have
+come so far, with passengers waiting to be home, will always be tempted
+to go a little lower and look again.
+
+![A landing in poor visibility. At the published height the crew must see the runway or climb away. The drawing is general and is not to scale.](figures/fig-13-approach.png)
+
 What follows comes from the official report. At 1.42 in the afternoon
 the approach controller at Port Harcourt read the crew what he called
 the 12.30 weather, which was in fact the noon weather. The real 12.30
@@ -202,24 +220,6 @@ runway said it had become dark and that the approach lights were not on.
 As the aircraft passed over him, unsteady, he heard the engines
 rise.[^ch08-sosreport]
 
-A pilot can come most of the way down without seeing anything. Two radio
-beams rise from the airport. One keeps the aircraft in line with the
-runway and the other brings it down a gentle slope, usually of about
-three degrees, which is roughly 300 feet for every nautical mile. But
-for an ordinary approach the beams do not take it all the way to the
-ground. For each runway there is a published height at which the crew
-must be able to see the runway or its lights. If they cannot, they must
-give up the landing and climb.[^ch08-iph]
-
-The height is fixed beforehand because it is not a matter of opinion.
-Above it the path for climbing away has been checked for hills, masts
-and buildings. Below it nobody promises that the way is
-clear.[^ch08-iph] It also spares the pilots an argument. A crew who have
-come so far, with passengers waiting to be home, will always be tempted
-to go a little lower and look again.
-
-![A landing in poor visibility. At the published height the crew must see the runway or climb away. The drawing is general and is not to scale.](figures/fig-13-approach.png)
-
 At 307 feet above sea level the crew had to see the runway or climb
 away. The recorder shows the aircraft going through 307 feet and
 levelling off at about 204, which is 117 feet above the ground, where it
@@ -236,9 +236,9 @@ impact.[^ch08-trust]
 
 ## The culvert
 
-It came down at 2.08 on the grass 70 metres to the left of the runway.
-Sixty metres further on, the tail struck a concrete drain that stood
-exposed in the ground. One engine tore off and lodged there. The
+The DC-9 came down at 2.08 on the grass 70 metres to the left of the
+runway. Sixty metres further on, the tail struck a concrete drain that
+stood exposed in the ground. One engine tore off and lodged there. The
 aircraft broke apart and burned along a trail more than a kilometre
 long. The report said the drain was badly placed and a real danger to
 anything landing there, and listed it as a contributory
@@ -248,6 +248,12 @@ Families who had come to collect their children were watching. "We
 watched it happen. It was terrible. We just watched our children burning
 without being able to help," said Ngozi Ugochukwu, whose son was
 13.[^ch08-bbcshake]
+
+Bodies lay on the grass outside one hospital, and relatives walked past
+them with companions holding them up. One mother found what she believed
+was her only child, a girl of sixteen. By Monday another family had
+claimed the same body, and I have not been able to find out how it was
+settled.[^ch13-nbc]
 
 Rescuers brought out seven people alive and 103 bodies, and five of the
 seven died in hospital.[^ch08-sosreport] Of the 108 dead, sixty were
@@ -260,18 +266,18 @@ power that day. Officials of the airports authority said the fault had
 been repaired an hour before the crash, but controllers and firemen both
 said the runway lights were off. That was normal at Port Harcourt, where
 they were kept off by day to save the cost of running generators, unless
-a pilot or a controller asked for them. No notice had been issued to
-warn pilots of the practice, and in the failing light nobody
-asked.[^ch08-sosreport]
+a pilot asked for them or a controller saw the weather getting worse. No
+notice had been issued to warn pilots of the practice, and in the
+failing light they stayed off.[^ch08-sosreport]
 
 On the fire service the evidence conflicts. The report says it reached
 the scene in about one minute, which it calls reasonable. The
 international standard asks for no more than three. The report says the
 crews were then hampered by strong wind, by the spread of the fire and
-by "inadequate resources". The airport claimed category 8 cover, but it
-had no proper ambulance, no rapid intervention vehicle and too few
-trained people, and its emergency plan had not been tested for a very
-long time.[^ch08-sosreport][^ch13-doc9137]
+by "inadequate resources". The airport had no proper ambulance, no rapid
+intervention vehicle and too few trained people, and its emergency plan
+had not been tested for a very long
+time.[^ch08-sosreport][^ch13-doc9137]
 
 The American consulate in Lagos gave a different account. It cabled
 Washington the next day that of four fire trucks at the airport "only
@@ -290,8 +296,9 @@ of it alive, which seems to me reason enough to have asked harder.
 As for the cause, the official finding was the decision of the crew to
 continue below the minimum height without sight of the runway. The
 contributing factors were the late and mishandled climb, the weather and
-the unlit runway. The report also noted that Sosoliso had never trained
-its pilots to recognise or escape a sudden change of wind near the
+the drain. The report added that the unlit runway may have made it
+harder to see, and it noted that Sosoliso had never trained its pilots
+to recognise or escape a sudden change of wind near the
 ground.[^ch08-sosreport]
 
 ## The mothers
@@ -341,6 +348,28 @@ gave land and money for a second Jesuit school at Port Harcourt, at the
 request of the families there, and it took its first pupils in October
 2013.[^ch08-jmc] Some of the parents went on paying school fees, for
 children in need, in place of the ones they had lost.[^ch08-tears]
+
+## The bed at the end of the road
+
+One of the seven people brought out alive was a doctor, Priscillia
+Alaigba. On the Monday she lay in intensive care at the University of
+Port Harcourt Teaching Hospital. "If she survives the next two weeks I
+think the battle has been won," the head of the hospital, Uriah Etawo,
+told a reporter.[^ch13-nbc] She did not.[^ch13-wiki]
+
+Okwuchi was first treated in a clinic run by the oil company Shell, and
+then flown to Johannesburg, where she spent seven months in
+hospital.[^ch13-trustkechi][^ch13-cnnkechi] In 2007 her family moved to
+Texas, to be near a charity hospital for burned
+children.[^ch13-cnnkechi] When a Nigerian newspaper asked how they had
+paid, she said that they had not paid for any of it, "because we have
+been blessed through the sheer generosity of others".[^ch13-trustkechi]
+
+It took an oil company, a South African hospital and an American charity
+to save her. A review of burn care published by two Nigerian surgeons in
+2010 suggests why. Until recently, it said, many Nigerian hospitals had
+no dedicated burn unit, and most patients had to pay for their own
+care.[^ch13-burns]
 
 ## The hand across the aisle
 

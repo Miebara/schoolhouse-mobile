@@ -111,7 +111,16 @@ called one aircraft by the wrong number, called again, and got no
 answer. The pilot of the Kabo flight broke in to complain that the
 traffic was being muddled, and wanted to know how the crews could be
 sure that the right people were being given the right
-clearance.[^ch06-report] Nobody had time to answer the question.
+clearance.[^ch06-report]
+
+One more thing about wings matters here. A steep turn is harder on a
+wing than it looks. When an aircraft leans over, part of its lift is
+spent on pulling it round, and the wing has to make more to hold the
+aircraft up. In a level turn with the wings at 60 degrees it must carry
+twice the weight of the aircraft. At 80 degrees it must carry nearly six
+times the weight. The more it has to carry, the faster it must fly to
+avoid a stall.[^fm-phak5] So a jet can stall at a speed that would be
+ample in straight flight.
 
 ## Seventy one seconds
 
@@ -154,8 +163,8 @@ climb.[^ch06-report] A system of this kind can only tell a crew to go up
 or down, and has no way to tell them to turn.[^ch06-skybrary] In that
 second the 727 was in a turn, and the turn was getting steeper.
 
-Between the moment the flight was found on the radar and those last
-words from Sama on the radio, 71 seconds had passed.[^ch06-report]
+Sama spoke for the last time at 5.03 and 8 seconds, 71 seconds after the
+flight was found on the radar.[^ch06-report]
 
 The data recorder shows how fast the rest went. For the first ten
 seconds or so the turn was steady. Then the wings were at 43 degrees,
@@ -163,18 +172,10 @@ and stayed there for about ten seconds. Then 65 degrees, then 68, then
 past 83, almost on edge. The panel concluded that it stalled at high
 speed and rolled over with its nose down.[^ch06-report]
 
-A steep turn is harder on a wing than it looks. When an aircraft leans
-over, part of its lift is spent on pulling it round, and the wing has to
-make more to hold the aircraft up. In a level turn with the wings at 60
-degrees it must carry twice the weight of the aircraft. At 80 degrees it
-must carry nearly six times the weight. The more it has to carry, the
-faster it must fly to avoid a stall.[^fm-phak5] So a jet can stall at a
-speed that would be ample in straight flight.
-
-It passed 490 knots. It pulled a load of 8.4 times the force of gravity
-on a frame with a limit of 2.5, enough to damage it before it reached
-the water. The wings were coming level and the load was easing. The
-panel thought that the crew had been recovering and had run out of
+The 727 passed 490 knots. It pulled a load of 8.4 times the force of
+gravity on a frame with a limit of 2.5, enough to damage it before it
+reached the water. The wings were coming level and the load was easing.
+The panel thought that the crew had been recovering and had run out of
 height. The tape ends at 5.03 and 40 seconds.[^ch06-report]
 
 The weather was not to blame. The official report for the hour gave a
@@ -242,19 +243,13 @@ the moment that mattered. The controller himself described how the label
 of Flight 086 dropped off his screen as the two aircraft
 crossed.[^ch06-report]
 
-What had failed was everything around it. A flight had been handed over
-too soon, two desks did not talk, a weather report ran through the
-radio, pilots could not be relied on to say where they were, and a
-service that had stopped retraining its controllers left one of them to
-decide in seconds.
-
 ## Negligent in the extreme
 
 The magazine Flight International printed the main findings in May
-1997.[^ch06-flight] In Nigeria the report itself stayed out of sight,
-and the affair ended up in court. The airline had been grounded after
-the crash, although Ukim says that the checks found nothing wrong with
-its aircraft, and it lost the money it had put down on five
+1997.[^ch06-flight] In Nigeria the report itself stayed out of sight for
+years, and the affair ended up in court. The airline had been grounded
+after the crash, although Ukim says that the checks found nothing wrong
+with its aircraft, and it lost the money it had put down on five
 more.[^ch06-ukim][^ch06-randle] Ukim, who spoke for the airline, has
 also alleged that officials tried to hide what had happened, and that
 the details of the controller on duty were removed from the

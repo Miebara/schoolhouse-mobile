@@ -29,12 +29,12 @@ off, and the tower gave it.[^ch09-report]
 
 Windshear is a wind that changes speed or direction over a very short
 distance. The most violent kind comes from under a storm, where a column
-of air falls to the ground and spreads out in every direction. An
-aircraft that takes off into it meets the wind from ahead first. The
-speed rises and all seems well. Then it is in the falling air, and then
-the same wind is behind it. Speed drops away and lift goes with it, at
-the one moment when there is no height to trade for
-either.[^ch09-shear][^ch09-phak12]
+of air falls to the ground and spreads out in every direction. Pilots
+call it a microburst. An aircraft that takes off into it meets the wind
+from ahead first. The speed rises and all seems well. Then it is in the
+falling air, and then the same wind is behind it. Speed drops away and
+lift goes with it, at the one moment when there is no height to trade
+for either.[^ch09-shear][^ch09-phak12]
 
 ![A general diagram of the windshear trap. Speed rises first, then collapses. The official report on flight 053 records a headwind that shifted to a tailwind just after liftoff.](figures/fig-05-microburst.png)
 
@@ -175,28 +175,6 @@ investigators wrote, the decision to go "rested with the
 captain".[^ch09-report] On Thursday, four days after the crash, the
 minister was moved, and exchanged jobs with the minister of culture,
 Femi Fani-Kayode.[^ch09-sacked]
-
-## The other aircraft
-
-Another crash that season had already killed men close to the centre of
-the state. On 17 September 2006 an air force Dornier left Abuja with
-eighteen people, most of them senior army officers, bound for a retreat
-at Obudu. It descended through low cloud and struck a hill in Benue
-State.[^ch09-dornier] The BBC reported the next day that ten generals
-were dead, eight major generals and two brigadiers, along with two other
-officers.[^ch09-generals] The final toll was thirteen.[^ch09-dornier]
-
-President Obasanjo ordered an investigation.[^ch09-generals] An
-independent archive of accidents lists the cause as a descent begun too
-early, below the safe height.[^ch09-dornier] A Nigerian survey in 2026
-said that no official cause had ever been published.[^ch09-digest]
-
-A boy of 13 named Detimbir Chia had been working on a farm near the
-hill. He ran to the wreck, borrowed the mobile phone of a surviving
-officer and called his father. Five people were brought down alive, and
-one of them, an officer named Nuhu Angbazo, later paid for the schooling
-of the boy. Chia is now a captain in the army. In April 2026 Angbazo
-stood beside him at his wedding.[^ch09-chia]
 
 ## The empty page
 

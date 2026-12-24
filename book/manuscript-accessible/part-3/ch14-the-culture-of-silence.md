@@ -1,16 +1,15 @@
 # Chapter 14. The Culture of Silence
 
 The boy was eight and the girl was five, and they did not know why they
-were there. Their mother, Esther Ekene, a civil servant, had brought
-them to a village in Ogun State called Lisa. It was 22 October 2010.
-Five years earlier to the day their father, Andrew Uwandi Ekene, had
-died there, when a Bellview Airlines jet fell out of the night with 117
-people aboard. She had been afraid of how they would take it, and had
-put it off for all of those five years. At the crash site her elder
-sister told them for her. She gave this account to a Nigerian newspaper
-in 2015.[^ch14-ekene]
+were there. Their mother, a civil servant, had brought them to a village
+in Ogun State called Lisa. It was 22 October 2010. Five years earlier
+their father, Andrew Uwandi Ekene, had died there, when a Bellview
+Airlines jet fell out of the night with 117 people aboard. She had been
+afraid of how they would take it, and had put it off all that time. At
+the crash site her elder sister told them for her. She gave this account
+to a Nigerian newspaper in 2015.[^ch14-ekene]
 
-On the day the Ekene children were told that their father was dead, the
+On the day the children were told that their father was dead, the
 official report on how he died had been finished for about twenty
 months. It was not published until February
 2013.[^ch14-avherald][^ch14-africanmanager]
@@ -92,7 +91,10 @@ bureau sent its reports to the minister, and the minister sent them to
 the president. The minister herself, Stella Oduah, said that they would
 come out "when we get the proper approval to release to the
 public".[^ch14-sundaypunch] So a finding about why people had died was a
-paper addressed to the head of state, to be released if he chose.
+paper addressed to the head of state, to be released if he chose. Days
+later another man, Captain Yusuf Lawal, was quoted as head of the same
+bureau. He told the National Assembly that the two investigations were
+not finished.[^ch08-notready]
 
 Eight months later the bureau released a batch of old reports. One
 account counted eight and another more than
@@ -132,31 +134,14 @@ than four years after the accident", the letter said. The families could
 not finish their claims for compensation without the report. By the
 middle of October nobody had replied.[^ch14-punch26][^ch14-guardian2016]
 
-The bureau published on 13 March 2017. Its new head, Akin Olateru, said
-that it had taken so long because there was no money. For the year the
-bureau had been given 16 million naira to investigate crashes, about
-52,000 dollars. That was less than one naira in every hundred it had to
-spend.[^ch14-premium][^ch14-guardian2017][^ch03-wbfx]
+The bureau published on 13 March 2017. Its head by then was Akin
+Olateru, who said that it had taken so long because there was no money.
+For the year the bureau had been given 16 million naira to investigate
+crashes, about 52,000 dollars. That was less than one naira in every
+hundred it had to spend.[^ch14-premium][^ch14-guardian2017][^ch03-wbfx]
 
-## Uniforms
-
-For the armed forces even that much does not apply. No report on the
-Hercules at Ejigbo has been published, although the president of the day
-has since written that there were two investigations.[^ch05-ibb]
-
-After the crash at Kaduna that killed General Attahiru in May 2021, the
-air force asked the civilian bureau to help. The bureau sent it an
-interim report within months, with 27 findings and eight
-recommendations. They were not published. In May 2022 Olateru said that
-he had stopped. "We are unable to continue with the investigation to the
-final stage because we have not been given most information we
-required," he said. He was still waiting for the air force to make the
-first report public.[^ch14-guardiannaf][^ch14-punchnaf] I have found no
-public reply from the air force.
-
-After Igbokoda the Senate called for the findings of the military board
-to be published. In the reports I have seen, no date is
-given.[^ch14-airside]
+For the armed forces even that much does not apply, as Chapter 11 has
+shown.
 
 ## A request in writing
 
@@ -172,49 +157,6 @@ had said, ten months before, that the purchase was not in the
 budget.[^ch14-voicecars] The difference may lie in the question. The
 budget held a sum for vehicles, and the House had found that this
 purchase went beyond it.
-
-## Those who spoke
-
-On 4 June 2012, the day after the Dana crash, a public letter began to
-circulate from John Nnorom, who had been finance director of another
-airline, Air Nigeria, until that April. Its aircraft were not being
-maintained, he wrote, and its engineers had struck because they were
-told to sign for aircraft that were not fit to fly. He also wrote that
-money lent by the government for the airline had gone
-elsewhere.[^ch14-nnorom]
-
-The airline said that he had been dismissed, that he was facing trial
-for theft, and that he knew nothing about the maintenance of
-aircraft.[^ch14-ynaija] He said that he had resigned, and in 2013 the
-police withdrew the charge, and a magistrate struck out the case and
-discharged and acquitted him.[^ch14-nnoromfree]
-
-Nine days after his letter the regulator stopped the airline from flying
-while it checked the aircraft.[^ch14-foxair] Its own letter to the
-airline, as published by SaharaReporters, said that what had made it act
-was a text message from someone inside, listing unpaid bills and ending
-with the words "Pls help if you can."[^ch14-sahara]
-
-The money was argued over for years. The House of Representatives said
-that 35.5 billion naira of public money lent to the airline had been
-diverted.[^ch12-voicereps] Jimoh Ibrahim, the former chairman, told a
-Senate committee in 2016 that neither he nor the airline had taken the
-loan. A lawyer for the bank said that the airline had applied for it,
-and that the money had been used to refinance what the airline already
-owed.[^ch14-ubapunch] ThisDay reported that the committee cleared
-Ibrahim of diversion. Its co-chairman said that the money had not
-reached any airline and had stayed with the banks.[^ch14-cleared] No
-court ruling on the dispute has been traced.
-
-The Dana report explains why there are not more warnings. Former pilots
-of the airline told the investigators that defects were left out of the
-technical log. The investigators confirmed some of what they said. Then
-they pointed out that the pilots had taken part in it, and had told
-nobody at the time.[^ch14-dana] In April 2018, at the end of the report
-on Associated Airlines, the bureau asked the regulator for a
-confidential system through which people could speak.[^ch14-blueprint]
-The Civil Aviation Act of 2022 orders the regulator to run one, without
-punishment, and to protect the identity of those who use it.[^ch14-caa]
 
 ## Published at once
 
@@ -242,6 +184,59 @@ work.[^ch14-radio]
 
 One of the five reports concerned an Air Peace Boeing 737 that lost an
 engine soon after leaving Owerri in November 2021. All 101 people aboard
-landed safely at Port Harcourt.[^ch14-nsib227] The report on it had
-taken five years. The law says that a finished report must be published
-at once, but it does not say when an investigation must be finished.
+landed safely at Port Harcourt.[^ch14-nsib227] That is what training is
+for, and the crew deserve the credit. The report on it had taken five
+years. The law says that a finished report must be published at once,
+but it does not say when an investigation must be finished.
+
+## Those who spoke
+
+Some of the silence comes before the crash. Former pilots of Dana told
+the investigators that defects were left out of the technical log. The
+investigators confirmed some of what they said. Then they pointed out
+that the pilots had taken part in it, and had told nobody at the
+time.[^ch14-dana]
+
+Twelve years later the bureau met the habit again, at the company whose
+helicopter flew into the sea off Bonny in October 2024. Pilots there
+were discouraged from writing defects in the log themselves. They told
+the engineers, who made the entries. The manager said this was because
+some entries by pilots could not be read, and the bureau called the
+practice unsafe. It also found that the helicopter had no flight data
+recorder, although the law required one. A test report sent to the
+regulator had described the recorders as working, but it dated from the
+time of an earlier owner.[^ch10-eastwind]
+
+In April 2018, at the end of the report on Associated Airlines, the
+bureau asked the regulator for a confidential system through which
+people could speak.[^ch14-blueprint] The Civil Aviation Act of 2022
+orders the regulator to run one, without punishment, and to protect the
+identity of those who use it.[^ch14-caa]
+
+One man had not waited for it. On 4 June 2012, the day after the Dana
+crash, a public letter began to circulate from John Nnorom, who had been
+finance director of another airline, Air Nigeria, until that April. Its
+aircraft were not being maintained, he wrote, and its engineers had
+struck because they were told to sign for aircraft that were not fit to
+fly. He also wrote that money lent by the government for the airline had
+gone elsewhere.[^ch14-nnorom]
+
+The airline said that he had been dismissed, that he was facing trial
+for theft, and that he knew nothing about the maintenance of
+aircraft.[^ch14-ynaija] He said that he had resigned, and in 2013 the
+police withdrew the charge, and a magistrate struck out the case and
+discharged and acquitted him.[^ch14-nnoromfree]
+
+On the money, the House of Representatives said that 35.5 billion naira
+of public funds lent to the airline had been diverted.[^ch12-voicereps]
+Jimoh Ibrahim, the former chairman, told a Senate committee in 2016 that
+neither he nor the airline had taken the loan,[^ch14-ubapunch] and
+ThisDay reported that the committee cleared him of
+diversion.[^ch14-cleared] No court ruling on the dispute has been
+traced.
+
+Nine days after the letter the regulator stopped the airline from flying
+while it checked the aircraft.[^ch14-foxair] Its own letter to the
+airline, as published by SaharaReporters, said that what had made it act
+was a text message from someone inside, listing unpaid bills. It ended
+with the words "Pls help if you can."[^ch14-sahara]

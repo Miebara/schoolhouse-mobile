@@ -2,22 +2,17 @@
 
 # Chapter 15. Lessons from Elsewhere
 
-Jin Nyum, the deputy prime minister of South Korea, went on a radio talk
-show in the summer of 2001. "It was a bit late, but we did as much as we
-could," he said of the effort to satisfy the
-inspectors.[^ch15-reuterskorea] They were American inspectors, and they
-had not been satisfied. On the afternoon of 17 August 2001 the Federal
-Aviation Administration in Washington put out a news release which said
-that his country "does not comply with international safety standards".
-It had been moved from Category 1 to Category 2, the grade the Americans
-give when they conclude that a government does not properly supervise
-its own airlines.[^ch15-faakorea]
+On the afternoon of 17 August 2001 the Federal Aviation Administration
+in Washington put out a news release about South Korea. The country, it
+said, "does not comply with international safety standards". It had been
+moved from Category 1 to Category 2, the grade the Americans give when
+they conclude that a government does not properly supervise its own
+airlines.[^ch15-faakorea]
 
-Seoul already knew, and Prime Minister Lee Han-dong had called an
-emergency meeting with his foreign and transport ministers. The country
-was less than a year from hosting the football World Cup with Japan, and
-its two big airlines expected to lose 180.5 million dollars a year
-between them.[^ch15-reuterskorea]
+Prime Minister Lee Han-dong called an emergency meeting with his foreign
+and transport ministers. The country was less than a year from hosting
+the football World Cup with Japan, and its two big airlines expected to
+lose 180.5 million dollars a year between them.[^ch15-reuterskorea]
 
 The new grade lasted 111 days. On the evening of 6 December 2001 the
 agency announced that South Korea was back in Category 1.[^ch15-upi]
@@ -27,9 +22,9 @@ in August 2010 and dropped from the list in September 2022, because, its
 regulator says, no Nigerian airline had flown to the United States under
 the required conditions in the two years before.[^ch15-ncaadelist] In
 July 2026 its officials met the Americans in Cairo and said that the
-country was ready to be assessed again.[^ch16-cat1] Four other
-countries, three of them judged from outside, show what can be done
-next, though none of the four is a simple success.
+country was ready to be assessed again.[^ch16-cat1] Four other countries
+have faced the same judgment or the same problem. None is a simple
+success.
 
 ## Korea, and the partner that walked away
 
@@ -67,9 +62,6 @@ the training and checking of its pilots to an outside company,
 FlightSafety Boeing, whose instructors would test every crew every six
 months.[^ch15-reforms]
 
-A captain at Korean Air would now be examined by somebody who did not
-work for Korean Air.
-
 The state was slower than the airline. When American inspectors visited
 in May 2001 they found unskilled technical staff, weak rules and a lack
 of objectivity in the investigation of crashes.[^ch15-reuterskorea] The
@@ -84,25 +76,27 @@ This is commonly told as a story about Korean culture, and about junior
 pilots too respectful to contradict their elders. The official finding
 on Guam does say that two men in the cockpit failed to challenge a
 third.[^ch15-ntsb] But nobody changed the culture of a nation between
-August and December. What had changed was a training contract, a set of
-rules, a staff of inspectors and the price of failure. I find that more
-encouraging than the cultural story, because those are things that can
-be bought.
+August and December. The things that changed were a training contract, a
+set of rules, a staff of inspectors and the price of failure. I find
+that more encouraging than the cultural story, because those are things
+that can be bought.
 
-On 29 December 2024 a Jeju Air Boeing 737 slid off the end of the runway
-at Muan, in the southwest of the country, and struck a concrete mound
-that carried a landing aerial. Of the 181 people aboard, 179 died. In
-January 2026 the transport ministry told the National Assembly that the
-mound had not met the standard. It stood 199 metres from the end of the
-runway, inside the zone where such a structure is supposed to break when
-it is hit.[^ch15-muan] On the American list of April 2025, four months
-after the crash, South Korea was still in Category 1.[^ch15-iasalist]
-The grade measures whether a government is able to supervise, and does
-not promise that every airport has been looked at.
+On 29 December 2024 a Jeju Air Boeing 737 struck birds on its way in to
+Muan, in the southwest of the country.[^ch15-birds] It landed on its
+belly, slid off the end of the runway and hit a concrete mound that
+carried a landing aid. Of the 181 people aboard, 179 died. The final
+report has not been published. In January 2026 the transport ministry
+told the National Assembly that the mound had not met the standard. It
+stood 199 metres from the end of the runway, inside the zone where such
+a structure is supposed to break when it is hit.[^ch15-muan] On the
+American list of April 2025, four months after the crash, South Korea
+was still in Category 1.[^ch15-iasalist] The grade measures whether a
+government is able to supervise, and does not promise that every airport
+has been looked at.
 
 ## Indonesia, and the long way back
 
-On New Year Day 2007 an Adam Air Boeing 737 disappeared off Sulawesi
+On the first day of 2007 an Adam Air Boeing 737 disappeared off Sulawesi
 with 102 people aboard. On 7 March a Garuda 737 overshot the runway at
 Yogyakarta and burned, and 21 people were killed. The Aviation Safety
 Network had by then counted 48 air accidents in Indonesia in ten years,
@@ -127,11 +121,8 @@ in every carrier, and said the authorities in Jakarta "did not reply
 adequately and in a timely manner" when Brussels had raised
 concerns.[^ch15-eureg]
 
-Some of the first repairs came quickly. By late June four small
-operators had lost their licences and five more had been given three
-months to improve. Garuda alone had climbed to the top grade of the new
-national scale, having been, an official said, "quick to improve
-technical, material and personnel support".[^ch15-aljazeera07] In 2009
+By late June four small operators had lost their licences and five more
+had been given three months to improve.[^ch15-aljazeera07] In 2009
 parliament passed a new aviation act to replace the law of
 1992.[^ch15-icaowp]
 
@@ -246,14 +237,17 @@ on Addis Ababa, the managers moved the fleet and the operation to
 Nairobi on their own authority.[^ch15-soas] The airline still made a
 profit.[^ch15-encyc]
 
-It has had its own grief. On 10 March 2019 Ethiopian Airlines Flight
-302, a new Boeing 737 MAX, dived into the ground minutes after leaving
-Addis Ababa, and all 157 people aboard were killed.[^ch15-et302dead]
-Ethiopian investigators blamed the same Boeing software that had figured
-in the Lion Air crash. American and French investigators agreed about
-the software, and took the rare step of publishing separate statements
-to say that the Ethiopian report had left out the performance of the
-crew.[^ch15-et302]
+It has had its own grief. On 25 January 2010 Flight 409 fell into the
+sea off Beirut and all 90 people aboard died. The Lebanese report blamed
+the crew, and the airline rejected it as
+biased.[^ch15-et409][^ch15-et409reply] On 10 March 2019 Ethiopian
+Airlines Flight 302, a new Boeing 737 MAX, dived into the ground minutes
+after leaving Addis Ababa, and all 157 people aboard were
+killed.[^ch15-et302dead] Ethiopian investigators blamed the same Boeing
+software that had figured in the Lion Air crash. American and French
+investigators agreed about the software, and took the rare step of
+publishing separate statements to say that the Ethiopian report had left
+out the performance of the crew.[^ch15-et302]
 
 ## What the four have in common
 
@@ -265,13 +259,18 @@ Part Two has shown, had crises enough.
 In three of the four there was somebody outside with the power to impose
 a cost. Delta took its passengers away, Brussels closed a continent, and
 Washington shut out an airline. In all four there was somebody inside
-with the authority to act on the complaint. I chose these cases because
-they improved, so this is a pattern and not a rule. The improvement
-could also be lost. Indonesia passed its audit and lost two airliners in
-the next three years.[^ch15-lion][^ch15-sriwijaya] Korea won back its
-grade in 2001 and still had a concrete mound at the end of a runway in
-2024.[^ch15-muan]
+with the authority to act on the complaint. Nigeria itself had both
+between 2006 and 2013, and what it lacked was a government that would
+leave the person inside alone. I chose these cases because they
+improved, so this is a pattern and not a rule. The improvement could
+also be lost. Indonesia passed its audit and lost two airliners in the
+next three years.[^ch15-lion][^ch15-sriwijaya] Korea won back its grade
+in 2001, and in 2024 it had a concrete mound at the end of a
+runway.[^ch15-muan]
 
 The bargain that has lasted longest was struck in 1980, when one man
-told a military government on what terms he would run its airline. The
-government largely kept to them.[^ch15-soas]
+told a military government on what terms he would run its airline. For
+decades the governments that followed largely kept to them.[^ch15-soas]
+In June 2023 the chair of the board went to the commander of the air
+force, Yilma Merdassa. In November 2026 he was replaced by Adem Farah, a
+vice president of the ruling party.[^ch15-farah]

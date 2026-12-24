@@ -1,36 +1,35 @@
-# PART III. THE PATTERNS 1960 TO 2026
+# PART III. THE PATTERNS
 
-# Chapter 11. The Dilemma of the Regulator
+# Chapter 12. The Dilemma of the Regulator
 
-Harold Demuren was 60, and running a cargo airline that he had founded
-himself, when President Olusegun Obasanjo put him in charge of the
-Nigerian Civil Aviation Authority in December 2005, the month of the
-crash at Port Harcourt. He had gone to school in Ijebu Ode, won a Soviet
-scholarship in 1965, learned Russian in Moscow and taken a degree in
-aeronautical engineering in Kiev. The Massachusetts Institute of
-Technology gave him a doctorate for work on turbine blades for jet
+"There has been a long decay in the system," Harold Demuren told
+reporters in November 2006. The Sultan of Sokoto had been killed the
+month before, in the third great crash in just over a year, and Demuren
+was the head of the Nigerian Civil Aviation Authority. Some airlines, he
+said, could not afford proper maintenance, and the government itself was
+short of trained people.[^ch09-roundup]
+
+President Olusegun Obasanjo had put him in charge in December 2005, the
+month of the crash at Port Harcourt. He was 60 then and running a cargo
+airline that he had founded himself. He had gone to school in Ijebu Ode,
+won a Soviet scholarship in 1965, learned Russian in Moscow and taken a
+degree in aeronautical engineering in Kiev. The Massachusetts Institute
+of Technology gave him a doctorate for work on turbine blades for jet
 engines. He had joined the aviation ministry as an airworthiness
 surveyor in 1976, risen to be its director of safety services, and been
-retired in a reorganisation in 1995.[^ch09-nation][^ch09-wiki] The new
-regulator came from the industry he had to police.
-
-He had no illusions about what he was taking over. "There has been a
-long decay in the system," he told reporters in the month after the
-Sultan of Sokoto was killed. Some airlines, he said, could not afford
-proper maintenance, and the government itself was short of trained
-people.[^ch09-roundup]
+retired in a reorganisation in 1995.[^ch09-nation][^ch09-wiki]
 
 He also had a new law. The Civil Aviation Act had been adopted nineteen
-days before that crash, and it took effect on 14 November 2006, sixteen
-days after it.[^ch09-wipo][^ch09-act] Two of its clauses would shape the
-rest of his career. One divided a charge of five percent on every ticket
-by a fixed formula and gave the regulator 58 percent, so that it did not
-have to beg a minister for its income each year. The other was about his
-chair. A director general would serve five years, renewable once, and a
-president could remove him on five stated grounds, among them serious
-misconduct and a demonstrated inability to do the job. He "shall not be
-removed from office except in accordance with the provisions of this
-Act".[^ch09-act]
+days before the Sultan was killed, and it took effect on 14 November
+2006, sixteen days after his death.[^ch09-wipo][^ch09-act] Two of its
+clauses would shape the rest of his career. One divided a charge of five
+percent on every ticket by a fixed formula and gave the regulator 58
+percent, so that it did not have to beg a minister for its income each
+year. The other was about his chair. A director general would serve five
+years, renewable once, and a president could remove him on five stated
+grounds, among them serious misconduct and a demonstrated inability to
+do the job. He "shall not be removed from office except in accordance
+with the provisions of this Act".[^ch09-act]
 
 ## The grade
 
@@ -40,9 +39,9 @@ at home and up to two billion to fly beyond Africa, which was then about
 four million and sixteen million dollars.[^ch03-wbfx] When the day came
 thirteen carriers had passed and seven had lost their licences. ADC and
 Sosoliso were among the seven. One of the thirteen was Associated
-Airlines, the company of the funeral flight. Four days later the
-government cleared seven other companies, several of them charter and
-helicopter operators.[^ch09-recap]
+Airlines, whose own crash comes later in this chapter. Four days later
+the government cleared seven other companies, several of them charter
+and helicopter operators.[^ch09-recap]
 
 The second test would be marked by foreigners. The American Federal
 Aviation Administration grades other countries on eight points, among
@@ -52,12 +51,13 @@ airlines.[^ch09-iasa] A pass is called Category 1, and it allows the
 airlines of a country to apply to fly to the United States with their
 own aircraft.[^ch09-faa]
 
-He nearly lost it over a consultant. In the autumn of 2008 the American
-agency learned that the Nigerians had also been taking advice from a
-Boeing contractor on writing their regulations. It cancelled a visit and
-prepared to end its help, and the ambassador, Robin Sanders, told
-Demuren that she was really disappointed. He flew to Washington, held a
-meeting on 5 November and saved the programme.[^ch09-cancel]
+Demuren nearly lost the American programme over a consultant. In the
+autumn of 2008 the American agency learned that the Nigerians had also
+been taking advice from a Boeing contractor on writing their
+regulations. It cancelled a visit and prepared to end its help, and the
+ambassador, Robin Sanders, told Demuren that she was really
+disappointed. He flew to Washington, held a meeting on 5 November and
+saved the programme.[^ch09-cancel]
 
 The ambassador came to think that a great deal rested on him. In March
 2009 she reported to Washington that he was the driver and pace setter
@@ -77,10 +77,12 @@ Sosoliso and ADC had killed 321 people on board in 53 weeks, and a count
 that begins at the worst moment is likely to improve. Between then and
 the start of June 2012, one survey of fatal accidents finds a single
 Nigerian airliner lost, a small turboprop flown without passengers in
-2008.[^ch09-digest] But there had been a lull of five and a half years
-before Kano too, under the weaker regulator. I think that money,
-inspectors and a man willing to say no made a difference, but so may the
-closing of the weakest airlines, and I cannot separate the two.
+2008.[^ch09-digest] But no large airliner had been lost in the five and
+a half years before Kano either, under the weaker regulator, although a
+small one crashed at Yola in 1997 and killed five people.[^ch12-yola] I
+think that money, inspectors and a man willing to say no made a
+difference, but so may the closing of the weakest airlines, and I cannot
+separate the two.
 
 ## Looking for the next one
 
@@ -111,23 +113,9 @@ made long before, by managers and designers, and have been waiting. We
 cannot change the human condition, he wrote, "but we can change the
 conditions under which humans work".[^ch11-reason]
 
-The crashes in this book came before the present rules, and it would be
-unfair to mark them against a law not yet written, but the idea can
-still be tried on them.
-
-At Accra in 1991 a specialist found two soft tyres and wrote the figures
-down. That was four days before the fire at Jeddah. By his own account
-he told two people, but nothing in the company then made anybody answer
-him, and the figures were changed.[^ch04-report]
-
-At Kano in 2002 the usual runway was closed and a shorter one was in
-use. A notice to pilots had said so for more than a month. The bureau
-thought it was probably the first time that the two men had used that
-runway in this type of aircraft, and it believed that they had not
-discussed its length before they began to roll.[^ch07-report] Under the
-present rules a change like this is a danger that the company itself
-must look for and deal with, and not a line in a notice for the crew to
-catch or miss.[^ch11-part20]
+Most of the crashes in this book came before the present rules, and it
+would be unfair to mark them against a law not yet written. But one of
+them shows what the rules are for.
 
 On Dana flight 992 the two pilots knew that an engine was failing and
 told nobody on the ground. The captain talked of being
@@ -149,17 +137,21 @@ based on fact.[^ch11-azmansun] It then changed some of its senior
 managers and carried out the corrections it was asked for, and the ban
 was lifted at the start of May.[^ch11-azmanguardian][^ch11-azmanlifted]
 
-Nobody was killed. But a passenger who bought a ticket the month before
-had no means of knowing that the reports were lying at the front desk.
+A passenger who bought a ticket the month before had no means of knowing
+what the auditors would find at the front desk.
 
 ## The night of 11 March
 
-Dana flight 992 fell on Lagos on 3 June 2012. On Wednesday 19 December
-Nkiruka Onyejeocha, who chaired the aviation committee of the House of
-Representatives, laid a report on the crash before the House, and the
-House adopted it. The director general, it said, "should be removed from
-office for professional negligence and incompetence." It added that his
-term had expired three months before the crash and that he was still
+Dana flight 992 fell on Lagos on 3 June 2012. The evening before, a
+Boeing 727 freighter of Allied Air, a Nigerian cargo company, had landed
+far down a runway at Accra in heavy rain, run off the end and hit a
+minibus on the road outside, killing all ten people in it.[^ch12-allied]
+On Wednesday 19 December Nkiruka Onyejeocha, who chaired the aviation
+committee of the House of Representatives, laid a report on the crash
+before the House, and the House adopted it. The director general, it
+said, "should be removed from office for professional negligence and
+incompetence." It added that his term had expired three months before
+the crash and that he was still
 there.[^ch11-vanguardreps][^ch11-voicereps]
 
 The report named a second official, the engineer who had inspected the
@@ -235,23 +227,52 @@ court filing she said they were meant to protect visiting inspectors
 from the International Civil Aviation Organization at the height of the
 Boko Haram bombings.[^ch11-guardiancars] The House committee found that
 she had gone past her approval limit of 100 million naira and that the
-procurement had not followed due process. On 19 December 2013, a year to
-the day after it had voted against Demuren, the House asked the
-president to review her position. Her office accused the lawmakers of a
-hidden agenda.[^ch11-voicecars]
+procurement had not followed due process. On 19 December 2013 the House
+asked the president to review her position. Her office accused the
+lawmakers of a hidden agenda.[^ch11-voicecars]
 
 She was dropped from the cabinet on 12 February
 2014.[^ch11-vanguardcars] In August 2015 a Federal High Court judge
 ordered the anti corruption agencies to leave her alone over the cars
 until her suit against them was decided.[^ch11-guardiancars] No report
 shows that the matter of the cars ever came to trial, and no court has
-found that she did wrong in it.
+found that she did wrong in it. A separate case about ministry contracts
+did reach one. In December 2025 she and a former aide, Gloria Odita,
+were charged on five counts over about 2.4 billion naira, and both
+pleaded not guilty. On 26 March 2026, after talks between the two sides,
+Justice Hamza Muazu struck out the charges and discharged them both. Two
+companies linked to her pleaded guilty, with Oduah entering the plea on
+their behalf, and were wound up, and 1.98 billion naira was forfeited to
+the state. Oduah has always denied wrongdoing.[^ch12-oduah]
 
 A body that exists to keep aircraft safe had taken on a loan to buy cars
 that the House said its budget did not contain. A federal judge later
 said that the budget did provide for them.[^ch14-icirfoi] The ministry
 above it had approved the purchase, at a time when the authority had no
 confirmed head.
+
+## The funeral flight
+
+On 3 October 2013, in the month the story of the cars came out, a small
+charter aircraft of Associated Airlines lined up in Lagos with 20 people
+on board. It was carrying the body of Olusegun Agagu, a former governor
+of Ondo State, home to be buried.[^ch10-guardian]
+
+A gauge for the left engine was stuck, and the crew knew it. The captain
+was out of date on his simulator training, and the two pilots had agreed
+in advance to ignore the warning about the flaps if it came. As the
+takeoff began a recorded voice gave that warning, and then another, that
+the system which protects against a failed engine was not armed. The
+gauge for the right propeller showed about half the proper speed. "We
+are not getting it," the first officer said, and asked if they should
+stop. "No," said the captain, and told him to go on.[^ch10-assoc]
+
+The aircraft was lifted off at about 95 knots, before its decision
+speed. It rose to 118 feet, stalled and fell into the Joint Users
+Hydrant Installation beside the airport, killing sixteen people. Four
+lived. The report blamed the decision to go on and an unexplained fault
+in the right propeller. It also named the early liftoff, poor company
+culture and "inadequate regulatory oversight".[^ch10-assoc]
 
 ## The chair
 
@@ -272,23 +293,24 @@ Demuren was removed nine months after Dana, and Folayele Akinkuotu, who
 took over that July, was gone by the following March, when the president
 dismissed the heads of nearly all the aviation agencies
 together.[^ch11-ncaa20][^ch11-voa][^ch11-africanmanager] Muhtar Usman,
-who came next, served to within a week of his five years. Below the top
-the axe fell as well. In February 2017 the government removed all the
-directors of the authority at once, ten of them by one count, including
-the director responsible for the airworthiness of aircraft. The
-spokesman of the authority said that he had no details of the
+who came next, served to within a week of his five years. The changes
+went below the top as well. In February 2017 the government removed all
+the directors of the authority at once, ten of them by one count,
+including the director responsible for the airworthiness of aircraft.
+The spokesman of the authority said that he had no details of the
 reasons.[^ch11-ncaa20][^ch11-cable2017]
 
 The list is short, and I do not want to read too much into it. But most
 of these departures came soon after a crash or a change of minister, and
 none was explained in public by the quality of the safety work.
 
-A new Act in 2022 tried to protect the chair. The authority "shall not,
-except as provided under this Act, take directives from any person or
-authority." The president could now remove a director general only for
-listed causes, and only if the Senate agreed.[^ch11-act] The clause was
-soon tested. In December 2023 President Bola Tinubu dismissed the heads
-of the aviation agencies. For Musa Nuhu at the regulator he used a
+A new Act, passed in 2022 while Hadi Sirika was minister, tried to
+protect the chair.[^ch12-sirikaact] The authority "shall not, except as
+provided under this Act, take directives from any person or authority."
+The president could now remove a director general only for listed
+causes, and only if the Senate agreed.[^ch11-act] The clause was soon
+tested. In December 2023 President Bola Tinubu dismissed the heads of
+the aviation agencies. For Musa Nuhu at the regulator he used a
 different word. Nuhu was suspended, so that the Economic and Financial
 Crimes Commission could investigate his tenure, and a director named
 Chris Najomo was put in to act.[^ch11-trust2024] Nuhu denied wrongdoing.
@@ -321,11 +343,38 @@ and nobody who ran the authority at the time is quoted in reply.
 
 If the minister was right about the audit, the regulator had let an
 unfit airline fly. If the round table was right about the law, the
-minister had taken a power that was not his. And a minister who can
-ground an airline can also free one. One morning in June 2010, in the
-summer of the American grade, the authority grounded Arik Air and IRS
-Airlines over unpaid charges. The order was lifted at about ten, after
-the minister of the day stepped in.[^ch11-proshare]
+minister had taken a power that was not his. The power also runs the
+other way. One morning in June 2010, in the summer of the American
+grade, the authority grounded Arik Air and IRS Airlines over unpaid
+charges. The order was lifted at about ten, after the minister of the
+day stepped in.[^ch11-proshare]
+
+## What has not happened since
+
+As far as the surveys show, no scheduled passenger airliner has had a
+fatal accident in Nigeria since flight 992, more than fourteen years
+ago.[^ch10-digest] World Bank figures, which depend on what airlines
+report, put the passengers carried by Nigerian airlines from 2013 to
+2023 at about 55 million, on about 687,000
+flights.[^ch10-wbpsgr][^ch10-wbdprt]
+
+At the rate of fatal accidents that scheduled flying had in Africa in
+the decade to 2007, that much flying would have brought about
+three.[^fm-wp24] But flying grew safer across the continent in those
+years, and a count that begins just after a crash is likely to look
+good. The quiet is real, and I cannot say how much of it Nigeria earned.
+My own guess is that a large part of the credit belongs to people who
+are not in the reports at all, the engineers, crews and controllers who
+did an ordinary day of work properly, while ministers went on removing
+the people who ran the regulator.
+
+The helicopters have a worse story. In August 2015 one belonging to
+Bristow fell into the lagoon at Lagos after a worn part of its controls
+came apart, and six of the twelve on board died.[^ch10-bristow] In
+August 2020 a small one ran out of fuel and crashed in the Opebi
+district of Lagos, killing three.[^ch10-quorum] In October 2024 one run
+by Eastwind Aviation flew into the sea on its way to an oil platform,
+and all eight on board died.[^ch10-eastwind]
 
 ## Five percent
 

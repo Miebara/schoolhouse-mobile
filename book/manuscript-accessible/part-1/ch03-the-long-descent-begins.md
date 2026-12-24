@@ -30,10 +30,10 @@ meant to have 120 men and had 46, was without an ambulance, a fast
 rescue vehicle or a radio.[^ch03-ph87] The accident could be survived,
 the report said, "only because there was no fire outbreak".[^ch03-ph87]
 
-The report went to the minister on 16 February 1988.[^ch03-ph87] The
-airport had been told. Eighteen years after the crash another jet would
-come down in the rain beside the same runway, and this time there would
-be a fire.
+The report went to the minister on 16 February 1988.[^ch03-ph87] I do
+not know whether anybody at the airport was sent a copy. Eighteen years
+after the crash another jet would come down in the rain beside the same
+runway, and this time there would be a fire.
 
 ## A company paid in the wrong money
 
@@ -54,9 +54,9 @@ settle what they owe one another. That year its debts were put at about
 It would be easy to stop there and blame the exchange rate, but the
 trouble was older. Nigeria lived on oil. Between 1980 and 1983 the value
 of its exports fell from about 26 billion dollars to about 10 billion,
-and by 1986 it was about 5 billion.[^ch03-wbexports] An airline that
-bought its aircraft, fuel and spare parts in dollars could hardly have
-escaped, whoever ran it. A military government took power on the last
+and by 1986 it was about 5 billion.[^ch03-wbexports] Any airline that
+sold its tickets in naira and bought its fuel and spare parts in dollars
+would have been badly hurt. A military government took power on the last
 day of 1983 and sent in Group Captain Bernard Banfa, who found about
 10,000 staff.[^ch03-decker][^ch03-wiki] In March 1985 the fleet numbered
 22 aircraft.[^ch03-wiki] Banfa cut hard. Among those he dismissed was
@@ -71,16 +71,18 @@ said.[^ch03-decker] In December 1988 another 3,000 people were
 dismissed, a third of the workforce.[^ch03-wiki] Four of the seven chief
 executives who came after 1983 lasted about a year each.[^ch03-decker]
 
-The aircraft were being lost as well. On 28 November 1983 a Fokker of
-the airline went on down through fog at Enugu, below the height at which
-it should have turned away, with the landing aid reported out of
-service. Of the 72 people on board 53 died. In January 1987 a DC-10 on a
-training flight ran off the end of the runway at Ilorin and burned. The
-nine crew got out. The report blamed the solidly built supports of the
-approach lights for the fire and spoke of the "shoddy performance of the
-airport fire services". On 13 November 1995 a Boeing 737 landed far down
-the runway at Kaduna, skidded and burned, and eleven were
-killed.[^ch03-baaa]
+The aircraft were being lost as well. On 1 March 1978 a Fokker jet of
+the airline and a fighter trainer of the air force collided as they came
+in to Kano, and all 18 people in the two aircraft were
+killed.[^ch03-kano78] On 28 November 1983 a Fokker of the airline went
+on down through fog at Enugu, below the height at which it should have
+turned away, with the landing aid reported out of service. Of the 72
+people on board 53 died. In January 1987 a DC-10 on a training flight
+ran off the end of the runway at Ilorin and burned. The nine crew got
+out. The report blamed the solidly built supports of the approach lights
+for the fire and spoke of the "shoddy performance of the airport fire
+services". On 13 November 1995 a Boeing 737 landed far down the runway
+at Kaduna, skidded and burned, and eleven were killed.[^ch03-baaa]
 
 ## The private airlines
 
@@ -107,7 +109,7 @@ asking their own inspectors.[^ch03-aligbe] His is one account and some
 of those he criticises may dispute it. In the busiest ten years private
 aviation had yet seen, Nigeria changed its regulator three times.
 
-## Half a radar
+## One radar in six
 
 Of the six radar stations in the country, says Decker, writing from
 industry sources, all but the one at Lagos were out of action between
@@ -179,9 +181,10 @@ you."[^ch03-archivi] The hijackers splashed petrol through the aircraft,
 on themselves and on some of the passengers.[^ch03-archivi]
 
 Millions shared their grievance. On 12 June Nigerians had voted for a
-president and Moshood Abiola had been winning. The military ruler,
-General Ibrahim Babangida, cancelled the result, stepped down in August
-and left an unelected civilian, Ernest Shonekan, in his
+president and Moshood Abiola, a businessman who had owned an airline
+himself, had been winning.[^ch03-concord] The military ruler, General
+Ibrahim Babangida, cancelled the result, stepped down in August and left
+an unelected civilian, Ernest Shonekan, in his
 place.[^ch03-archivi][^ch03-nyt26] The man behind the hijack, Jerry
 Yusuf, a cocoa trader, had introduced himself and his movement to a
 newspaper a week before. The interview appeared two days before the
@@ -247,7 +250,7 @@ afterwards and promised that labour matters would be sorted
 out.[^ch03-thisday03] Some records date the formal end to September
 2004.[^ch03-ind24]
 
-Six months later the government published the findings of a judicial
+In November 2003 the government published the findings of a judicial
 commission on the airline under military rule from 1983 to 1999. More
 than 400 million dollars should be recovered, it said, from companies
 and former officials, among them two former ministers. The London
@@ -303,39 +306,45 @@ appointment, confirmation, promotion and retirement. Some were brought
 in wheelchairs, and a retired captain said that people who had come from
 far away had been sleeping there for three days. Eunice Nwanosike was
 89. She came with a walking stick, her letter of employment and her
-identity card. She had joined on 1 September 1956, she said, had been
-put in charge of the printing press, and had retired in 1984. "I thank
-God for sparing my life to collect my money," she told a
-reporter.[^ch03-nwanosike] Relatives of the dead came too. Seun Wright,
-whose mother had been an engineer with the airline, said that more than
-150 names had been left off the list.[^ch03-punch18]
+identity card. She had joined on 1 September 1956, she said. That was
+two years before Nigeria Airways existed, when the flying was done by
+the West African Airways Corporation. She had been put in charge of the
+printing press, and had retired in 1984. "I thank God for sparing my
+life to collect my money," she told a reporter.[^ch03-nwanosike]
+Relatives of the dead came too. Seun Wright, whose mother had been an
+engineer with the airline, said that more than 150 names had been left
+off the list.[^ch03-punch18]
 
 In September 2021 the government side declared the matter closed, and
 Nzene agreed. "We have been cleared," he said.[^ch03-metric21] Many of
 those he spoke for did not agree. Seven months later a group of them
 asked the regulator to refuse a licence to the proposed new national
-airline until they were paid the other 33 billion.[^ch03-guardian22]
+airline until they were paid the 33 billion that lay between the 78
+billion they had claimed and the 45 billion the cabinet had
+approved.[^ch03-guardian22]
 
 In June 2025 President Bola Tinubu approved a final 36 billion
-naira.[^ch03-sun26] A year went by. Between 16 and 18 June 2026 four
-elderly former employees travelled to Abuja to ask why nobody had been
-paid. Officials at the finance ministry told them that the file could
-not be processed, because the document bearing the approval of the
-president was missing.[^ch03-guardianjun][^ch03-guardianaug] In late
-August it was reported to have been found.[^ch03-journal]
+naira.[^ch03-sun26] The reports do not say how the figure was reached. A
+year went by. Between 16 and 18 June 2026 four elderly former employees
+travelled to Abuja to ask why nobody had been paid. Officials at the
+finance ministry told them that the file could not be processed, because
+the document bearing the approval of the president was
+missing.[^ch03-guardianjun][^ch03-guardianaug] In late August it was
+reported to have been found.[^ch03-journal]
 
 On 11 September 2026 the finance minister, Taiwo Oyedele, called the
 press together in Abuja. The government had paid 2,100 former workers
-and cleared another 600, at a total of 18 billion naira. "Some have
-grown old waiting," he said. It was an entitlement and not a favour, he
-told them, and he apologised.[^ch03-thisday26][^ch03-businessday26] Then
-he was asked about inflation. The sums would be paid as documented, he
-said, with nothing added for the years.[^ch03-thisday26] A newspaper
-abroad valued the whole payment at 13.6 million dollars.[^ch03-riotimes]
-By then the delay had eaten the money. The 45 billion that the cabinet
-approved in 2017 was worth about 147 million dollars at the official
-rate of that year. At the rate of September 2026 the same sum was worth
-about 34 million.[^ch03-wbfx]
+and cleared another 600, at a total of 18 billion naira, half of what
+the president had approved. "Some have grown old waiting," he said. It
+was an entitlement and not a favour, he told them, and he
+apologised.[^ch03-thisday26][^ch03-businessday26] Then he was asked
+about inflation. The sums would be paid as documented, he said, with
+nothing added for the years.[^ch03-thisday26] A newspaper abroad valued
+the whole payment at 13.6 million dollars.[^ch03-riotimes] By then the
+delay had eaten most of what was left. The half of the 45 billion that
+had not been paid was worth about 73 million dollars at the official
+rate of 2017. At the rate of September 2026 it was worth about 17
+million.[^ch03-wbfx]
 
 By 19 October the number paid had reached
 3,300.[^ch03-finance][^ch03-punch26] The former workers have put the

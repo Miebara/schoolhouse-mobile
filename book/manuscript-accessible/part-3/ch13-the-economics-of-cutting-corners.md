@@ -1,12 +1,13 @@
-# Chapter 12. The Economics of Keeping Aircraft Flying
+# Chapter 13. The Economics of Keeping Aircraft Flying
 
 Heat made the metal of the fuel tube expand, and in time it tired and
 cracked. The company that made the engine knew it. By 2001 Pratt and
 Whitney, the American maker, had counted 94 engines of one family
 removed early, one shut down in flight, two aircraft turned back, and
-one fire that stayed inside its casing. In October 2003 it issued
-Service Bulletin 6452, which offered a new tube in better metal that
-would last about twice as long.[^ch12-dana]
+one fire that stayed inside its casing.[^ch12-dana] More than 2,900
+engines of that series were built, so it was a rare fault.[^ch13-jt8d]
+In October 2003 it issued Service Bulletin 6452, which offered a new
+tube in better metal that would last about twice as long.[^ch12-dana]
 
 The manufacturer gave the cure a low urgency code and did not issue it
 as an alert, and no authority had made it compulsory. The Nigerian
@@ -35,12 +36,9 @@ taken apart.[^ch12-dana] Dana Air said that its engineers had no way of
 inspecting fuel lines inside an assembled engine.[^ch12-ap] No public
 reply from the workshop has been traced.
 
-It is often told as the story of an airline that ignored a warning, but
-the report does not say that any rule was broken by leaving the old tube
-where it was.
-
-A cure marked as one that can wait is also a bill that can wait, and an
-airline has many of those.
+The crash is often told as the story of an airline that ignored a
+warning, but the report does not say that any rule was broken by leaving
+the old tube where it was.
 
 ## Nine of thirty
 
@@ -74,13 +72,15 @@ charges include conspiracy, stealing and abuse of office, and all the
 defendants pleaded not guilty. The petition came from the founders and
 shareholders of the airline. In October 2026 an investigator for the
 Economic and Financial Crimes Commission told the judge that the central
-debt had never been bad at all. He also agreed that no money had been
-traced to the accounts of Kuru or the chief executive.[^ch12-ptcourt]
-AMCON, for its part, points to a judgment of the Court of Appeal that
-upheld its right to take the airline over.[^ch12-chav] The trial has not
-ended. The size of the debt is in dispute, and the count of nine
-aircraft in thirty comes from the corporation whose former head is now
-on trial.
+debt had never been bad at all, and that Kuru had appointed the receiver
+alone. The defence answered with resolutions of the AMCON board, and the
+judge admitted them in evidence. In an earlier hearing the same witness
+had agreed that no money had been traced to the accounts of Kuru or the
+chief executive.[^ch12-ptcourt] AMCON, for its part, points to a
+judgment of the Court of Appeal that upheld its right to take the
+airline over.[^ch12-chav] The trial has not ended. The size of the debt
+is in dispute, and the count of nine aircraft in thirty comes from the
+corporation whose former head is now on trial.
 
 Arik was the second. A year earlier AMCON had dissolved the board of
 Aero Contractors, which has flown in Nigeria since 1959. The debt was
@@ -107,7 +107,27 @@ every fleet. None of the three, either, is among the airlines whose
 crashes are told in this book. Debt can ground an aircraft as well as
 endanger it. In December 2026 Allen Onyema, the chairman of Air Peace,
 told a conference that 79 of the 123 aircraft in the country had been
-reported grounded the year before. That leaves 44 to fly.[^ch12-onyema]
+reported grounded the year before. That would leave 44 to fly. He was
+arguing for relief, and I have not seen the list behind his
+figure.[^ch12-onyema]
+
+## The register
+
+When the regulator opened for business in January 2000 there were about
+150 airlines on its books. By 2006 there were 28, and in February 2017
+eight or nine. Sam Adurogboye, who spoke for the authority, offered this
+as proof that it was doing its work. Had it not regulated, he said, the
+airlines would have been "dropping from the sky." The operators gave
+other reasons, among them the price of the dollar, the lack of a
+workshop at home and the weight of taxes.[^ch12-pruned]
+
+Among the dead airlines he listed are Bellview, Sosoliso, ADC and EAS.
+There are more than twenty others, and the reasons offered for them were
+rules and money, not wreckage.[^ch12-pruned] In December 2026 the
+regulator held a meeting in Lagos on whether the survivors could pay
+their way. Its own audits showed many of them struggling, with bank
+loans at up to 30 percent.[^ch12-arise] A company in that position has
+to decide, each month, which bill can wait.
 
 ## Twenty five years old
 
@@ -132,6 +152,30 @@ Air Peace was 19 years old, and at Ethiopian Airlines under six. The
 youngest Nigerian fleet belonged to Arik, which had bought new, and
 which was also the airline with the largest known
 debt.[^ch12-vanguardage]
+
+## Money that could not leave
+
+Foreign airlines sold tickets in Nigeria for naira and could not turn
+the naira into dollars to take home. At its peak in June 2023 the sum
+trapped in the country was 850 million dollars. By April 2024 the
+International Air Transport Association reported that 98 percent had
+been cleared, though the airlines had lost heavily on the way, because
+the naira had been devalued.[^ch12-iata]
+
+A leasing company looks at a country in the same way, and asks whether
+an aircraft that it lends can be got back. Chris Aligbe dates the damage
+to the early 1990s, when a leasing company placed three Boeing 737s with
+a Nigerian airline called Barnax. By his account the airline neither
+operated them nor released them, and gave them up only after a lawsuit.
+The cost of insuring against such a loss doubled, he wrote, and domestic
+airlines "could no longer bear the cost of leasing healthy
+aircraft."[^ch12-aligbe] There is a treaty meant to prevent that sort of
+thing, the Cape Town Convention of 2001. A body that speaks for makers
+and lenders scored Nigeria at 49 percent for how well it kept the
+treaty. After new directions to judges in September 2024, and new rules
+from the regulator in October, the score rose to 75.5 and Nigeria came
+off its watchlist.[^ch12-fmino26][^ch12-fmino24] A better score lets a
+careful airline rent a younger aircraft.
 
 ## What a check costs
 
@@ -160,7 +204,7 @@ millions of dollars. As an aircraft ages, one reference library for the
 industry notes, the checks "can cost more than an aircraft is
 worth."[^ch12-dcheck]
 
-![The layers of aircraft maintenance. The lettered tier here is the A check, and the heavy tier is the C and D checks described in the text.](figures/fig-06-pyramid.png)
+![The layers of aircraft maintenance. The lighter the check, the more often it is done.](figures/fig-06-pyramid.png)
 
 The intervals are set with a cushion. Engineers estimate how long a
 crack would take to grow from the size at which it can be seen to the
@@ -182,54 +226,9 @@ had been waiting for about two years for four million
 dollars.[^ch12-punchfx]
 
 These figures come from airlines that wanted cheaper dollars from the
-government, and they should be read with that in mind. Even so they
-answer the old charge that Nigerian airlines simply would not pay for
-maintenance. Many aircraft were on the ground because the airline had
-sent them for the check and could not pay to get them back. The harder
-question for an inspector, I think, is the condition of the aircraft
-that are still flying for an airline that cannot pay to bring the others
-home. The figures do not answer it.
-
-## Money that could not leave
-
-The shortage of foreign money worked in the opposite direction too.
-Foreign airlines sold tickets in Nigeria for naira and could not turn
-the naira into dollars to take home. At its peak in June 2023 the sum
-trapped in the country was 850 million dollars. By April 2024 the
-International Air Transport Association reported that 98 percent had
-been cleared, though the airlines had lost heavily on the way, because
-the naira had been devalued.[^ch12-iata]
-
-A leasing company looks at a country in the same way, and asks whether
-an aircraft that it lends can be got back. Chris Aligbe dates the damage
-to the early 1990s, when a leasing company placed three Boeing 737s with
-a Nigerian airline called Barnax. By his account the airline neither
-operated them nor released them, and gave them up only after a lawsuit.
-The cost of insuring against such a loss doubled, he wrote, and domestic
-airlines "could no longer bear the cost of leasing healthy
-aircraft."[^ch12-aligbe] I have not found the court papers. There is a
-treaty meant to prevent that sort of thing, the Cape Town Convention of
-2001. A body that speaks for makers and lenders scored Nigeria at 49
-percent for how well it kept the treaty. After new directions to judges
-in September 2024, and new rules from the regulator in October, the
-score rose to 75.5 and Nigeria came off its
-watchlist.[^ch12-fmino26][^ch12-fmino24] A better score lets a careful
-airline rent a younger aircraft.
-
-## The register
-
-When the regulator opened for business in January 2000 there were about
-150 airlines on its books. By 2006 there were 28, and in February 2017
-eight or nine. Sam Adurogboye, who spoke for the authority, offered this
-as proof that it was doing its work. Had it not regulated, he said, the
-airlines would have been "dropping from the sky." The operators gave
-other reasons, among them the price of the dollar, the lack of a
-workshop at home and the weight of taxes.[^ch12-pruned]
-
-Among the dead airlines he listed are Bellview, Sosoliso, ADC and EAS.
-There are more than twenty others, and the reasons offered for them were
-rules and money, not wreckage.[^ch12-pruned] In December 2026 the
-regulator held a meeting in Lagos on whether the survivors could pay
-their way. Its own audits showed many of them struggling, with bank
-loans at up to 30 percent.[^ch12-arise] A company in that position has
-to decide, each month, which bill can wait.
+government. Even so they weaken the old charge that Nigerian airlines
+simply would not pay for maintenance. Many aircraft were on the ground
+because the airline had sent them for the check and could not pay to get
+them back. The harder question for an inspector, I think, is the
+condition of the aircraft that are still flying for an airline that
+cannot pay to bring the others home.

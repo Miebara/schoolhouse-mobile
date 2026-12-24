@@ -44,7 +44,7 @@ flights were using the shorter one, 2,600 metres long, which was
 normally left to the military. The investigators thought it was probably
 the first time these two pilots had taken off from it in a BAC 1-11.
 Neither was a novice. Captain Peter Abayomi Inneh, aged 49, had more
-than 14,000 flying hours, about 7,000 of them on the type. His first
+than 14,000 flying hours, about 7,000 of them in a BAC 1-11. His first
 officer, Chris Adewole Adeboye, had about 8,000 hours in
 all.[^ch07-report]
 
@@ -73,9 +73,9 @@ to anyone. After the impact came darkness and fire, and he stayed in his
 seat with his eyes closed and prayed.[^ch07-report]
 
 The Gwammaja quarter lies about three kilometres beyond that end of the
-runway, directly under the flight path.[^ch07-report] The jet sheared
-the roofs from concrete houses of two storeys, cut a mosque in half and
-broke apart in flames. It also hit an Islamic school. Residents and aid
+runway, directly under the flight path.[^ch07-report] The jet tore the
+roofs off concrete houses of two storeys, cut a mosque in half and broke
+apart in flames. It also hit an Islamic school. Residents and aid
 workers told the Associated Press that classes were on their midday
 recess. Two teachers and two children under ten were killed there all
 the same.[^ch07-ap]
@@ -88,7 +88,8 @@ ground, and the boys took them to hospital.[^ch07-report] Emmanuel
 Ikegwuoha, a retired brigadier general, had curled himself into a ball
 in his seat as people around him screamed and prayed. The next morning
 his brother in law drove four hours from Jos to identify his body, and
-thought to ask at the mortuary whether anyone had lived.[^ch07-smh]
+thought to ask at the mortuary whether anyone had lived. Ikegwuoha had.
+He was one of four people on the aircraft who survived.[^ch07-smh]
 
 Five emergency vehicles set out from the airport and arrived within ten
 minutes of the alert. They carried 27,100 litres of water between them.
@@ -146,7 +147,7 @@ The managing director of EAS, Captain Idris Wada, said that Lloyds of
 London insured the aircraft and had sent a
 representative.[^ch07-thisday]
 
-What reached Gwammaja after that is largely unknown. No record of any
+Little is known of what reached Gwammaja after that. No record of any
 insurance payment to the people on the ground has been made public, but
 there is the survey of the 56 households. Among its respondents 24
 percent spoke of debts they could not pay, 23 percent of school fees
@@ -197,9 +198,10 @@ runway length". It believed the pilots had not taken account of the
 shorter runway and had kept their eyes on their instruments until the
 end was upon them. Dust then robbed the engines of power, and nobody
 raised the wheels, which stayed down and held the aircraft back. The
-flight manual suggested that retracting them might have lifted it over
-the first houses by a few feet. The bureau called the accident "totally
-avoidable".[^ch07-report]
+flight manual said that raising them would have added 200 feet a minute
+to the climb, and the bureau thought that this might have lifted the
+aircraft over the first houses by a few feet. The bureau called the
+accident "totally avoidable".[^ch07-report]
 
 It found no link to the age of the jet and no maintenance error that
 contributed.[^ch07-report]
@@ -241,8 +243,8 @@ added that the same slackness over logbooks could be found at most
 Nigerian airlines. It asked for an end to the practice of keeping one
 grounded aircraft as a store of parts for the others.[^ch07-report]
 
-None of this, the bureau was careful not to say, had caused the crash.
-But when the crash came, the state had no recording to tell it why.
+The bureau did not say that any of this had caused the crash. But when
+the crash came, the state had no recording to tell it why.
 
 ## The rule that came first
 

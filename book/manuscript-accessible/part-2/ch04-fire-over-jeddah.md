@@ -1,4 +1,4 @@
-# PART II. THE CRASHES 1990 TO 2026
+# PART II. THE CRASHES
 
 # Chapter 4. Fire Over Jeddah
 
@@ -145,9 +145,10 @@ Davidge. Allan asked whether he was leaning on the brakes. Davidge said
 he was not.[^ch04-report] The aircraft was moving at around 50 knots
 when the noise began, and it would not reach the speed at which a pilot
 is committed to fly until 45 seconds after brake release.[^ch04-report]
-There was time to stop. Nobody suggested it. Davidge remarked on "sort
-of a shimmy". Six seconds after the commitment speed, Allan called for
-the nose to come up.[^ch04-report]
+There was still room to stop, though the crew did not know that they had
+a reason to. Nobody suggested it. Davidge remarked on "sort of a
+shimmy". Six seconds after the commitment speed, Allan called for the
+nose to come up.[^ch04-report]
 
 Witnesses beside the runway saw sparks and flame around the left main
 wheels. Then the wheels folded into the belly and the flames disappeared
@@ -157,7 +158,7 @@ centre fuel tank just in front and the floor of the cabin directly
 above. The DC-8 had no fire detector there and nothing to put a fire
 out.[^ch04-report]
 
-What reached the pilots was a series of small puzzles. Two minutes and
+The pilots had only a series of small puzzles to go on. Two minutes and
 16 seconds after the brakes came off, Fehr reported low pressure lights.
 Twelve seconds later he reported that they were losing cabin pressure.
 Then came a warning light for the spoilers, the panels on the wings that
@@ -191,10 +192,10 @@ the controller realise which aircraft was in trouble. He began to steer
 it home.[^ch04-report]
 
 About 11 miles from the airport, where a pilot would normally lower the
-wheels, the first of the bodies fell. The investigators worked out the
-reason afterwards. The fire had burned through the floor above the wheel
-wells. When the doors below opened and the air rushed in, the floor
-went.[^ch04-report]
+wheels, the first of the bodies fell. The investigators later gave what
+they thought the best explanation. The fire had burned through the floor
+above the wheel wells. The wheels were probably lowered at that point,
+and the air that rushed in destroyed more of the floor.[^ch04-report]
 
 Allan was by now apparently both flying the aircraft and working the
 radio. Three times the controller called and got no answer. Then the
@@ -269,13 +270,9 @@ existed. Its transport department examined foreign charters only if they
 lasted more than 21 days, and this one was for 20. Nobody had to tell
 the inspectors, and nobody did.[^ch04-report]
 
-![Canada held the operating certificate, Saudi Arabia held the runway, Nigeria held the passengers and the brand.](figures/fig-07-triangle.png)
-
 Nothing in the report suggests that the contract was cut to 20 days in
 order to avoid attention.[^ch04-report] A review of papers in Canada
-might never have reached the tyres in any case. Whether they were safe
-was left in practice to a man with a schedule and a man without a
-licence.
+might never have reached the tyres in any case.
 
 ## Two countries afterwards
 

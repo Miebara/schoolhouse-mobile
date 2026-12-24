@@ -34,14 +34,16 @@ newspaper column. The other is the 2024 ruling that stopped Nigeria
 Air.[^ch06-randle][^ch16-cablecourt] I do not know whether either was
 appealed.
 
-The list of airlines that passed the test of 2007 comes from a newspaper
-report preserved on a pilots forum.[^ch09-recap] Some figures for the
-fleet, staff and debts of Nigeria Airways, and a few dates and names
-elsewhere, come through Wikipedia.[^ch03-wiki] A few facts were seen
-only in a search result or an abstract, and the source list says so each
-time.
+The history of Nigeria Airways in Part One leans heavily on one book, by
+Tunde Decker, which I read in a scanned copy and could not check against
+the archives he used.[^ch01-decker] The list of airlines that passed the
+test of 2007 comes from a newspaper report preserved on a pilots
+forum.[^ch09-recap] Some figures for the fleet, staff and debts of
+Nigeria Airways, and a few dates and names elsewhere, come through
+Wikipedia.[^ch03-wiki] A few facts were seen only in a search result or
+an abstract, and the source list says so each time.
 
-Chris Aligbe, whose columns are used in Chapters 3, 12 and 16, was the
+Chris Aligbe, whose columns are used in Chapters 3, 13 and 16, was the
 spokesman of Nigeria Airways. He was a player in the events he describes
 and has strong views about the ministers. American diplomatic cables
 record what officials were told, which is not always what was so. The
@@ -61,7 +63,8 @@ diagrams were drawn for this book. The diagrams of windshear and
 maintenance are general explanations and do not show one particular
 event.
 
-There are no new interviews. That is the largest gap, and it is one that
-could still be filled. The widows of Ejigbo, the retired controllers,
-the engineers of Nigeria Airways and the families of Dana have been
-telling their stories to reporters for years. They could tell more.
+The largest gap could still be filled. Hardly any of the engineers who
+sign for aircraft are heard in these pages, because hardly any have
+spoken in public. The widows of Ejigbo, the retired controllers, the
+engineers of Nigeria Airways and the families of Dana have been telling
+their stories to reporters for years. They could tell more.

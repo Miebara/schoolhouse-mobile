@@ -1,21 +1,3 @@
-# Afterword. Questions Still Open
-
-Most of the questions left in this book could be settled by somebody
-opening a drawer. What did the panel on the Hercules at Ejigbo
-report?[^ch05-ibb] What did the civilian investigators tell the air
-force about Kaduna in 2021?[^ch14-guardiannaf] Will the findings on
-Igbokoda be published?[^ch14-airside] How many people died on the ground
-in Kano?[^ch07-report][^ch07-irin7] Who is still owed money by the
-airline that no longer exists?[^ch03-guardianoct]
-
-Two lists would answer much of the rest, and each would fit on a web
-page. One is the names of the former workers of Nigeria Airways, with
-sums and dates. The other is every safety recommendation made in
-Nigeria, the body it was sent to, the date, and what was done. A
-columnist asked for almost exactly that in December 2026.[^ch16-tribune]
-The Freedom of Information Act has been in force since 2011, and any
-citizen can use it.[^ch14-foia]
-
 # Appendix A. Chronology
 
 | Date | Event |
@@ -25,17 +7,22 @@ citizen can use it.[^ch14-foia]
 | 24 June 1956 | A BOAC Argonaut crashes in a storm after takeoff from Kano. Thirty two die.[^ch01-argonaut] |
 | 1 October 1958 | The company that becomes Nigeria Airways begins flying.[^ch02-wiki] |
 | 1 May 1961 | The government buys out its partners in the airline.[^ch02-decker] |
+| 5 June 1969 | A Nigerian fighter shoots down a Red Cross aircraft on its way to Biafra with relief.[^ch02-frus] |
 | 20 November 1969 | A VC10 of Nigeria Airways crashes on approach to Lagos. All 87 aboard die.[^ch02-asnvc10] |
 | 22 January 1973 | A pilgrim charter burns on landing at Kano. The toll is 176.[^ch02-asnkano] |
+| 1 March 1978 | A Fokker of Nigeria Airways and an air force jet collide near Kano. Eighteen die.[^ch03-kano78] |
 | 28 November 1983 | A Fokker of Nigeria Airways crashes in fog at Enugu. Fifty three die.[^ch03-baaa] |
 | 10 January 1987 | A DC-10 of Nigeria Airways burns on a training flight at Ilorin. Nobody dies.[^ch03-baaa] |
 | 10 to 11 July 1991 | Nationair Flight 2120 is flown to Jeddah on soft tyres and burns the next morning with 261 aboard.[^ch04-report] |
 | 26 September 1992 | An air force Hercules falls into a swamp at Ejigbo, Lagos. Databases give 159 dead.[^ch05-baaa] |
+| 25 October 1993 | Four young men hijack a Nigeria Airways Airbus to Niamey. One member of the crew dies when it is stormed.[^ch03-asn470] |
+| 24 June 1995 | A Tupolev of Harka Air overruns at Lagos. Sixteen die.[^ch17-harka] |
 | 13 November 1995 | A Boeing 737 of Nigeria Airways burns on landing at Kaduna. Eleven die.[^ch03-baaa] |
 | 7 November 1996 | ADC Flight 086 dives into the Lagos lagoon. All 144 aboard die.[^ch06-report] |
 | January 2000 | The Nigerian Civil Aviation Authority dates its history from this month.[^ch11-ncaa20] |
 | 4 May 2002 | EAS Flight 4226 crashes into the Gwammaja district of Kano.[^ch07-report] |
 | 17 April 2003 | An Airbus in the colours of Nigerian Global arrives at Lagos.[^ch16-mg] |
+| May 2003 | The federal cabinet orders the liquidation of Nigeria Airways.[^ch03-thisday03] |
 | 22 October 2005 | Bellview Flight 210 crashes at Lisa. All 117 aboard die.[^ch08-belreport] |
 | 10 December 2005 | Sosoliso Flight 1145 burns at Port Harcourt. The dead number 108.[^ch08-sosreport] |
 | 17 September 2006 | An air force Dornier hits a hill in Benue State. Thirteen die.[^ch09-dornier] |
@@ -83,9 +70,7 @@ coordinates the response to disasters. A national body of that kind was
 one of the recommendations made after the ADC crash of
 1996.[^ch06-report]
 
-**The ministry.** The minister of aviation sets policy and has often had a
-hand in who runs the agencies. Chapter 11 follows what that has meant for
-the head of the regulator.
+**The ministry.** The minister of aviation sets policy and has often had a hand in who runs the agencies. Chapter 12 follows what that has meant for the head of the regulator.
 
 **The international bodies.** The International Civil Aviation
 Organization, known as ICAO, belongs to the United Nations. It writes the
@@ -96,7 +81,7 @@ regulator. It assesses other states too, and a pass is called Category
 
 # Appendix C. Glossary
 
-**A check, C check, D check.** Layers of planned maintenance, from light and frequent to heavy and rare. See Chapter 12.
+**A check, C check, D check.** Layers of planned maintenance, from light and frequent to heavy and rare. See Chapter 13.
 
 **Aileron.** The hinged panel near the tip of each wing that rolls the aircraft to the left or the right.
 
@@ -158,7 +143,7 @@ runway.
 taken from its owners and given to somebody appointed to recover the
 money.
 
-**Safety management system.** The way an airline is required to look for its own dangers and deal with them before they cause an accident. See Chapter 11.
+**Safety management system.** The way an airline is required to look for its own dangers and deal with them before they cause an accident. See Chapter 12.
 
 **Separation.** The least distance, up and down or across the ground, that controllers must keep between aircraft. See Chapter 6.
 

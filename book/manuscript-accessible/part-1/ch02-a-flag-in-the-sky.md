@@ -7,8 +7,8 @@ to the north on its way in. If the VC10 was still far enough out, the
 smaller jet could go first. So the tower called and asked for its
 distance. There was no reply.[^ch02-vc10net]
 
-The aircraft was the pride of the young airline and had been in its
-colours for a matter of weeks or months, depending on which account one
+The aircraft had been in the colours of the airline for a matter of
+weeks or months, depending on which account one
 follows.[^ch02-vc10net][^ch02-wiki] It had taken eleven years to get it
 there.
 
@@ -16,22 +16,20 @@ there.
 
 When Ghana left the regional airline in 1958 the Nigerian government
 decided to carry on alone, with a British airline and a British shipping
-line as partners. The winged elephant called Skypower stayed on the
+line as partners. The winged elephant stayed on the
 aircraft.[^ch02-wiki][^ch02-decker]
 
 The minister who pushed hardest for full ownership was Samuel Ladoke
-Akintola, who held the aviation and communications portfolio. Decker
-writes that he was moved by the example of Kwame Nkrumah in Ghana. On 1
-May 1961 the government bought the remaining shares, and according to
-Decker the name Nigeria Airways dates from then. Other references say
-the formal change of name came only in 1971.[^ch02-decker][^ch02-wiki]
+Akintola, who had held the aviation and communications portfolio before
+he became premier of the Western Region. Decker writes that he was moved
+by the example of Kwame Nkrumah in Ghana. On 1 May 1961 the government
+bought the remaining shares, and according to Decker the name Nigeria
+Airways dates from then. Other references say the formal change of name
+came only in 1971.[^ch02-decker][^ch02-wiki]
 
-The early growth was cautious. Fokker Friendships replaced the DC-3s on
-regional routes in 1963. The jets to London belonged to the British
-Overseas Airways Corporation, known as BOAC, and were flown on behalf of
-the Nigerian company. When a link to New York opened in October 1964 the
-aircraft and crews were those of Pan American, and Nigeria Airways
-simply sold a share of the seats.[^ch02-wiki]
+The early growth was cautious. The jets to London belonged to the
+British Overseas Airways Corporation, known as BOAC, and were flown on
+behalf of the Nigerian company.[^ch02-wiki]
 
 ## The school at Zaria
 
@@ -43,10 +41,10 @@ Programme.[^ch02-decker]
 
 It trained pilots, aircraft engineers, air traffic controllers and the
 technicians who looked after radios and beacons, for Nigeria and for
-other countries. The international support lasted ten years and ended in
-December 1974, after which the federal government paid for everything.
-By the count Decker gives, the school turned out more than 3,000 people
-over the years, about 400 of them pilots.[^ch02-decker]
+other countries. The international support ended in December 1974, and
+after that the federal government paid for everything. By the count
+Decker gives, the school turned out more than 3,000 people over the
+years, about 400 of them pilots.[^ch02-decker]
 
 ## Pilots who had been left on the ground
 
@@ -66,6 +64,14 @@ below were warned they would take the aircraft for a trick and fire on
 it. Katsina thought about it, told Wilson it was too risky and had the
 aircraft turned back to Lagos.[^ch02-decker]
 
+The flights that came in to Uli at night became one of the great efforts
+in the history of civil aviation. An alliance of churches flew 5,314
+missions and carried 60,000 tons of food and medicine into Biafra, in
+what has been described as the largest civilian airlift ever attempted,
+and 25 of its aircrew died.[^ch02-concern][^ch02-jca] On 5 June 1969 a
+Nigerian fighter shot down a DC-7 of the Red Cross on its way in with
+relief.[^ch02-frus]
+
 ## The runway that Orimoloye refused
 
 By 1968 Rufus Orimoloye was in the left seat of a VC10. On 30 July that
@@ -76,8 +82,8 @@ and went back to Kano. On the second attempt he sighted the runway late,
 found it awash and climbed away again, and when one engine began to run
 rough he took the aircraft to Accra and landed there. On the way Lagos
 radioed that another jet had just slid off the end of the runway he had
-refused.[^ch02-vc10net] The British captain reported that he had passed
-with flying colours.[^ch02-vc10net]
+refused.[^ch02-vc10net] The British captain reported that he had
+passed.[^ch02-vc10net]
 
 Sixteen months later a different crew came to the same runway.
 
@@ -176,11 +182,11 @@ and none had been named. Hundreds of soldiers and policemen were there
 to manage the relatives and friends who had come to wait.[^ch02-nyt73]
 
 The weather at Lagos was bad, so the 707 turned for Kano,[^ch02-asnkano]
-which was itself in the grip of the harmattan, the dry wind that carries
-dust off the Sahara and can hide a runway. The captain was John
-Waterman, 53, an American from Fresno with a family in Beirut who had
-flown in the Middle East for twenty years. His first approach failed. He
-came round again.[^ch02-time][^ch02-nyt73]
+where the harmattan was blowing, the dry wind that carries dust off the
+Sahara and can hide a runway. The captain was John Waterman, 53, an
+American from Fresno with a family in Beirut who had flown in the Middle
+East for twenty years. His first approach failed. He came round
+again.[^ch02-time][^ch02-nyt73]
 
 The nose wheel hit first and hard, with the main wheels barely touching.
 It collapsed, and the rest of the landing gear broke and pierced the
@@ -190,12 +196,13 @@ happen. People jumped from the emergency exits and were caught in the
 flames around them. "It was a pathetic, ghastly sight," an airport
 worker told the New York Times.[^ch02-nyt73]
 
-The official toll was 176 dead and 26 saved.[^ch02-asnkano] A Soviet
-crash near Moscow three months before had killed 174.[^ch02-asnil62] So
-for just over thirteen months, until a Turkish jet crashed near Paris,
-the landing at Kano was the deadliest accident in the history of
-aviation.[^ch02-wikikano] The dead were buried in a common
-grave.[^ch02-time]
+The toll in the accident databases is 176 dead and 26
+saved,[^ch02-asnkano] although a report from Lagos in 1975 said
+157.[^ch02-nyt75] A Soviet crash near Moscow three months before had
+killed 174.[^ch02-asnil62] So for just over thirteen months, until a
+Turkish jet crashed near Paris, the landing at Kano was the deadliest
+accident in the history of aviation.[^ch02-wikikano] The dead were
+buried in a common grave.[^ch02-time]
 
 ## The runway or the pilot
 
@@ -225,20 +232,20 @@ looked at something else. It recorded an assessment that the fire, and
 not the impact, had killed everyone who died, after a prolonged pause
 before people began to leave the cabin.[^ch02-wikikano]
 
-The tribunal had found a man to blame. Other questions I have not been
-able to find answered in anything I have read. Why was a flight with 202
-people aboard sent into the harmattan, what state was the runway in, and
-who in Nigeria was responsible for approving the foreign aircraft that
-carried its pilgrims? Two days after the crash another chartered jet
-bringing pilgrims home clipped the top of a tree while trying to land at
+The tribunal had found a man to blame. Other questions are not answered
+in anything I have read. Why was a flight with 202 people aboard sent
+into the harmattan, what state was the runway in, and who in Nigeria was
+responsible for approving the foreign aircraft that carried its
+pilgrims? Two days after the crash another chartered jet bringing
+pilgrims home clipped the top of a tree while trying to land at
 Lagos.[^ch02-time]
 
 ## The other airline
 
-Two thousand miles to the east there was another airline, and another
-way to do it. In 1953 Ethiopian Airlines signed a contract with its
-American managers that bound them to train their own replacements, and
-Chapter 15 tells how that turned out.[^ch15-soas]
+Two thousand miles to the east, Ethiopia had found another way to run an
+airline. In 1953 Ethiopian Airlines signed a contract with its American
+managers that bound them to train their own replacements, and Chapter 15
+tells how that turned out.[^ch15-soas]
 
 Nigeria tried something similar late and fast. In September 1979 it
 hired the Dutch airline KLM to manage Nigeria Airways for two years and

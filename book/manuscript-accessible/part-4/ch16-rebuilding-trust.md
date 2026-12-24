@@ -58,9 +58,10 @@ partner on the routes to Britain and America. The bureau had sabotaged
 her, she said, and the reports in the press were "just blackmail".
 Nigeria Airways should have been closed ten years before. She had
 advised the president not to put another dollar into it. But President
-Olusegun Obasanjo wanted a national airline.[^ch16-cable] She also told
-the Americans that the aviation college at Zaria had not trained a
-single pilot in ten years.[^ch16-cable]
+Olusegun Obasanjo wanted a national airline.[^ch16-cable] I have found
+no published reply from her to the account of Aligbe. She also told the
+Americans that the aviation college at Zaria had not trained a single
+pilot in ten years.[^ch16-cable]
 
 ## The Airbus at Lagos
 
@@ -169,45 +170,35 @@ government was within its own rights to promote
 development.[^ch16-landing]
 
 Eleven days afterwards, on 6 June, committees of both houses called the
-officials in. The acting head of Nigeria Air was Captain Dapo Olumide.
-He had been the chief operating officer of Virgin Nigeria when Virgin
-walked out, and by the account of Aligbe had fought to keep that airline
-alive as Nigerian Eagle.[^ch16-aligbe] Now he told the Senate committee
-that the aircraft had been a legitimate charter from Ethiopian Airlines,
-that it had gone back, and that the purpose had been to show Nigerians
-the project was not a fluke. The ministry said that Nigeria Air had been
-unveiled and not launched.[^ch16-channels]
+officials in. The acting head of Nigeria Air, Captain Dapo Olumide, told
+the Senate committee that the aircraft had been a legitimate charter
+from Ethiopian Airlines and that it had gone back.[^ch16-channels]
 
 The permanent secretary, Emmanuel Meribole, told the House committee
 that the airline did not yet hold an operating certificate and that no
 more than 3.8 billion naira had been spent since 2017. A representative
 of the private airlines, Rowland Iyayi, alleged that the project had
 swallowed about 85 billion naira, which he said was the sum voted for it
-in budgets.[^ch16-reps] Part of that enormous gap may lie between money
-voted and money spent, but I found no audit that settles it.
+in budgets.[^ch16-reps] Part of the gap may lie between money voted and
+money spent, but I found no audit that settles it.
 
-The House committee did not wait for one. Its chairman, Nnolim Nnaji,
-called the unveiling a fraud.[^ch16-reps] The written resolution found
-the exercise "highly opaque, shrouded in secrecy, shoddy and capable of
-ridiculing and tarnishing the image of Nigeria before the international
-community". It asked for the project to stop and for those involved to
-be prosecuted. It added that the lawmakers had no objection to a
-national carrier, which they thought "highly desirable".[^ch16-channels]
+The chairman of the House committee, Nnolim Nnaji, called the unveiling
+a fraud.[^ch16-reps] The written resolution found the exercise "highly
+opaque, shrouded in secrecy, shoddy and capable of ridiculing and
+tarnishing the image of Nigeria before the international community". It
+asked for the project to stop and for those involved to be prosecuted.
+[^ch16-channels]
 
 Sirika answered on television the following Sunday. The unveiling had
 been the decision of the owners of the airline, as part of their
-marketing. He had been invited and he went. The bidding had been open
-and its papers had been published.[^ch16-arise] More than two years
-later he said the same. The full budget was five billion naira, of which
-three billion was released, and the records were with the government
-commission that supervises concessions. He denied that there had been
-any fraud and said that he had not gained from the
-project.[^ch16-defends]
+marketing. He had been invited and he went.[^ch16-arise] More than two
+years later he said that the full budget had been five billion naira, of
+which three billion was released. He denied that there had been any
+fraud and said that he had not gained from the project.[^ch16-defends]
 
 ## In court
 
-Two courts have since dealt with the matter, in two quite separate
-cases.
+Two courts have since dealt with it.
 
 The first was the civil case. On 5 August 2024 Justice Ambrose
 Lewis-Allagoa of the Federal High Court in Lagos ruled for the private
@@ -226,7 +217,9 @@ Katsina, to the company of his daughter and her husband. It says he
 steered another of 1.3 billion naira, for advice on starting Nigeria
 Air, to the firm of a friend.[^ch16-efcc] A separate trial concerns
 contracts said to be worth 19.4 billion naira and a company linked to
-his brother. They too have pleaded not guilty.[^ch16-brother]
+his brother. They too have pleaded not guilty.[^ch16-brother] That trial
+was still hearing prosecution witnesses on 17 December 2026 and resumes
+in March 2027.[^ch16-dec17]
 
 No charge asks the court to decide whether the unveiling in Abuja was a
 fraud, but the unveiling came up all the same. On 10 June 2026 an
@@ -260,21 +253,21 @@ Festus Keyamo, who followed Sirika, suspended the project in August
 thought of it. "It was only painted Nigeria Air. It was Ethiopian
 Airlines trying to flag our flag."[^ch16-keyamo2024]
 
+The idea has not gone away. In February 2026 Keyamo said that it
+remained open. "However, the FG will not invest in such a venture," he
+added.[^ch16-keyamo2026]
+
 The workers of Nigeria Airways, whose story is told in Chapter 3, waited
-through every one of these attempts. In September 2026 the government
-began paying 18 billion naira to 2,700 of them, and the finance minister
-apologised for the delay.[^ch16-workers]
+through every one of these attempts. In September 2026 the finance
+minister announced 18 billion naira for a first group of about 2,700 of
+them, and apologised for the delay.[^ch16-workers]
 
-The idea has not gone away. A few months later, at a conference in
-Lagos, Harold Demuren, the former head of the regulator, called for a
-new national carrier, professionally managed and protected from
-politics.[^ch16-furor]
-
-Keyamo has not abandoned a carrier either. In February 2026 he said the
-idea remained open. "However, the FG will not invest in such a venture,"
-he added.[^ch16-keyamo2026] On 7 December he said it again on
-television. Private investors could apply, a government commission would
-test whether they had the money, and the name of Nigeria Airways would
-be made available to those who qualified.[^ch16-keyamodec][^ch16-furor]
-The government would not run one itself. "Who will authorise the pilot
-to take off when the minister has not come?" he asked.[^ch16-furor]
+Later that year, at a conference in Lagos, Harold Demuren, the former
+head of the regulator, called for a new national carrier, professionally
+managed and protected from politics.[^ch16-furor] On 7 December Keyamo
+said on television that private investors could apply. A government
+commission would test whether they had the money, and the name of
+Nigeria Airways would be made available to those who
+qualified.[^ch16-keyamodec][^ch16-furor] The government would not run
+one itself. "Who will authorise the pilot to take off when the minister
+has not come?" he asked.[^ch16-furor]

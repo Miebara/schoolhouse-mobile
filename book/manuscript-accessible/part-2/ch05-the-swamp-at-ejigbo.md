@@ -127,11 +127,10 @@ General Abacha, who was also minister of defence, had ordered an inquiry
 within a day.[^ch05-latimes] A panel was set up under a rear admiral
 named Elegbede,[^ch05-omoigui] and then nothing was heard.
 
-In its issue of 17 May 1993 the magazine Newswatch ran out of patience.
-It told its readers that the findings had not been made public, and that
-its request to interview the head of the air force had not been
-granted.[^ch05-newswatch] Its reporters therefore wrote down what
-military sources had told them.
+In its issue of 17 May 1993 the magazine Newswatch told its readers that
+the findings had not been made public, and that its request to interview
+the head of the air force had not been granted.[^ch05-newswatch] Its
+reporters therefore wrote down what military sources had told them.
 
 I know the issue only through others. A detailed summary, published on
 the anniversary in 2026, sets out what it said. The panel had reported
@@ -153,6 +152,17 @@ did not think the aircraft was too heavy. They thought it was badly
 packed. There were more people than seats, some on the laps of others
 and some standing. When the engines failed, those people were thrown
 forward, and their weight went with them.[^ch05-nws]
+
+Too much weight and badly placed weight are separate faults. Every
+aircraft has a greatest weight at which it may fly. Above that it needs
+more runway, climbs badly and may not leave the ground at all. It also
+has a point at which it balances, as a plank does on a stone, and that
+point must stay between limits set by the manufacturer. If it is too far
+forward the nose is heavy, and if it is too far back the tail is heavy
+and the pilot may lose control. People and baggage that move about in
+flight move the balance with them.[^ch05-phak10] Seats, belts and nets
+on cargo are there to keep the weight where it was put, and an aircraft
+can be well under its limit and still be dangerously loaded.
 
 One technical hope came to nothing. The vice president had said that the
 flight recorder would be analysed in America, but the sources of the
@@ -215,7 +225,7 @@ after 31 years," said Folake Lasisi.[^ch05-guardian24]
 ## What the president knew
 
 In February 2025 Babangida published his memoirs. He gave the crash
-about two pages. In it he wrote down, as a settled matter, what the
+about two pages. There he wrote down, as a settled matter, what the
 families had been asking for since 1992.[^ch05-ibb]
 
 There had been two investigations, he said, one by the air force and one
@@ -240,38 +250,21 @@ report was disclosed, as he wrote, it was not disclosed to the families,
 whose government was still promising it to them eight years after he
 left office.[^ch05-oputa]
 
-These are two separate faults. Every aircraft has a greatest weight at
-which it may fly. Above that it needs more runway, climbs badly and may
-not leave the ground at all. It also has a point at which it balances,
-as a plank does on a stone, and that point must stay between limits set
-by the manufacturer. If it is too far forward the nose is heavy, and if
-it is too far back the tail is heavy and the pilot may lose control.
-People and baggage that move about in flight move the balance with
-them.[^ch05-phak10] Seats, belts and nets on cargo are there to keep the
-weight where it was put, and an aircraft can be well under its limit and
-still be dangerously loaded.
-
-The loss of engines makes both faults worse. An aircraft with several
-engines is meant to survive the failure of one. But the power it loses
-is mostly the power it was using to climb. In a small aircraft with two
-engines, losing one takes away half the power and 80 to 90 percent of
-the ability to climb. The engines that still work also push from one
-side only, so the aircraft tries to turn while the pilot is trying to
-hold it straight.[^ch05-afh13] A Hercules has four engines and more in
-reserve. By the account of the accident archives it lost
-three.[^ch05-asn]
+Losing engines makes any fault in the load worse, because the power that
+goes is mostly the power the aircraft was using to climb.[^ch05-afh13] A
+Hercules is built to survive the loss of one. By the account of the
+accident archives this one lost three.[^ch05-asn]
 
 My own view is that the silence did more lasting harm than any
-embarrassment it prevented. The finding he described was ordinary. An
-air force without money had been stripping its own aircraft and flying
-what was left.[^ch05-ibb] Published in 1993, it would have embarrassed a
-military government in the year it annulled an election, which may be
-one reason it was not. Withheld, it left the field to rumours of murder,
-and he suffered from them too.
+embarrassment it prevented. The finding that Babangida described was
+ordinary. An air force without money had been stripping its own aircraft
+and flying what was left.[^ch05-ibb] Published in 1993, it would have
+embarrassed a military government in the year it annulled an election,
+which may be one reason it was not. Withheld, it left the field to
+rumours of murder, and he was among those they touched.
 
 ## Igbokoda
 
-On 5 October 2026, thirty four years to the day after the burial in
-Abuja, a transport aircraft of the Nigerian Air Force came down in a
-swamp at Igbokoda, on the coast of Ondo State. All 25 people aboard were
-killed.[^ch05-aa]
+On 5 October 2026, thirty four years after the burial in Abuja, another
+transport aircraft of the Nigerian Air Force came down in another swamp,
+at Igbokoda. Chapter 11 is about the people who were on it.[^ch05-aa]

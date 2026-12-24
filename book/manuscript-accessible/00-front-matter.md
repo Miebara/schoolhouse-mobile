@@ -9,8 +9,6 @@ families who are still asking.*
 
 ---
 
----
-
 # A Note from the Author
 
 This book is built from documents. They are accident reports, court
@@ -40,14 +38,15 @@ A finding is not a conviction. Investigators write reports to prevent
 the next accident and not to settle guilt. Several living people are
 named here in connection with allegations or charges. Where they have
 denied them the denial is in the text, and where a court has not ruled I
-have said so.
+have said so. For every person accused of something here I looked for a
+published reply, and where I found none the text usually says that too.
 
 The book closes on 23 December 2026. Some of the stories in it were
 still moving that week.
 
 # The Places in This Book
 
-![The twelve accidents told in this book, numbered in the order in which they happened. The table after Chapter 10 uses the same numbers. Crash positions are approximate and are set from the distances and place names in the accident reports. Outlines are from Natural Earth.](figures/fig-10-map.png)
+![The twelve accidents told in this book, numbered in the order in which they happened. The table after Chapter 11 uses the same numbers. Crash positions are approximate and are set from the distances and place names in the accident reports. Outlines are from Natural Earth.](figures/fig-10-map.png)
 
 # Introduction. Two Pieces of Paper
 
@@ -76,34 +75,34 @@ to answer for.
 ## What broke
 
 People who hear the title of this book sometimes expect a story about
-machines. There are machines in it, and some of them failed, but behind
-one crash after another the files hold a warning that had been written
-down, or should have been, before the aircraft left the ground. A figure
-had been changed, a page was blank, a stamp stood where a check should
-have been.
+machines. There are machines in it, and some of them failed, but in most
+of the crashes that were explained something had gone wrong before the
+crew were tested. In several of them it was on paper.
 
 Bad paper did not cause every crash. Over the lagoon in 1996 the errors
 were made in minutes by people who were qualified to be there. At Kano
 in 2002 the investigators did not link the disorder in the logbooks to
 the fall. The loss of the Bellview jet in 2005 was never explained at
 all. Slack records were so common that most of the flights made under
-them landed safely. What bad paper did was take away the chances to stop
-the ones that did not, and afterwards it took away the means of learning
-why.[^ch07-report][^ch06-report]
+them landed safely. But they hid the faults that could have been caught,
+and after a crash they hid the reason.[^ch07-report][^ch06-report]
 
 There is evidence for this beyond Nigeria. In 2007 the International
 Civil Aviation Organization, the United Nations agency that sets the
 rules for flying, compared the results of its audits in 53 countries
 with their accident rates. Where a country was weak at licensing, at
 inspection and at following up known dangers, the relationship with
-accidents was "very strong".[^fm-wp24]
+accidents was "very strong".[^fm-wp24] In 2020 two researchers published
+a study of 70 accident reports issued in Nigeria for the years 2009 to
+2019. Maintenance had played a part in 11. The factors that contributed
+most were weak oversight by the operator and the regulator, poor
+inspection and failure to follow procedures.[^fm-mdpi]
 
-I find that hopeful. Metal that breaks without warning is frightening,
-because nothing can be done. A blank page can be filled in. Nigeria has
-shown that some of this can be done. Its regulator won the highest
-American grade in 2010. The grade did not prevent the Dana crash 21
-months later, but no scheduled passenger airliner is known to have had a
-fatal accident in the country since.[^ch09-journey][^ch10-digest]
+I find that hopeful, because these are things a country can mend.
+Nigeria has shown that some of it can be done. Its regulator won the
+highest American grade in 2010. The grade did not prevent the Dana crash
+21 months later, but no scheduled passenger airliner is known to have
+had a fatal accident in the country since.[^ch09-journey][^ch10-digest]
 
 The armed forces are another matter. On 5 October 2026, while this book
 was being written, 25 people died in an air force transport at Igbokoda.
@@ -149,12 +148,12 @@ A few pages before Chapter 1 explain how an aircraft flies and who keeps
 it safe, for readers who have never been told. Part One goes from the
 polo ground at Kano in 1925 to the slow failure of Nigeria Airways and
 the people it left unpaid. Part Two takes the great crashes in order,
-from Jeddah to Igbokoda, and ends by setting them side by side. Part
-Three looks across them for what repeats, in the office of the
-regulator, in the accounts of the airlines, in rescue and in silence.
-Part Four goes to four other countries that faced the same problem and
-follows the attempts to build a new national airline. It ends in the
-rain at Benin City in July 2026.
+from Jeddah to Lagos, gives a chapter to the aircraft of the armed
+forces and the people who died in them, and ends by setting twelve
+accidents side by side. Part Three looks across them for what repeats,
+in the office of the regulator, in the accounts of the airlines, and in
+silence. Part Four goes to four other countries that faced the same
+problem and follows the attempts to build a new national airline.
 
 # Before Takeoff. How an Aircraft Stays Up
 
@@ -232,12 +231,12 @@ wing that help it fly slowly but also hold it back.[^fm-afhg]
 Controllers on the ground now have the job of keeping this aircraft
 apart from all the others.[^fm-phak14]
 
-For the passenger the long middle of the flight is when sleep comes, and
-that trust is well placed. Boeing counts accidents to commercial jets
-all over the world. In the ten years to 2025 cruising took up more than
-half the time of a typical flight and accounted for 10 percent of the
-fatal accidents. Landing took up 1 percent of the time and accounted for
-35 percent of them.[^fm-boeing]
+The long middle of the flight is when passengers sleep, and they are
+right to. Boeing counts accidents to commercial jets all over the world.
+In the ten years to 2025 cruising took up more than half the time of a
+typical flight and accounted for 10 percent of the fatal accidents.
+Landing took up 1 percent of the time and accounted for 35 percent of
+them.[^fm-boeing]
 
 ## The landing
 

@@ -265,9 +265,9 @@ def fig_pyramid():
     tiers = [
         (0.0, 1.02, 9.6, 7.2, "Daily and transit checks",
          "hours of labour, every day", RAMP[0], INK, INK2),
-        (1.02, 2.04, 7.2, 4.8, "Lettered checks",
+        (1.02, 2.04, 7.2, 4.8, "A checks",
          "overnight, every few weeks", RAMP[1], SURFACE, SURFACE),
-        (2.04, 3.06, 4.8, 2.4, "Heavy checks",
+        (2.04, 3.06, 4.8, 2.4, "C and D checks",
          "weeks off the line", RAMP[2], SURFACE, SURFACE),
     ]
     for y0, y1, wb, wt, name, note, colour, c1, c2 in tiers:
@@ -289,45 +289,6 @@ def fig_pyramid():
     ax.set_title("The maintenance pyramid", fontsize=9.5, color=INK,
                  loc="left", pad=6)
     finish(fig, "fig-06-pyramid")
-
-
-# ---------------------------------------------------------------- figure 7
-def fig_triangle():
-    """Three states, three corners, nobody in the middle."""
-    fig, ax = plt.subplots(figsize=(6.0, 3.9))
-    pts = [(5.0, 8.4), (1.4, 1.6), (8.6, 1.6)]
-    ax.add_patch(Polygon(pts, closed=True, facecolor="#f4f3ef",
-                         edgecolor=BASE, linewidth=1.2, zorder=1))
-    labels = [
-        (5.0, 8.9, "CANADA", "held the operating certificate", "center", 1),
-        (1.2, 1.0, "SAUDI ARABIA", "held the runway", "center", 0),
-        (8.8, 1.0, "NIGERIA", "held the passengers,\nthe brand, the contract",
-         "center", 0),
-    ]
-    for x, y, head, note, ha, top in labels:
-        ax.plot([x], [8.4 if top else 1.6], "o", color=ACCENT, markersize=8,
-                markeredgecolor=SURFACE, markeredgewidth=1.4, zorder=4)
-        if top:
-            ax.text(x, y + 0.62, head, fontsize=8.4, color=INK, ha=ha,
-                    va="bottom", weight="bold")
-            ax.text(x, y + 0.48, note, fontsize=7.4, color=INK2, ha=ha,
-                    va="top", linespacing=1.4)
-        else:
-            ax.text(x, y, head, fontsize=8.4, color=INK, ha=ha, va="top",
-                    weight="bold")
-            ax.text(x, y - 0.42, note, fontsize=7.4, color=INK2, ha=ha,
-                    va="top", linespacing=1.4)
-
-    ax.text(5.0, 4.4, "261 people", fontsize=11.5, color=INK, ha="center",
-            weight="bold")
-    ax.text(5.0, 3.7, "on board", fontsize=8, color=INK2,
-            ha="center")
-    ax.set_xlim(0, 10)
-    ax.set_ylim(-0.6, 10.4)
-    ax.axis("off")
-    ax.set_title("The accountability triangle, Flight 2120",
-                 fontsize=9.5, color=INK, loc="left")
-    finish(fig, "fig-07-triangle")
 
 
 # ---------------------------------------------------------------- figure 8
@@ -374,8 +335,8 @@ def fig_successors():
         (1958, 2003.4, "Nigeria Airways, 1958 to 2003", ACCENT),
         (2001, 2002.75, "Air Nigeria, blocked 2002, never flew", DEEMPH),
         (2002.75, 2003.4, "Nigerian Global, rejected 2003, never flew", DEEMPH),
-        (2003.5, 2004.7, "Nigerian Eagle, 2003 to 2004, never flew", DEEMPH),
-        (2005.5, 2012.7, "Virgin Nigeria, later Air Nigeria, 2005 to 2012", ACCENT),
+        (2003.5, 2004.7, "First plan for Nigerian Eagle, 2003 to 2004, never flew", DEEMPH),
+        (2005.5, 2012.7, "Virgin Nigeria, later Nigerian Eagle and Air Nigeria, 2005 to 2012", ACCENT),
         (2018.55, 2024.6, "Nigeria Air, 2018 to 2024, never flew", DEEMPH),
     ]
     for k, (x0, x1, name, colour) in enumerate(rows):
@@ -402,7 +363,7 @@ def fig_successors():
 
 # ---------------------------------------------------------------- map
 def fig_map():
-    """Twelve accidents, numbered as in the table after chapter 10. Outlines from
+    """Twelve accidents, numbered as in the table after chapter 11. Outlines from
     Natural Earth (public domain). Crash positions are approximate, set from the
     distances and place names in the reports."""
     import json
@@ -602,6 +563,6 @@ def fig_cycle():
 
 
 if __name__ == "__main__":
-    for f in (fig_toll, fig_microburst, fig_pyramid, fig_triangle, fig_sorting,
+    for f in (fig_toll, fig_microburst, fig_pyramid, fig_sorting,
               fig_successors, fig_map, fig_forces, fig_stall, fig_approach, fig_cycle):
         f()
