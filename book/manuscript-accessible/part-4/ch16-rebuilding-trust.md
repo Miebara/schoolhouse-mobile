@@ -25,25 +25,27 @@ attempts, one flew.
 
 ## The first Air Nigeria
 
-Kema Chikwe became minister of aviation in 2000.[^ch16-cable] Nigeria
-Airways was dying, and the government had asked the International
-Finance Corporation, an arm of the World Bank, to advise on what to do
-with it. The report offered three choices, which were to close it, to
-repair it, or to build a new company with a small state holding. The
-privatisation bureau preferred the third.[^ch16-flight2003]
+When Kema Chikwe became minister of aviation in 2000[^ch16-cable]
+Nigeria Airways was dying, and the government had asked the
+International Finance Corporation, an arm of the World Bank, to advise
+on what to do with it. The report offered three choices, which were to
+close it, to repair it, or to build a new company with a small state
+holding. The privatisation bureau preferred the third.[^ch16-flight2003]
 
-The minister had a plan of her own. It was called Air Nigeria, and for
-the fullest account of it we have to rely on Chris Aligbe, who had been
-the spokesman of Nigeria Airways and was no friend of the idea. By his
+The minister had a plan of her own, called Air Nigeria, and for the
+fullest account of it we have to rely on Chris Aligbe, who had been the
+spokesman of Nigeria Airways and was no friend of the idea. By his
 account it was floated in 2001. The main investor was to be Air Wing
 Aerospace, a company registered in Britain with a paid up capital of one
 pound. He says it was appointed two months before it was incorporated,
 that six properties of Nigeria Airways were pledged to help it raise
 money, and that the regulator issued an operating certificate to an
-airline that had no aircraft.[^ch16-aligbe] These are the claims of a
-critic, set down in 2015, and I have not seen the documents.
+airline that had no aircraft.[^ch16-aligbe]
 
-A record made at the time supports the outline. In early 2003 the
+These are the claims of a critic, set down in 2015, and I have not seen
+the documents.
+
+A record made at the time supports the outline, for in early 2003 the
 American embassy in Abuja reported to Washington on a meeting with
 Chikwe. It described Airwing as "a heretofore unknown U.K. company" that
 was to have bought 49 percent of Nigeria Airways in a joint venture
@@ -52,14 +54,14 @@ told. Its director general, Nasir El-Rufai, blocked the deal in late
 September 2002, saying publicly that it lacked
 transparency.[^ch16-cable]
 
-The embassy also recorded the side of the minister. She had wanted to
-settle with Airwing first and then approach Singapore Airlines as a
-partner on the routes to Britain and America. The bureau had sabotaged
-her, she said, and the reports in the press were "just blackmail".
-Nigeria Airways should have been closed ten years before. She had
-advised the president not to put another dollar into it. But President
-Olusegun Obasanjo wanted a national airline.[^ch16-cable] I have found
-no published reply from her to the account of Aligbe. She also told the
+The minister told the embassy her side as well. She had wanted to settle
+with Airwing first and then approach Singapore Airlines as a partner on
+the routes to Britain and America. The bureau had sabotaged her, she
+said, and the reports in the press were "just blackmail". Nigeria
+Airways should have been closed ten years before. She had advised the
+president not to put another dollar into it. But President Olusegun
+Obasanjo wanted a national airline.[^ch16-cable] I have found no
+published reply from her to the account of Aligbe. She also told the
 Americans that the aviation college at Zaria had not trained a single
 pilot in ten years.[^ch16-cable]
 
@@ -78,44 +80,43 @@ Lagos airport to welcome it, that it left when the cameras had finished,
 and that no airline company had yet been registered and no licence
 applied for.[^ch16-aligbe]
 
-He has also described the meeting at which it ended. In May 2003, at the
-last cabinet meeting of the first Obasanjo term, Chikwe presented two
-papers. The first, to liquidate Nigeria Airways, was approved without
-discussion. The second was to create Nigerian Global. Two senior
-ministers, Adamu Ciroma and Theophilus Danjuma, attacked it. The
-president tried to help her and turned to his deputy, Atiku Abubakar,
-who had been sitting with his head bent to the table. The vice president
-said the matter should go to the privatisation council, and the paper
-was lost. Aligbe was not in the room and credits people who were. "So
-Nigeria Airways was liquidated without any replacement," he
-wrote.[^ch16-journal]
+It ended, by his description, in May 2003, when at the last cabinet
+meeting of the first Obasanjo term, Chikwe presented two papers. The
+first, to liquidate Nigeria Airways, was approved without discussion.
+The second was to create Nigerian Global. Two senior ministers, Adamu
+Ciroma and Theophilus Danjuma, attacked it. The president tried to help
+her and turned to his deputy, Atiku Abubakar, who had been sitting with
+his head bent to the table. The vice president said the matter should go
+to the privatisation council, and the paper was lost. Aligbe was not in
+the room and credits people who were. "So Nigeria Airways was liquidated
+without any replacement," he wrote.[^ch16-journal]
 
-The next minister, Isa Yuguda, began again. The British trade press
-reported in September 2003 that South African Airways was the front
-runner, with an offer of about 60 million dollars and 16 aircraft for a
-stake of 30 percent.[^ch16-flight2003] Yuguda wanted to call the airline
-Nigerian Eagle. The end came, according to Aligbe, when the minister
-took a team from British Airways to see the president and heard him ask,
-in front of them, which airline they were talking about. Some weeks
-later the president was on the television news with Richard Branson and
-a model aircraft.[^ch16-aligbe]
+Under the next minister, Isa Yuguda, it all began again. The British
+trade press reported in September 2003 that South African Airways was
+the front runner, with an offer of about 60 million dollars and 16
+aircraft for a stake of 30 percent.[^ch16-flight2003] Yuguda wanted to
+call the airline Nigerian Eagle. The end came, according to Aligbe, when
+the minister took a team from British Airways to see the president and
+heard him ask, in front of them, which airline they were talking about.
+Some weeks later the president was on the television news with Richard
+Branson and a model aircraft.[^ch16-aligbe]
 
 ## The one that flew
 
-In September 2004 the government chose the Virgin Group. Virgin would
-hold 49 percent of the new carrier and Nigerian investors 51
+The government chose the Virgin Group in September 2004, and Virgin
+would hold 49 percent of the new carrier and Nigerian investors 51
 percent.[^ch16-flight2005] The first service left Lagos for London on 28
 June 2005 with a large Airbus A340.[^ch16-wiki] "Nigeria has waited a
 long time for a new airline like this," said its chief executive, Simon
 Harford.[^ch16-flight2005]
 
-Passengers liked it. Even Aligbe concedes that it was easily the first
-choice at home and along the West African coast. His complaint is about
-the terms. Virgin ran the management, chose and leased the aircraft, and
-was given first call on the international route rights of the country,
-as well as the use of the international terminal in Lagos for its
-domestic flights.[^ch16-aligbe] American officials, for their part,
-declined to accept that the airline was really owned by
+Passengers liked it, and even Aligbe concedes that it was easily the
+first choice at home and along the West African coast. His complaint is
+about the terms. Virgin ran the management, chose and leased the
+aircraft, and was given first call on the international route rights of
+the country, as well as the use of the international terminal in Lagos
+for its domestic flights.[^ch16-aligbe] American officials, for their
+part, declined to accept that the airline was really owned by
 Nigerians.[^ch16-flight2005]
 
 Then the government that had made those promises left office, and its
@@ -153,14 +154,13 @@ deciding who runs it."[^ch16-farnborough]
 
 Sixty three days later the cabinet suspended it. "The suspension was
 strategic and had nothing to do with politics," Sirika
-said.[^ch16-suspended] No reason was given.
-
-He did not let it go. In September 2022, by now the minister, he
-announced that a group led by Ethiopian Airlines was the preferred
-bidder. Ethiopian would have 49 percent, Nigerian investors 46 and the
-government 5.[^ch16-bid] The private airlines went to the Federal High
-Court in Lagos to stop it. They said they had been shut out of an unfair
-contest and that the new carrier would destroy them.[^ch16-void]
+said.[^ch16-suspended] No reason was given. He did not let it go, and in
+September 2022, by now the minister, he announced that a group led by
+Ethiopian Airlines was the preferred bidder. Ethiopian would have 49
+percent, Nigerian investors 46 and the government 5.[^ch16-bid] The
+private airlines went to the Federal High Court in Lagos to stop it.
+They said they had been shut out of an unfair contest and that the new
+carrier would destroy them.[^ch16-void]
 
 That case was still open, and by the account of the House committee an
 order of the court was in force, when the aircraft landed in Abuja on 26
@@ -189,7 +189,7 @@ tarnishing the image of Nigeria before the international community". It
 asked for the project to stop and for those involved to be prosecuted.
 [^ch16-channels]
 
-Sirika answered on television the following Sunday. The unveiling had
+The unveiling, Sirika answered on television the following Sunday, had
 been the decision of the owners of the airline, as part of their
 marketing. He had been invited and he went.[^ch16-arise] More than two
 years later he said that the full budget had been five billion naira, of
@@ -200,26 +200,28 @@ fraud and said that he had not gained from the project.[^ch16-defends]
 
 Two courts have since dealt with it.
 
-The first was the civil case. On 5 August 2024 Justice Ambrose
-Lewis-Allagoa of the Federal High Court in Lagos ruled for the private
-airlines. He declared the sale of the 49 percent stake to Ethiopian
-Airlines null and void and said the plan for the carrier should be
-halted. He refused the two billion naira in damages that the airlines
-had asked for.[^ch16-cablecourt]
+In the civil case, on 5 August 2024, Justice Ambrose Lewis-Allagoa of
+the Federal High Court in Lagos ruled for the private airlines. He
+declared the sale of the 49 percent stake to Ethiopian Airlines null and
+void and said the plan for the carrier should be halted. He refused the
+two billion naira in damages that the airlines had asked
+for.[^ch16-cablecourt]
 
-The second is criminal, and it is about contracts. On 9 May 2024 the
-Economic and Financial Crimes Commission brought Sirika before the High
-Court of the Federal Capital Territory with his daughter, his son in law
-and a company. They pleaded not guilty to six counts and were given
-bail.[^ch16-arraign] The prosecution says that he used his office to
-steer a contract of 1.5 billion naira, for work at the airport in
-Katsina, to the company of his daughter and her husband. It says he
-steered another of 1.3 billion naira, for advice on starting Nigeria
-Air, to the firm of a friend.[^ch16-efcc] A separate trial concerns
-contracts said to be worth 19.4 billion naira and a company linked to
-his brother. They too have pleaded not guilty.[^ch16-brother] That trial
-was still hearing prosecution witnesses on 17 December 2026 and resumes
-in March 2027.[^ch16-dec17]
+The other case is criminal, and it is about contracts. It opened on 9
+May 2024, when the Economic and Financial Crimes Commission brought
+Sirika before the High Court of the Federal Capital Territory with his
+daughter, his son in law and a company. They pleaded not guilty to six
+counts and were given bail.[^ch16-arraign] The prosecution says that he
+used his office to steer a contract of 1.5 billion naira, for work at
+the airport in Katsina, to the company of his daughter and her husband.
+It says he steered another of 1.3 billion naira, for advice on starting
+Nigeria Air, to the firm of a friend.[^ch16-efcc] A separate trial
+concerns contracts said to be worth 19.4 billion naira and a company
+linked to his brother.
+
+They too have pleaded not guilty.[^ch16-brother] That trial was still
+hearing prosecution witnesses on 17 December 2026 and resumes in March
+2027.[^ch16-dec17]
 
 No charge asks the court to decide whether the unveiling in Abuja was a
 fraud, but the unveiling came up all the same. On 10 June 2026 an
@@ -233,12 +235,12 @@ models who will be in Nigeria Air uniforms to pose for ceremonial
 pictures".[^ch16-models] The document was read by a witness for the
 prosecution, and the defence has not yet called its case.
 
-The defence has had some success with the evidence. In April the judge
-refused to admit statements that the daughter of Sirika and her husband
-had made to investigators, because the law had not been followed in
-taking them.[^ch16-models] In November, under questioning, Odofin agreed
-that he had not known there was money for a national carrier in the
-budget of 2017.[^ch16-november]
+The defence has had some success with the evidence, since in April the
+judge refused to admit statements that the daughter of Sirika and her
+husband had made to investigators, because the law had not been followed
+in taking them.[^ch16-models] In November, under questioning, Odofin
+agreed that he had not known there was money for a national carrier in
+the budget of 2017.[^ch16-november]
 
 The prosecution closed its case on 15 December 2026 after 13 witnesses.
 The next hearing is fixed for 4 February 2027, when the defence may call
@@ -253,7 +255,7 @@ Festus Keyamo, who followed Sirika, suspended the project in August
 thought of it. "It was only painted Nigeria Air. It was Ethiopian
 Airlines trying to flag our flag."[^ch16-keyamo2024]
 
-The idea has not gone away. In February 2026 Keyamo said that it
+The idea has not gone away, and in February 2026 Keyamo said that it
 remained open. "However, the FG will not invest in such a venture," he
 added.[^ch16-keyamo2026]
 

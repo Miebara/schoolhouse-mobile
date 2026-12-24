@@ -47,16 +47,15 @@ with few facilities on the ground, "with the object of allowing Nigeria
 to see the capabilities of British aircraft".[^ch01-eveningpost] It was
 a survey and it was a demonstration, and the ministry admitted both.
 
-A different story has circulated in Nigeria for years. In that version
-the aircraft were sent to watch over a riot in Kano. Decker set the
-claim beside the other evidence and concluded that the real mission was
-to prepare air routes.[^ch01-decker] The published notice supports him.
-A London correspondent was describing the plan, with its refuelling
-stops, on 7 October, more than three weeks before anyone
-landed.[^ch01-eveningpost]
+In a version that has circulated in Nigeria for years, the aircraft were
+sent to watch over a riot in Kano. Decker set the claim beside the other
+evidence and concluded that the real mission was to prepare air
+routes.[^ch01-decker] The published notice supports him. A London
+correspondent was describing the plan, with its refuelling stops, on 7
+October, more than three weeks before anyone landed.[^ch01-eveningpost]
 
-The airmen stayed for eleven days. They flew on to Kaduna, where a
-grandstand had been built for the occasion, and gave rides. Coningham
+During the eleven days of their stay the airmen flew on to Kaduna, where
+a grandstand had been built for the occasion, and gave rides. Coningham
 took up the Emir of Zaria, and Rowley a sergeant major of police who
 looked thoughtful as he climbed in. "Once in the air he broke into a
 great smile," Rowley wrote, "and then sang at the top of his deep voice
@@ -95,11 +94,10 @@ was approved for another.[^ch01-decker]
 
 ## The road to Cairo
 
-The war gave Nigeria its real runways. In June 1940 Italy entered the
-war and the Mediterranean became too dangerous for British supply ships.
-The other sea route, around the Cape of Good Hope, took three to four
-months.[^ch01-fpif] So the Royal Air Force turned to the line that
-Coningham had flown.
+In June 1940 Italy entered the war and the Mediterranean became too
+dangerous for British supply ships. The other sea route, around the Cape
+of Good Hope, took three to four months.[^ch01-fpif] So the Royal Air
+Force turned to the line that Coningham had flown.
 
 On 5 September 1940 the first crated Hurricanes and Blenheims reached
 Takoradi in the Gold Coast, now Ghana. They were unpacked, bolted
@@ -110,28 +108,28 @@ before them.[^ch01-fpif] An anniversary statement by the Royal Air
 Force, issued in about 1950, said that more than 5,000 aircraft had used
 the route.[^ch01-rafweb]
 
-From 1941 the Americans came too. Pan American Airways was contracted to
-run a transport line across Africa, with stations at Lagos, Kano and
-Maiduguri. Kano became the scheduled overnight stop between Khartoum and
-Accra. The company put up staff houses, a diesel power plant and a camp
-for 500 soldiers there.[^ch01-decker] By the end of the war the main
-Nigerian aerodromes had longer runways and better radio, none of it
-built for Nigerians and all of it useful afterwards.[^ch01-decker]
+From 1941 the Americans came too, when Pan American Airways was
+contracted to run a transport line across Africa, with stations at
+Lagos, Kano and Maiduguri. Kano became the scheduled overnight stop
+between Khartoum and Accra. The company put up staff houses, a diesel
+power plant and a camp for 500 soldiers there.[^ch01-decker] By the end
+of the war the main Nigerian aerodromes had longer runways and better
+radio, none of it built for Nigerians and all of it useful
+afterwards.[^ch01-decker]
 
-West Africans did much of the work. In the first years of the war the
-Royal Air Force recruited 10,000 of them across the four British
-colonies for duties on the ground.[^ch01-fpif] Very few were allowed to
-fly, because early in the war it was policy to steer black volunteers
-towards the army.[^ch01-ibcc] One who got through was Emanuel Peter John
-Adeniyi Thomas, born in Lagos in 1914. On 17 September 1942 he was
-commissioned as an officer and qualified as a pilot, the first West
-African to do so. He died in an air crash on 12 January
-1945.[^ch01-thomas]
+In the first years of the war the Royal Air Force recruited 10,000 West
+Africans across the four British colonies for duties on the
+ground.[^ch01-fpif] Very few were allowed to fly, because early in the
+war it was policy to steer black volunteers towards the
+army.[^ch01-ibcc] One who got through was Emanuel Peter John Adeniyi
+Thomas, born in Lagos in 1914. On 17 September 1942 he was commissioned
+as an officer and qualified as a pilot, the first West African to do so.
+He died in an air crash on 12 January 1945.[^ch01-thomas]
 
 ## Four governments and one airline
 
-Peace left West Africa with runways and no airline. On 15 May 1946 an
-order was signed in London creating a joint air authority for the four
+The runways were there before the airline was. On 15 May 1946 an order
+was signed in London creating a joint air authority for the four
 colonies, and from it came the West African Airways Corporation. Nigeria
 held 68 percent of the corporation, the Gold Coast 29.5 percent, Sierra
 Leone 2 percent and the Gambia the rest.[^ch01-waac] The first aircraft,
@@ -180,14 +178,15 @@ possible".[^ch01-hansard]
 It was published within months.[^ch01-waac] Few of the crashes in the
 rest of this book were explained so openly.
 
-Openness did not mean that every warning was taken up. On 24 June 1956
-an Argonaut of the British Overseas Airways Corporation took off from
-Kano beside a thunderstorm. At about 250 feet the wind reversed, the
-aircraft lost its speed and it came down among trees, killing 32 of the
-45 people on board. The Nigerian board asked for an international
-committee to study the danger of taking off and landing near
-thunderstorms. London answered that a great deal was known already and
-that "the real problem is to apply the known lessons".[^ch01-argonaut]
+Openness did not mean that every warning was taken up. When on 24 June
+1956 an Argonaut of the British Overseas Airways Corporation took off
+from Kano beside a thunderstorm, the wind reversed at about 250 feet,
+the aircraft lost its speed and it came down among trees. Of the 45
+people on board 32 were killed. The Nigerian board asked for an
+international committee to study the danger of taking off and landing
+near thunderstorms. London answered that a great deal was known already
+and that "the real problem is to apply the known
+lessons".[^ch01-argonaut]
 
 The answer in the Commons also showed what the system rested on. For
 eight years, Lennox-Boyd said, a surveyor of the British board had been
@@ -213,23 +212,23 @@ Orimoloye, came later and passed the instrument flying test at Stansted
 at his first attempt, something the students were told nobody had done
 before.[^ch01-decker]
 
-The harder test was at home. By the account of Ohiomah the new pilots
-were made to repeat examinations they had already passed. No official
-housing was provided for them, and although they had been trained to fly
-they were put to work as radio officers in a room by a staircase at
-Airways House. The airline printed one rule book for Africans and
-another for Europeans. "There was no single African holding the rank of
-a senior staff," he wrote. They had been told by deeds and actions "that
-we African pilots were not wanted".[^ch01-decker]
+By the account of Ohiomah the harder test came at home, where the new
+pilots were made to repeat examinations they had already passed. No
+official housing was provided for them, and although they had been
+trained to fly they were put to work as radio officers in a room by a
+staircase at Airways House. The airline printed one rule book for
+Africans and another for Europeans. "There was no single African holding
+the rank of a senior staff," he wrote. They had been told by deeds and
+actions "that we African pilots were not wanted".[^ch01-decker]
 
 ## What independence inherited
 
-The regional airline ended before the empire did. Ghana, independent
-since 1957, set up its own carrier in 1958 and withdrew its share on 30
-September. The corporation was dissolved the same
-day.[^ch01-decker][^ch01-waac] On 1 October 1958 a new company began to
-fly in its place, with the Nigerian government holding 51 percent and
-British shipping and airline interests the rest.[^ch01-nigeriaairways]
+Ghana, independent since 1957, set up its own carrier in 1958 and
+withdrew its share in the regional airline on 30 September. The
+corporation was dissolved the same day.[^ch01-decker][^ch01-waac] On 1
+October 1958 a new company began to fly in its place, with the Nigerian
+government holding 51 percent and British shipping and airline interests
+the rest.[^ch01-nigeriaairways]
 
 So by 1 October 1960 a good deal was already in Nigerian hands or close
 to it. There were two major airports, at Lagos and Kano, and twenty six
@@ -239,14 +238,14 @@ opened in 1951.[^ch01-decker] The airline carried tens of thousands of
 people a year. There was a working example of how to investigate a
 crash.
 
-There were few people in authority. Until the late 1950s, Decker found,
-no Nigerian had held any administrative or professional post in
-aviation.[^ch01-decker] A federal flying school opened in Lagos in 1961
-with one instructor, who was British. Nineteen candidates took its
-aptitude test and seven passed.[^ch01-decker] Regulation belonged to a
-department inside a ministry and would stay there until
-1990.[^ch01-ncaa] The British surveyor who had certified the fleet since
-the 1940s answered to London.[^ch01-hansard]
+But until the late 1950s, Decker found, no Nigerian had held any
+administrative or professional post in aviation.[^ch01-decker] A federal
+flying school opened in Lagos in 1961 with one instructor, who was
+British. Nineteen candidates took its aptitude test and seven
+passed.[^ch01-decker] Regulation belonged to a department inside a
+ministry and would stay there until 1990.[^ch01-ncaa] The British
+surveyor who had certified the fleet since the 1940s answered to
+London.[^ch01-hansard]
 
 It was not yet settled who would keep all this up, and who would have
 the authority to ground an aircraft that was not fit. In 1961 the

@@ -8,16 +8,14 @@ Kayode Are, an instructor at the Command and Staff College in Jaji, who
 wanted to know why the plane that was bringing his students home had not
 come. Azazi had heard nothing.[^ch05-omoigui]
 
-He rang other officers, and they had heard nothing either. In the end he
-reached the security chief of General Sani Abacha, the Chief of Defence
-Staff, who told him that a plane with students from Jaji had crashed
-somewhere behind Festac, a district of the city. No orders came with the
-news.[^ch05-omoigui]
-
-At about eleven Azazi drove out to look. It was dark and there was
-nobody there. When he got home his own commander, who had also just
-heard, had telephoned to order that they both start looking at half past
-five in the morning.[^ch05-omoigui]
+He rang other officers, who had heard nothing either, until in the end
+he reached the security chief of General Sani Abacha, the Chief of
+Defence Staff, who told him that a plane with students from Jaji had
+crashed somewhere behind Festac, a district of the city. No orders came
+with the news.[^ch05-omoigui] At about eleven Azazi drove out to look.
+It was dark and there was nobody there. When he got home his own
+commander, who had also just heard, had telephoned to order that they
+both start looking at half past five in the morning.[^ch05-omoigui]
 
 By then the aircraft had been down for 12 hours. It lay in a swamp at
 Ejigbo, a few miles from the main air force base, two army cantonments
@@ -60,10 +58,10 @@ engine failed. The nose dropped and the aircraft went into a mangrove
 swamp.[^ch05-asn] The air had been clear and visibility
 good.[^ch05-latimes]
 
-People in the streets underneath had watched it go over. Funke Akanni,
-who lived in Ejigbo, was quoted as calling it one of the most
-dangerously low flights. Bola Arije, a resident of Okota, compared the
-noise of the impact to an earthquake.[^ch05-abiyamo]
+Funke Akanni, one of the people in the streets of Ejigbo who had watched
+it go over, was quoted as calling it one of the most dangerously low
+flights. Bola Arije, a resident of Okota, compared the noise of the
+impact to an earthquake.[^ch05-abiyamo]
 
 ## Sunday
 
@@ -98,22 +96,20 @@ walkway across the swamp for the bodies to be carried over. That part is
 not in dispute. The last of them were lifted out in nets under
 helicopters.[^ch05-omoigui]
 
-Could anyone have been saved? The newspaper archive of the time and the
-historian agree that no organised rescue came when it might have
-mattered.[^ch05-archivi][^ch05-omoigui] It has been said ever since that
-some of them lived for a time after the
+Whether anyone could have been saved is an old question. The newspaper
+archive of the time and the historian agree that no organised rescue
+came when it might have mattered.[^ch05-archivi][^ch05-omoigui] It has
+been said ever since that some of them lived for a time after the
 impact.[^ch05-omoigui][^ch05-newtelegraph] No document from the time
 supports this, and no official has confirmed or denied it, so the
 families have had to live with the question.
 
 ## How many
 
-The government announced 163 dead. Aviation databases give 159. The
-families who went before a national commission spoke for 186
-officers.[^ch05-latimes][^ch05-baaa][^ch05-oputa]
-
-By more than one account there was no passenger
-list.[^ch05-omoigui][^ch05-asn]
+The government announced 163 dead and aviation databases give 159, while
+the families who went before a national commission spoke for 186
+officers.[^ch05-latimes][^ch05-baaa][^ch05-oputa] By more than one
+account there was no passenger list.[^ch05-omoigui][^ch05-asn]
 
 They were buried together in Abuja on 5 October with full military
 honours.[^ch05-omoigui] The government had called off the celebrations
@@ -132,37 +128,36 @@ the findings had not been made public, and that its request to interview
 the head of the air force had not been granted.[^ch05-newswatch] Its
 reporters therefore wrote down what military sources had told them.
 
-I know the issue only through others. A detailed summary, published on
-the anniversary in 2026, sets out what it said. The panel had reported
+I know the issue only through a detailed summary, published on the
+anniversary in 2026, which sets out what it said. The panel had reported
 to the ruling military council. It put the crash down to the failure of
 engine number two, which was thought to be the best of the four, and
 which engineers had been working on that same day. The other engines had
 not given enough thrust. Maintenance methods were poor and some of the
 manuals were out of date.[^ch05-nws]
 
-The history of the aircraft was worse. For about seven months it had
-been grounded, until roughly three weeks before the crash. Four days
-before the end it had been sent to move cars belonging to the president,
-and at Abuja it had needed up to three hours of repairs to a propeller.
-It was released for service on 25 September, the day before it
-fell.[^ch05-nws]
+For about seven months, the summary goes on, the aircraft had been
+grounded, until roughly three weeks before the crash. Four days before
+the end it had been sent to move cars belonging to the president, and at
+Abuja it had needed up to three hours of repairs to a propeller. It was
+released for service on 25 September, the day before it fell.[^ch05-nws]
 
-On the load the summary makes another point. The sources of the magazine
-did not think the aircraft was too heavy. They thought it was badly
-packed. There were more people than seats, some on the laps of others
-and some standing. When the engines failed, those people were thrown
-forward, and their weight went with them.[^ch05-nws]
+The sources of the magazine did not think the aircraft was too heavy,
+but they did think it was badly packed. There were more people than
+seats, some on the laps of others and some standing. When the engines
+failed, those people were thrown forward, and their weight went with
+them.[^ch05-nws]
 
-Too much weight and badly placed weight are separate faults. Every
-aircraft has a greatest weight at which it may fly. Above that it needs
-more runway, climbs badly and may not leave the ground at all. It also
-has a point at which it balances, as a plank does on a stone, and that
-point must stay between limits set by the manufacturer. If it is too far
-forward the nose is heavy, and if it is too far back the tail is heavy
-and the pilot may lose control. People and baggage that move about in
-flight move the balance with them.[^ch05-phak10] Seats, belts and nets
-on cargo are there to keep the weight where it was put, and an aircraft
-can be well under its limit and still be dangerously loaded.
+Every aircraft has a greatest weight at which it may fly. Above that it
+needs more runway, climbs badly and may not leave the ground at all.
+Badly placed weight is a separate fault. An aircraft has a point at
+which it balances, as a plank does on a stone, and that point must stay
+between limits set by the manufacturer. If it is too far forward the
+nose is heavy, and if it is too far back the tail is heavy and the pilot
+may lose control. People and baggage that move about in flight move the
+balance with them.[^ch05-phak10] Seats, belts and nets on cargo are
+there to keep the weight where it was put, and an aircraft can be well
+under its limit and still be dangerously loaded.
 
 One technical hope came to nothing. The vice president had said that the
 flight recorder would be analysed in America, but the sources of the
@@ -178,11 +173,11 @@ says only that this is what is believed.[^ch05-baaa]
 The hijackers of October 1993 had put the crash among their
 demands.[^ch05-hijack]
 
-The widows asked by letter. Many of them were in their
-twenties.[^ch05-nation12] They told reporters over the years that they
-had been put out of their quarters soon after the burial, that some
-states gave them houses and others did not, and that they had been
-warned that if they remarried they would lose what they were
+The widows, many of them in their twenties, asked by
+letter.[^ch05-nation12] They told reporters over the years that they had
+been put out of their quarters soon after the burial, that some states
+gave them houses and others did not, and that they had been warned that
+if they remarried they would lose what they were
 owed.[^ch05-nation12][^ch05-sun16] "They asked us not to marry another
 man, but they refused to cater for our family," said Risikat Mukoro, the
 widow of a major, in 2012.[^ch05-nation12]
@@ -203,10 +198,10 @@ commission struck the petition out without hearing it.[^ch05-oputa] No
 evidence of sabotage or of a plot has ever been made public, and
 Babangida has called the idea a wicked rumour.[^ch05-ibb]
 
-The main petition was called on 17 July 2001. The two sides asked for
-time to settle, and on 19 September they signed. The Ministry of Defence
-promised school fees, pensions, gratuities, houses and cars. The fourth
-and last clause concerned the report. It would be given to the
+When the main petition was called, on 17 July 2001, the two sides asked
+for time to settle, and on 19 September they signed. The Ministry of
+Defence promised school fees, pensions, gratuities, houses and cars. The
+fourth and last clause concerned the report. It would be given to the
 petitioners "as soon as it is received by the Chief of Air Staff from
 the manufacturers of the C-130 Hercules aircraft".[^ch05-oputa]
 
@@ -224,19 +219,19 @@ after 31 years," said Folake Lasisi.[^ch05-guardian24]
 
 ## What the president knew
 
-In February 2025 Babangida published his memoirs. He gave the crash
-about two pages. There he wrote down, as a settled matter, what the
-families had been asking for since 1992.[^ch05-ibb]
+In the memoirs that he published in February 2025 Babangida gave the
+crash about two pages, and there he wrote down, as a settled matter,
+what the families had been asking for since 1992.[^ch05-ibb] There had
+been two investigations, he said, one by the air force and one by the
+manufacturer. They "established that two significant factors caused the
+accident".[^ch05-ibb] The first was poor maintenance. Age and shortage
+of money had led the air force to strip some of its transports for parts
+so that a few could fly. Most of those few were overdue for scheduled
+maintenance. NAF 911 was one that was still judged serviceable. The
+second, by his account, was weight.
 
-There had been two investigations, he said, one by the air force and one
-by the manufacturer. They "established that two significant factors
-caused the accident".[^ch05-ibb] The first was poor maintenance. Age and
-shortage of money had led the air force to strip some of its transports
-for parts so that a few could fly. Most of those few were overdue for
-scheduled maintenance. NAF 911 was one that was still judged
-serviceable. The second, by his account, was weight. Three engines, he
-wrote, failed soon after takeoff "as a result of both fatigue and
-excessive load".[^ch05-ibb]
+Three engines, he wrote, failed soon after takeoff "as a result of both
+fatigue and excessive load".[^ch05-ibb]
 
 He went on to say that it was only when the investigators "disclosed the
 report" that it was established that the cause lay in technical faults

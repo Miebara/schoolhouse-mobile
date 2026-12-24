@@ -8,13 +8,13 @@ see his mother on her birthday.[^ch10-board] On the morning of Monday 5
 October 2026 they were aboard an ATR 42 of the Nigerian Air Force, which
 had left Benin City on a routine mission to Lagos.[^ch11-names]
 
-Six of the people on board were civilians. Joy and Sunday Micheal were
-going to Lagos for the visits between families that come before a
-wedding. Ukeme David had just finished a diploma in accounting and had
-stopped in Benin City to see his father. Godstmine Tarabina was the son
-of a woman in uniform and was on his way home.[^ch11-legitcivil]
+Among the six civilians on board, Joy and Sunday Micheal were going to
+Lagos for the visits between families that come before a wedding. Ukeme
+David had just finished a diploma in accounting and had stopped in Benin
+City to see his father. Godstmine Tarabina was the son of a woman in
+uniform and was on his way home.[^ch11-legitcivil]
 
-Controllers lost contact at about 9.13. The aircraft had gone into a
+When controllers lost contact at about 9.13 the aircraft had gone into a
 swamp near the naval base at Igbokoda, on the coast of Ondo
 State.[^ch10-board] The aviation minister said that 32 people had been
 on board. The next day the air force corrected the number to 25, five

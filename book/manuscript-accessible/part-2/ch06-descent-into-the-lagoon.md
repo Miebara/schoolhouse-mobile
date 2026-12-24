@@ -8,8 +8,8 @@ canoe almost turned over, and while he was fighting to keep it upright
 he heard an explosion, and then another, from a point about a hundred
 yards away.[^ch06-report]
 
-After a few seconds the water was calm again. There was nothing on it,
-no wing and no tail. He told investigators that he suspected an aircraft
+After a few seconds the water was calm again, with nothing on it, no
+wing and no tail. He told investigators that he suspected an aircraft
 had gone in, but that he could not be sure. He pushed some sticks into
 the bottom to mark the place, and when he had finished fishing he went
 home.[^ch06-report]
@@ -38,13 +38,12 @@ Another passenger was Feniobu Ajumogobia, who had once been acting
 principal of the Kings College school in Lagos. At 82, he was on his way
 to see his family.[^ch06-randle]
 
-The airline had a good name. In 1995 it had been rated the best in
-Nigeria, partly because nobody had ever died on it.[^ch06-ap] Its former
-spokesman, Utibe Ukim, wrote later that by October 1996 it was carrying
-just over half of all domestic passengers.[^ch06-ukim] The investigators
-went through its records and found that the aircraft was airworthy and
-properly maintained, and that the crew were qualified and
-rested.[^ch06-report]
+In 1995 the airline had been rated the best in Nigeria, partly because
+nobody had ever died on it.[^ch06-ap] Its former spokesman, Utibe Ukim,
+wrote later that by October 1996 it was carrying just over half of all
+domestic passengers.[^ch06-ukim] The investigators went through its
+records and found that the aircraft was airworthy and properly
+maintained, and that the crew were qualified and rested.[^ch06-report]
 
 ADC had also bought something that the law did not ask for. The 727
 carried a device called TCAS, which listens for the signals of other
@@ -52,41 +51,41 @@ aircraft and warns the pilots when one is too close. No Nigerian
 regulation required it.[^ch06-report] It works by itself, without any
 help from the ground.[^ch06-skybrary]
 
-There were four men in the cockpit. The captain was Dafe Sama, an
-instructor on the 727, and the first officer was Babajide Afonja. The
-man flying was Lawrence Usen, a former air force pilot in the last part
-of his training. The flight engineer was named
+Of the four men in the cockpit the captain was Dafe Sama, an instructor
+on the 727, and the first officer was Babajide Afonja. The man flying
+was Lawrence Usen, a former air force pilot in the last part of his
+training. The flight engineer was named
 Folorunsho.[^ch06-ukim][^ch06-report] The voice recorder caught Sama
 teasing a colleague from the cabin, who had come to say that there was
 no juice left.[^ch06-report]
 
 ## The room
 
-A controller keeps aircraft apart in two ways. He can put one above the
-other, or he can keep them a safe distance from each other across the
-ground. Only one of the two is needed at any moment, but one of them
-must always be there. The usual international minimum today, at the
-heights where this story takes place, is 1,000 feet up and down. Where
-there is radar it is about five nautical miles across, and less where
-the equipment is good enough.[^ch06-separation] Two jets flying towards
-each other can use up five miles in well under a minute. So the work is
-done in advance, and a good controller arranges the traffic so that no
-two aircraft will want the same piece of sky.
+To keep two aircraft apart a controller can put one above the other, or
+he can keep them a safe distance from each other across the ground. Only
+one of the two is needed at any moment, but one of them must always be
+there. The usual international minimum today, at the heights where this
+story takes place, is 1,000 feet up and down. Where there is radar it is
+about five nautical miles across, and less where the equipment is good
+enough.[^ch06-separation] Two jets flying towards each other can use up
+five miles in well under a minute. So the work is done in advance, and a
+good controller arranges the traffic so that no two aircraft will want
+the same piece of sky. At Lagos two sets of controllers handled arriving
+traffic. Approach control worked by radio, from the positions that
+pilots reported. Radar control worked from a screen and was responsible
+for everything within 65 nautical miles of the airport and below 14,500
+feet.
 
-Lagos had two sets of controllers for arriving traffic. Approach control
-worked by radio, from the positions that pilots reported. Radar control
-worked from a screen and was responsible for everything within 65
-nautical miles of the airport and below 14,500 feet. The two were
-supposed to pass aircraft to each other with care.[^ch06-report]
+The two were supposed to pass aircraft to each other with
+care.[^ch06-report]
 
-That evening the radio itself was a problem. The recorded weather
-broadcast kept breaking into the channels the controllers were using,
-and the transcripts are full of notes about it.[^ch06-report] Pilots
-were a problem too. A Kabo Air flight was following ADC along the same
-route and gave a position that was wrong. The panel of inquiry found
-that this was common. Most airline pilots, it said, were in the habit of
-giving false positions in order to get ahead of others in the
-queue.[^ch06-report]
+That evening the recorded weather broadcast kept breaking into the
+channels the controllers were using, and the transcripts are full of
+notes about it.[^ch06-report] Pilots added to the trouble. A Kabo Air
+flight was following ADC along the same route and gave a position that
+was wrong. The panel of inquiry found that this was common. Most airline
+pilots, it said, were in the habit of giving false positions in order to
+get ahead of others in the queue.[^ch06-report]
 
 At about two minutes to five the radar controller finished with another
 727. This was Triax Airlines Flight 185, which had just left for Enugu,
@@ -99,28 +98,26 @@ Triax was going out to the east and ADC was coming in from the south
 east, in opposite directions, on tracks that were only 24 degrees
 apart.[^ch06-report]
 
-Sama wanted to start down. Approach made him wait, because a small
+Sama wanted to start down, but approach made him wait, because a small
 aircraft coming the other way was passing underneath. The equipment on
 the ADC jet had seen it already, and the crew told the controller that
 they had it on their display.[^ch06-report] But the delay meant that by
 the time he was allowed to descend, he was so close in that he would
 have to come down fast.[^ch06-report]
 
-The next minute on the approach channel was confused. The controller
-called one aircraft by the wrong number, called again, and got no
-answer. The pilot of the Kabo flight broke in to complain that the
-traffic was being muddled, and wanted to know how the crews could be
-sure that the right people were being given the right
-clearance.[^ch06-report]
+In the next minute the controller on the approach channel called one
+aircraft by the wrong number, called again, and got no answer. The pilot
+of the Kabo flight broke in to complain that the traffic was being
+muddled, and wanted to know how the crews could be sure that the right
+people were being given the right clearance.[^ch06-report]
 
-One more thing about wings matters here. A steep turn is harder on a
-wing than it looks. When an aircraft leans over, part of its lift is
-spent on pulling it round, and the wing has to make more to hold the
-aircraft up. In a level turn with the wings at 60 degrees it must carry
-twice the weight of the aircraft. At 80 degrees it must carry nearly six
-times the weight. The more it has to carry, the faster it must fly to
-avoid a stall.[^fm-phak5] So a jet can stall at a speed that would be
-ample in straight flight.
+A steep turn is harder on a wing than it looks. When an aircraft leans
+over, part of its lift is spent on pulling it round, and the wing has to
+make more to hold the aircraft up. In a level turn with the wings at 60
+degrees it must carry twice the weight of the aircraft. At 80 degrees it
+must carry nearly six times the weight. The more it has to carry, the
+faster it must fly to avoid a stall.[^fm-phak5] So a jet can stall at a
+speed that would be ample in straight flight.
 
 ## Seventy one seconds
 
@@ -133,9 +130,9 @@ to 5,000 feet.[^ch06-report]
 To steer 320 the ADC jet had to turn right. Triax was on the
 right.[^ch06-report]
 
-The panel stated the error in one sentence. "The Radar Controller should
-have turned ADK 086 left on initial contact but he turned him right
-thereby setting up a possible midair collision situation with TIX
+The error took the panel one sentence to state. "The Radar Controller
+should have turned ADK 086 left on initial contact but he turned him
+right thereby setting up a possible midair collision situation with TIX
 185."[^ch06-report] ADK was the code for ADC. Going left, or simply
 going straight on, would have been better.[^ch06-report] The two jets
 were also closing on each other in height. The panel worked out that at
@@ -143,22 +140,23 @@ the moment they crossed ADC would have been near 16,000 feet on the way
 down and Triax near 15,000 on the way up, and that the distance between
 them was shrinking to nothing.[^ch06-report]
 
-He saw it. At 5.02 and 41 seconds he asked the crew what their heading
-was at that moment. They were at 315, turning to 320. "Maintain heading
-300, maintain heading 300," he told them. The panel heard urgency in his
-voice.[^ch06-report] That would have taken them back to the left.
+He saw it, and at 5.02 and 41 seconds he asked the crew what their
+heading was at that moment. They were at 315, turning to 320. "Maintain
+heading 300, maintain heading 300," he told them. The panel heard
+urgency in his voice.[^ch06-report] That would have taken them back to
+the left.
 
 Six seconds later the machine in the cockpit spoke. "Traffic,
 Traffic."[^ch06-report]
 
-Sama took the controls. "I have it," he said. By the transcript of the
-voice recorder it was 5.02 and 58 seconds. He had an instruction from
+By the transcript of the voice recorder it was 5.02 and 58 seconds when
+Sama took the controls. "I have it," he said. He had an instruction from
 the ground, and he had what he could see for himself, and he told the
 controller that he had the traffic, and that he would keep turning, to
 330, to avoid it. The controller did not object, and said that was
 better.[^ch06-report]
 
-Then the device gave its real order. It was to reduce the descent and
+Then the device gave its real order, which was to reduce the descent and
 climb.[^ch06-report] A system of this kind can only tell a crew to go up
 or down, and has no way to tell them to turn.[^ch06-skybrary] In that
 second the 727 was in a turn, and the turn was getting steeper.
@@ -166,17 +164,16 @@ second the 727 was in a turn, and the turn was getting steeper.
 Sama spoke for the last time at 5.03 and 8 seconds, 71 seconds after the
 flight was found on the radar.[^ch06-report]
 
-The data recorder shows how fast the rest went. For the first ten
-seconds or so the turn was steady. Then the wings were at 43 degrees,
-and stayed there for about ten seconds. Then 65 degrees, then 68, then
-past 83, almost on edge. The panel concluded that it stalled at high
-speed and rolled over with its nose down.[^ch06-report]
-
-The 727 passed 490 knots. It pulled a load of 8.4 times the force of
-gravity on a frame with a limit of 2.5, enough to damage it before it
-reached the water. The wings were coming level and the load was easing.
-The panel thought that the crew had been recovering and had run out of
-height. The tape ends at 5.03 and 40 seconds.[^ch06-report]
+For the first ten seconds or so, the data recorder shows, the turn was
+steady. Then the wings were at 43 degrees, and stayed there for about
+ten seconds. Then 65 degrees, then 68, then past 83, almost on edge. The
+panel concluded that it stalled at high speed and rolled over with its
+nose down.[^ch06-report] The 727 passed 490 knots. It pulled a load of
+8.4 times the force of gravity on a frame with a limit of 2.5, enough to
+damage it before it reached the water. The wings were coming level and
+the load was easing. The panel thought that the crew had been recovering
+and had run out of height. The tape ends at 5.03 and 40
+seconds.[^ch06-report]
 
 The weather was not to blame. The official report for the hour gave a
 dust haze and visibility of eight kilometres.[^ch06-report]
@@ -186,13 +183,13 @@ ADC was there.[^ch06-report]
 
 ## Where is 086
 
-The tapes from Lagos ran on for several minutes. The radar controller
-calls ADC 086 again and again. Approach calls it. The tower calls it.
-Another pilot asks why he has been stopped at a higher level, and is
-told that there is traffic somewhere below him whose position cannot be
-determined. A little later the same pilot asks whether the controller
-does not have the aircraft on his radar. The controller answers that he
-had it last at 32 miles.[^ch06-report]
+On the tapes from Lagos, which ran on for several minutes, the radar
+controller calls ADC 086 again and again. Approach calls it. The tower
+calls it. Another pilot asks why he has been stopped at a higher level,
+and is told that there is traffic somewhere below him whose position
+cannot be determined. A little later the same pilot asks whether the
+controller does not have the aircraft on his radar. The controller
+answers that he had it last at 32 miles.[^ch06-report]
 
 At the airline Ukim was waiting for his own flight when an operations
 manager ran in and grabbed the radio.[^ch06-ukim] It took about 24 hours
@@ -219,14 +216,14 @@ The minister of aviation, Ita Udo Imeh, appointed the panel early in
 December. It adopted its report on 24 February 1997, less than four
 months after the crash.[^ch06-report]
 
-It named two causes. The immediate one was "the untidy traffic
-separation by the radar controller", who had steered ADC towards the
-track of the oncoming Triax. The remote one was the error of judgement
-of the captain in carrying on to 330, and the manoeuvre that
-followed.[^ch06-report] The families of the crew would hear those words
-for years. The chairman of ADC, Captain Augustine Okon, put it his own
-way at a memorial in 2021. It was an air traffic control error, he said,
-and it might have cost two aircraft.[^ch06-radio]
+The immediate cause, it found, was "the untidy traffic separation by the
+radar controller", who had steered ADC towards the track of the oncoming
+Triax. The remote cause was the error of judgement of the captain in
+carrying on to 330, and the manoeuvre that followed.[^ch06-report] The
+families of the crew would hear those words for years. The chairman of
+ADC, Captain Augustine Okon, put it his own way at a memorial in 2021.
+It was an air traffic control error, he said, and it might have cost two
+aircraft.[^ch06-radio]
 
 Then the panel wrote down what it had seen at the airport. The radar
 "breaks down more often than not due to the old age of the equipment".
@@ -264,9 +261,10 @@ in the extreme and reckless". That passage is quoted in a newspaper
 column, which is the only form in which I have been able to read the
 judgment, and I do not know whether it was appealed.[^ch06-randle]
 
-One recommendation was at least followed by a law. The panel had asked
-for a national body to deal with disasters.[^ch06-report] In March 1999
-a decree set up the National Emergency Management Agency.[^ch06-nema]
+The panel had asked for a national body to deal with
+disasters,[^ch06-report] and this recommendation at least was followed
+by a law. In March 1999 a decree set up the National Emergency
+Management Agency.[^ch06-nema]
 
 ## The new screens
 

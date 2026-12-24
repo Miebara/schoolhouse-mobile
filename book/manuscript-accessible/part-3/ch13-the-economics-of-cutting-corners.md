@@ -22,19 +22,21 @@ fitted it in 2005. The other left on 3 August without it. The records
 said that the bulletin "was not accomplished on this engine during all
 the shop visits."[^ch12-dana]
 
-On 3 June 2012 both failed. The first to go was the engine with the old
-tube, but the second, the one with the better metal, lost power as well.
-Inside both, the investigators found tubes broken, bent or pinched. An
-engine from a sister aircraft that failed sixteen months later showed
-signs that the part had been badly fitted at the same workshop. What
-this proved about flight 992 the report could not settle. In one place
-it says that the damage led to leaks. In another it says that leaks
-could not be confirmed. The tube from the left engine showed no sign of
-having broken before the impact, and the one from the right engine was
-never tested, because it had not been sent back after the engines were
-taken apart.[^ch12-dana] Dana Air said that its engineers had no way of
-inspecting fuel lines inside an assembled engine.[^ch12-ap] No public
-reply from the workshop has been traced.
+When both failed on 3 June 2012 the first to go was the engine with the
+old tube, but the second, the one with the better metal, lost power as
+well. Inside both, the investigators found tubes broken, bent or
+pinched. An engine from a sister aircraft that failed sixteen months
+later showed signs that the part had been badly fitted at the same
+workshop. What this proved about flight 992 the report could not settle.
+In one place it says that the damage led to leaks. In another it says
+that leaks could not be confirmed. The tube from the left engine showed
+no sign of having broken before the impact, and the one from the right
+engine was never tested, because it had not been sent back after the
+engines were taken apart.[^ch12-dana] Dana Air said that its engineers
+had no way of inspecting fuel lines inside an assembled
+engine.[^ch12-ap]
+
+No public reply from the workshop has been traced.
 
 The crash is often told as the story of an airline that ignored a
 warning, but the report does not say that any rule was broken by leaving
@@ -65,7 +67,7 @@ about 7 billion naira a month.[^ch12-ptarik] At that rate the debt was
 more than four years of every naira it took in, with nothing left over
 for fuel.
 
-There is another side, and it has reached a court. In January 2025 Kuru
+The other side of this has reached a court, where in January 2025 Kuru
 himself was charged, together with a former receiver, the chief
 executive the corporation had installed at Arik, and Union Bank. The
 charges include conspiracy, stealing and abuse of office, and all the
@@ -78,22 +80,24 @@ judge admitted them in evidence. In an earlier hearing the same witness
 had agreed that no money had been traced to the accounts of Kuru or the
 chief executive.[^ch12-ptcourt] AMCON, for its part, points to a
 judgment of the Court of Appeal that upheld its right to take the
-airline over.[^ch12-chav] The trial has not ended. The size of the debt
-is in dispute, and the count of nine aircraft in thirty comes from the
-corporation whose former head is now on trial.
+airline over.[^ch12-chav]
 
-Arik was the second. A year earlier AMCON had dissolved the board of
-Aero Contractors, which has flown in Nigeria since 1959. The debt was
-put at about 20 billion naira by one account and 32 billion by
+The trial has not ended. The size of the debt is in dispute, and the
+count of nine aircraft in thirty comes from the corporation whose former
+head is now on trial.
+
+A year before it moved on Arik, AMCON had dissolved the board of Aero
+Contractors, which has flown in Nigeria since 1959. The debt was put at
+about 20 billion naira by one account and 32 billion by
 another.[^ch12-aero][^ch12-aeroniche] On 31 August 2016 Aero stopped its
 scheduled services. Three of its eleven aircraft were airworthy. The man
 running it by then, long after the debts were made, was Folayele
 Akinkuotu, the former head of the regulator met in the last
 chapter.[^ch12-aeroniche][^ch12-ncaa20]
 
-Before Aero there was Air Nigeria, once called Virgin Nigeria. In June
-2012, in the weeks after the Dana crash, the regulator wrote it a letter
-that was obtained by the website SaharaReporters. As the website
+Before Aero there was Air Nigeria, once called Virgin Nigeria, and in
+June 2012, in the weeks after the Dana crash, the regulator wrote it a
+letter that was obtained by the website SaharaReporters. As the website
 reported it, the letter said that only two of the eleven aircraft of the
 airline were in working order. One had been in Romania since the
 previous September. Its inspection was finished, but there was no engine
@@ -206,13 +210,13 @@ worth."[^ch12-dcheck]
 
 ![The layers of aircraft maintenance. The lighter the check, the more often it is done.](figures/fig-06-pyramid.png)
 
-The intervals are set with a cushion. Engineers estimate how long a
-crack would take to grow from the size at which it can be seen to the
-size at which it is dangerous. American guidance divides that time by at
-least two, so that there are "at least two opportunities" to find
-it.[^ch12-ac9182] An airline that postpones the inspection uses up the
-second opportunity. On that day the aircraft flies as well as it did the
-day before.
+To set the intervals, engineers estimate how long a crack would take to
+grow from the size at which it can be seen to the size at which it is
+dangerous. American guidance then builds in a cushion and divides that
+time by at least two, so that there are "at least two opportunities" to
+find it.[^ch12-ac9182] An airline that postpones the inspection uses up
+the second opportunity. On that day the aircraft flies as well as it did
+the day before.
 
 The heavy work mostly had to be done abroad and paid for in foreign
 money. In July 2016 BusinessDay put the cost of a C check on a Boeing

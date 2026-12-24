@@ -19,11 +19,12 @@ tail.[^ch10-asn] There were 153 people on board. It was the fourth
 flight of the day, the second return trip between Lagos and
 Abuja.[^ch10-report]
 
-Something had already seemed odd on the ground. The captain had ordered
-that the rear passenger door was not to be used, and nobody learned why.
-Twice the staff in Abuja asked for permission to board the passengers,
-and twice they were refused, once by each pilot, because the crew was
-holding a meeting whose subject was never established.[^ch10-report]
+Something had already seemed odd on the ground, where the captain had
+ordered that the rear passenger door was not to be used, and nobody
+learned why. Twice the staff in Abuja asked for permission to board the
+passengers, and twice they were refused, once by each pilot, because the
+crew was holding a meeting whose subject was never
+established.[^ch10-report]
 
 ## Twenty seven minutes
 
@@ -97,6 +98,7 @@ A cousin who had grown up with Jennifer, an engineer, used to tell his
 friends that he knew a rocket scientist.[^ch10-cnnvictims] On the
 ground, seven families lost their homes, among them that of Daniel
 Omowunmi, a pastor whose house and furniture factory were destroyed.
+
 Four months later he was still living in his church, and the airline was
 saying that claims were being processed.[^ch10-tales]
 
@@ -122,11 +124,10 @@ families to read, and some were telephoned.[^ch13-dana]
 
 ## The paper behind the captain
 
-The finding of the investigators had three parts. The engines lost
-power, first the left and then the right. The crew failed to use the
-checklist, to grasp how serious the problem was and to land at the
-nearest suitable airport. And there was poor judgment and poor
-airmanship.[^ch10-report]
+In the finding of the investigators, the engines lost power, first the
+left and then the right. The crew failed to use the checklist, to grasp
+how serious the problem was and to land at the nearest suitable airport.
+And there was poor judgment and poor airmanship.[^ch10-report]
 
 An outsider may wonder why a man with 18,000 hours should need a list.
 Airlines use two kinds. One is for ordinary moments, when one pilot
@@ -134,23 +135,21 @@ reads out an item and the other confirms that it is done. The other is
 for trouble, and it is read and followed step by step, because the right
 actions are too many and too rarely needed to be trusted to
 memory.[^ch10-checklists] The list holds what the manufacturer and other
-crews have learned over many years.
+crews have learned over many years. The second pilot is there for a
+similar reason. When recorders were first fitted to jets, investigators
+found that many accidents did not come from a broken machine or from a
+lack of skill. The crew had failed to talk, or to notice, or to decide.
+So airlines began to teach captains to ask for the views of others and
+juniors to give theirs, and they called it crew resource
+management.[^ch10-crm] On flight 992 the first officer wanted to call
+the engineer forward and was told no. He wanted to stay high and was
+overruled. When he asked about an emergency the answer was yes, but by
+then the second engine had stopped responding.[^ch10-report]
 
-The second pilot is there for a similar reason. When recorders were
-first fitted to jets, investigators found that many accidents did not
-come from a broken machine or from a lack of skill. The crew had failed
-to talk, or to notice, or to decide. So airlines began to teach captains
-to ask for the views of others and juniors to give theirs, and they
-called it crew resource management.[^ch10-crm] On flight 992 the first
-officer wanted to call the engineer forward and was told no. He wanted
-to stay high and was overruled. When he asked about an emergency the
-answer was yes, but by then the second engine had stopped
-responding.[^ch10-report]
-
-The evidence had gaps. The flight data recorder had burned and could not
-be read, so the investigators worked from the voices alone. One of the
-parts they wanted to test, the fuel manifold of the right engine, never
-came back from the firm that took the engines apart.[^ch10-report]
+The flight data recorder had burned and could not be read, so the
+investigators worked from the voices alone. One of the parts they wanted
+to test, the fuel manifold of the right engine, never came back from the
+firm that took the engines apart.[^ch10-report]
 
 Behind the captain they found a trail of paper that should have stopped
 him. In 2009 the American Federal Aviation Administration had suspended
@@ -160,14 +159,12 @@ to Dana were unsigned, and the airline had made background checks that
 the report calls inadequate. In five days of training flights in April
 his instructors wrote one adverse remark after another, and there was no
 sign that anything had been corrected before he was
-passed.[^ch10-report]
-
-Why the engines failed was never proved. Thin tubes that carry fuel to
-the burners were found broken, bent or pinched in both of them, but the
-bureau was "unable to confirm" a leak or a blockage in
-either.[^ch10-report] Another Dana jet lost an engine at Port Harcourt
-sixteen months later, and Chapter 13 follows the history of the part
-they had in common.
+passed.[^ch10-report] So why the engines failed was never proved. Thin
+tubes that carry fuel to the burners were found broken, bent or pinched
+in both of them, but the bureau was "unable to confirm" a leak or a
+blockage in either.[^ch10-report] Another Dana jet lost an engine at
+Port Harcourt sixteen months later, and Chapter 13 follows the history
+of the part they had in common.
 
 ## What the families were told
 
@@ -182,14 +179,14 @@ asked if he was satisfied. "I have not received compensation," he said.
 Then he told the reporter not to blame the airline. "I blame the
 system."[^ch10-trustcomp]
 
-The people on the ground had their own claims. Grace Adekunle, a widow,
-owned a house on Popoola Street that the crash had damaged, and for a
-while she was moved to a home for the displaced. There, she told The
-Nation a year later, the airline gave her an umbrella. She found out
-that it cost 200 naira, and she had received nothing else. She had
-borrowed from her children to rebuild. "It is true we are alive but we
-are dead already," she said. Nobody at the office of the airline would
-comment to the newspaper.[^ch10-umbrella]
+Grace Adekunle, a widow who was among the people on the ground with
+claims of their own, owned a house on Popoola Street that the crash had
+damaged, and for a while she was moved to a home for the displaced.
+There, she told The Nation a year later, the airline gave her an
+umbrella. She found out that it cost 200 naira, and she had received
+nothing else. She had borrowed from her children to rebuild. "It is true
+we are alive but we are dead already," she said. Nobody at the office of
+the airline would comment to the newspaper.[^ch10-umbrella]
 
 About three years after the crash another newspaper, The Point, went
 back. The family of Chioma Ogbonnaya, six people, had lost everything
@@ -201,16 +198,16 @@ his brother, whose wife was already dead, and the two children had gone
 to the village to be brought up by their grandparents. The spokesman of
 the airline did not comment, despite several calls.[^ch10-point]
 
-The airline was stopped and started several times. Its licence was
-suspended two days after the crash and restored three months later, and
-it flew again in January 2013.[^ch10-timeline] It was grounded that
-March and once more in October, after the Port Harcourt engine
-failure.[^ch10-again] In July 2022 the regulator suspended it because it
-could no longer meet its bills and conduct safe flights, and let it back
-four months later. On 23 April 2024 one of its jets ran off the runway
-in Lagos with 83 people on board, and although nobody was hurt the
-minister ordered a suspension the next day.[^ch10-sanctions] As of late
-2026 it had not flown since.[^ch10-digest]
+Over the next years the airline was stopped and started several times.
+Its licence was suspended two days after the crash and restored three
+months later, and it flew again in January 2013.[^ch10-timeline] It was
+grounded that March and once more in October, after the Port Harcourt
+engine failure.[^ch10-again] In July 2022 the regulator suspended it
+because it could no longer meet its bills and conduct safe flights, and
+let it back four months later. On 23 April 2024 one of its jets ran off
+the runway in Lagos with 83 people on board, and although nobody was
+hurt the minister ordered a suspension the next day.[^ch10-sanctions] As
+of late 2026 it had not flown since.[^ch10-digest]
 
 A memorial garden stands on the ground where the aircraft fell. In June
 2015 a reporter found the woman who lives on the other side of its wall,

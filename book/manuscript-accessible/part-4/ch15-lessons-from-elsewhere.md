@@ -17,11 +17,11 @@ lose 180.5 million dollars a year between them.[^ch15-reuterskorea]
 The new grade lasted 111 days. On the evening of 6 December 2001 the
 agency announced that South Korea was back in Category 1.[^ch15-upi]
 
-Nigeria has its own history with that grade. It was awarded Category 1
-in August 2010 and dropped from the list in September 2022, because, its
-regulator says, no Nigerian airline had flown to the United States under
-the required conditions in the two years before.[^ch15-ncaadelist] In
-July 2026 its officials met the Americans in Cairo and said that the
+Nigeria, which has its own history with that grade, was awarded Category
+1 in August 2010 and dropped from the list in September 2022, because,
+its regulator says, no Nigerian airline had flown to the United States
+under the required conditions in the two years before.[^ch15-ncaadelist]
+In July 2026 its officials met the Americans in Cairo and said that the
 country was ready to be assessed again.[^ch16-cat1] Four other countries
 have faced the same judgment or the same problem. None is a simple
 success.
@@ -62,15 +62,16 @@ the training and checking of its pilots to an outside company,
 FlightSafety Boeing, whose instructors would test every crew every six
 months.[^ch15-reforms]
 
-The state was slower than the airline. When American inspectors visited
-in May 2001 they found unskilled technical staff, weak rules and a lack
-of objectivity in the investigation of crashes.[^ch15-reuterskorea] The
-August downgrade was a judgment on the government. The government put on
-extra staff, promised to revise the law, and had its grade back in under
-four months.[^ch15-reuterskorea][^ch15-upi] Delta sent its own safety
-team to look again. Its vice president for safety, John Marshall,
-reported that "Korean Air has made significant improvements in all areas
-of flight operations", and the partnership was set to resume.[^ch15-upi]
+The state was slower than the airline, and when American inspectors
+visited in May 2001 they found unskilled technical staff, weak rules and
+a lack of objectivity in the investigation of
+crashes.[^ch15-reuterskorea] The August downgrade was a judgment on the
+government. The government put on extra staff, promised to revise the
+law, and had its grade back in under four
+months.[^ch15-reuterskorea][^ch15-upi] Delta sent its own safety team to
+look again. Its vice president for safety, John Marshall, reported that
+"Korean Air has made significant improvements in all areas of flight
+operations", and the partnership was set to resume.[^ch15-upi]
 
 This is commonly told as a story about Korean culture, and about junior
 pilots too respectful to contradict their elders. The official finding
@@ -84,15 +85,17 @@ that can be bought.
 On 29 December 2024 a Jeju Air Boeing 737 struck birds on its way in to
 Muan, in the southwest of the country.[^ch15-birds] It landed on its
 belly, slid off the end of the runway and hit a concrete mound that
-carried a landing aid. Of the 181 people aboard, 179 died. The final
-report has not been published. In January 2026 the transport ministry
-told the National Assembly that the mound had not met the standard. It
-stood 199 metres from the end of the runway, inside the zone where such
-a structure is supposed to break when it is hit.[^ch15-muan] On the
-American list of April 2025, four months after the crash, South Korea
-was still in Category 1.[^ch15-iasalist] The grade measures whether a
-government is able to supervise, and does not promise that every airport
-has been looked at.
+carried a landing aid.
+
+Of the 181 people aboard, 179 died. The final report has not been
+published. In January 2026 the transport ministry told the National
+Assembly that the mound had not met the standard. It stood 199 metres
+from the end of the runway, inside the zone where such a structure is
+supposed to break when it is hit.[^ch15-muan] On the American list of
+April 2025, four months after the crash, South Korea was still in
+Category 1.[^ch15-iasalist] The grade measures whether a government is
+able to supervise, and does not promise that every airport has been
+looked at.
 
 ## Indonesia, and the long way back
 
@@ -111,32 +114,31 @@ In March 2007 the government audited its own airlines and published the
 answer. Not one of them fully complied with the safety
 regulations.[^ch15-aljazeera07]
 
-The outside world read the audit too. In April 2007 the American agency
-lowered Indonesia to Category 2.[^ch15-faaindo] On 28 June the European
-Commission announced that all 51 Indonesian airlines would be barred
-from Europe, although none of them was flying there at the
-time.[^ch15-dawn] The regulation, dated 4 July, quoted the audit back at
-its authors. It found verified evidence of "serious safety deficiencies"
-in every carrier, and said the authorities in Jakarta "did not reply
-adequately and in a timely manner" when Brussels had raised
+The audit was read outside the country as well, and in April 2007 the
+American agency lowered Indonesia to Category 2.[^ch15-faaindo] On 28
+June the European Commission announced that all 51 Indonesian airlines
+would be barred from Europe, although none of them was flying there at
+the time.[^ch15-dawn] The regulation, dated 4 July, quoted the audit
+back at its authors. It found verified evidence of "serious safety
+deficiencies" in every carrier, and said the authorities in Jakarta "did
+not reply adequately and in a timely manner" when Brussels had raised
 concerns.[^ch15-eureg]
 
 By late June four small operators had lost their licences and five more
 had been given three months to improve.[^ch15-aljazeera07] In 2009
 parliament passed a new aviation act to replace the law of
-1992.[^ch15-icaowp]
-
-After that it was slow. Europe released the airlines a few at a time.
-Garuda and a handful of others came off the list from 2009 onward. Lion
-Air, Batik Air and Citilink waited until 2016.[^ch15-jakpost] In August
-of that year the United States restored Category 1, nine years and four
-months after taking it away.[^ch15-faaindo] On 14 June 2018 the
-Commission cleared every remaining airline in the
-country.[^ch15-jakpost] The Indonesian government reported that its
-score in the audit of the International Civil Aviation Organization,
-known as ICAO, had passed 80 percent.[^ch15-icaowp] The foreign
-minister, Retno Marsudi, wrote on Instagram, "The long fight eventually
-delivered a satisfying result."[^ch15-jakpost]
+1992.[^ch15-icaowp] Even so, Europe released the airlines only a few at
+a time. Garuda and a handful of others came off the list from 2009
+onward. Lion Air, Batik Air and Citilink waited until
+2016.[^ch15-jakpost] In August of that year the United States restored
+Category 1, nine years and four months after taking it
+away.[^ch15-faaindo] On 14 June 2018 the Commission cleared every
+remaining airline in the country.[^ch15-jakpost] The Indonesian
+government reported that its score in the audit of the International
+Civil Aviation Organization, known as ICAO, had passed 80
+percent.[^ch15-icaowp] The foreign minister, Retno Marsudi, wrote on
+Instagram, "The long fight eventually delivered a satisfying
+result."[^ch15-jakpost]
 
 Four and a half months later, in October 2018, Lion Air Flight 610 went
 into the Java Sea with 189 people aboard.[^ch15-lionnine] The Indonesian
@@ -168,18 +170,16 @@ the airline that its licence to serve the United States had expired
 about two weeks before. According to the embassy cable that records all
 this, officials of the airline did not seem to know what the licence
 was. They said the fax confirming the ban had come too late. Passengers
-were stranded on both sides of the Atlantic.[^ch15-accra]
+were stranded on both sides of the Atlantic.[^ch15-accra] The embassy
+did not hide its opinion. "Unfortunately, GA management is currently
+spending more time avoiding blame than addressing the problems," the
+cable said. It predicted that "Business as usual will likely result in
+the death of the airline."[^ch15-accra] By one account the airline
+failed in December 2004.[^ch15-gia] The country had got through 39 chief
+executives in about 40 years of running it.[^ch15-soas]
 
-The embassy did not hide its opinion. "Unfortunately, GA management is
-currently spending more time avoiding blame than addressing the
-problems," the cable said. It predicted that "Business as usual will
-likely result in the death of the airline."[^ch15-accra]
-
-By one account the airline failed in December 2004.[^ch15-gia] The
-country had got through 39 chief executives in about 40 years of running
-it.[^ch15-soas] The comparison with Lagos is close. Nigeria Airways, a
-report of 2003 noted, had used up 12 managing directors in 18
-years.[^ch15-mg]
+The comparison with Lagos is close. Nigeria Airways, a report of 2003
+noted, had used up 12 managing directors in 18 years.[^ch15-mg]
 
 In January 2008 the American agency was reported to have cut Ghana to
 Category 2, citing serious concerns about government
@@ -195,10 +195,10 @@ fifteenth place on the continent to first. He also warned his hosts not
 to relax, because South Africa had once been first and had
 relaxed.[^ch15-graphic]
 
-The American grade was slower to follow. On the American list dated 18
-April 2025 Ghana does not appear in either category, and no record of a
-restoration has been traced.[^ch15-iasalist] So the evidence from Ghana
-is narrower than its admirers claim. Still, a country can lose its
+The American grade was slower to follow, for on the American list dated
+18 April 2025 Ghana does not appear in either category, and no record of
+a restoration has been traced.[^ch15-iasalist] So the evidence from
+Ghana is narrower than its admirers claim. Still, a country can lose its
 airline and go on to build a regulator that scores better than its
 neighbours.
 
@@ -217,25 +217,23 @@ training academy opened in 1956 and a pilot school in 1964. In 1971,
 Semret Medhane became the first Ethiopian to run the
 airline.[^ch15-soas]
 
-In 1974 soldiers overthrew the emperor. The new rulers put a general in
-charge of the airline.[^ch15-soas] What happened next will be familiar
-to anybody who has read the third chapter of this book. Staff were added
+The soldiers who overthrew the emperor in 1974 put a general in charge
+of the airline.[^ch15-soas] What happened next will be familiar to
+anybody who has read the third chapter of this book. Staff were added
 until there were nearly 3,400 of them, the service collapsed, and the
 airline began to lose money.[^ch15-encyc]
 
-Here the two histories separate. The managers of the airline pressed the
-government to remove the general, and in 1980 the government gave way.
-It offered the post to a man who had spent his career in the company,
-Captain Mohammed Ahmed. He did not simply accept. He agreed on condition
-that interference by the state would stop and that the airline would be
-run by international practice.[^ch15-soas] Then he cut the staff by more
-than a tenth. A Marxist government allied to Moscow went on letting him
-buy Boeings.[^ch15-encyc]
-
-The bargain held through worse things. In 1991, as a rebel army closed
-on Addis Ababa, the managers moved the fleet and the operation to
-Nairobi on their own authority.[^ch15-soas] The airline still made a
-profit.[^ch15-encyc]
+Here the two histories separate, because the managers of the airline
+pressed the government to remove the general, and in 1980 the government
+gave way. It offered the post to a man who had spent his career in the
+company, Captain Mohammed Ahmed. He did not simply accept. He agreed on
+condition that interference by the state would stop and that the airline
+would be run by international practice.[^ch15-soas] Then he cut the
+staff by more than a tenth. A Marxist government allied to Moscow went
+on letting him buy Boeings.[^ch15-encyc] That bargain held through worse
+things. In 1991, as a rebel army closed on Addis Ababa, the managers
+moved the fleet and the operation to Nairobi on their own
+authority.[^ch15-soas] The airline still made a profit.[^ch15-encyc]
 
 It has had its own grief. On 25 January 2010 Flight 409 fell into the
 sea off Beirut and all 90 people aboard died. The Lebanese report blamed

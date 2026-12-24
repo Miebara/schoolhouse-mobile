@@ -7,17 +7,15 @@ heavy rain with 109 people on board. It was a short trip from Lagos, the
 sixth flight of the day for that aircraft. Captain John Idoko could see
 the airfield and flew the last part by eye.[^ch03-ph87]
 
-The approach went out of shape in the final minute. The Airbus touched
-down 82 feet to the left of the centre of the runway, pointing slightly
-further left, and ran off the edge. The left wheels went into the trench
-and were torn off, and the aircraft came to rest on its wing. Everybody
-lived.[^ch03-ph87]
-
-"It killed the aeroplane," the investigators wrote of the trench. The
-probable cause, they said, was that the captain had not broken off the
-approach and gone round. But they also blamed the airline. He was
-overdue for refresher training, his employer knew it, and it had let him
-fly.[^ch03-ph87]
+In the final minute the approach went out of shape, and the Airbus
+touched down 82 feet to the left of the centre of the runway, pointing
+slightly further left, and ran off the edge. The left wheels went into
+the trench and were torn off, and the aircraft came to rest on its wing.
+Everybody lived.[^ch03-ph87] "It killed the aeroplane," the
+investigators wrote of the trench. The probable cause, they said, was
+that the captain had not broken off the approach and gone round. But
+they also blamed the airline. He was overdue for refresher training, his
+employer knew it, and it had let him fly.[^ch03-ph87]
 
 Then they made a list, and the list is the best picture I know of a
 Nigerian airport in the 1980s. The radar was shut down. The main radio
@@ -27,8 +25,10 @@ shows the correct slope down to the runway. The tape recorder in the
 control tower had been out of order for seventeen months. The approach
 lights and several other aids did work. The fire station, which was
 meant to have 120 men and had 46, was without an ambulance, a fast
-rescue vehicle or a radio.[^ch03-ph87] The accident could be survived,
-the report said, "only because there was no fire outbreak".[^ch03-ph87]
+rescue vehicle or a radio.[^ch03-ph87]
+
+The accident could be survived, the report said, "only because there was
+no fire outbreak".[^ch03-ph87]
 
 The report went to the minister on 16 February 1988.[^ch03-ph87] I do
 not know whether anybody at the airport was sent a copy. Eighteen years
@@ -71,13 +71,13 @@ said.[^ch03-decker] In December 1988 another 3,000 people were
 dismissed, a third of the workforce.[^ch03-wiki] Four of the seven chief
 executives who came after 1983 lasted about a year each.[^ch03-decker]
 
-The aircraft were being lost as well. On 1 March 1978 a Fokker jet of
-the airline and a fighter trainer of the air force collided as they came
-in to Kano, and all 18 people in the two aircraft were
-killed.[^ch03-kano78] On 28 November 1983 a Fokker of the airline went
-on down through fog at Enugu, below the height at which it should have
-turned away, with the landing aid reported out of service. Of the 72
-people on board 53 died. In January 1987 a DC-10 on a training flight
+Aircraft were being lost as well as chief executives. On 1 March 1978 a
+Fokker jet of the airline and a fighter trainer of the air force
+collided as they came in to Kano, and all 18 people in the two aircraft
+were killed.[^ch03-kano78] On 28 November 1983 a Fokker of the airline
+went on down through fog at Enugu, below the height at which it should
+have turned away, with the landing aid reported out of service. Of the
+72 people on board 53 died. In January 1987 a DC-10 on a training flight
 ran off the end of the runway at Ilorin and burned. The nine crew got
 out. The report blamed the solidly built supports of the approach lights
 for the fire and spoke of the "shoddy performance of the airport fire
@@ -92,7 +92,6 @@ businessman Gabriel Igbinedion, in 1983, before the reforms of
 1986.[^ch03-okada] What changed in the later 1980s was the number. About
 twenty five operators were licensed in those years. By 1995 the number
 of licensed air operators of every kind had reached 144.[^ch03-decker]
-
 They were wanted. By 1989 private airlines were carrying about three
 quarters of domestic passengers. A study in 1993 credited Okada with 32
 aircraft, more than the national airline had left.[^ch03-okada]
@@ -147,10 +146,10 @@ By then the college had been through a long drought. In the 1990s its
 training of pilots stopped, and courses that survived were stretched out
 for want of equipment.[^ch03-decker]
 
-Hadiza Lantana Oboh took the other road. She was flying as a first
-officer on the Boeing 737s of Nigeria Airways by 1984 and is remembered
-as the only woman pilot the airline ever employed. She was murdered at
-her home in Lagos on 8 February 1998, and no conviction has been
+Hadiza Lantana Oboh, who stayed with the national airline, was flying as
+a first officer on its Boeing 737s by 1984 and is remembered as the only
+woman pilot the airline ever employed. She was murdered at her home in
+Lagos on 8 February 1998, and no conviction has been
 reported.[^ch03-oboh][^ch03-obohville]
 
 ## Flight 470
@@ -180,27 +179,27 @@ Advancement of Democracy," it said. "Remain calm, we will not harm
 you."[^ch03-archivi] The hijackers splashed petrol through the aircraft,
 on themselves and on some of the passengers.[^ch03-archivi]
 
-Millions shared their grievance. On 12 June Nigerians had voted for a
-president and Moshood Abiola, a businessman who had owned an airline
-himself, had been winning.[^ch03-concord] The military ruler, General
-Ibrahim Babangida, cancelled the result, stepped down in August and left
-an unelected civilian, Ernest Shonekan, in his
+It was a grievance that millions shared. On 12 June Nigerians had voted
+for a president and Moshood Abiola, a businessman who had owned an
+airline himself, had been winning.[^ch03-concord] The military ruler,
+General Ibrahim Babangida, cancelled the result, stepped down in August
+and left an unelected civilian, Ernest Shonekan, in his
 place.[^ch03-archivi][^ch03-nyt26] The man behind the hijack, Jerry
 Yusuf, a cocoa trader, had introduced himself and his movement to a
 newspaper a week before. The interview appeared two days before the
 flight.[^ch03-archivi]
 
-They wanted Frankfurt, where the press would be. Captain Anthony Makpo,
-a former air force pilot, told them he did not have the
+They wanted Frankfurt, where the press would be, but Captain Anthony
+Makpo, a former air force pilot, told them he did not have the
 fuel.[^ch03-ogunderu][^ch03-makpo] Chad refused to let them land. By one
 account Gabon and Ghana refused as well. The Airbus came down at Niamey,
 the capital of Niger, and stopped there.[^ch03-nyt26][^ch03-archivi]
 
-They had chosen their passengers well, or been lucky. On board were
-senior Nigerian officials and Rong Yiren, the vice president of China.
-Within hours they let him go with most of the others. Reports at the
-time put 159 people on the aircraft at the start and 34 still held that
-night. Later records say 149 were aboard.[^ch03-nyt26][^ch03-asn470]
+On board, by choice or by luck, were senior Nigerian officials and Rong
+Yiren, the vice president of China. Within hours the hijackers let him
+go with most of the others. Reports at the time put 159 people on the
+aircraft at the start and 34 still held that night. Later records say
+149 were aboard.[^ch03-nyt26][^ch03-asn470]
 
 By radio from the tarmac they listed what they wanted. The interim
 government must resign and Abiola be named president. The murder of the
@@ -209,14 +208,12 @@ crash of a military transport near Lagos in September 1992, which had
 killed about 160 people, most of them officers. If nothing was done
 within 72 hours they would set the aircraft on
 fire.[^ch03-archivi][^ch03-ap28] Abiola himself denounced the
-hijack.[^ch03-nyt26]
-
-Tuesday passed. The hijackers asked for breakfast and released a
-passenger who was ill.[^ch03-cayman] By Wednesday night they held twenty
-passengers and three crew. People on board had just eaten and were
-joking with their captors when commandos of the Niger army broke in
-through the rear hatch at about midnight, firing tear gas and
-bullets.[^ch03-ap28]
+hijack.[^ch03-nyt26] Tuesday passed. The hijackers asked for breakfast
+and released a passenger who was ill.[^ch03-cayman] By Wednesday night
+they held twenty passengers and three crew. People on board had just
+eaten and were joking with their captors when commandos of the Niger
+army broke in through the rear hatch at about midnight, firing tear gas
+and bullets.[^ch03-ap28]
 
 "They were caught completely by surprise," a passenger, Obi Ozoemena,
 said of the hijackers. He also said he had seen a male flight attendant
@@ -282,16 +279,16 @@ almost the same total.[^ch03-guardian17][^ch03-guardian18b] In September
 2017 the cabinet approved 45 billion.[^ch03-guardian18a] Most of the
 arguments since then have been about that gap.
 
-By then the former staff were counting their dead. In October 2017 the
-chairman of their Elders Forum gave reporters the names of colleagues
-who had died within a week. One was a Captain
+In October 2017 the chairman of the Elders Forum of the former staff,
+who by then were counting their dead, gave reporters the names of
+colleagues who had died within a week. One was a Captain
 Akintaju.[^ch03-vanguard18] A Captain Akintaju had been in the first
 class of the federal flying school in 1961, one of seven chosen from
 nineteen.[^ch03-decker] They may be the same man.
 
-The approved money did not come either. On 6 February 2018 pensioners
-blocked the road to Lagos airport for hours. One of their colleagues had
-died that morning before the march began. The chairman of the
+When the approved money did not come either, pensioners blocked the road
+to Lagos airport for hours on 6 February 2018. One of their colleagues
+had died that morning before the march began. The chairman of the
 pensioners, Sam Nzene, said over 900 had died waiting, counting only
 those reported to him.[^ch03-vanguard18] That July a former company
 secretary of the airline died in a hospital in Kano after his family
@@ -311,6 +308,7 @@ two years before Nigeria Airways existed, when the flying was done by
 the West African Airways Corporation. She had been put in charge of the
 printing press, and had retired in 1984. "I thank God for sparing my
 life to collect my money," she told a reporter.[^ch03-nwanosike]
+
 Relatives of the dead came too. Seun Wright, whose mother had been an
 engineer with the airline, said that more than 150 names had been left
 off the list.[^ch03-punch18]
@@ -350,11 +348,10 @@ By 19 October the number paid had reached
 3,300.[^ch03-finance][^ch03-punch26] The former workers have put the
 number still waiting at anything from 4,000 to more than 6,000.
 BusinessDay asked the government to publish a
-figure.[^ch03-guardianoct][^ch03-guardianjun][^ch03-bdeditorial]
-
-Nor does anyone agree on the dead. Over the years the former workers
-have given totals from about 600 to more than 2,000, and in September
-2026 one union chairman said over
+figure.[^ch03-guardianoct][^ch03-guardianjun][^ch03-bdeditorial] Nor
+does anyone agree on the dead. Over the years the former workers have
+given totals from about 600 to more than 2,000, and in September 2026
+one union chairman said over
 3,000.[^ch03-sun26][^ch03-guardian17][^ch03-guardian22][^ch03-leadership]
 There is no official count.
 

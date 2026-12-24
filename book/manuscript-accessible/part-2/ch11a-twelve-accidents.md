@@ -28,24 +28,22 @@ Twelve accidents, picked because they were large or because they were
 well recorded, cannot stand for all the flying ever done in Nigeria. But
 some things do stand out.
 
-The first is where they happened. Six of the twelve got into trouble
-during takeoff or within a few minutes of it. Four were lost while
-coming in to land. One was on its way down to Lagos with another
+Take first the places where they happened. Six of the twelve got into
+trouble during takeoff or within a few minutes of it. Four were lost
+while coming in to land. One was on its way down to Lagos with another
 aircraft in its path. The aircraft at Igbokoda is the only one that I
 cannot place.
 
-The second is that the finding almost never stops at a machine. In eight
-of the twelve it names something that the crew did or failed to do. But
-in most of those eight cases the same report goes on to something behind
-the crew, such as a blank page in a manual, lights left off to save the
-cost of running a generator, or an airline that had never trained its
-pilots to escape a sudden change of wind.
+The second thing is that the finding almost never stops at a machine. In
+eight of the twelve it names something that the crew did or failed to
+do. But in most of those eight cases the same report goes on to
+something behind the crew, such as a blank page in a manual, lights left
+off to save the cost of running a generator, or an airline that had
+never trained its pilots to escape a sudden change of wind. Fog, dust,
+rain or a sudden change of wind was part of the story in at least four
+of the twelve. In none of them did the finding stop there.
 
-The third is the weather. Fog, dust, rain or a sudden change of wind was
-part of the story in at least four of the twelve. In none of them did
-the finding stop at the weather.
-
-The last is how much is missing. In five of the twelve the finding is
+Then there is what is missing. In five of the twelve the finding is
 absent, unpublished or unable to say why the machine
 failed.[^ch05-oputa][^ch08-belreport][^ch10-report][^ch10-assoc][^ch10-digest]
 In at least four, a flight recorder was missing, burned or no

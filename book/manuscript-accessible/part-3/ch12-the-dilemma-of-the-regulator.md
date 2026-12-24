@@ -19,21 +19,21 @@ engines. He had joined the aviation ministry as an airworthiness
 surveyor in 1976, risen to be its director of safety services, and been
 retired in a reorganisation in 1995.[^ch09-nation][^ch09-wiki]
 
-He also had a new law. The Civil Aviation Act had been adopted nineteen
-days before the Sultan was killed, and it took effect on 14 November
-2006, sixteen days after his death.[^ch09-wipo][^ch09-act] Two of its
-clauses would shape the rest of his career. One divided a charge of five
-percent on every ticket by a fixed formula and gave the regulator 58
-percent, so that it did not have to beg a minister for its income each
-year. The other was about his chair. A director general would serve five
-years, renewable once, and a president could remove him on five stated
-grounds, among them serious misconduct and a demonstrated inability to
-do the job. He "shall not be removed from office except in accordance
-with the provisions of this Act".[^ch09-act]
+He also had a new law, for the Civil Aviation Act had been adopted
+nineteen days before the Sultan was killed. It took effect on 14
+November 2006, sixteen days after his death.[^ch09-wipo][^ch09-act] Two
+of its clauses would shape the rest of his career. One divided a charge
+of five percent on every ticket by a fixed formula and gave the
+regulator 58 percent, so that it did not have to beg a minister for its
+income each year. The other was about his chair. A director general
+would serve five years, renewable once, and a president could remove him
+on five stated grounds, among them serious misconduct and a demonstrated
+inability to do the job. He "shall not be removed from office except in
+accordance with the provisions of this Act".[^ch09-act]
 
 ## The grade
 
-The first test was money. The government gave every airline until 30
+Money was the first test. The government gave every airline until 30
 April 2007 to show that it had enough capital, 500 million naira to fly
 at home and up to two billion to fly beyond Africa, which was then about
 four million and sixteen million dollars.[^ch03-wbfx] When the day came
@@ -43,21 +43,21 @@ Airlines, whose own crash comes later in this chapter. Four days later
 the government cleared seven other companies, several of them charter
 and helicopter operators.[^ch09-recap]
 
-The second test would be marked by foreigners. The American Federal
-Aviation Administration grades other countries on eight points, among
-them their laws, their inspectors, their licensing and their follow up
-of safety problems. What it looks at is the state and not single
-airlines.[^ch09-iasa] A pass is called Category 1, and it allows the
-airlines of a country to apply to fly to the United States with their
-own aircraft.[^ch09-faa]
+The second test would be marked by foreigners, because the American
+Federal Aviation Administration grades other countries on eight points,
+among them their laws, their inspectors, their licensing and their
+follow up of safety problems. What it looks at is the state and not
+single airlines.[^ch09-iasa] A pass is called Category 1, and it allows
+the airlines of a country to apply to fly to the United States with
+their own aircraft.[^ch09-faa]
 
-Demuren nearly lost the American programme over a consultant. In the
-autumn of 2008 the American agency learned that the Nigerians had also
-been taking advice from a Boeing contractor on writing their
-regulations. It cancelled a visit and prepared to end its help, and the
-ambassador, Robin Sanders, told Demuren that she was really
-disappointed. He flew to Washington, held a meeting on 5 November and
-saved the programme.[^ch09-cancel]
+In the autumn of 2008 Demuren nearly lost the American programme over a
+consultant. The American agency learned that the Nigerians had also been
+taking advice from a Boeing contractor on writing their regulations. It
+cancelled a visit and prepared to end its help, and the ambassador,
+Robin Sanders, told Demuren that she was really disappointed. He flew to
+Washington, held a meeting on 5 November and saved the
+programme.[^ch09-cancel]
 
 The ambassador came to think that a great deal rested on him. In March
 2009 she reported to Washington that he was the driver and pace setter
@@ -72,7 +72,7 @@ by the account of the authority, and a month later Demuren was elected
 to preside over the assembly of the International Civil Aviation
 Organization.[^ch09-journey]
 
-Whether the reform made flying safer the record cannot prove. Bellview,
+The record cannot prove that the reform made flying safer. Bellview,
 Sosoliso and ADC had killed 321 people on board in 53 weeks, and a count
 that begins at the worst moment is likely to improve. Between then and
 the start of June 2012, one survey of fatal accidents finds a single
@@ -86,15 +86,14 @@ separate the two.
 
 ## Looking for the next one
 
-There is a limit to what any regulator can do. An inspector sees an
-airline on the days he visits it, and the airline sees itself every day.
-So the idea behind modern regulation is that the company must look for
-its own dangers, and the inspector must check that it is really looking.
-The name for this is a safety management system, a phrase that sounds
-like something from an office, but the thing itself is simple. Find what
-could hurt people before it does. Decide how bad it could be and how
-likely. Do something about it, and then go back to see whether that
-worked.[^ch11-sms]
+An inspector sees an airline on the days he visits it, and the airline
+sees itself every day. So the idea behind modern regulation is that the
+company must look for its own dangers, and the inspector must check that
+it is really looking. The name for this is a safety management system, a
+phrase that sounds like something from an office, but the thing itself
+is simple. Find what could hurt people before it does. Decide how bad it
+could be and how likely. Do something about it, and then go back to see
+whether that worked.[^ch11-sms]
 
 ![The work of safety management. It goes round and does not finish, and it depends on people being willing to report.](figures/fig-14-safety-cycle.png)
 
@@ -145,13 +144,13 @@ what the auditors would find at the front desk.
 Dana flight 992 fell on Lagos on 3 June 2012. The evening before, a
 Boeing 727 freighter of Allied Air, a Nigerian cargo company, had landed
 far down a runway at Accra in heavy rain, run off the end and hit a
-minibus on the road outside, killing all ten people in it.[^ch12-allied]
-On Wednesday 19 December Nkiruka Onyejeocha, who chaired the aviation
-committee of the House of Representatives, laid a report on the crash
-before the House, and the House adopted it. The director general, it
-said, "should be removed from office for professional negligence and
-incompetence." It added that his term had expired three months before
-the crash and that he was still
+minibus on the road outside. All ten people in it were
+killed.[^ch12-allied] On Wednesday 19 December Nkiruka Onyejeocha, who
+chaired the aviation committee of the House of Representatives, laid a
+report on the crash before the House, and the House adopted it. The
+director general, it said, "should be removed from office for
+professional negligence and incompetence." It added that his term had
+expired three months before the crash and that he was still
 there.[^ch11-vanguardreps][^ch11-voicereps]
 
 The report named a second official, the engineer who had inspected the
@@ -185,20 +184,19 @@ not one of the five grounds in the Act.[^ch09-act] A government lawyer
 might have argued that it amounted to inability, but the statement did
 not say so, and no court is known to have been asked.
 
-The investigators published four years later. They found that the
+When the investigators published, four years later, they found that the
 aircraft had been airworthy when it left Abuja, and that the engines had
 lost power and the crew had mishandled it.[^ch11-dana][^ch11-premium] So
 the theory on which the House had demanded the head of the regulator was
-one that the official report did not support.
-
-But the same report did not clear his agency. It turned to the captain,
-an American whom the aviation agency of his own country had suspended in
-2009.[^ch11-asndana] Nigerian rules said that a foreign licence must be
-verified with the state that issued it before it was accepted. The
-report found that the verification "had not been concluded when the
-captain started flying for Dana Airlines." The licence the authority
-gave him bore a stamp and no signature. Asked about it, the authority
-gave no satisfactory explanation.[^ch11-dana]
+one that the official report did not support. But the same report did
+not clear his agency. It turned to the captain, an American whom the
+aviation agency of his own country had suspended in 2009.[^ch11-asndana]
+Nigerian rules said that a foreign licence must be verified with the
+state that issued it before it was accepted. The report found that the
+verification "had not been concluded when the captain started flying for
+Dana Airlines." The licence the authority gave him bore a stamp and no
+signature. Asked about it, the authority gave no satisfactory
+explanation.[^ch11-dana]
 
 So there had been a failure at the regulator, a real one, in a file that
 the press accounts of the House report do not mention. The missing
@@ -243,7 +241,9 @@ pleaded not guilty. On 26 March 2026, after talks between the two sides,
 Justice Hamza Muazu struck out the charges and discharged them both. Two
 companies linked to her pleaded guilty, with Oduah entering the plea on
 their behalf, and were wound up, and 1.98 billion naira was forfeited to
-the state. Oduah has always denied wrongdoing.[^ch12-oduah]
+the state.
+
+Oduah has always denied wrongdoing.[^ch12-oduah]
 
 A body that exists to keep aircraft safe had taken on a loan to buy cars
 that the House said its budget did not contain. A federal judge later
@@ -286,19 +286,19 @@ dates in one published list.[^ch11-pulse] Each had, on average, a little
 over a year to learn why an airline must sometimes be kept on the
 ground.
 
-The authority counts its history from January 2000. Its first head was
-sacked in May 2002, eleven days after the crash at Kano, before any
-inquiry had reported. The third left in the month of Port Harcourt.
-Demuren was removed nine months after Dana, and Folayele Akinkuotu, who
-took over that July, was gone by the following March, when the president
-dismissed the heads of nearly all the aviation agencies
-together.[^ch11-ncaa20][^ch11-voa][^ch11-africanmanager] Muhtar Usman,
-who came next, served to within a week of his five years. The changes
-went below the top as well. In February 2017 the government removed all
-the directors of the authority at once, ten of them by one count,
-including the director responsible for the airworthiness of aircraft.
-The spokesman of the authority said that he had no details of the
-reasons.[^ch11-ncaa20][^ch11-cable2017]
+In the history of the authority, which it counts from January 2000, the
+first head was sacked in May 2002, eleven days after the crash at Kano,
+before any inquiry had reported. The third left in the month of Port
+Harcourt. Demuren was removed nine months after Dana, and Folayele
+Akinkuotu, who took over that July, was gone by the following March,
+when the president dismissed the heads of nearly all the aviation
+agencies together.[^ch11-ncaa20][^ch11-voa][^ch11-africanmanager] Muhtar
+Usman, who came next, served to within a week of his five years. The
+changes went below the top as well. In February 2017 the government
+removed all the directors of the authority at once, ten of them by one
+count, including the director responsible for the airworthiness of
+aircraft. The spokesman of the authority said that he had no details of
+the reasons.[^ch11-ncaa20][^ch11-cable2017]
 
 The list is short, and I do not want to read too much into it. But most
 of these departures came soon after a crash or a change of minister, and
@@ -318,13 +318,15 @@ In June 2024 his lawyers said that a report that he was about to be
 charged was false and defamatory, and no later report of a charge has
 been traced.[^ch11-nuhu] His term ran out while he was still suspended,
 and in February 2025 Najomo was confirmed in his place.[^ch11-najomo]
-The Senate was asked to approve the new man. I have found no record that
-it was ever asked to approve the removal of the old one.
+The Senate was asked to approve the new man.
+
+I have found no record that it was ever asked to approve the removal of
+the old one.
 
 ## The letter
 
-Then came the test of the other clause. On 24 April 2024, the day after
-the Dana Air aircraft ran off the runway at Lagos, the ministry wrote to
+The other clause was tested on 24 April 2024. The day before, a Dana Air
+aircraft had run off the runway at Lagos, and now the ministry wrote to
 the authority directing it to suspend the airline until its safety and
 finances could be audited, and the authority did
 so.[^ch11-independent][^ch11-thecable] The Aviation Safety Round Table
@@ -332,12 +334,12 @@ Initiative, a body of industry professionals, called the letter an
 interference with the legal autonomy of the regulator and asked the
 minister to apologise.[^ch11-independent]
 
-Festus Keyamo, the minister, is a lawyer. He answered on television that
-he had not written to the airline, only to the authority. An audit under
-his predecessor had found the airline unfit, he said, and yet it had
-been allowed to fly again. If people died, it was the minister who would
-be told to resign. "As minister, my job is to supervise them and to
-ensure that they carry out their duties. My duty is not to
+Festus Keyamo, the minister, who is a lawyer, answered on television
+that he had not written to the airline, only to the authority. An audit
+under his predecessor had found the airline unfit, he said, and yet it
+had been allowed to fly again. If people died, it was the minister who
+would be told to resign. "As minister, my job is to supervise them and
+to ensure that they carry out their duties. My duty is not to
 regulate."[^ch11-thecable] The audit he spoke of has not been published,
 and nobody who ran the authority at the time is quoted in reply.
 
@@ -368,24 +370,25 @@ are not in the reports at all, the engineers, crews and controllers who
 did an ordinary day of work properly, while ministers went on removing
 the people who ran the regulator.
 
-The helicopters have a worse story. In August 2015 one belonging to
-Bristow fell into the lagoon at Lagos after a worn part of its controls
-came apart, and six of the twelve on board died.[^ch10-bristow] In
-August 2020 a small one ran out of fuel and crashed in the Opebi
-district of Lagos, killing three.[^ch10-quorum] In October 2024 one run
-by Eastwind Aviation flew into the sea on its way to an oil platform,
-and all eight on board died.[^ch10-eastwind]
+Helicopters are outside that record, and theirs is worse. In August 2015
+one belonging to Bristow fell into the lagoon at Lagos after a worn part
+of its controls came apart, and six of the twelve on board
+died.[^ch10-bristow] In August 2020 a small one ran out of fuel and
+crashed in the Opebi district of Lagos, where three people
+died.[^ch10-quorum] In October 2024 one run by Eastwind Aviation flew
+into the sea on its way to an oil platform, and all eight on board
+died.[^ch10-eastwind]
 
 ## Five percent
 
-The next argument is about money. The authority gets nothing from the
-federal budget. It lives on its share of the ticket charge, which the
-airlines collect and pass on.[^ch11-arise] In July 2026 a bill before
-the National Assembly proposed to cut that share, to the benefit of
-another agency. Michael Achimugu, who speaks for the authority, told
-reporters in Abuja what the money bought. It kept inspectors trained,
-and paid well enough to lower the risk that they could be compromised.
-"The NCAA needs more funding, not less."[^ch11-tsc]
+The authority gets nothing from the federal budget. It lives on its
+share of the ticket charge, which the airlines collect and pass
+on.[^ch11-arise] In July 2026 a bill before the National Assembly
+proposed to cut that share, to the benefit of another agency. Michael
+Achimugu, who speaks for the authority, told reporters in Abuja what the
+money bought. It kept inspectors trained, and paid well enough to lower
+the risk that they could be compromised. "The NCAA needs more funding,
+not less."[^ch11-tsc]
 
 In December an official of the same authority explained the other half
 of the arrangement at a meeting in Lagos. The airlines were in such

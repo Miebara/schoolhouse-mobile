@@ -7,10 +7,10 @@ light one, eight knots and variable. A little later the tower gave it as
 fifteen knots from the southwest. Then it warned of gusts, first of 35
 knots, then of 28, within the space of one minute.[^ch09-report]
 
-The passengers for Sokoto had boarded in the dry. After that it began to
-rain hard enough that the crew shut the doors with ground staff still
-inside. When the rain eased, the doors were opened again to let the
-workers off, and the crew asked to start the engines.[^ch09-report]
+The passengers for Sokoto had boarded in the dry, but after that it
+began to rain hard enough that the crew shut the doors with ground staff
+still inside. When the rain eased, the doors were opened again to let
+the workers off, and the crew asked to start the engines.[^ch09-report]
 There were 105 people on board, a hundred passengers and five
 crew.[^ch09-report]
 
@@ -61,7 +61,7 @@ The aircraft left the ground at 11.29. The recorders were later read in
 Washington, and they give what follows almost second by
 second.[^ch09-report]
 
-The rain grew heavy during the takeoff run. The first sign of trouble
+As the rain grew heavy during the takeoff run, the first sign of trouble
 came two seconds after the first officer called 80 knots. The captain
 should have answered with the word "checked", and said "AH" instead.
 They lifted off a little below the proper speed. The first officer
@@ -78,8 +78,9 @@ calling for the captain to pull up. The air entering the engines was so
 disturbed that both of them faltered for a moment. A synthetic voice in
 the cockpit was saying "terrain, terrain" and "pull up".[^ch09-report]
 The aircraft stalled, rolled more than 90 degrees to the left and fell
-into a farm. From start to finish the flight had lasted 76
-seconds.[^ch09-report]
+into a farm.
+
+From start to finish the flight had lasted 76 seconds.[^ch09-report]
 
 The tower tried three times to hand the flight to the next controller
 and heard nothing. It asked the other aircraft on the ground to call,
@@ -95,8 +96,8 @@ had put out some of the fire.[^ch09-report]
 
 ## The tail
 
-Ninety six people died and nine lived. Eight of the nine were passengers
-and one was a member of the cabin crew who had been seated at the back.
+Ninety six people died. Of the nine who lived, eight were passengers and
+one was a member of the cabin crew who had been seated at the back.
 Around their seats, the report says, and almost nowhere else, the body
 of the aircraft had kept its shape.[^ch09-report]
 
@@ -122,10 +123,12 @@ badly broken, was caught by her wrapper in the seat belt. Longe freed
 her. "At least you're alive," she told her. "They can fix your body." On
 the Wednesday she had to fly home to Lagos, and she cried at the back of
 the aircraft all the way.[^ch09-longe] She went on to take a doctorate
-in marketing. For ten years, she told Vanguard, she did not want to be
-known for the crash. "I ran and hid."[^ch09-longevan]
+in marketing.
 
-Three sisters also survived. One of them, Aisha Ilyasu Kaoje, was a
+For ten years, she told Vanguard, she did not want to be known for the
+crash. "I ran and hid."[^ch09-longevan]
+
+Aisha Ilyasu Kaoje, one of three sisters who also survived, was a
 student at university and the daughter of a state governor. She told the
 BBC from her hospital bed that they had held on to one another and
 prayed with their seatbelts still fastened, and that farmers had come
@@ -143,7 +146,7 @@ have found the site sooner "and probably save more lives".[^ch09-report]
 
 ## The passenger
 
-The Sultan of Sokoto was among the dead. Muhammadu Maccido was the
+Among the dead was the Sultan of Sokoto, Muhammadu Maccido, the
 spiritual leader of a community put at about 70 million Muslims, and the
 nineteenth holder of a throne founded in the nineteenth century by
 Uthman dan Fodio.[^ch09-newsultan][^ch09-family] His family says he had
@@ -152,29 +155,28 @@ son Badamasi, a senator, died with him, and so did a
 grandson.[^ch09-family] The deputy governor of Sokoto State was killed,
 and the state commissioner for education, and a second
 senator.[^ch09-bbc29] So was a son of the former president Shehu
-Shagari.[^ch09-esther][^ch09-sacked]
+Shagari.[^ch09-esther][^ch09-sacked] The Sultan was buried in Sokoto
+within hours. President Olusegun Obasanjo went there the next day. "The
+sultan was a man of peace who lived and died for peace," he said. Shops
+were shut across the city, and the motorcycle taxis stood
+parked.[^ch09-bbc30]
 
-The Sultan was buried in Sokoto within hours. President Olusegun
-Obasanjo went there the next day. "The sultan was a man of peace who
-lived and died for peace," he said. Shops were shut across the city, and
-the motorcycle taxis stood parked.[^ch09-bbc30]
+In Abuja, where the government had already reached its conclusion, the
+aviation minister, Babalola Borishade, told reporters on the Monday that
+the pilot "refused to take advantage of the weather advice and the
+opinion of the (control) tower to exercise patience and allow the
+weather to clear for a safe takeoff." He blamed "the discretionary power
+of the air crew to override advice from the tower" for past accidents as
+well, and said the regulator would be told to curb it.[^ch09-ap]
 
-In Abuja the government had already reached its conclusion. The aviation
-minister, Babalola Borishade, told reporters on the Monday that the
-pilot "refused to take advantage of the weather advice and the opinion
-of the (control) tower to exercise patience and allow the weather to
-clear for a safe takeoff." He blamed "the discretionary power of the air
-crew to override advice from the tower" for past accidents as well, and
-said the regulator would be told to curb it.[^ch09-ap]
-
-The pilots union said it was too early to judge.[^ch09-sacked] When the
-report came, it was more exact. The tower had passed on the wind, again
-and again, and had warned of gusts. The history of the flight records no
-instruction to wait. As long as the weather was within limits, the
-investigators wrote, the decision to go "rested with the
-captain".[^ch09-report] On Thursday, four days after the crash, the
-minister was moved, and exchanged jobs with the minister of culture,
-Femi Fani-Kayode.[^ch09-sacked]
+The pilots union said it was too early to judge,[^ch09-sacked] and when
+the report came, it was more exact than the minister. The tower had
+passed on the wind, again and again, and had warned of gusts. The
+history of the flight records no instruction to wait. As long as the
+weather was within limits, the investigators wrote, the decision to go
+"rested with the captain".[^ch09-report] On Thursday, four days after
+the crash, the minister was moved, and exchanged jobs with the minister
+of culture, Femi Fani-Kayode.[^ch09-sacked]
 
 ## The empty page
 

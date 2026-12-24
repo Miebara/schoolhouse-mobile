@@ -11,35 +11,37 @@ families who are still asking.*
 
 # A Note from the Author
 
-This book is built from documents. They are accident reports, court
-rulings, laws, diplomatic cables, medical papers and the work of
-newspaper reporters who were there. Every fact that matters carries a
-small number, and the number leads to a source at the back of the book
-with an address where the reader can go and look.
+Accident reports, court rulings, laws, diplomatic cables, medical papers
+and the work of newspaper reporters who were there are what this book is
+built from. Every fact that matters carries a small number, and the
+number leads to a source at the back of the book with an address where
+the reader can go and look.
 
-I did not interview anyone for it. Where a survivor or a widow or a
-minister speaks in these pages, the words were spoken to somebody else,
-in public, and the note says to whom. Where a cockpit speaks, the words
-come from a recording that investigators transcribed. Nobody has been
-invented, and no scene has been filled in with weather or feelings that
-the record does not contain.
+Because I did not interview anyone for it, where a survivor or a widow
+or a minister speaks in these pages, the words were spoken to somebody
+else, in public, and the note says to whom. Where a cockpit speaks, the
+words come from a recording that investigators transcribed. Nobody has
+been invented, and no scene has been filled in with weather or feelings
+that the record does not contain.
 
-That rule has a cost. Some of the people I would most like to have heard
-from left nothing behind that I could find. Some reports have never been
-released, and one of those concerns the deadliest crash of a Nigerian
-military aircraft. When the trail stops, the text says that it stops.
+Some of the people I would most like to have heard from left nothing
+behind that I could find, which is the cost of that rule. Some reports
+have never been released, and one of those concerns the deadliest crash
+of a Nigerian military aircraft. When the trail stops, the text says
+that it stops.
 
-Sources also disagree. Where they do, the text gives the official or
-best supported figure, and says so when the disagreement matters. When I
-say what I think, I use the word I, so that a reader can tell an opinion
+Where the sources disagree, the text gives the official or best
+supported figure, and says so when the disagreement matters. When I say
+what I think, I use the word I, so that a reader can tell an opinion
 from a finding.
 
-A finding is not a conviction. Investigators write reports to prevent
-the next accident and not to settle guilt. Several living people are
-named here in connection with allegations or charges. Where they have
-denied them the denial is in the text, and where a court has not ruled I
-have said so. For every person accused of something here I looked for a
-published reply, and where I found none the text usually says that too.
+Investigators write reports to prevent the next accident and not to
+settle guilt, and a finding is not a conviction. Several living people
+are named here in connection with allegations or charges. Where they
+have denied them the denial is in the text, and where a court has not
+ruled I have said so. For every person accused of something here I
+looked for a published reply, and where I found none the text usually
+says that too.
 
 The book closes on 23 December 2026. Some of the stories in it were
 still moving that week.
@@ -59,13 +61,13 @@ no sign that anybody had put air in the tyres. Four days after the
 measurement the aircraft took off from Jeddah on them and caught fire,
 and all 261 people on board died.[^ch04-report]
 
-The second never went near an aircraft. In June 2026 four elderly people
-who had worked for Nigeria Airways travelled to Abuja to ask for money
-that they had been owed since the airline closed 23 years before. They
-were told that nothing could be done, because the document bearing the
-approval of the president could not be
-found.[^ch03-guardianjun][^ch03-guardianaug] Two months later it was
-reported to have turned up.[^ch03-journal]
+The second piece of paper never went near an aircraft, and it surfaced
+in June 2026, when four elderly people who had worked for Nigeria
+Airways travelled to Abuja to ask for money that they had been owed
+since the airline closed 23 years before. They were told that nothing
+could be done, because the document bearing the approval of the
+president could not be found.[^ch03-guardianjun][^ch03-guardianaug] Two
+months later it was reported to have turned up.[^ch03-journal]
 
 One paper was false and the other went missing. Between them lies the
 subject of this book, which is what happens when the people who fly, and
@@ -79,24 +81,24 @@ machines. There are machines in it, and some of them failed, but in most
 of the crashes that were explained something had gone wrong before the
 crew were tested. In several of them it was on paper.
 
-Bad paper did not cause every crash. Over the lagoon in 1996 the errors
-were made in minutes by people who were qualified to be there. At Kano
-in 2002 the investigators did not link the disorder in the logbooks to
-the fall. The loss of the Bellview jet in 2005 was never explained at
+Bad paper did not cause every crash, and over the lagoon in 1996 the
+errors were made in minutes by people who were qualified to be there. At
+Kano in 2002 the investigators did not link the disorder in the logbooks
+to the fall. The loss of the Bellview jet in 2005 was never explained at
 all. Slack records were so common that most of the flights made under
 them landed safely. But they hid the faults that could have been caught,
 and after a crash they hid the reason.[^ch07-report][^ch06-report]
 
-There is evidence for this beyond Nigeria. In 2007 the International
-Civil Aviation Organization, the United Nations agency that sets the
-rules for flying, compared the results of its audits in 53 countries
-with their accident rates. Where a country was weak at licensing, at
-inspection and at following up known dangers, the relationship with
-accidents was "very strong".[^fm-wp24] In 2020 two researchers published
-a study of 70 accident reports issued in Nigeria for the years 2009 to
-2019. Maintenance had played a part in 11. The factors that contributed
-most were weak oversight by the operator and the regulator, poor
-inspection and failure to follow procedures.[^fm-mdpi]
+In 2007 the International Civil Aviation Organization, the United
+Nations agency that sets the rules for flying, compared the results of
+its audits in 53 countries with their accident rates. Where a country
+was weak at licensing, at inspection and at following up known dangers,
+the relationship with accidents was "very strong".[^fm-wp24] In 2020 two
+researchers published a study of 70 accident reports issued in Nigeria
+for the years 2009 to 2019. Maintenance had played a part in 11. The
+factors that contributed most were weak oversight by the operator and
+the regulator, poor inspection and failure to follow
+procedures.[^fm-mdpi]
 
 I find that hopeful, because these are things a country can mend.
 Nigeria has shown that some of it can be done. Its regulator won the
@@ -104,7 +106,7 @@ highest American grade in 2010. The grade did not prevent the Dana crash
 21 months later, but no scheduled passenger airliner is known to have
 had a fatal accident in the country since.[^ch09-journey][^ch10-digest]
 
-The armed forces are another matter. On 5 October 2026, while this book
+None of this covers the armed forces. On 5 October 2026, while this book
 was being written, 25 people died in an air force transport at Igbokoda.
 I have found no full report on any Nigerian military crash that the
 public can read.[^ch10-reuters]
@@ -132,7 +134,6 @@ this, whose quality the customer cannot judge even after using them.
 They call them credence goods, because all he can do is
 believe.[^fm-credence] The buyer of a bad used car, the subject of a
 famous paper by George Akerlof in 1970, at least finds out.[^fm-lemons]
-
 So he relies on strangers. Some of them work for insurers, leasing
 companies and manufacturers, who have their own money at risk but do not
 answer to him, and the rest work for the state. An inspector looks at
@@ -167,34 +168,36 @@ about that crash.
 
 ## Before the passengers
 
-The flight begins with a book. In the cockpit is a technical log, in
-which the last crew wrote down whatever they noticed that was not right.
-An engineer reads it. Some faults have to be repaired before the
-aircraft moves. Others may wait, but only if they are on an approved
-list. When maintenance has been done, someone whom the rules allow to do
-so must approve the aircraft for return to service. In Nigeria that is
-usually a licensed engineer or an approved workshop.[^fm-cars5]
+Before anyone boards, somebody opens a book. It is the technical log,
+kept in the cockpit, in which the last crew wrote down whatever they
+noticed that was not right. An engineer reads it. Some faults have to be
+repaired before the aircraft moves. Others may wait, but only if they
+are on an approved list. When maintenance has been done, someone whom
+the rules allow to do so must approve the aircraft for return to
+service. In Nigeria that is usually a licensed engineer or an approved
+workshop.[^fm-cars5]
 
-The regulator stands behind that signature. The Nigerian Civil Aviation
-Authority sets the rules, and it licenses the people and the companies
-that work under them.[^ch11-act] It cannot look at every aircraft every
+Behind that signature stands the Nigerian Civil Aviation Authority,
+which sets the rules, and it licenses the people and the companies that
+work under them.[^ch11-act] It cannot look at every aircraft every
 morning. What it can do is make sure that the person who does look is
 qualified and that the record is true.
 
 ## The wing
 
-Four forces act on an aircraft in the air. The engines push it forwards,
-which is called thrust, and the air holds it back, which is called drag.
-Weight pulls it down and lift holds it up. When it is flying level at a
-steady speed, each pair is in balance.[^fm-phak5]
+Of the four forces that act on an aircraft in the air, two run along its
+path and two run up and down. The engines push it forwards, which is
+called thrust, and the air holds it back, which is called drag. Weight
+pulls it down and lift holds it up. When it is flying level at a steady
+speed, each pair is in balance.[^fm-phak5]
 
 ![The four forces on an aircraft in level flight. When the speed and height are steady, lift balances weight and thrust balances drag.](figures/fig-11-forces.png)
 
-Lift comes from the wing and not from the engines. A wing is shaped and
-tilted so that it turns the air downwards as it passes, and the air
-pushes back. The air moving over the curved top also speeds up, and its
-pressure falls.[^fm-phak4] What the engines do is keep the wing moving
-through the air. The faster it moves, the more lift it can
+It is the wing, and not the engines, that makes the lift. A wing is
+shaped and tilted so that it turns the air downwards as it passes, and
+the air pushes back. The air moving over the curved top also speeds up,
+and its pressure falls.[^fm-phak4] What the engines do is keep the wing
+moving through the air. The faster it moves, the more lift it can
 make.[^fm-phak5]
 
 Two things follow, and they come up again and again in this book. The
@@ -226,7 +229,7 @@ steeper angle, and the aircraft leaves the ground.
 
 ## The journey
 
-The wheels fold away. So do the flaps, the panels at the back of the
+The wheels fold away, and so do the flaps, the panels at the back of the
 wing that help it fly slowly but also hold it back.[^fm-afhg]
 Controllers on the ground now have the job of keeping this aircraft
 apart from all the others.[^fm-phak14]

@@ -1,6 +1,6 @@
 # Chapter 17. A Nigerian Century in the Air
 
-The controllers could not get out. They had been guiding aircraft into
+The controllers, who could not get out, had been guiding aircraft into
 the busiest airport in Nigeria from a tower that stood on top of the old
 international terminal at Lagos, and on the afternoon of Monday 23
 February 2026 the building beneath them filled with smoke. "There are
@@ -10,8 +10,8 @@ reporters. At a quarter past five a helicopter was circling the
 building, and nobody on the ground seemed to know what it was there to
 do.[^ch17-fmino]
 
-The number turned out to be 14. A crane was brought up to the tower, and
-all of them were taken off alive. Six people were hurt. The first
+The number turned out to be 14, and when a crane was brought up to the
+tower all of them were taken off alive. Six people were hurt. The first
 finding of the fire service was that the fire had begun in a computer
 room on the first floor.[^ch17-six]
 
@@ -33,18 +33,17 @@ their screens were already in question.
 
 ## The screens
 
-The radar network that covers Nigeria is called TRACON. The federal
-cabinet approved it in April 2003, and it was meant to take 36 months.
-It took seven years, and in that time there were seven ministers of
-aviation and seven project
-teams.[^ch06-thesis][^ch06-trust][^ch06-vanguard10] It was bought from
-the French company Thales for 66.5 million euros and opened in 2010,
-with an expected life of ten years. The support contract ended in 2014
-and was not renewed.[^ch06-sun18] Four years later ThisDay reported that
-stations at Kano and Talata Mafara had been stripped to keep others
-going.[^ch06-thisday18] By 2026 the network was in its sixteenth year.
-"The components are becoming obsolete with no spare parts," Umar said.
-"The airspace is at risk of losing surveillance
+TRACON, the radar network that covers Nigeria, was approved by the
+federal cabinet in April 2003 and was meant to take 36 months. It took
+seven years, and in that time there were seven ministers of aviation and
+seven project teams.[^ch06-thesis][^ch06-trust][^ch06-vanguard10] It was
+bought from the French company Thales for 66.5 million euros and opened
+in 2010, with an expected life of ten years. The support contract ended
+in 2014 and was not renewed.[^ch06-sun18] Four years later ThisDay
+reported that stations at Kano and Talata Mafara had been stripped to
+keep others going.[^ch06-thisday18] By 2026 the network was in its
+sixteenth year. "The components are becoming obsolete with no spare
+parts," Umar said. "The airspace is at risk of losing surveillance
 service."[^ch17-timebomb]
 
 When radar fails controllers go back to an older method, in which pilots
@@ -88,10 +87,10 @@ inside the organization.[^ch17-icvm]
 The mark was won by tedious work. What it measures is the laws,
 procedures, people and records that a government can show to a visitor.
 
-The inspectors behind the score are another matter. The trade press
-reported this year that the authority was desperately short of them,
-that senior pilots would have to take a pay cut of 60 to 70 percent to
-join, and that airlines hired away the young ones once they were
+About the inspectors behind the score, the trade press reported this
+year that the authority was desperately short of them, that senior
+pilots would have to take a pay cut of 60 to 70 percent to join, and
+that airlines hired away the young ones once they were
 trained.[^ch16-inspectors] By October the staff unions were saying that
 training for the year had been halted. The authority blamed late budgets
 and debts owed by the airlines. A mark like this one, said an analyst
@@ -116,7 +115,7 @@ in 2024. If Nigerians in 2050 flew exactly as rarely as they did then,
 the airports would still have to handle about 26 million a year, by a
 sum of my own.[^ch17-pax][^ch17-un]
 
-Those who sell aircraft are more confident. Boeing expects passenger
+Boeing, which sells aircraft and is more confident, expects passenger
 traffic in Africa to grow by nearly 6 percent a year until 2045 and the
 number of airliners to rise from 755 to 1,625. It says the continent
 will need 22,000 more pilots and 25,000 more technicians.[^ch17-boeing]
@@ -154,16 +153,16 @@ open," he added.[^ch17-lome] The 24 months end in June 2028.
 
 ## Who will do the work
 
-Half the country is almost missing from the cockpit. In 2015 there were
-reported to be 127 women among the 2,958 licensed pilots.[^ch17-w2015]
-In 2017 a document from the regulator showed 107 among 2,673 active
-pilots, or 4 percent.[^ch17-w2017] The president of the Nigerian chapter
-of Women in Aviation International, Rejoice Ndudinachi, said in June
-2026 that girls are held back by the price of training, by the lack of
-scholarships, by shift work and by the scarcity of women to learn
-from.[^ch17-wai]
+Women, who are half the country, are almost missing from the cockpit. In
+2015 there were reported to be 127 women among the 2,958 licensed
+pilots.[^ch17-w2015] In 2017 a document from the regulator showed 107
+among 2,673 active pilots, or 4 percent.[^ch17-w2017] The president of
+the Nigerian chapter of Women in Aviation International, Rejoice
+Ndudinachi, said in June 2026 that girls are held back by the price of
+training, by the lack of scholarships, by shift work and by the scarcity
+of women to learn from.[^ch17-wai]
 
-The price keeps out young men as well. In the control rooms there has
+Young men too are kept out by the price. In the control rooms there has
 been some movement. The airspace agency says that about 40 new
 controllers have graduated and 30 more are in training.[^ch17-natca] The
 engineers say that nearly all the controllers who had retired have been
@@ -190,14 +189,14 @@ months. The captain was 41 and had flown more than 7,000 hours, of them
 The briefing before the descent mentioned that the automatic brakes were
 not working and that they would have to brake by foot.[^ch17-nsib]
 
-It was raining at Benin. The screen that should have shown the tower the
-current weather was out of order, and the last official report supplied
-to the controller was nearly an hour old by the time of the landing. The
-tower told the crew that the approach from the other end of the runway
-looked better. They acknowledged and carried on. The tower told them
-that the runway was wet. What it did not give them was the coded measure
-of how slippery it was, which international practice now provides
-for.[^ch17-nsib]
+It was raining at Benin, and the screen that should have shown the tower
+the current weather was out of order, and the last official report
+supplied to the controller was nearly an hour old by the time of the
+landing. The tower told the crew that the approach from the other end of
+the runway looked better. They acknowledged and carried on. The tower
+told them that the runway was wet. What it did not give them was the
+coded measure of how slippery it was, which international practice now
+provides for.[^ch17-nsib]
 
 The aircraft came over the start of the runway at about 93 feet, with a
 wind of 12 knots behind it. It touched down 1,641 metres along a runway
@@ -205,7 +204,7 @@ wind of 12 knots behind it. It touched down 1,641 metres along a runway
 maximum reverse. Six seconds later the cockpit recorder picked up voices
 and a loud noise.[^ch17-nsib]
 
-The Embraer ran off the end. It broke through the approach lights and
+Running off the end, the Embraer broke through the approach lights and
 struck two blocks of concrete. They had been the base of a landing aid
 that was no longer in use, and nobody had taken them away. The nose
 wheel was torn off, then the right main wheels, then the left. The

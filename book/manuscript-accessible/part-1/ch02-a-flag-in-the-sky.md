@@ -111,18 +111,18 @@ tower raised the alarm. The DC-9 that had been waiting was asked to look
 for the missing aircraft after it took off, and saw only cloud, and it
 was past nine before rescue parties set out.[^ch02-vc10net]
 
-The airfield itself was clear. The fog began a mile to the north of it
-and lay from the treetops to at least 1,000 feet. Inside it the VC10,
-wheels down, had struck a tree about thirteen kilometres short of the
-runway while descending at 1,800 feet a minute. All 76 passengers and 11
-crew died. Some had survived the impact and were killed by the fire that
-followed.[^ch02-vc10net][^ch02-asnvc10]
+Although the airfield itself was clear, the fog began a mile to the
+north of it and lay from the treetops to at least 1,000 feet. Inside it
+the VC10, wheels down, had struck a tree about thirteen kilometres short
+of the runway while descending at 1,800 feet a minute. All 76 passengers
+and 11 crew died. Some had survived the impact and were killed by the
+fire that followed.[^ch02-vc10net][^ch02-asnvc10]
 
-Rumours started at once. Three automatic weapons had been found in the
-wreck, there was a war on, and people said that a prisoner and his
-guards had fought on the flight deck. An expert examined the guns and
-found that none had been fired recently.[^ch02-vc10net] The engines had
-been giving power and the structure had been whole.
+Three automatic weapons had been found in the wreck, there was a war on,
+and rumours started at once. People said that a prisoner and his guards
+had fought on the flight deck. An expert examined the guns and found
+that none had been fired recently.[^ch02-vc10net] The engines had been
+giving power and the structure had been whole.
 
 In a report of fourteen pages, numbered CA/04/151/C, the investigators
 said that they could not be sure of the
@@ -135,10 +135,9 @@ fitted, another that it was not working.[^ch02-vc10net][^ch02-wiki925]
 
 ## The money arrives
 
-The airline that ordered replacements after 1969 was still small. In
-March 1970 it had 2,191 employees and owned eight aircraft, none of them
-a jet.[^ch02-wiki] Then came the oil years. By July 1980 it had 26
-aircraft of seven different types, from a light twin to two large
+In March 1970 the airline had 2,191 employees and owned eight aircraft,
+none of them a jet.[^ch02-wiki] Then came the oil years. By July 1980 it
+had 26 aircraft of seven different types, from a light twin to two large
 McDonnell Douglas DC-10s that had been bought for cash.[^ch02-wiki] The
 pilgrim flights to Saudi Arabia had their own 300 seat jet.[^ch02-wiki]
 
@@ -149,14 +148,14 @@ Muhammed.[^ch02-faan][^ch02-decker] It had cost 300 million naira, which
 at the official rate of that year was about 500 million
 dollars.[^ch02-decker][^ch03-wbfx]
 
-Ownership had its price. Through the 1970s, Decker writes, the transport
-ministry controlled the airline directly. Aircraft were bought on
-ministry decisions, sometimes against the advice of technical experts.
-Services had to run to every airport in the country whether or not there
-were passengers, pay followed the civil service, and boards and chief
-executives were chosen with an eye to politics.[^ch02-decker]
+Through the 1970s, Decker writes, the transport ministry controlled the
+airline directly. Aircraft were bought on ministry decisions, sometimes
+against the advice of technical experts. Services had to run to every
+airport in the country whether or not there were passengers, pay
+followed the civil service, and boards and chief executives were chosen
+with an eye to politics.[^ch02-decker]
 
-The clearest case is Luanda. In the mid 1970s the government promised
+In the mid 1970s, in what is the clearest case, the government promised
 newly independent Angola a direct air service. Joe Garba, the foreign
 minister of the time, later described the result without embarrassment.
 "The aircraft flew almost empty every time," he wrote. The airline
@@ -170,11 +169,11 @@ of foreign policy. It went into the books as a loss of the airline.
 
 The worst day of the decade had come early in it.
 
-On Monday 22 January 1973 the pilgrims were coming home. About 30,000
-Nigerians had gone to Mecca that season, and Nigeria Airways had hired
-aircraft from abroad to help carry them. One was a Boeing 707, two years
-old, belonging to the Royal Jordanian airline Alia. It left Jeddah with
-202 people on board, bound for Lagos.[^ch02-nyt73][^ch02-asnkano]
+The pilgrims were coming home on Monday 22 January 1973. Nigeria Airways
+had hired aircraft from abroad to help carry the 30,000 or so Nigerians
+who had gone to Mecca that season. One was a Boeing 707, two years old,
+belonging to the Royal Jordanian airline Alia. It left Jeddah with 202
+people on board, bound for Lagos.[^ch02-nyt73][^ch02-asnkano]
 
 At Kano airport there was already a large crowd, because word had gone
 round that eighty pilgrims had died during the season in Saudi Arabia,
@@ -232,11 +231,11 @@ looked at something else. It recorded an assessment that the fire, and
 not the impact, had killed everyone who died, after a prolonged pause
 before people began to leave the cabin.[^ch02-wikikano]
 
-The tribunal had found a man to blame. Other questions are not answered
-in anything I have read. Why was a flight with 202 people aboard sent
-into the harmattan, what state was the runway in, and who in Nigeria was
-responsible for approving the foreign aircraft that carried its
-pilgrims? Two days after the crash another chartered jet bringing
+The tribunal had found a man to blame, but other questions are not
+answered in anything I have read. Why was a flight with 202 people
+aboard sent into the harmattan, what state was the runway in, and who in
+Nigeria was responsible for approving the foreign aircraft that carried
+its pilgrims? Two days after the crash another chartered jet bringing
 pilgrims home clipped the top of a tree while trying to land at
 Lagos.[^ch02-time]
 
@@ -247,10 +246,10 @@ airline. In 1953 Ethiopian Airlines signed a contract with its American
 managers that bound them to train their own replacements, and Chapter 15
 tells how that turned out.[^ch15-soas]
 
-Nigeria tried something similar late and fast. In September 1979 it
-hired the Dutch airline KLM to manage Nigeria Airways for two years and
-train its people. Opinion about the result is divided. Some histories
-place the best days of the airline just before the Dutch
+Nigeria tried something similar, late and fast, when in September 1979
+it hired the Dutch airline KLM to manage Nigeria Airways for two years
+and train its people. Opinion about the result is divided. Some
+histories place the best days of the airline just before the Dutch
 departed.[^ch02-wiki] Decker records that the debt stood at 5 million
 naira when they arrived and 22 million when they left, or roughly 8
 million dollars and 36 million.[^ch02-decker][^ch03-wbfx]

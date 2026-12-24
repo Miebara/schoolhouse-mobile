@@ -1,9 +1,9 @@
 # Chapter 8. The Year of Weeping
 
-The captain wanted to know about the weather. The pilot he asked had
-just flown in to Lagos from Port Harcourt and warned him of a line of
-storms near Benin, and the captain said he had met the same weather on
-his way down from Abuja. It was the evening of Saturday 22 October
+The pilot whom the captain asked about the weather had just flown in to
+Lagos from Port Harcourt, and he warned him of a line of storms near
+Benin, and the captain said he had met the same weather on his way down
+from Abuja. It was the evening of Saturday 22 October
 2005.[^ch08-belreport]
 
 He was Lambert Imasuen of Bellview Airlines,[^ch08-imasuen] and the
@@ -58,7 +58,7 @@ team from the American embassy in Abuja.[^ch08-ajait][^ch08-cable1] At
 the Lagos airport hundreds of relatives were waiting for
 news.[^ch08-bbcfirst]
 
-Nothing had happened at Kishi. The aircraft was in Ogun State, just 14
+The aircraft was nowhere near Kishi. It was in Ogun State, just 14
 nautical miles north of the runway it had left, on a plantation of cocoa
 and kola trees at a village called Lisa.[^ch08-belreport] A farmer
 there, Hammed Ijalaye, said that people had heard a very loud noise and
@@ -79,12 +79,12 @@ said that nobody survived before the government had said so. The
 broadcaster was back by evening, and the information minister said that
 the commission had acted without his clearance.[^ch08-cpj]
 
-At Lisa there had never been anybody to save. The aircraft had struck at
-high speed and at a steep angle, leaving a crater 57 feet long, 54 feet
-wide and 30 feet deep. No whole body was recovered, and the report calls
-the accident not survivable.[^ch08-belreport] Yet for half a day
-officials had spoken of survivors, and had placed them in the wrong part
-of the country.
+There had never been anybody to save at Lisa, where the aircraft had
+struck at high speed and at a steep angle, leaving a crater 57 feet
+long, 54 feet wide and 30 feet deep. No whole body was recovered, and
+the report calls the accident not survivable.[^ch08-belreport] Yet for
+half a day officials had spoken of survivors, and had placed them in the
+wrong part of the country.
 
 ## Three entries in a logbook
 
@@ -104,11 +104,12 @@ engines were out of order, and the reply to that was the single word
 for the left thrust reverser, the device that turns the push of an
 engine forward to slow the aircraft after landing, and the entry says
 the switch was "being looked into".[^ch08-belreport] An aircraft may fly
-with some defects and not with others. By the analysis in the report,
-any one of the first three should have kept this one on the
-ground.[^ch08-avherald]
+with some defects and not with others.
 
-There was paper on the captain as well. He had been out of active flying
+By the analysis in the report, any one of the first three should have
+kept this one on the ground.[^ch08-avherald]
+
+The paper on the captain showed that he had been out of active flying
 for 12 years when he trained on the 737 in Florida in August 2004. He
 joined Bellview that October and was released to command on 9
 November.[^ch08-belreport] The company rule required 500 hours on the
@@ -127,11 +128,11 @@ another in the same report, which gives him 91 hours in his last 28
 days, and the investigators said that his true flying and rest times
 could not be established.[^ch08-avherald]
 
-There was also the suspicion of a bomb. Villagers spoke of an explosion
-in the air.[^ch08-abc] A burnt piece of the fuselage lay about 100 feet
-from the crater, and the bureau took the suspicion seriously enough to
-call in the State Security Service and the American FBI. The FBI
-laboratory found no trace of explosives, although it could not tell
+Villagers spoke of an explosion in the air,[^ch08-abc] and with that
+came the suspicion of a bomb. A burnt piece of the fuselage lay about
+100 feet from the crater, and the bureau took the suspicion seriously
+enough to call in the State Security Service and the American FBI. The
+FBI laboratory found no trace of explosives, although it could not tell
 whether the fire had begun before the impact or after
 it.[^ch08-belreport] In 2012 a former aviation minister, Femi
 Fani-Kayode, said publicly that American findings pointed to something
@@ -201,23 +202,24 @@ to go a little lower and look again.
 
 ![A landing in poor visibility. At the published height the crew must see the runway or climb away. The drawing is general and is not to scale.](figures/fig-13-approach.png)
 
-What follows comes from the official report. At 1.42 in the afternoon
-the approach controller at Port Harcourt read the crew what he called
-the 12.30 weather, which was in fact the noon weather. The real 12.30
-report contained an extra line warning of a temporary thunderstorm, and
-the crew were never told of it. At two they asked whether it was raining
-at the airport. The answer was no, though there were scattered storm
-clouds. At 2.04, eight miles out, they reported that they were lined up
-on the radio beams that guide an aircraft to the runway, and heard that
-rain was coming in from the direction of their approach. At 2.05 the
-tower cleared them to land and warned that the surface was slightly wet.
-It gave no wind, and they did not ask.[^ch08-sosreport]
+At 1.42 in the afternoon, by the account of the official report, from
+which what follows is taken, the approach controller at Port Harcourt
+read the crew what he called the 12.30 weather, which was in fact the
+noon weather. The real 12.30 report contained an extra line warning of a
+temporary thunderstorm, and the crew were never told of it. At two they
+asked whether it was raining at the airport. The answer was no, though
+there were scattered storm clouds. At 2.04, eight miles out, they
+reported that they were lined up on the radio beams that guide an
+aircraft to the runway, and heard that rain was coming in from the
+direction of their approach. At 2.05 the tower cleared them to land and
+warned that the surface was slightly wet. It gave no wind, and they did
+not ask.[^ch08-sosreport]
 
-Between two and 2.08 the wind swung right round. A headwind helps a
-landing aircraft, but this one now had the wind behind it, in rain, with
-visibility falling. A guard at a radio station near the end of the
-runway said it had become dark and that the approach lights were not on.
-As the aircraft passed over him, unsteady, he heard the engines
+Between two and 2.08 the wind swung right round, and an aircraft that
+should have been helped by a headwind now had the wind behind it, in
+rain, with visibility falling. A guard at a radio station near the end
+of the runway said it had become dark and that the approach lights were
+not on. As the aircraft passed over him, unsteady, he heard the engines
 rise.[^ch08-sosreport]
 
 At 307 feet above sea level the crew had to see the runway or climb
@@ -227,12 +229,10 @@ stayed for some 14 seconds. The captain had probably handed the flying
 to the first officer, who had 920 hours in all, and was working the
 radio. Sixteen seconds before impact he called for a climb, with wheels
 and flaps up. By then it was too late, and the climb was not done in the
-right order. The aircraft sank.[^ch08-sosreport]
-
-People began to scream. Okwuchi reached across the aisle, took the hand
-of her friend and said that they "should pray". But before they could,
-she recalled, there was a loud screeching sound, and then the
-impact.[^ch08-trust]
+right order. The aircraft sank.[^ch08-sosreport] People began to scream.
+Okwuchi reached across the aisle, took the hand of her friend and said
+that they "should pray". But before they could, she recalled, there was
+a loud screeching sound, and then the impact.[^ch08-trust]
 
 ## The culvert
 
@@ -261,32 +261,32 @@ from the one school, among them three children of a single
 family.[^ch08-jmc] In the first days the newspapers printed other
 figures for the pupils, from 50 to 75, and some of them still circulate.
 
-About the lights the report left little doubt. The airport had lost
-power that day. Officials of the airports authority said the fault had
-been repaired an hour before the crash, but controllers and firemen both
-said the runway lights were off. That was normal at Port Harcourt, where
-they were kept off by day to save the cost of running generators, unless
-a pilot asked for them or a controller saw the weather getting worse. No
-notice had been issued to warn pilots of the practice, and in the
-failing light they stayed off.[^ch08-sosreport]
+The airport had lost power that day, and about the lights the report
+left little doubt. Officials of the airports authority said the fault
+had been repaired an hour before the crash, but controllers and firemen
+both said the runway lights were off. That was normal at Port Harcourt,
+where they were kept off by day to save the cost of running generators,
+unless a pilot asked for them or a controller saw the weather getting
+worse. No notice had been issued to warn pilots of the practice, and in
+the failing light they stayed off.[^ch08-sosreport]
 
-On the fire service the evidence conflicts. The report says it reached
+The evidence on the fire service conflicts. The report says it reached
 the scene in about one minute, which it calls reasonable. The
 international standard asks for no more than three. The report says the
 crews were then hampered by strong wind, by the spread of the fire and
 by "inadequate resources". The airport had no proper ambulance, no rapid
 intervention vehicle and too few trained people, and its emergency plan
 had not been tested for a very long
-time.[^ch08-sosreport][^ch13-doc9137]
+time.[^ch08-sosreport][^ch13-doc9137] The American consulate in Lagos
+gave a different account. It cabled Washington the next day that of four
+fire trucks at the airport "only one functioned and that vehicle lacked
+water".[^ch08-cable2]
 
-The American consulate in Lagos gave a different account. It cabled
-Washington the next day that of four fire trucks at the airport "only
-one functioned and that vehicle lacked water".[^ch08-cable2] I have
-found nothing that reconciles the two. At a gathering of families and
-students the president of the college, Father Peter Schineller, heard
-classmates of the dead say "No water, no water!" He wrote that doctors
-said many of the children had not been badly burned, and that they had
-suffocated.[^ch08-america]
+I have found nothing that reconciles the two. At a gathering of families
+and students the president of the college, Father Peter Schineller,
+heard classmates of the dead say "No water, no water!" He wrote that
+doctors said many of the children had not been badly burned, and that
+they had suffocated.[^ch08-america]
 
 Whether more could have lived is a question the report does not really
 answer. It says that survival was "reduced to the barest minimum" by the
@@ -329,25 +329,22 @@ In the end they gave up on the state and settled with the airline, which
 he said was not properly insured. "We only got $35,000 each," he
 said.[^ch08-kogbara]
 
-Nor was everybody treated alike. The regulator said in December 2010
-that the airline had sold its aircraft and that 2.1 million dollars
-would be shared out.[^ch08-demuren] In 2012 Professor Charles Ofoegbu,
-who had lost his wife, Beatrice, said he had received nothing at
-all.[^ch08-ofoegbu]
+The regulator said in December 2010 that the airline had sold its
+aircraft and that 2.1 million dollars would be shared
+out.[^ch08-demuren] But in 2012 Professor Charles Ofoegbu, who had lost
+his wife, Beatrice, said he had received nothing at all.[^ch08-ofoegbu]
+Six and a half years on, he added, there was still no report explaining
+the crash.[^ch08-ofoegbu] In fact one had been signed on 20 July 2006,
+seven months after the accident.[^ch08-sosreport] The bureau told the
+National Assembly in that same summer of 2012 that it had been released
+in 2006.[^ch08-notready] Yet a bereaved professor who had written to
+ministers and met the attorney general had never been told.
 
-He had another complaint. Six and a half years on, he said, there was
-still no report explaining the crash.[^ch08-ofoegbu] In fact one had
-been signed on 20 July 2006, seven months after the
-accident.[^ch08-sosreport] The bureau told the National Assembly in that
-same summer of 2012 that it had been released in 2006.[^ch08-notready]
-Yet a bereaved professor who had written to ministers and met the
-attorney general had never been told.
-
-Other things were built in memory of the children. The state of Rivers
-gave land and money for a second Jesuit school at Port Harcourt, at the
-request of the families there, and it took its first pupils in October
-2013.[^ch08-jmc] Some of the parents went on paying school fees, for
-children in need, in place of the ones they had lost.[^ch08-tears]
+At the request of the families there, the state of Rivers gave land and
+money for a second Jesuit school at Port Harcourt in memory of the
+children, and it took its first pupils in October 2013.[^ch08-jmc] Some
+of the parents went on paying school fees, for children in need, in
+place of the ones they had lost.[^ch08-tears]
 
 ## The bed at the end of the road
 

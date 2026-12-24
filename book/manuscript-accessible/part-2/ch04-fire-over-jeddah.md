@@ -2,7 +2,7 @@
 
 # Chapter 4. Fire Over Jeddah
 
-The fax from Jeddah was headed "TOP URGENT". It was addressed to the
+The fax from Jeddah that was headed "TOP URGENT" was addressed to the
 mechanics of a DC-8 jet from Montreal that had landed at Accra, in
 Ghana, at ten minutes to five on the morning of 10 July 1991. It came
 from the project manager, the man who ran the schedule, and it asked
@@ -12,13 +12,13 @@ said. Passengers were being given to other carriers because of the
 delay. Then came the instruction. "Do not let maint change wheels in
 Acc."[^ch04-report]
 
-Changing wheels was exactly what they had planned to do. The aircraft
-was due to stay on the ground for four hours, and in that time two
-mechanics who were already at the airport waiting for it meant to change
-both nose wheels and three of the eight main wheels, numbers 1, 2 and 4.
-The job had gone badly from the start. The spare wheels were in locked
-storage and the mechanics could not get at them, and by the time the
-wheels were brought out the fax had arrived.[^ch04-report]
+Changing wheels was exactly what they had planned to do, for the
+aircraft was due to stay on the ground for four hours, and in that time
+two mechanics who were already at the airport waiting for it meant to
+change both nose wheels and three of the eight main wheels, numbers 1, 2
+and 4. The job had gone badly from the start. The spare wheels were in
+locked storage and the mechanics could not get at them, and by the time
+the wheels were brought out the fax had arrived.[^ch04-report]
 
 The mechanics, the flight engineers and the aircrew talked it over.
 Witnesses later said that everyone agreed the change could wait. The
@@ -38,42 +38,43 @@ crews, three maintenance men and the project manager, to spend the
 season after the Hajj carrying pilgrims home from Jeddah to West
 Africa.[^ch04-report]
 
-The gauge reading came about through another delay. On 6 July the
-weather radar failed and the aircraft was stuck in Accra for 34 hours.
-An avionics specialist used the time to begin a routine inspection
-early, and it included the tyres. The company standard was 180 pounds
-per square inch. On number 2 he found 160, and on number 4 he found 155.
-He wrote the figures on the form in blue ink, put a mark in the margin
-beside each, and did not sign for them. He said afterwards that he had
-told the lead mechanic and a flight engineer.[^ch04-report]
+The gauge reading had come about through another delay, when on 6 July
+the weather radar failed and the aircraft was stuck in Accra for 34
+hours. An avionics specialist used the time to begin a routine
+inspection early, and it included the tyres. The company standard was
+180 pounds per square inch. On number 2 he found 160, and on number 4 he
+found 155. He wrote the figures on the form in blue ink, put a mark in
+the margin beside each, and did not sign for them. He said afterwards
+that he had told the lead mechanic and a flight engineer.[^ch04-report]
 
-At some later point the form was changed. Saudi investigators recovered
-most of it from the wreck and sent it for forensic examination. Under
-the figure of 180 for tyre number 2 the examiners found the original
-160. Tyre number 4 had been altered as well, probably to 185. The new
-figures were in black ink, over the initials of a second mechanic who
-had not been in Accra when the readings were taken. He acknowledged his
-initials, but he could not say when or why he had made them. The
-investigators found no evidence that anyone added gas to any tyre at any
-time during the whole deployment.[^ch04-report]
+Saudi investigators recovered most of the form from the wreck and sent
+it for forensic examination, which showed that at some later point it
+had been changed. Under the figure of 180 for tyre number 2 the
+examiners found the original 160. Tyre number 4 had been altered as
+well, probably to 185. The new figures were in black ink, over the
+initials of a second mechanic who had not been in Accra when the
+readings were taken. He acknowledged his initials, but he could not say
+when or why he had made them. The investigators found no evidence that
+anyone added gas to any tyre at any time during the whole
+deployment.[^ch04-report]
 
 They did not claim to know the motive. Their best guess was that the men
 simply did not understand what a low tyre could do, and knew that new
 wheels were coming soon anyway.[^ch04-report]
 
-Most people in the business had got the danger wrong. The investigators
-asked a cross section of airline staff about soft tyres and heard about
-uneven wear and shorter life. Most of them also believed that a low tyre
-could be spotted by eye. So the investigators took a DC-8 and let the
-air out of tyre number 2 in steps, photographing as they went. At the
-level where the danger begins there was no difference to see, and even
-at 40 pounds there was no clear visual sign.[^ch04-report]
+When the investigators asked a cross section of airline staff about soft
+tyres, they found that most people had got the danger wrong. They heard
+about uneven wear and shorter life. Most of them also believed that a
+low tyre could be spotted by eye. So the investigators took a DC-8 and
+let the air out of tyre number 2 in steps, photographing as they went.
+At the level where the danger begins there was no difference to see, and
+even at 40 pounds there was no clear visual sign.[^ch04-report]
 
-What happens instead is hidden from view. The wheels sit in pairs on an
-axle. When one tyre goes soft, its partner takes the extra load and
-bends further than it was made to. The bending makes heat inside the
-rubber. A shortfall of about 15 percent in one tyre can be enough to
-bring its partner to a critical temperature.[^ch04-report]
+The wheels sit in pairs on an axle, and what happens between them is
+hidden from view. When one tyre goes soft, its partner takes the extra
+load and bends further than it was made to. The bending makes heat
+inside the rubber. A shortfall of about 15 percent in one tyre can be
+enough to bring its partner to a critical temperature.[^ch04-report]
 
 ## Forget it
 
@@ -86,10 +87,10 @@ entered in the log. One of them said later that he had reminded the lead
 mechanic that the tyre pressures must be checked before the next
 flight.[^ch04-report]
 
-The crew were woken at three in the morning. The captain was William
-Allan, the first officer Kent Davidge and the flight engineer Victor
-Fehr.[^ch04-cvr] Allan, who was 47, had spent 21 years as a military
-pilot in Canada, and Fehr had 24 years in the military behind
+At three in the morning the crew were woken. They were William Allan,
+the captain, Kent Davidge, the first officer, and Victor Fehr, the
+flight engineer.[^ch04-cvr] Allan, who was 47, had spent 21 years as a
+military pilot in Canada, and Fehr had 24 years in the military behind
 him.[^ch04-report] Kay Smith led the cabin crew.[^ch04-memorial]
 
 The pilgrims boarded, 247 of them. A little before eight, with every
@@ -134,9 +135,9 @@ just over five kilometres, on the soft tyre and its overloaded
 partner.[^ch04-report] At two minutes to 8.30 Davidge, who was flying,
 released the brakes.[^ch04-fsf]
 
-The runway kept a record of what followed. Tyre number 1 began laying
-down patches of rubber 160 metres from the start. By 290 metres it was
-gone and the bare rim was on the concrete. Then number 2 began to
+By the record left on the runway, tyre number 1 began laying down
+patches of rubber 160 metres from the start. By 290 metres it was gone
+and the bare rim was on the concrete. Then number 2 began to
 fail.[^ch04-report]
 
 In the cockpit, about 15 seconds into the roll, there was a flapping
@@ -165,8 +166,8 @@ Then came a warning light for the spoilers, the panels on the wings that
 help an aircraft slow down, then a landing gear light, and then the
 hydraulics.[^ch04-report]
 
-Allan called the tower and asked to stop climbing. He was flying as
-Nigerian 2120 that day, but he gave the name of his own airline and said
+When Allan called the tower and asked to stop climbing he was flying as
+Nigerian 2120, but he gave the name of his own airline and said
 "Nationair Two One Two Zero". The controller asked him to confirm who he
 was. No reply came. By chance a Saudi airliner was coming back to the
 same airport with a pressure problem of its own, and the controller took
@@ -182,14 +183,14 @@ said, "real bad." The investigators believed that this was the first the
 pilots knew of a fire. Allan told her they were going back. Soon
 afterwards Davidge reported that he had lost the ailerons, the surfaces
 that bank the wings. Allan answered that he had it. The cockpit recorder
-stopped there.[^ch04-report]
+stopped there.[^ch04-report] On the tapes from the tower, which went on,
+the controller, still thinking of two separate problems, told Nigerian
+2120 to climb. "OK sir I cannot climb, I cannot climb," said Allan. "We
+are at two thousand feet now declaring an emergency, we have flight
+control problems."[^ch04-report]
 
-The tower tapes went on. The controller, still thinking of two separate
-problems, told Nigerian 2120 to climb. "OK sir I cannot climb, I cannot
-climb," said Allan. "We are at two thousand feet now declaring an
-emergency, we have flight control problems."[^ch04-report] Only then did
-the controller realise which aircraft was in trouble. He began to steer
-it home.[^ch04-report]
+Only then did the controller realise which aircraft was in trouble. He
+began to steer it home.[^ch04-report]
 
 About 11 miles from the airport, where a pilot would normally lower the
 wheels, the first of the bodies fell. The investigators later gave what
@@ -299,9 +300,9 @@ Dahiru, was investigating.[^ch04-newswatch] No report from that team has
 come to light, and neither has any public record of what the families of
 the 247 were paid.
 
-In Canada the story lasted longer but not by much. Lina Colacci lost her
-sister Dolores, a flight attendant aged 23. She said later that Dolores
-had kept a journal, had written that the safety of the airline
+In Canada, where the story lasted longer but not by much, Lina Colacci
+lost her sister Dolores, a flight attendant aged 23. She said later that
+Dolores had kept a journal, had written that the safety of the airline
 frightened her, and was getting ready to quit. She said that relatives
 had brought a lawsuit which came to nothing when the company failed, and
 that Nationair never sent "even an apology".[^ch04-citynews]
