@@ -12,7 +12,7 @@ SPINE = float(sys.argv[1]) if len(sys.argv) > 1 else round(PAGES * 0.0025, 3)   
 B, W, H = 0.125, 6.0, 9.0
 TW = 2 * W + SPINE + 2 * B; TH = H + 2 * B
 FX = B + W + SPINE                       # left edge of the front cover
-GROUND = "cmyk(82%, 36%, 62%, 59%)"; LINE = "cmyk(77%, 33%, 58%, 50%)"
+GROUND = "cmyk(50%, 40%, 40%, 92%)";
 BONE = "cmyk(5%, 5%, 12%, 0%)"; SHADE = "cmyk(14%, 12%, 22%, 3%)"
 
 out = art(FX, B, SPINE, down=.74)                  # the wing, drawn in wing_ink.py

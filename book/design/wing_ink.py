@@ -1,4 +1,4 @@
-"""The broken wing on the green cover, drawn like a white line engraving. Every tone is made of separate
+"""The broken wing on the cover, drawn like a white line engraving. Every tone is made of separate
 cream strokes, wide where light falls on the metal and thin in the shade, each with a small tremble.
 Original drawing of a general airliner wing. art(FX, B, SPINE) returns Typst lines. Inches throughout."""
 import math, random
@@ -6,7 +6,7 @@ import numpy as np
 from shapely.geometry import Polygon, LineString, Point, box
 from shapely import contains_xy
 UP = .34; TIP = 5.5
-GROUND = "cmyk(82%, 36%, 62%, 59%)"; DEEP = "cmyk(84%, 45%, 66%, 74%)"; BONE = "cmyk(5%, 5%, 12%, 0%)"
+GROUND = "cmyk(50%, 40%, 40%, 92%)"; DEEP = "cmyk(60%, 50%, 50%, 100%)"; BONE = "cmyk(5%, 5%, 12%, 0%)"
 rnd = random.Random(11); rg = np.random.default_rng(11)
 _t = rg.uniform(-1, 1, (64, 64))
 def noise(x, y=0.):
