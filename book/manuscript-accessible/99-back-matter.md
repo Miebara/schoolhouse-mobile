@@ -96,18 +96,16 @@ regulator. It assesses other states too, and a pass is called Category
 
 # Appendix C. Glossary
 
-**A check, C check, D check.** Layers of planned maintenance. The A check
-is light and frequent. The D check takes the aircraft apart and comes
-every six to ten years.[^ch12-acheck][^ch12-ccheck][^ch12-dcheck]
+**A check, C check, D check.** Layers of planned maintenance, from light and frequent to heavy and rare. See Chapter 12.
 
 **Aileron.** The hinged panel near the tip of each wing that rolls the aircraft to the left or the right.
 
-**Annex 13.** The international rules for investigating accidents. The
-purpose is to prevent the next one and not to assign blame, and the final
-report should appear within a year if possible.[^ch14-annex13]
+**Annex 13.** The international rules for investigating accidents.[^ch14-annex13] See Chapter 14.
 
 **Approach.** The last part of a flight, when the aircraft lines up with
 the runway and comes down towards it.
+
+**Balance.** How the weight in an aircraft is spread from front to back. See Chapter 5.
 
 **Category 1.** The passing grade given by the American regulator to a
 country and not to an airline. It allows the airlines of that country to
@@ -117,12 +115,16 @@ aircraft.[^ch09-iasa][^ch09-faa]
 **Charter.** An aircraft hired for a particular job. The pilgrim flights
 in Chapters 2 and 4 were charters.
 
+**Checklist.** A written list that pilots read aloud and follow, in ordinary flying and in emergencies. See Chapter 10.
+
 **Cockpit voice recorder.** The device that records what is said on the
 flight deck. A second recorder stores data such as speed and height.
 Together they are often called the black box.
 
 **Credence good.** Something whose quality the buyer cannot judge even
 after using it. The safety of a flight is one.[^fm-credence]
+
+**Crew resource management.** Training that teaches a crew to share what they know and to speak up. See Chapter 10.
 
 **Culvert.** A drain, usually of concrete. One beside the runway broke
 open the Sosoliso jet in 2005.[^ch08-sosreport]
@@ -145,6 +147,8 @@ kilometres an hour.
 gives an aircraft a headwind first and then takes it
 away.[^bm-microburst]
 
+**Minimum height.** The published height at which a crew must see the runway or climb away. See Chapter 8.
+
 **Overrun.** What happens when an aircraft runs off the far end of the
 runway.
 
@@ -153,6 +157,10 @@ runway.
 **Receivership.** A legal state in which control of a company in debt is
 taken from its owners and given to somebody appointed to recover the
 money.
+
+**Safety management system.** The way an airline is required to look for its own dangers and deal with them before they cause an accident. See Chapter 11.
+
+**Separation.** The least distance, up and down or across the ground, that controllers must keep between aircraft. See Chapter 6.
 
 **Spoilers.** Panels that rise from the top of the wing to destroy its lift and help an aircraft slow down.
 
@@ -169,8 +177,7 @@ an aircraft and engineers write what they did about it.
 **TRACON.** The national radar network, taken into use at Lagos in 2009
 and commissioned in 2010.[^ch06-thesis][^ch09-defenceweb]
 
-**Windshear.** A sudden change in the speed or direction of the wind over
-a short distance.[^ch09-shear]
+**Windshear.** A sudden change in the speed or direction of the wind over a short distance. See Chapter 9.
 
 # Acknowledgments
 

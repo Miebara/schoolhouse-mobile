@@ -185,6 +185,24 @@ runway said it had become dark and that the approach lights were not on.
 He heard the engines rise as the aircraft passed over him,
 unsteady.[^ch08-sosreport]
 
+A pilot can come most of the way down without seeing anything. Two radio
+beams rise from the airport. One keeps the aircraft in line with the
+runway and the other brings it down a gentle slope, usually of about
+three degrees, which is roughly 300 feet for every nautical mile. But
+for an ordinary approach the beams do not take it all the way to the
+ground. For each runway there is a published height at which the crew
+must be able to see the runway or its lights. If they cannot, they must
+give up the landing and climb.[^ch08-iph]
+
+The height is fixed beforehand because it is not a matter of opinion.
+Above it the path for climbing away has been checked for hills, masts
+and buildings. Below it nobody promises that the way is
+clear.[^ch08-iph] It also spares the pilots an argument. A crew who have
+come so far, with passengers waiting to be home, will always be tempted
+to go a little lower and look again.
+
+![A landing in poor visibility. At the published height the crew must see the runway or climb away. The drawing is general and is not to scale.](figures/fig-13-approach.png)
+
 At 307 feet above sea level the crew had to see the runway or climb
 away. The recorder shows the aircraft going through 307 feet and
 levelling off at about 204, which is 117 feet above the ground. It

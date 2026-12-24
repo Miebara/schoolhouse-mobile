@@ -18,7 +18,22 @@ months. It had not been published. It came out in February
 
 The rule is international, and it is not hard to follow. Annex 13 to the
 Chicago Convention says that the only purpose of an accident
-investigation is to prevent the next one, and not to apportion blame.
+investigation is to prevent the next one, and not to apportion
+blame.[^ch14-annex13]
+
+That can sound like an excuse for letting people off. It is meant to
+work the other way. A court asks who should pay or be punished, and it
+has to end with a name. An investigator asks what should be changed, and
+a name is of little use to him, because the next crew will have
+different names. At Port Harcourt a court could have weighed the fault
+of two dead pilots. The investigators could also ask why the runway
+lights were kept off to save money and why a concrete drain stood open
+beside a runway. Those are things that can be put right by people who
+are still alive. There is a practical reason too. Witnesses who expect
+to be prosecuted for what they say tend to say less.[^ch11-just] None of
+this puts anybody above the law. It only keeps the two kinds of question
+apart.
+
 The country in charge must make its final report public as soon as
 possible and, if it can, within twelve months. If it cannot, it must
 publish a statement on every anniversary to say how far it has

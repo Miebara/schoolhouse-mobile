@@ -171,6 +171,15 @@ He said that he had been looking for soot on the blades inside. The
 bureau rejected the explanation, though it found that the evidence had
 survived.[^ch07-report]
 
+A jet engine is a machine for moving air. Blades at the front turn at
+great speed, draw the air in and squeeze it. Fuel is sprayed into the
+squeezed air and burned. The hot gas rushes out at the back and pushes
+the aircraft forward, and on its way it spins a second set of blades
+which keeps the first set turning.[^ch07-phak7] Each part depends on the
+one before. The front blades work like small wings, and they need clean
+air that flows smoothly over them. If the flow is upset, they can stall
+just as a wing does, and the power falls away.[^ch07-phak7]
+
 When the engines were opened the investigators found dust. It had been
 sucked in as the wheels tore across the dry ground, and the compressors
 had packed it into a solid cake. The bureau concluded that neither

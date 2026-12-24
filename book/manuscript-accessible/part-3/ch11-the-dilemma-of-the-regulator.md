@@ -82,6 +82,80 @@ before Kano too, under the weaker regulator. I think that money,
 inspectors and a man willing to say no made a difference. So may the
 closing of the weakest airlines. I cannot separate the two.
 
+## Looking for the next one
+
+There is a limit to what any regulator can do. An inspector sees an
+airline on the days he visits it, and the airline sees itself every day.
+So the idea behind modern regulation is that the company must look for
+its own dangers, and the inspector must check that it is really looking.
+The name for this is a safety management system. The phrase sounds like
+something from an office, but the thing itself is simple. Find what
+could hurt people before it does. Decide how bad it could be and how
+likely. Do something about it, and then go back to see whether that
+worked.[^ch11-sms]
+
+![The work of safety management. It goes round and does not finish, and it depends on people being willing to report.](figures/fig-14-safety-cycle.png)
+
+International rules ask this of airlines, repair workshops, airports and
+air traffic services, and so do the Nigerian regulations. One senior
+person in each must answer for it by name. There must be a way for staff
+to report in confidence, and the company must say in writing which
+mistakes will not be punished.[^ch11-part20]
+
+The reasoning behind it owes much to the British psychologist James
+Reason. He pictured the defences of a dangerous business as slices of
+cheese standing one behind another. Every slice has holes, and most days
+a hole in one is covered by the next. Disaster comes when the holes line
+up. Some are made on the day by the people at the controls. Others were
+made long before, by managers and designers, and have been waiting. We
+cannot change the human condition, he wrote, "but we can change the
+conditions under which humans work".[^ch11-reason]
+
+The crashes in this book show what he meant. They came before the
+present rules, and it would be unfair to mark them against a law not yet
+written. But the idea can still be tried on them.
+
+At Accra in 1991 a specialist found two soft tyres and wrote the figures
+down. That was a hazard found, on paper, four days before the fire at
+Jeddah. By his own account he told two people. Nothing in the company
+then made anybody answer him, and the figures were
+changed.[^ch04-report]
+
+At Kano in 2002 the usual runway was closed and a shorter one was in
+use. A notice to pilots had said so for more than a month. The bureau
+thought it was probably the first time that the two men had used that
+runway in this type of aircraft, and it believed that they had not
+discussed its length before they began to roll.[^ch07-report] Under the
+present rules a change like this is a danger that the company itself
+must look for and deal with, and not a line in a notice for the crew to
+catch or miss.[^ch11-part20]
+
+On Dana flight 992 the two pilots knew that an engine was failing and
+told nobody on the ground. The captain talked of being
+investigated.[^ch10-report] That is the hardest of the three. A
+reporting system runs on trust. If people think that they will be
+punished for speaking they will not speak, and the company will learn of
+the danger from the wreck. Nor can everything be forgiven. The usual
+answer is that an honest mistake should be safe to report, and
+recklessness should not be protected.[^ch11-just]
+
+It is possible to have the system on paper and not in life. In 2021 the
+regulator suspended the Boeing 737s of Azman Air after three incidents
+in about six weeks, two of them with burst tyres, and sent in
+auditors.[^ch11-azmanncaa] Their findings reached the press that April.
+The safety department of the airline had no staff at all. An outside
+company was reading the flight recorders and sending reports of what it
+saw, and the reports "stop at reception".[^ch11-azmanaudit] The airline
+had at first told the regulator that the suspension was not based on
+fact.[^ch11-azmansun] It then changed some of its senior managers and
+carried out the corrections it was asked for, and the ban was lifted at
+the start of May.[^ch11-azmanguardian][^ch11-azmanlifted]
+
+Nobody was killed. The danger was found and something was done, which is
+how the thing is supposed to work, although it was the regulator that
+did the finding. A passenger who bought a ticket the month before had no
+means of knowing that the reports were lying at the front desk.
+
 ## The night of 11 March
 
 Dana flight 992 fell on Lagos on 3 June 2012. On Wednesday 19 December

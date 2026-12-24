@@ -139,14 +139,30 @@ known debt.[^ch12-vanguardage]
 
 ## What a check costs
 
-The work that keeps an airliner safe comes in layers. The lightest
-formal inspection, called an A check, is due every 400 to 600 hours of
-flight and is often done overnight. The C check comes roughly every two
-years and can take up to a month. The D check, every six to ten years,
-means taking the aircraft apart in a hangar to look for cracks and wear
-in the metal. It can cost millions of dollars. As an aircraft ages, one
-reference library for the industry notes, the checks "can cost more than
-an aircraft is worth."[^ch12-ccheck][^ch12-dcheck][^ch12-acheck]
+The work that keeps an airliner safe comes in layers, and each layer
+looks deeper than the one before. The lightest is done around the daily
+flying. Somebody looks at the tyres and checks the oil, the hydraulic
+fluid and the oxygen. After that come the checks that are known by
+letters.[^ch12-ccheck]
+
+The A check is due every 400 to 600 hours of flight and is often done
+overnight. Engineers go over the aircraft inside and out for damage and
+wear, test parts to see that they work, and grease the wheels and the
+flaps. The C check comes roughly every two years. The aircraft is taken
+out of service, most of its main parts are examined, and the work can
+fill 6,000 hours of labour and last up to a month. The D check comes
+every six to ten years. The aircraft is stripped down in a hangar so
+that engineers can see the bare structure, which is where cracks and
+rust hide. The B check has mostly been dropped, and some airlines and
+makers no longer use the letters at all, but the light, heavy and very
+heavy layers remain.[^ch12-acheck][^ch12-ccheck][^ch12-dcheck]
+
+A passenger cannot tell a jet that has just had its C check from one
+that is due for it. The difference shows in the accounts. For up to a
+month the aircraft earns nothing, while the workshop is paid. A D check
+can cost millions of dollars. As an aircraft ages, one reference library
+for the industry notes, the checks "can cost more than an aircraft is
+worth."[^ch12-dcheck]
 
 ![The layers of aircraft maintenance. The lettered tier here is the A check, and the heavy tier is the C and D checks described in the text.](figures/fig-06-pyramid.png)
 

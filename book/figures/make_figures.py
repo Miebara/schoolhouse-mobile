@@ -9,7 +9,7 @@ import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import Polygon, FancyArrowPatch, Rectangle, Circle
+from matplotlib.patches import Polygon, FancyArrowPatch, FancyBboxPatch, Rectangle, Circle
 from matplotlib.lines import Line2D
 
 OUT = "/home/user/schoolhouse-mobile/book/figures"
@@ -559,7 +559,49 @@ def fig_stall():
     finish(fig, "fig-12-stall")
 
 
+def fig_approach():
+    """General landing approach with a published minimum height. Not to scale."""
+    fig, ax = plt.subplots(figsize=(7.0, 3.0))
+    ax.plot([0, 10], [0, 0], color=INK2, linewidth=1.2)
+    ax.add_patch(Rectangle((8.1, -0.1), 1.9, 0.1, facecolor=INK2, edgecolor="none"))
+    ax.text(9.05, -0.4, "runway", fontsize=8.5, color=INK2, ha="center")
+    f = lambda x: (8.5 - x) * 0.40
+    ax.plot([0.4, 5.6], [f(0.4), f(5.6)], color=ACCENT, linewidth=2.2)
+    ax.add_patch(FancyArrowPatch((5.6, f(5.6)), (8.5, 0.0), arrowstyle="-|>", mutation_scale=13,
+                                 color=ACCENT, linewidth=2.2))
+    ax.plot([3.4, 9.9], [f(5.6)] * 2, color=MUTED, linewidth=1, linestyle=(0, (4, 3)))
+    ax.add_patch(FancyArrowPatch((5.6, f(5.6)), (9.3, 2.75), connectionstyle="arc3,rad=0.22",
+                                 arrowstyle="-|>", mutation_scale=13, color=ACCENT2, linewidth=2.2))
+    ax.scatter([5.6], [f(5.6)], s=50, color=INK, zorder=5)
+    ax.text(2.2, 1.75, "the beams guide\nthe aircraft down", fontsize=8.5, color=INK, ha="right", va="center")
+    ax.text(3.3, f(5.6), "minimum height", fontsize=8.5, color=INK, weight="bold", ha="right", va="center")
+    ax.text(9.3, 2.9, "runway not in sight, climb away", fontsize=8.5, color=INK, ha="right")
+    ax.text(5.9, 0.28, "runway in sight, land", fontsize=8.5, color=INK, ha="right")
+    ax.set_xlim(0, 10.1); ax.set_ylim(-0.6, 3.5); ax.axis("off")
+    finish(fig, "fig-13-approach")
+
+
+def fig_cycle():
+    import numpy as np
+    fig, ax = plt.subplots(figsize=(5.6, 3.7))
+    items = [(0, 1.45, "Look for danger", "reports, inspections, near misses"),
+             (2.5, 0, "Judge it", "how bad, and how likely"),
+             (0, -1.45, "Act on it", "somebody named must answer"),
+             (-2.5, 0, "Check that it worked", "and look again")]
+    for x, y, a, b in items:
+        ax.add_patch(FancyBboxPatch((x - 1.75, y - .38), 3.5, .76, boxstyle="round,pad=0,rounding_size=0.12",
+                                    facecolor="#e9f1fb", edgecolor=ACCENT, linewidth=1.1, zorder=3))
+        ax.text(x, y + .11, a, ha="center", va="center", fontsize=9.5, weight="bold", zorder=4)
+        ax.text(x, y - .16, b, ha="center", va="center", fontsize=7.8, color=INK2, zorder=4)
+    for p0, p1 in [((1.9, 1.4), (2.7, .5)), ((2.7, -.5), (1.9, -1.4)),
+                   ((-1.9, -1.4), (-2.7, -.5)), ((-2.7, .5), (-1.9, 1.4))]:
+        ax.add_patch(FancyArrowPatch(p0, p1, connectionstyle="arc3,rad=-0.28", arrowstyle="-|>",
+                                     mutation_scale=14, color=INK2, linewidth=1.5))
+    ax.set_xlim(-4.4, 4.4); ax.set_ylim(-2, 2); ax.axis("off")
+    finish(fig, "fig-14-safety-cycle")
+
+
 if __name__ == "__main__":
     for f in (fig_toll, fig_microburst, fig_pyramid, fig_triangle, fig_sorting,
-              fig_successors, fig_map, fig_forces, fig_stall):
+              fig_successors, fig_map, fig_forces, fig_stall, fig_approach, fig_cycle):
         f()

@@ -62,6 +62,18 @@ no juice left.[^ch06-report]
 
 ## The room
 
+A controller keeps aircraft apart in two ways. He can put one above the
+other, or he can keep them a safe distance from each other across the
+ground. Only one of the two is needed at any moment, but one of them
+must always be there. The usual international minimum today, at the
+heights where this story takes place, is 1,000 feet up and down. Where
+there is radar it is about five nautical miles across, and less where
+the equipment is good enough.[^ch06-separation] Two jets flying towards
+each other can use up five miles in well under a minute. So the work is
+done in advance. A good controller is not dodging collisions. He is
+arranging the traffic so that no two aircraft will want the same piece
+of sky.
+
 Lagos had two sets of controllers for arriving traffic. Approach control
 worked by radio, from the positions that pilots reported. Radar control
 worked from a screen and was responsible for everything within 65
@@ -151,6 +163,14 @@ seconds or so the turn was steady. Then the wings were at 43 degrees,
 and stayed there for about ten seconds. Then 65 degrees, then 68, then
 past 83, almost on edge. The panel concluded that it stalled at high
 speed and rolled over with its nose down.[^ch06-report]
+
+A steep turn is harder on a wing than it looks. When an aircraft leans
+over, part of its lift is spent on pulling it round, and the wing has to
+make more to hold the aircraft up. In a level turn with the wings at 60
+degrees it must carry twice the weight of the aircraft. At 80 degrees it
+must carry nearly six times the weight. The more it has to carry, the
+faster it must fly to avoid a stall.[^fm-phak5] That is how a jet can
+stall at a speed that would be ample in straight flight.
 
 It passed 490 knots. It pulled a load of 8.4 times the force of gravity
 on a frame with a limit of 2.5, enough to damage it before it reached

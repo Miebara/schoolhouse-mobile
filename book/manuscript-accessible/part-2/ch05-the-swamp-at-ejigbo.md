@@ -240,6 +240,28 @@ report was disclosed, as he wrote, it was not disclosed to the families,
 whose government was still promising it to them eight years after he
 left office.[^ch05-oputa]
 
+The difference matters, because these are two separate faults. Every
+aircraft has a greatest weight at which it may fly. Above that it needs
+more runway, climbs badly and may not leave the ground at all. It also
+has a point at which it balances, as a plank does on a stone, and that
+point must stay between limits set by the manufacturer. Too far forward
+and the nose is heavy. Too far back and the tail is heavy, and the pilot
+may lose control. People and baggage that move about in flight move the
+balance with them.[^ch05-phak10] This is why seats, belts and nets on
+cargo are part of flying and not only of comfort. An aircraft can be
+well under its limit and still be dangerously loaded, which is what the
+sources of the magazine were describing.
+
+The loss of engines makes both faults worse. An aircraft with several
+engines is meant to survive the failure of one. But the power it loses
+is mostly the power it was using to climb. In a small aircraft with two
+engines, losing one takes away half the power and 80 to 90 percent of
+the ability to climb. The engines that still work also push from one
+side only, so the aircraft tries to turn while the pilot is trying to
+hold it straight.[^ch05-afh13] A Hercules has four engines and more in
+reserve. By the account of the accident archives it lost
+three.[^ch05-asn]
+
 My own view is that the silence did more lasting harm than any
 embarrassment it prevented. The finding he described was ordinary. An
 air force without money had been eating its own aircraft and flying what

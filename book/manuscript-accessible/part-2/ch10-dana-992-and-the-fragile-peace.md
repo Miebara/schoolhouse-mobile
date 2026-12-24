@@ -120,6 +120,27 @@ checklist, to grasp how serious the problem was and to land at the
 nearest suitable airport. And there was poor judgment and poor
 airmanship.[^ch10-report]
 
+The second part needs explaining, because an outsider may wonder why a
+man with 18,000 hours should need a list. Airlines use two kinds. One is
+for ordinary moments, when one pilot reads out an item and the other
+confirms that it is done. The other is for trouble. It is read and
+followed step by step, because the right actions are too many and too
+rarely needed to be trusted to memory.[^ch10-checklists] The list holds
+what the manufacturer and other crews have learned over many years. It
+does not get frightened, and it does not decide that things will
+probably be all right.
+
+The second pilot is there for a similar reason. When recorders were
+first fitted to jets, investigators found that many accidents did not
+come from a broken machine or from a lack of skill. The crew had failed
+to talk, or to notice, or to decide. Airlines began to train for that.
+They taught captains to ask for the views of others and juniors to give
+theirs, and they called it crew resource management.[^ch10-crm] On
+flight 992 the first officer wanted to call the engineer forward and was
+told no. He wanted to stay high and was overruled. When he asked about
+an emergency the answer was yes, but by then the second engine had
+stopped responding.[^ch10-report]
+
 The evidence had gaps. The flight data recorder had burned and could not
 be read, so the investigators worked from the voices alone. One of the
 parts they wanted to test, the fuel manifold of the right engine, never

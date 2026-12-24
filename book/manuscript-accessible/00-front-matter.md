@@ -144,13 +144,6 @@ trust for a person they will never meet. When the inspector stamps what
 he has not read, he does more than break a rule. He tells the passenger
 that somebody has looked, when nobody has.
 
-The psychologist James Reason argued that an accident is usually
-prepared long before the last person to touch the controls makes the
-last mistake. Defences stand one behind another, like slices of cheese,
-each with holes in it, and disaster comes when the holes line
-up.[^fm-reason] It follows that blaming the pilot is often accurate and
-seldom enough.
-
 ## How the book runs
 
 A few pages before Chapter 1 explain how an aircraft flies and who keeps
