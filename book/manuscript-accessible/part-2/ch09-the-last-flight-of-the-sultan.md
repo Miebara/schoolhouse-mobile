@@ -64,7 +64,7 @@ It asked Kano and Lagos to call. It could not look for the flight on a
 screen, because the radar at Abuja was off the air for
 maintenance.[^ch09-report] A year earlier, on the night the Bellview
 flight disappeared, the radar at Lagos had been off for the same
-reason.[^ch09-bellview] At 11.38, eight minutes after impact, word
+reason, by the official account.[^ch09-bellview] At 11.38, eight minutes after impact, word
 came from a village called Tungar Madaki. Somebody had walked in to say
 that a plane had come down there.[^ch09-report]
 

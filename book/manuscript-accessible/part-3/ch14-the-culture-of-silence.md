@@ -1,433 +1,258 @@
 # Chapter 14. The Culture of Silence
 
-She keeps it in a plastic envelope inside a larger envelope, and she
-has carried it to more offices than she can now list in order.
-
-A boarding pass stub. A laminated photograph. A death certificate
-whose cause of death line reads, in the handwriting of a clerk, air
-crash. And correspondence, three decades of it, with an airline that
-no longer exists, a ministry that has been renamed twice, and an
-investigation bureau that has been renamed once.
-
-All of it asking one question. Why.
-
-The woman with the envelope is a composite, assembled from the
-documented histories of the bereaved of Ejigbo, the lagoon, Lisa,
-and Kano. But the envelope is not a literary device. Nigerian
-journalists who cover aviation know that envelope, and several of
-them have photographed it.
-
-Her file is the Nigerian aviation archive in miniature. Grief fully
-documented. Causation forever pending. What she was owed, under a
-treaty her country signed before she was born, was a report.
-
-## The honesty machine
-
-Begin with how the system is supposed to work, because its design is
-one of the quiet masterpieces of the modern world and almost nobody
-outside the industry knows that it exists.
-
-Annex 13 to the Chicago Convention obliges every state to
-investigate the accidents that happen on its territory, and it
-defines the purpose of that investigation in terms the treaty takes
-care to make exclusive. The purpose is prevention. And explicitly,
-in words that appear in the text, it is not to apportion blame or
-liability.
-
-From that single sentence unfolds the entire apparatus this book has
-invoked chapter by chapter.
-
-There are independent investigation bodies, walled off from the
-regulator, which may itself be implicated, and from prosecutors,
-whose presence silences witnesses.
-
-There is protected safety information, meaning cockpit voice
-recordings and the statements of crews, shielded from routine legal
-use so that the system can afford to be told the truth.
-
-There are public findings and recommendations, addressed to the
-world rather than to a filing cabinet.
-
-And layered above the accident machinery are the voluntary reporting
-regimes, through which pilots, controllers, and engineers confess
-hazards and near misses by the hundred thousand, unpunished, so that
-the system can see its failures before they reach the wreckage
-stage. The American voluntary system alone receives on the order of
-a hundred thousand reports a year, which is a volume of self
-incrimination that no punitive system could ever extract.
-
-Scholars of the field call the underlying bargain a just culture.
-The frontline professional trades candour for protection from blame,
-and honesty becomes the sensory organ of the system.
-
-Every element of that design is counterintuitive to the punitive
-instinct. And every element is empirically vindicated. The
-industries and countries that punish error into hiding fly blind.
-The ones that pay for truth with immunity see everything, and their
-accident curves fall for decades.
-
-Which yields the proposition at the centre of this chapter. Aviation
-safety is not mainly a technology. It is a way of knowing, with a
-budget. It is a set of institutions for making failure speakable,
-fast, in public, and under protection.
-
-And it follows that the state of the accident reports of a country
-is not a bureaucratic detail. It is an X ray of the entire safety
-system.
-
-## The Nigerian ledger
-
-Compile the record and it sorts into three strata.
-
-The first is the unwritten and the buried. The colonial habit of
-treating investigation as internal correspondence passed seamlessly
-to the successor state. The Kano disaster of 1973 produced no public
-Nigerian account. The loss of the flagship of the national carrier
-in 1969 produced none. And the military line, from Ejigbo in 1992
-through the twin crashes of 2021, has never published at all. For
-roughly the first four decades of independence, the default
-disposition of a Nigerian accident investigation was the file rather
-than the press.
-
-The second stratum is the late. The era of the investigation bureau
-brought real investigations, and a tempo that defeated their
-purpose. The report on ADC 086 took years. The inconclusive findings
-on Bellview took most of a decade. The final report on Dana 992 took
-five years, for an accident whose essential mechanics the
-investigators understood within months.
-
-Recall what a report is for. Grounding fleets. Rewriting procedures.
-Informing the identical aircraft that is flying tonight. Then the
-arithmetic of delay becomes a safety deficit in its own right,
-because a report that takes five years protects nobody for five
-years.
-
-The third stratum is the reformed and partial present. The current
-bureau shows the curve bending. Reports appear, faster, in public,
-on a website that works.
-
-What has bent less is everything around the reports. Recommendations
-are issued and never publicly tracked to closure. There is no
-national voluntary reporting scheme with credible protections at
-scale. And the legal environment has never struck the bargain of
-just culture by statute, which leaves every frontline confession
-theoretically discoverable and therefore, in practice, unspoken.
-
-## What silence costs
-
-Because transparency tends to float free as a virtue word, pin the
-cost of its absence to cases already in evidence.
-
-The operational cost is measured in repetitions. Sosoliso in
-December 2005 and ADC 053 in October 2006 were, at the level of
-decision architecture, the same accident. A crew continuing into
-convective weather that forecasts and eyes had both flagged, under
-schedule and prestige pressure. Ten months separated them.
-
-In a system with a live reporting culture and rapid interim
-publication, the lesson of December, with its findings on dispatch
-pressure and its arithmetic of the go around, would have been
-circulating in every crew room, every regulator bulletin, and every
-simulator syllabus in the country by the following rainy season. The
-interval was filled instead with mourning and process, and the
-lesson arrived ten months later in a funeral procession to Sokoto.
-
-The commercial cost is priced into everything. The flat country
-insurance premium of Chapter 12 is in substantial part a premium for
-opacity, because underwriters charge for what they cannot read.
-Lease terms carry it. Bilateral negotiations carry it, because audit
-and investigative performance weigh directly there. And passenger
-demand itself carries it, because after every unexplained event the
-demand swung toward road transport, whose fatality rate per
-kilometre exceeds that of aviation by orders of magnitude.
-
-That last effect deserves its own sentence, because it inverts the
-intuition entirely. Opacity, by displacing travellers onto the
-highways, kills statistically even in years when the fleet flies
-clean.
-
-And the civic cost compounds longest. Where official causation is
-absent or late, explanation is supplied by the market, in theories
-of sabotage, in spiritual attribution, and in conspiracy among
-elites. None of this is Nigerian credulity. It is rational inference
-under a famine of information. Where the state explains nothing, the
-explanation market clears at whatever price rumour sets.
-
-Every unexplained disaster deposits another stratum of the reflexive
-distrust that Nigerian institutions now meet everywhere, including
-on the occasions when they are telling the truth.
-
-The woman with the file does not believe the account of the
-government about anything. Why would she. On the one subject she
-knows better than any official alive, it never gave her one.
-
-## The reflex of blame
-
-Why is silence so stable?
-
-The economical answer, that secrecy protects the guilty, is true and
-insufficient, because it does not explain why silence persists after
-the guilty have retired, died, or been replaced by people with no
-stake in the concealment.
-
-The deeper mechanism is that the alternative to the honesty machine
-is not neutrality. It is an older and far more intuitive system,
-which is blame.
-
-In the blame system an accident is a crime scene. The organizing
-question is not what failed but who pays. Information becomes
-ammunition, so every actor, whether pilot, controller, airline, or
-ministry, rationally armours up and says nothing. And the real
-function of the inquiry becomes the allocation of punishment and the
-protection of hierarchy.
-
-Most of human history has run on the blame system. Most institutions
-revert to it under stress. It is the default setting of the human
-response to catastrophe, and it feels like justice.
-
-A state built on patronage runs on it structurally, because in a
-patronage system responsibility is the currency, and the assignment
-of currency is far too valuable to delegate to engineers.
-
-Read that way, the silences of Nigeria were not lapses of
-administration. They were the blame system defending itself. Every
-unpublished report was a favour owed, a faction shielded, a
-hierarchy preserved.
-
-The tension is universal, and it is worth noting that even strong
-systems fight it continuously. The investigators of France have
-collided for decades with its examining magistrates over exactly
-this line, with the safety inquiry seeking candour and the criminal
-inquiry seeking culpability, and both holding a claim on the same
-wreckage. The difference is that the French collision happens in
-public, between strong institutions, and the safety findings emerge
-regardless. Where the blame system meets no institutional
-counterparty, it simply wins, and the file stays closed.
-
-The American public docket, with hearings on camera, raw evidence
-posted online, and findings barred by statute from use as proof of
-liability, is best understood as the engineered defeat of the blame
-reflex. It rests on a wager, which is that a democracy can be
-trusted to watch its own failures being understood. The wager has
-paid for eight decades, and it is the cheapest reassurance
-technology ever invented, because a state that explains publicly
-does not have to ask to be believed.
-
-## The arithmetic of the whistle blower
-
-Between the protected report of the frontline and the published
-record of the public stands a third figure this chapter has not yet
-given his due. The insider who sees the systemic rot, meaning not an
-error but a practice and not a lapse but a policy, and who has to
-decide what speaking will cost.
-
-Run his arithmetic as the Nigerian system of the crisis decades set
-it.
-
-Speak inside the organization and the hazard report goes into the
-void, at best ignored and at worst traced back. The memoranda the
-controllers filed about the radar before 1996 are the documented
-case, and their authors watched them accomplish nothing for a
-decade.
-
-Speak to the regulator and you are addressing an agency that might
-be the patron of the operator, in a system where the paper trail
-leads back to its author.
-
-Speak to the press and you are effective, because the journalism of
-that era was the functioning accountability channel, and personally
-ruined, in an industry with three employers and one social network.
-
-Speak to nobody and it is free.
-
-The arithmetic solved itself. And the information starvation of the
-system was the sum of ten thousand such rational solutions, each one
-individually reasonable, arriving collectively at blindness.
-
-The mature systems rebuilt that equation deliberately. Statutory
-protection for whistle blowers, with real remedies. Regulator
-hotlines whose confidentiality survives a subpoena. And, in the
-deepest fix, a voluntary reporting culture that makes the dramatic
-disclosure largely unnecessary, because the undramatic report gets
-answered.
-
-The whistle blower framework of Nigeria, adopted with fanfare for
-financial crime, has never been seriously extended to safety
-critical industry. The aviation professional of the 2020s still runs
-a milder version of the old equation. Every silence this book has
-priced was purchased at that exchange rate, and the exchange rate is
-one statute away from repeal.
-
-## The statute on one page
-
-The just culture law this chapter keeps invoking can be sketched in
-its essentials, because the models are public and the drafting is a
-month of work for a competent chamber.
-
-The first section defines protected safety information as voluntary
-hazard reports, flight data monitoring records, cockpit voice
-recordings, and statements given to safety investigators.
-
-The second erects the shield. Protected information is inadmissible
-in criminal, civil, disciplinary, and administrative proceedings
-against the person who provided it. And it carries the carve outs
-that make the bargain honest, and that every serious version of this
-statute contains. Wilful misconduct, gross negligence strictly
-defined, sabotage, and intoxication remain fully prosecutable on
-evidence gathered independently.
-
-The third obliges the institutions. Every operator above a size
-threshold must run a confidential reporting system meeting defined
-standards, and the regulator must publish annual analyses with
-identities removed, so that the yield of the system is visible.
-
-The fourth governs the interface with justice, through a standing
-protocol between the safety investigator and the prosecution
-service, sequencing access to wreckage and records so that neither
-inquiry contaminates the other.
-
-The fifth protects the protectors, by making retaliation against a
-reporter an offence in itself.
-
-Nothing on that page prevents Nigeria from prosecuting the genuinely
-criminal. Everything on it prevents the state from taxing candour at
-rates that return the system to silence.
-
-What the page requires is a formal admission. That the state would
-rather know than punish. That is the entire philosophy of modern
-aviation safety compressed into one clause, and perhaps the reason
-it has waited so long in Abuja, because it is the clause by which a
-state declares what kind of state it intends to be.
-
-## The problem of the archive
-
-Beneath the unpublished report lies a deeper stratum, and a book
-built substantially on documents owes the reader an account of what
-the Nigerian aviation archive actually is.
-
-It is, first, dispersed to the point of fiction. The registries of
-the directorate era passed through ministerial reorganizations,
-office moves, and agency splits that treated records as furniture.
-Veterans describe archives lost to floods, to termites, to the
-simple entropy of unfunded storage, and, at sensitive moments, to
-convenience. The liquidation of Nigeria Airways scattered the
-technical and corporate memory of the airline among receivers,
-warehouses, and skips.
-
-The colonial strata survive better in London than in Lagos. Chapter
-1 made the observation, and it bears repeating here as a finding
-rather than an irony. It is easier today to reconstruct the aviation
-administration of 1935 than that of 1985.
-
-There is no national aviation archive. There is no systematic oral
-history programme capturing the generation, now in its seventies and
-eighties, that holds the only surviving record of entire decades.
-
-And the consequence runs well beyond the inconvenience of
-historians. The capacity of an institution to learn is bounded by
-its capacity to remember. The memory infrastructure of registries,
-archives, databases, and librarians is the substrate on which the
-learning system runs.
-
-The regulator that recertified the industry in 2006 had first to
-reconstruct, aircraft by aircraft, records that should have been a
-query away. Every reform cycle in this history spent its first year
-rebuilding a factual picture its predecessor had already built and
-lost. Amnesia is expensive on a schedule. The state has paid for its
-aviation memory several times and has owned it never.
-
-There is a second consequence, which Chapter 12 identified and which
-deserves restating here because it connects the archive directly to
-the market. Trustworthy records are what allow the maintenance
-history of an aircraft to be capitalized into its resale price,
-which is the mechanism by which markets discipline maintenance
-without any inspector at all. Destroy the records and you destroy
-that mechanism.
-
-The archive is not clerical. It is load bearing.
-
-## The other publishers
-
-Where the state declined to publish, others published, and the
-culture of silence is incompletely described without its
-adversaries.
-
-The Nigerian press has been, across the entire span of this book,
-the de facto national accident archive.
-
-It runs from the reporters working the canal bank at Ejigbo against
-a military censor, through the aviation desks of the 2000s whose
-cumulative coverage built the public record the investigation bureau
-was not building, to the digital era outlets whose freedom of
-information suits and leaked report stories forced documents into
-daylight after the Act of 2011 gave the tradition a legal
-instrument.
-
-The professional associations published in their fashion, issuing
-communiques and strike threats that said in public what filed
-reports had said in vain. And the diaspora published, from beyond
-the reach of domestic consequences.
-
-That counter archive achieved real things, and the political rupture
-of 2005 ran on it. But its existence also defines the exact shape of
-the pathology. A society can know its disasters thoroughly, and
-Nigerians never lacked information about their crashes in the
-newspaper sense, while the institutional circuit stays broken.
-
-The circuit runs from finding to recommendation to verified change.
-
-Journalism generates salience. It does not generate closure. It can
-force the question and it cannot sign off the corrective action. It
-can report that the fire tenders were empty and it cannot make the
-pumps be tested next March.
-
-The press is the smoke alarm of the system. The Nigerian one has
-been loud, brave, and, measured against what smoke alarms can do,
-effective. The building needed sprinklers.
-
-## Reflection
-
-Of all the patterns in Part Three, this one costs the least to break
-and resists the longest, because it is not a budget line. It is a
-reflex, and reflexes are the deepest layer of governance.
-
-Yet the record offers its usual Nigerian consolation, which is that
-the reflex has been broken before, in this very country, in this
-very industry. The settlement of 2006 that separated the
-investigator from the regulator, and the statute of 2022 that
-deepened it, were exactly such breaks. The blame system conceding
-territory to the honesty machine, under the compulsion of funerals,
-one law at a time.
-
-What remains is the last mile. The shield of just culture that makes
-candour safe. The register of recommendations that makes findings
-binding in fact rather than in rhetoric. The publication tempo that
-lets the truth arrive while it can still protect somebody.
-
-None of it requires a naira the system does not already have. It
-requires only what the woman with the envelope has been requesting
-for thirty years. That the state address its citizens the way an
-adult addresses adults, with an account of what happened.
-
-## The anatomy, complete
-
-Part Three set out to convert seven disasters into four patterns,
-and the conversion is now done.
-
-A regulator whose strength turned out to be architectural rather
-than personal, and therefore both buildable and reversible.
-
-An economics that sorts risk toward whoever is least able to price
-it, and that can be sorted again, upstream, in capital markets and
-treaty compliance and insurance surveillance.
-
-A response deficit that is shallow, cheap, and separable from every
-deeper reform, which makes it the highest yielding purchase
-available to the Nigerian state.
-
-And a silence that costs nothing to end but pride.
-
-Four patterns. None of them fate.
-
-What a country might actually do with that knowledge, and what
-several other countries have already done with it, is Part Four.
+On 22 October 2010 Esther Ekene, a civil servant, took her two children to
+a village in Ogun State called Lisa. The boy was eight and the girl was
+five. They did not know why they were there. Five years earlier to the
+day their father, Andrew Uwandi Ekene, had died in that field, when a
+Bellview Airlines jet fell out of the night with 117 people aboard. The
+girl had been five months old.[^ch14-ekene]
+
+Their mother had not known how to tell them. She was afraid of how they
+would take it, and she had put it off for five years. So at the crash
+site her elder sister told them for her. She gave this account to a
+Nigerian newspaper in 2015.[^ch14-ekene]
+
+A mother may keep a thing like that from small children until she can
+find the words. This chapter is about a state that did the same to
+adults. On the day the Ekene children were told that their father was
+dead, the official report on how he died had been finished for about
+twenty months. It was complete in February 2009. No one had told the
+families, or the public. It came out in February
+2013.[^ch14-avherald][^ch14-africanmanager]
+
+## Twelve months
+
+The rule is international, and it is not hard to follow. Annex 13 to the
+Chicago Convention says why an accident is investigated. "The sole
+objective of the investigation of an accident or incident shall be the
+prevention of accidents and incidents. It is not the purpose of this
+activity to apportion blame or liability." The country in charge must make
+its final report public as soon as possible and, if it can, within twelve
+months. If it cannot, it must publish a statement on every anniversary to
+say how far it has got.[^ch14-annex13]
+
+The reason for the hurry is plain. A report is written for the people who
+are flying tomorrow in the same kind of aircraft, with the same company,
+into the same airport.
+
+It is possible to measure Nigeria against that rule, crash by crash. The
+report on the ADC jet lost in November 1996 was completed in three
+months.[^ch14-asn086] The one on Kano in May 2002 took
+six.[^ch14-asn4226] The one on Sosoliso, which crashed on 10 December
+2005, was handed to the minister on 20 July 2006, after seven months and
+ten days, and the bureau says it was printed in the newspapers that
+year.[^ch14-sosoliso][^ch14-vanguard2015]
+
+Then something changed. Bellview took seven years and nearly four months
+to reach the public. The ADC crash of October 2006, which killed the
+Sultan of Sokoto, took six years and more than three months. Its report
+carries a number from 2008. Both were released on the same day, Saturday
+16 February 2013.[^ch14-africanmanager][^ch14-asn053] The Wings Aviation
+aircraft lost in the hills in March 2008 took seven years and two
+months.[^ch14-wings] Dana took four years and nine
+months.[^ch14-asn992] Associated Airlines, which crashed in October 2013
+with the coffin of a former governor aboard, took four years and a
+half.[^ch14-blueprint]
+
+That is eight accidents. Three reports were completed inside a year, and
+all three belong to the old bureau inside the ministry. The five released
+by the new Accident Investigation Bureau, which was set up after 2006 to be
+more independent, took between four and a half years and more than
+seven.[^ch14-r2k]
+
+I had expected to write that Nigeria did not investigate its crashes. It
+is not so. It investigated them, sometimes quickly. What it did next was
+put the findings in a drawer.
+
+## The reports were ready
+
+After the Dana crash in June 2012 a campaign group called the Right to
+Know Initiative went through the website of the Accident Investigation
+Bureau. It counted 24 reports there, all
+posted in 2008 and 2009. Some went back a long way. There was one on a
+helicopter lost offshore in December 1985, and one on the ADC crash of
+1996. Since March 2009 nothing had been added. The group listed 32 further
+crashes and incidents for which it could find no report at all, Bellview,
+the second ADC crash and Kano among them, and wrote to four offices of
+government to ask for them.[^ch14-r2k]
+
+That same June a newspaper put the question to Captain Muhtar Usman, who
+ran the bureau. The Bellview and ADC reports were ready, he said, and
+would soon be on the website. A spokesman at the ministry explained the
+route they had to travel. The bureau sent its reports to the minister, and
+the minister sent them to the President. The ministry did not have them,
+he said. The minister herself, Stella Oduah, said that they would come out "when we get the proper
+approval to release to the public".[^ch14-sundaypunch]
+
+So there was the obstacle. It was not that nobody knew. It was that a
+finding about why people had died was treated as a paper addressed to the
+head of state, to be released if he chose.
+
+In December the House of Representatives, voting on its own Dana inquiry,
+asked for the Bellview report to be looked at again.[^ch14-voicereps] Two
+months later the bureau released eight at once.[^ch14-africanmanager] Those
+who read them learned that the Bellview jet had defects that had not been
+properly attended to and should not have been
+flying.[^ch14-africanmanager][^ch14-avherald] The bureau has since said
+that the two big reports were on its website from
+2012.[^ch14-vanguard2015] Neither the campaigners nor the newspaper could
+find them there that June.
+
+## The chairman
+
+Paul Okwulehie lost his wife on Dana 992. Maria Okwulehie was the
+principal of a government girls school at Bwari, outside Abuja. He became
+chairman of the families, and they set up a foundation called Safer Skies
+Nigeria.[^ch14-dailypost][^ch14-punchokw]
+
+They tried the courts first. A coroner in Lagos held an inquest. On 22 May
+2013 a lawyer for the state government asked him to make the accident
+bureau hand over the duty roster of the pilots and the technical log of
+the aircraft. The bureau objected. Its lawyer, Babatunde Irukera, said that
+international and local law made such papers confidential while the
+investigation was going on, and that foreign partners would stop
+cooperating if they were read out in court. The coroner
+refused.[^ch14-coroner] There is a real principle there. Annex 13 does
+protect the raw evidence of an inquiry, so that witnesses will go on
+talking to investigators.[^ch14-annex13] But the principle assumes that
+the report will follow.
+
+A year passed, and another. The bureau did put out a preliminary report
+and four short statements, as Annex 13 asks.[^ch14-dana] On 1 June 2016
+Okwulehie spoke at a school in Abuja, among the girls his wife had
+taught. Audits of the airlines had been carried out, he said, "but they are
+just wasting in the shelves." He asked for them, and for the final report
+on the crash. "The aviation industry is not a secret
+cult."[^ch14-dailypost]
+
+On 2 September lawyers for 26 families wrote to the Minister of Transport,
+Rotimi Amaechi. The causes of the crash "remain unknown more than four
+years after the accident", the letter said. The families could not finish
+their claims for compensation without the report. By the middle of October
+nobody had replied.[^ch14-punch26][^ch14-guardian2016]
+
+The bureau published on 13 March 2017. Its new head, Akin Olateru, said that
+it had taken so long because there was no money. The bureau had been given
+N16 million for the year to investigate crashes, out of about N2 billion
+it was to spend in all.[^ch14-premium][^ch14-guardian2017] The N16 million
+was a fraction of what the regulator had been ready to borrow for two
+cars.[^ch14-trustcars]
+
+## Uniforms
+
+For the armed forces even that much does not apply. After the Hercules
+crashed at Ejigbo in September 1992 the defence minister, General Sani
+Abacha, ordered an investigation.[^ch14-latimes] What became of it depends
+on whom one reads. A later summary of an article in the magazine
+Newswatch, of May 1993, says that a panel did report and that it blamed
+the failure of an engine and poor maintenance, but that nothing had been
+made public.[^ch14-newswatch] ThisDay wrote in 2017 that there had been no
+panel at all.[^ch14-thisdaynaf] A country that cannot say whether it held
+an inquiry into the deaths of about 160 people has not published one.
+
+Risikat Mukoro was the widow of a major. In 2016, twenty four years
+afterwards, she told a reporter that she had stopped going to Abuja to
+ask for what her husband was owed. She and other widows said that the
+army had never formally told them he was dead. They had learned it from
+the television news.[^ch14-sunwidows]
+
+On 21 May 2021 an air force aircraft crashed at Kaduna and killed the Chief
+of Army Staff, Lieutenant General Ibrahim Attahiru, and ten others. This
+time the air force asked the civilian bureau to help. The bureau sent it
+an interim report within months, with 27 findings and eight
+recommendations. They were not published. In May 2022 Olateru said that he
+had stopped. "We are unable to continue with the investigation to the
+final stage because we have not been given most information we required,"
+he said. He was still waiting for the air force to make the first report
+public.[^ch14-guardiannaf][^ch14-punchnaf]
+
+That year Parliament wrote a new law for the civilian investigators. Its
+forty second section says that they may not look into any accident to a
+military carrier unless the armed forces ask in writing.[^ch14-nsibact] On 5
+October 2026 another air force transport crashed, at Igbokoda, and killed
+25. The board of inquiry has twelve members and includes people from the
+civilian agencies.[^ch14-nan] The Senate has called for its findings to be
+published. In the reports I have seen, no date is given.[^ch14-airside]
+
+## A request in writing
+
+In May 2011 Nigeria acquired a Freedom of Information
+Act.[^ch14-foia] One attempt to use it on an aviation agency was about
+the cars. In October 2013 the Media Rights Agenda wrote to the
+regulator asking for the budget, the tender papers and the invoices
+for the two armoured BMWs. It did not get them and went to court. A year
+later, at the Federal High Court in Lagos, Justice Ibrahim Buba dismissed
+the suit. The information, he ruled, fell under an exception for material
+already published, since the allocation was in the federal
+budget.[^ch14-icirfoi] The House of Representatives had found, ten months
+before, that the purchase was not in the budget.[^ch14-voicecars]
+
+## Those who spoke
+
+On 4 June 2012, the day after the Dana crash, a public letter began to
+circulate from John Nnorom, who had been finance director of another
+airline, Air Nigeria, until that April. Its aircraft were not being
+maintained, he wrote. A newspaper reduced his warning to a headline that
+called flying with it "an accident waiting to happen." He also wrote that money lent by the
+government for the airline had gone elsewhere, and that engineers had struck because they were told to sign for aircraft that
+were not fit to fly.[^ch14-nnorom]
+
+The airline answered at once. Nnorom had been dismissed, it said, he was
+facing trial for theft, and he knew nothing about the maintenance of
+aircraft.[^ch14-ynaija] He denied that any money had been recovered from
+him.[^ch14-nnorom] Nine days later the regulator stopped the airline
+from flying while it checked the aircraft.[^ch14-foxair] A letter that the
+regulator sent on 22 June, as published by SaharaReporters, said that
+what had made it act was a text message from someone inside, listing
+unpaid bills and ending with the words "Pls help if you
+can."[^ch14-sahara] In June 2016 Nnorom repeated his account before a
+Senate committee. Jimoh Ibrahim, the former chairman, denied that the
+airline had taken the loan. A lawyer for the bank supported Nnorom on
+that point.[^ch14-ubapunch]
+
+I do not know what became of the charge against him. What can be said is
+that a warning about an airline reached the regulator as an anonymous text
+message.
+
+The Dana report explains why there are not more. Former pilots of the
+airline told the investigators that defects were left out of the technical
+log. The investigators confirmed some of what they said. Then they pointed
+out that the pilots had taken part in it, and had told nobody at the
+time.[^ch14-dana] In April 2018, at the end of the report on Associated
+Airlines, the bureau asked the regulator for a confidential system through
+which people could speak.[^ch14-blueprint] The Civil Aviation Act of 2022
+orders the regulator to run one, without punishment, and to protect the
+identity of those who use it.[^ch14-caa] So the law now exists. In
+November 2026 the investigators published their findings on a helicopter
+that had crashed at sea with eight people aboard. Among the things they
+asked the operator to do was to stop preventing its crews from writing
+defects in the technical log.[^ch14-nsib227]
+
+## Published at once
+
+The accident bureau is now the Nigerian Safety Investigation Bureau, and
+it covers railways, roads and boats as well. The law that created it in
+2022 says that it "shall immediately after the completion of an
+investigation" publish the final report, by electronic means and
+others.[^ch14-nsib44] The minister and the President no longer stand in the
+way. The report goes to the public and to the President
+together.
+
+The flow has improved, and the improvement began before the law. By May
+2022 the bureau had released 75 aviation reports since 2007. All but 19 had
+come out after Olateru took over in January
+2017.[^ch14-independent75][^ch14-olateru] In 2019 he put a figure on what
+the reports achieved. Of the safety recommendations the bureau had made
+since it began, 62 percent had been carried out and 18 percent partly
+carried out.[^ch14-olateru]
+
+On 30 November 2026 Alex Badeh, the head of the new bureau, presented 14
+final reports in one day, five of them on aviation.[^ch14-arise] It
+promised earlier in the year to open an office to follow up on whether
+its advice is taken, which it has no power to enforce. It also warned that
+a planned cut to its funds could affect its work.[^ch14-radio]
+
+One of the five reports concerned an Air Peace Boeing 737 that lost an
+engine soon after leaving Owerri. All 101 people aboard landed safely at
+Port Harcourt. The incident happened in November 2021.[^ch14-nsib227] The
+report on it, under a law that says immediately, had taken five years.

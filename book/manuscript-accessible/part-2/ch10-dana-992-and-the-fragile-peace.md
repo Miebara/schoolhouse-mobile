@@ -87,7 +87,8 @@ Officials on the night had counted at least ten.[^ch10-report][^ch10-cnn]
 Some of those on board did not die in the impact. The pathologist found
 that several had breathed in smoke, which means that they were alive for
 some time in the fire.[^ch10-report] A coroner later put the number of
-suspected carbon monoxide deaths at twelve.[^ch10-coroner] The fire
+suspected carbon monoxide deaths at twelve.[^ch10-coroner] The
+pathologists in the official report had put it at 27.[^ch10-report] The fire
 service ran out of water. A bad road and a vast crowd kept the engines
 from refilling, and body recovery was interrupted by
 looting.[^ch10-report] The same crowd was also trying to help.
@@ -146,14 +147,11 @@ inspected those fuel lines once an engine was assembled.[^ch10-apreport]
 ## The dismissal
 
 The politicians did not wait for the engineers. In December 2012 the
-House of Representatives adopted a report that blamed the crash on the
-regulator. It called for Harold Demuren to be dismissed and prosecuted
-for criminal negligence, partly because the inspector who had cleared
-the aircraft was not qualified on the type.[^ch10-removal] The Senate
-asked for his removal the next month. In the same resolutions it asked
-that the authority be left free of interference from the
-ministry.[^ch10-senate] No prosecution of Demuren appears in any source
-I have seen.
+House of Representatives blamed the crash on the regulator and called
+for Harold Demuren to be dismissed.[^ch10-removal] The Senate asked for
+the same the next month, and in the same resolutions it asked that the
+authority be left free of interference from the
+ministry.[^ch10-senate] Chapter 11 looks at the case they made.
 
 On 16 February 2013 the investigators released, on one day, their
 long delayed reports on the Bellview crash of 2005 and the ADC crash of
@@ -255,11 +253,8 @@ the same habit to the investigators of flight 992.[^ch10-report]
 
 And there have been warnings that cost nobody anything. On 23 July 2026
 an Embraer jet of Enugu Air ran off the end of the runway at Benin City
-with 68 people on board. It struck lights and two fixed concrete
-structures, the remains of an old landing aid that nobody had taken
-away. Everyone got out by the slide.[^ch10-enugu] In 2005, at Port
-Harcourt, it was a concrete drain left standing beside the runway that
-broke open the Sosoliso jet.[^ch10-sosoliso]
+with 68 people on board, and everyone got out.[^ch10-enugu] That landing
+is the subject of the last pages of this book.
 
 ## The American list
 

@@ -58,52 +58,40 @@ def bare(ax, yleft=True):
 
 # ---------------------------------------------------------------- figure 1
 def fig_toll():
-    """Deaths per mass-casualty event. Horizontal, because the names are long."""
+    """Deaths per accident, aboard and on the ground. Sources: chapters 2 and 4 to 10."""
     events = [
         ("1969  Nigeria Airways VC10, Lagos", 87, 0),
-        ("1973  Pilgrimage charter, Kano", 176, 0),
-        ("1991  Flight 2120, Jeddah", 261, 0),
-        ("1992  Air Force C-130, Ejigbo", 158, 0),
+        ("1973  Pilgrim charter, Kano", 176, 0),
+        ("1991  Nationair 2120, Jeddah", 261, 0),
+        ("1992  Air Force C-130, Ejigbo", 159, 0),
         ("1996  ADC 086, Lagos lagoon", 144, 0),
-        ("2002  EAS 4226, Kano", 148, 0),
+        ("2002  EAS 4226, Kano", 73, 30),
         ("2005  Bellview 210, Lisa", 117, 0),
         ("2005  Sosoliso 1145, Port Harcourt", 108, 0),
         ("2006  ADC 053, Abuja", 96, 0),
-        ("2012  Dana 992, Iju Ishaga", 153, 1),
-        ("2013  Associated charter, Lagos", 15, 1),
-        ("2021  Air Force Beechcraft, Abuja", 7, 1),
-        ("2021  Air Force Beechcraft, Kaduna", 11, 1),
+        ("2012  Dana 992, Iju Ishaga", 153, 6),
+        ("2013  Associated Airlines, Lagos", 16, 0),
+        ("2026  Air Force ATR 42, Igbokoda", 25, 0),
     ]
-    names = [e[0] for e in events]
-    vals = [e[1] for e in events]
-    after = [e[2] for e in events]
-    ypos = list(range(len(events)))[::-1]
-
+    y = list(range(len(events)))[::-1]
     fig, ax = plt.subplots(figsize=(6.4, 4.3))
-    ax.barh(ypos, vals, height=0.62,
-            color=[DEEMPH if a else ACCENT for a in after],
-            edgecolor=SURFACE, linewidth=1.2, zorder=3)
-    for y, v in zip(ypos, vals):
-        ax.text(v + 5, y, str(v), fontsize=7.8, color=INK, va="center")
-
-    ax.set_yticks(ypos)
-    ax.set_yticklabels(names, fontsize=7.6, color=INK2)
+    ax.barh(y, [e[1] for e in events], height=0.6, color=ACCENT,
+            edgecolor=SURFACE, linewidth=1.2, zorder=3, label="Aboard")
+    ax.barh(y, [e[2] for e in events], left=[e[1] for e in events], height=0.6,
+            color=ACCENT2, edgecolor=SURFACE, linewidth=1.2, zorder=3,
+            label="On the ground")
+    for yy, (n, v, g) in zip(y, events):
+        ax.text(v + g + 5, yy, str(v + g), fontsize=7.8, color=INK, va="center")
+    ax.set_yticks(y)
+    ax.set_yticklabels([e[0] for e in events], fontsize=7.6, color=INK2)
     ax.set_xlim(0, 300)
     ax.set_xticks([0, 100, 200, 300])
-    ax.set_xlabel("Dead")
+    ax.set_xlabel("Deaths")
     ax.xaxis.grid(True, color=GRID, linewidth=0.8)
     ax.set_axisbelow(True)
-
-    # divider between the last pre-Act row and the first post-Act row
-    split = ypos[events.index(("2006  ADC 053, Abuja", 96, 0))] - 0.5
-    ax.axhline(split, color=INK2, linewidth=1.0, linestyle=(0, (3, 2)),
-               zorder=5, xmin=0.0, xmax=1.0)
-    ax.text(298, split - 0.22, "Civil Aviation Act 2006", fontsize=7.6,
-            color=INK, ha="right", va="top")
-
     bare(ax, yleft=False)
-    ax.set_ylim(-0.8, len(events) - 0.2)
-    ax.set_title("Mass-casualty aviation deaths in Nigeria, 1969 to 2021",
+    ax.legend(loc="lower right", fontsize=7.6, frameon=False)
+    ax.set_title("Twelve accidents, 1969 to 2026",
                  fontsize=9.5, color=INK, loc="left", pad=10)
     finish(fig, "fig-01-toll")
 

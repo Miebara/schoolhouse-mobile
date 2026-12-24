@@ -1,455 +1,289 @@
 # Chapter 12. The Economics of Cutting Corners
 
-Follow one aircraft through its life, because the journey explains
-more about Nigerian aviation than any regulation ever written.
-
-A Boeing 727 rolls out of a factory in Washington state in 1968 and
-goes to work for a major American carrier. For fifteen years it
-lives the pampered life of a flagship fleet. It is maintained to the
-full programme of the manufacturer, in hangars the airline owns, by
-engineers the airline trained. Its records are immaculate. Every
-part can be traced. Every cycle is logged. Its technical file is,
-in a real sense, worth more than its aluminium.
-
-Then the fare wars of the early 1980s and a new generation of
-quieter and thriftier jets push it down the food chain. To a charter
-operator. Then to a second tier scheduled carrier. Then to a third.
-Each owner extracts value while investing less. The maintenance
-stays legal, and that point matters, but it is outsourced and then
-outsourced again, and the records pass from custodian to custodian
-like a title deed collecting stamps in a jurisdiction that keeps
-changing.
-
-By the early 1990s the aircraft is twenty five years old. It is
-worth less than one of its own overhauled engines. Noise rules have
-closed most of the airports of the rich world to it. Its residual
-value is approaching scrap. And it is now, for the first time,
-precisely affordable to a startup in Lagos that earns naira and is
-starved of dollars. It is ferried south.
-
-Nothing about that transaction is illegal. And nothing about that
-aircraft is safe by default. At twenty five years an airframe is a
-promise that has to be actively kept, through heavy checks costing
-millions of dollars, parts priced like jewellery, and engineering
-judgement that costs most of all. It has just been sold, precisely
-and only, to the buyer least equipped to keep it.
-
-## The sorting machine
-
-That last sentence is not an accident of Nigerian history. It is the
-predictable output of a market working exactly the way markets work,
-and the mechanism deserves to be stated plainly because it governs
-far more than aircraft.
-
-Markets sort assets to whoever values them most. In a second hand
-market for a safety critical asset, valuing something most means
-being able to extract the most revenue from it at the lowest cost of
-capital.
-
-Now ask what determines the cost to an operator of keeping the
-promise. It is not the aircraft, because the engineering requirement
-is identical wherever the aircraft flies. A crack grows at the same
-rate in Lagos as in Frankfurt. What differs is the expected cost of
-not keeping the promise.
-
-In a country with a working regulator, an aggressive system of civil
-liability, insurers who take their own risk seriously, and a deep
-resale market that punishes bad records, the expected cost of
-deferred maintenance is high. Operators therefore bid for the
-aircraft on the assumption that they will maintain it fully.
-
-In a country where oversight is weak, courts are slow, insurers do
-not inspect, and records cannot be verified, the expected cost of
-deferral falls close to zero. Operators can therefore bid for the
-same aircraft on the assumption that they will maintain it
-partially, which means they can bid more for it, or accept lower
-fares for it, and still make money.
-
-So the weak jurisdiction wins the auction. Not through corruption.
-Through arithmetic. Risk flows downhill, toward whoever is least
-able to price it.
-
-The old fleet did not drift to Nigeria. It was sorted there.
-
-## The graveyard
-
-The corporate cemetery of Nigerian aviation is large enough to
-support statistics, and the statistics reorganize several of the
-narratives in this book.
-
-Count the carriers licensed from the deregulation wave onward. Okada
-Air. Kabo. Triax. Gas Air. Concord. Oriental. ADC. Bellview.
-Sosoliso. EAS. Chanchangi. Albarka. Space World. Afrijet. Slok. Air
-Midwest. First Nation. Discovery. Medview. Virgin Nigeria and its
-successors. And onward through the 2010s. That is several dozen
-scheduled or substantial charter operators licensed across roughly
-three decades, and the survivors into the middle 2020s can be
-counted on one hand. The working life of the median operating
-certificate ran well under a decade.
-
-Now hold that number against the maintenance horizon of the
-airframes those certificates were flying. A heavy structural check
-cycle runs on multi year intervals. Fatigue analysis works on
-horizons of a decade and more. Corrosion control programmes assume
-continuous custody across the entire life of the aircraft.
-
-The expected survival of the median firm was shorter than the
-inspection cycle of the median airframe.
-
-Which produces the central finding of this chapter, and it is not a
-moral one. The safety crisis and the corporate mortality crisis were
-the same crisis, recorded in two different ledgers.
-
-Firms that cannot survive commercially cannot invest in five year
-airworthiness horizons. Not because their owners are wicked, but
-because the investment lies beyond the expected lifespan of the
-company and therefore outside its decision frame entirely. A firm
-that expects to die in three years is not unwilling to fear a metal
-problem due in seven. It is structurally incapable of fearing it.
-
-Walk the rows of the cemetery and the causes of death cluster into
-five.
-
-There was undercapitalization at birth, with licences issued against
-paid up capital that would not have bought a spare engine, let alone
-funded a heavy check.
-
-There was the currency scissors, in which naira revenue met dollar
-costs with a central bank allocation queue sitting between them.
-Chapter 3 set out the mechanism, and every carrier in the graveyard
-died with a foreign exchange story attached to it.
-
-There was fleet economics, meaning the geriatric trap that is cheap
-to enter and ruinous to sustain, in which maintenance costs rise
-with age at exactly the point when the revenue earning reliability
-of the aircraft falls.
-
-There was founder dependence, in which the airline is held as a
-personal estate and dies with the fortunes, the attention, or the
-life of its patron.
-
-And there was, repeatedly, the spiral after a crash, in which a
-single hull loss destroyed a brand, its bookings, and its
-insurability inside a quarter. Bellview and Sosoliso never
-meaningfully outlived 2005. ADC survived 1996 only to be finished by
-2006. EAS was gone within the year of Kano.
-
-That last cause deserves a comment, because it looks like market
-discipline and is not quite. The market did punish the killing of
-passengers. But it punished only after the fact, which is an
-enforcement mechanism structurally identical to the politics of
-funerals followed by reform that this book has criticized
-throughout. Both systems learned only in arrears.
-
-## What the deferral actually buys
-
-Return to the decision at the centre of it all and price it out
-properly, because deferred maintenance stays an abstraction until
-you see the competing claims on a single scarce dollar.
-
-A heavy check costs seven figures in dollars, plus weeks of lost
-revenue on an aircraft that may be a third of the fleet.
-
-Competing for the same dollars in the same month are four other
-claims. The lease payment, whose default means repossession and
-therefore the loss of the aircraft and with it the company. The
-insurance premium, whose lapse means immediate grounding. The fuel
-bill, without which nothing moves today. And the payroll, without
-which the engineers leave for the Gulf.
-
-Of those five claims on the same dollar, exactly one can be deferred
-within the letter of the regulations, because legitimate deferral
-mechanisms exist in every aviation system on earth and have to. The
-lease payment cannot be deferred at all.
-
-So every incentive in the structure, quarter after quarter, points
-the scarce dollar away from the hangar. And here is what makes the
-arrangement lethal rather than merely regrettable. The consequence
-of deferral is invisible and delayed. The consequence of default is
-visible and immediate. Metal fatigue does not send a demand letter.
-
-The corners were not cut by monsters. They were cut by spreadsheets,
-rationally, one defensible cell at a time, inside firms whose
-bankruptcy was arriving faster than the fatigue of their airframes.
-
-## What a check is buying
-
-It is worth understanding what the money purchases, because the
-physical reality is what makes the arithmetic so unforgiving.
-
-The maintenance programme of an airliner is a pyramid. At the base
-sit the daily and transit checks, which cover walk arounds, fluid
-levels, and the condition of tires and brakes. Nobody skips them,
-because their absence is visible by lunchtime. Above them sit the
-lettered checks, rising in depth and interval, from overnight
-inspections every few weeks to progressively deeper work. At the top
-sit the heavy checks, in which the aircraft is taken out of service
-for weeks, opened down to its structure, and inspected for the
-cracks and corrosion that fatigue mathematics predicts and only
-instruments confirm.
-
-The heavy checks are where airworthiness actually lives, and the
-intervals are not administrative conveniences. They are set by
-damage tolerance analysis, in which engineers calculate how long a
-crack takes to grow from detectable to critical and then set the
-inspection interval at a fraction of that time, commonly a half or a
-third, so that the crack will be found on at least two inspections
-before it matters.
-
-Defer the check and you are not skipping a formality. You are
-spending the safety margin the engineers reserved for error. You are
-flying into the interval that was built to absorb the inspection
-that missed something, on the bet that this particular airframe is
-average.
-
-Old aircraft raise the stakes twice over, because their inspection
-programmes thicken with age. Supplemental structural inspections.
-Corrosion control. The aging aircraft directives written after the
-cabin roof of a Boeing 737 peeled open at altitude over Hawaii in
-1988, killing a flight attendant and exposing an entire generation
-of assumptions about metal fatigue as inadequate. So the requirement
-rises at exactly the moment when the capacity of the owner to meet
-it falls.
-
-![How the retired aircraft of the rich world found Lagos and Kano. Nothing in the sequence is illegal.](figures/fig-08-sorting.png)
-
-## The bazaar
-
-Between the airline and the airframe stands the spares economy, and
-the Nigerian version of it deserves attention, because it is where
-the abstractions of this chapter became physical objects moving
-through customs.
-
-A transport aircraft is several hundred thousand parts, and each
-part has a paper twin. A release certificate attests to the origin
-of the component, its overhaul status, and its remaining life. In
-economic terms the certificate is the part. An engine bearing with
-clean paper is worth many multiples of an identical bearing without
-it, and the integrity of the entire global system rests on that
-paper chain surviving every sale, every shop visit, and every border
-crossing.
-
-Now run that system through the Nigeria of the crisis decades.
-Carriers starved of dollars needed parts yesterday. A customs regime
-could hold a shipment for an aircraft on the ground for weeks, which
-turned legality itself into schedule risk. And a brokered grey
-market running through Miami, Dubai, and Lagos was perfectly willing
-to supply tagged components whose documentation had been laundered
-somewhere along a chain that began in salvage yards and part outs of
-uncertain history.
-
-The rational airline met the spares decision in exactly the form in
-which the tire decision reached the managers of Nationair at Jeddah.
-The compliant route was slow and ruinously priced. The grey route
-was fast, cheap, and papered well enough to pass the inspection
-depth the regulator of that era could bring to bear.
-
-Bogus and suspect parts became a global scandal in the 1990s, and
-the American regulator built an entire enforcement apparatus around
-them. No serious student of the period believes the exposure of the
-Nigerian fleet was below the world average. Where a suspect
-component actually failed, nobody can say, and that is the point of
-laundered paper. It forecloses the question forever, including in
-the accident dockets.
-
-![What a heavy check is buying, and what deferring one actually spends.](figures/fig-06-pyramid.png)
-
-## The insurance that did not inspect
-
-Insurance is supposed to make all of this unnecessary. Understanding
-why it did not is one of the most important pieces of analysis in
-this book, because it explains why market discipline failed in a
-market that appeared, on paper, to have it.
-
-In the strong systems, underwriters act as private regulators, and
-they are often feared more than the public ones. Their surveyors
-walk hangars uninvited. Their exclusions ground aircraft that no
-government inspector has seen. Their premiums convert maintenance
-records directly into cash flow, which means that the safety
-investment of an operator shows up in its quarterly accounts rather
-than only in its accident record. The mechanism works because the
-insurer has money at stake. It pays the claim.
-
-Now examine the Nigerian market of the crisis era and watch the
-mechanism invert.
-
-Local content requirements routed policies through domestic
-underwriters, who retained a small fraction of the risk and
-reinsured the overwhelming bulk abroad. The retained sliver was too
-thin to fund real surveillance, so surveillance never came. And the
-reinsurers, being remote, aggregating, and holding the actual risk,
-priced the country rather than the carrier. A flat Nigeria premium.
-
-Follow the consequence. An operator with exemplary maintenance paid
-very nearly the same rate as the operator running on brokered parts
-and stretched intervals. Which means the insurance market was taxing
-virtue, imposing a cost on diligence that diligence could not
-recover, and subsidizing recklessness with the difference. That is
-exactly backward from the design.
-
-Claims performance completed the inversion. The ledger of Gwammaja
-in Chapter 7 showed what the fortress of process delivered to the
-people it was supposed to compensate, and every slow claim taught
-operators that the policy was a certification document rather than a
-contingent asset.
-
-Insurance that neither surveils nor promptly pays is not a transfer
-of risk. It is a stamp tax on the operating certificate. For two
-decades, that is substantially what Nigerian aviation bought.
-
-## Why deregulation is not a policy
-
-America deregulated its airlines in 1978. Entry multiplied. Fare
-wars erupted. Marginal operators proliferated. The safety
-establishment predicted carnage and the press ran the story about
-fly by night airlines for a decade. The carnage did not come.
-American accident rates continued their long decline straight
-through.
-
-Nigeria deregulated in 1988. Entry multiplied. Marginal operators
-proliferated. The carnage came.
-
-Two countries, the same policy, opposite outcomes. The variable was
-not the policy. It was the institutional field surrounding it, and
-that field is worth listing item by item, because the absence of any
-one strand is survivable and the absence of all of them is not.
-
-A regulator whose inspectors cannot be reassigned by telephone. An
-independent investigator publishing findings within months. An
-insurance market with actuarial teeth and uninvited surveyors. A
-system of civil liability that prices negligence in figures large
-enough to reach the boardroom. Leasing companies and financiers
-whose covenants enforce maintenance programmes as conditions of the
-loan. And a used aircraft market deep and well documented enough
-that skimped maintenance destroys resale value, which makes promise
-keeping enforce itself through asset prices.
-
-That last item deserves emphasis, because it is the most elegant
-mechanism in the entire system and it operates without any
-government at all. In a market with trustworthy records, the
-maintenance history of an aircraft is capitalized into its price.
-Neglect the fleet and you destroy your own balance sheet. The
-discipline is automatic, continuous, and requires no inspector. It
-requires only that records be trustworthy, which is why the archives
-of Chapter 14 are not a clerical matter but the foundation on which
-market discipline stands or does not.
-
-So state the general principle, because it applies to every
-liberalization in every sector in every developing economy.
-Deregulation is not a policy. It is a policy plus a field. Removing
-a constraint transfers risk to whichever institution is left holding
-it, and if no institution is left holding it, the risk goes to
-whoever cannot refuse it.
-
-In Nigerian aviation that was the passenger. And at Kano in 2002 it
-was people who were not even passengers.
-
-## The other biography
-
-Balance requires the opposite story, because Nigeria now contains it
-as well.
-
-A new generation Boeing 737 arrives in Lagos in the 2020s by a route
-that touches nothing in the first biography. It is leased new from
-the order book of an Irish leasing company, against a business plan
-that the credit committee of the lessor has stress tested. Its lease
-covenants specify the maintenance programme, the records standard,
-the return conditions, and, in the decisive innovation, maintenance
-reserves. Those are monthly payments into escrowed accounts held by
-the lessor, which can be drawn only to fund the checks themselves.
-It is promise keeping, prepaid.
-
-Its insurers price the audit trail of the operator rather than the
-country. And its arrival requires of the state exactly the inputs
-that Chapter 16 will list. Treaty grade repossession rights, so that
-the credit committee will approve the jurisdiction at all. A
-registry whose records the market trusts. A regulator whose
-surveillance the covenants can cite.
-
-The aircraft is safer than its ancestor of 1968, and not mainly
-because engineering advanced, though it advanced enormously. It is
-safer because every party in its economic chain is structurally
-invested in the promise being kept, continuously, with money already
-set aside.
-
-Nigerian carriers have walked that route. The anchor carrier of the
-market was the global launch customer for a new Western aircraft
-type in 2019, which was a first for the country and would have been
-unimaginable in 1995. The narrowness of the route is the point.
-Every rung on it is an institution.
-
-## The new risk inside the success
-
-There is a risk growing inside that success, and honesty requires
-this chapter to price it before it closes.
-
-The consolidation the reform forced, through capital floors,
-recertification, and the purge, raised the expected survival of the
-median operator above the maintenance horizon of the median
-airframe. That was the intended and beneficial effect. It also
-produced a market in which a handful of carriers constitute the
-domestic schedule.
-
-Which means that grounding one of them is no longer an
-administrative act. It is a national event. Routes go dark. States
-are stranded. Business lobbies mobilize within a day. Thousands of
-jobs are deployed as argument.
-
-The carrier knows this and so do its bankers, and the knowledge is
-itself an asset on the balance sheet. It is an implicit regulatory
-forbearance that lowers the effective cost to the firm of running
-close to the line, through exactly the mechanism that banking calls
-too big to fail. The 2010s and the 2020s supplied the test cases, in
-carriers under the care of the state asset manager whose systemic
-weight visibly complicated every enforcement conversation, and in
-suspension episodes where the arithmetic of the national schedule
-audibly shared the table with airworthiness findings.
-
-The remedies of banking translate almost line for line. Resolution
-planning is the aviation equivalent of a living will, meaning a
-protocol agreed in advance for keeping the schedule alive through
-the grounding of a carrier, so that the safety decision is never
-hostage to the continuity decision. Surveillance scaled to systemic
-weight means the largest carriers earn the most inspection, precisely
-because their failure is the least affordable. And structural
-encouragement of market depth ensures that no single operating
-certificate is ever the difference between a country flying and not
-flying.
-
-None of that apparatus exists in Nigerian aviation law at the time
-of writing. It is the next generation of risk in the reform, growing
-quietly inside its greatest success, which is exactly how every
-previous era in this book incubated its own.
-
-## The false choice
-
-Safety, this chapter has argued, is purchased upstream. In foreign
-exchange queues, in treaty compliance, in lease covenants, in
-insurance surveillance, and in bankruptcy horizons, long before it
-is delivered, or not delivered, in a hangar at two in the morning.
-
-The corollary dissolves the laziest dichotomy in the development
-conversation, which is the supposed trade off between safety and
-affordability. Run the Nigerian numbers honestly. The era of cheap
-corner cutting delivered an aviation sector that was at the same
-time the most dangerous in the world and among the most expensive
-per completed journey.
-
-Add up what the passenger of 1995 actually paid. The ticket. Plus
-the chaos surcharge of a system with no schedule integrity. Plus the
-insurance and country risk loadings buried in every fare. Plus the
-risk premium itself, which in that decade was not a metaphor but a
-measurable probability of death, borne in full by the traveller and
-compensated at approximately nothing.
-
-The younger fleets and audited carriers of the reformed era
-coincided with the greatest expansion of Nigerian air travel in the
-history of the country.
-
-Kept promises compound. Broken ones compound too, at rates no
-treasury ever publishes, in a currency Part Two counted.
-
-What a society owes the people its systems fail is the subject of
-the next chapter, in its starkest form. The minutes after the
-borrowing comes due, when the only remaining duty of the state is to
-arrive.
+On Thursday 9 February 2017 a state company that collects bad debts took
+over the largest airline in Nigeria. The Asset Management Corporation of
+Nigeria, known as AMCON, had been created to clean up after the banks.
+It now had Arik Air, which carried more than half of the domestic
+passengers in the country.[^ch12-arikrot][^ch12-ptarik]
+
+Three days later its spokesman, Jude Nwauzor, described what the new
+managers had found. The airline had 30 aircraft and nine of them could
+fly. The other 21 were grounded, or were in Europe for major checks, or
+were stuck for some other reason. No fuel dealer would sell to it except
+for cash. The insurance on the aircraft was due to run out on 12
+February, and the new management had paid to renew it. The staff, he
+said, had not been paid for eleven months.[^ch12-arikrot]
+
+An airliner can only be kept safe with money, and most of that money has
+to be in dollars. Arik was the best known case of a Nigerian airline that
+ran short of both, but it was not the first. This chapter follows the
+money. It looks at what the airlines owed, how old their aircraft were,
+what a proper inspection costs, and what became of one maintenance
+bulletin that nobody was obliged to obey. The documents do not show
+a crowd of villains choosing death over profit. They show companies
+that were always about to run out of cash.
+
+## Three hundred and fifty two billion
+
+On 15 February 2017 Ahmed Kuru, the head of AMCON, went before a Senate
+committee with the figures. Arik owed his corporation N146 billion. With
+its debts to commercial banks and others the total came to N352.5
+billion.[^ch12-ptarik] It owed the Nigerian aviation agencies more than
+N26 billion. It owed 20 million dollars to Lufthansa Technik, the German
+company that maintained its aircraft.[^ch12-puncharik]
+
+The owners, Kuru said, "have consistently defaulted in making all the
+lease payments." They had defaulted too, by his account, on the insurance
+premiums. The wages were five to seven months behind, he told the
+senators, a shorter time than the eleven months his spokesman had given
+three days before.[^ch12-puncharik] This was an airline earning, by
+his own estimate, about N7 billion a month.[^ch12-ptarik] Put against
+the total, that is more than four years of every naira it took in, with
+nothing left over for fuel.
+
+There is another side, and it has reached a court. In January 2025
+Kuru himself was charged, together with a former receiver, the chief
+executive the corporation had installed at Arik, and Union Bank. The
+charges include conspiracy, stealing and abuse of office. All the
+defendants pleaded not guilty. The petition came from the founders and
+shareholders of Arik.[^ch12-ptcourt] In October 2026 an investigator for
+the Economic and Financial Crimes Commission told the judge that the
+central debt had never been bad at all. "There was no bad debt," he said.
+He also agreed that no money had been traced to the
+accounts of Kuru or the chief executive.[^ch12-ptcourt] AMCON, for its
+part, points to a judgment of the Court of Appeal that upheld its right
+to take the airline over.[^ch12-chav] As this book went to press the
+trial had not ended.
+
+So the largest number in the story of the largest airline is in dispute,
+and the count of nine aircraft out of thirty comes from the same
+corporation that is now defending itself. A reader should hold both facts
+in mind.
+
+Arik was the second. A year earlier, on 5 February 2016, AMCON had
+dissolved the board of Aero Contractors, which has flown in Nigeria since
+1959. It had already taken 60 percent of the company five years before,
+when the debt was put at N14 billion. By 2016 the debt had grown to about
+N20 billion.[^ch12-aero] Other accounts give N32
+billion.[^ch12-aeroniche] On 31 August that year Aero stopped flying
+scheduled services. Three of its eleven aircraft were airworthy, one jet
+and two propeller machines.[^ch12-aeroniche] The man running it by then
+was Folayele Akinkuotu, who had been head of the regulator until the
+President dismissed him in 2014.[^ch12-aeroniche][^ch12-ncaa20]
+
+And before Aero there was Air Nigeria, once called Virgin Nigeria. In
+June 2012, in the weeks after the Dana crash, the regulator wrote it a
+letter that was obtained by the website SaharaReporters. As the website
+reported it, the letter said that only two of the eleven aircraft of the
+airline were in working order. One had been in Romania since the previous
+September. Its inspection was finished, but there was no engine for it.
+One was in France, being held for lack of payment. Two leasing companies
+were trying to take their aircraft and engines back.[^ch12-sahara] The
+chairman, Jimoh Ibrahim, had met reporters on 13 June and denied that the
+airline had been grounded at all. It had never had a crash, he said, and
+"we will never crash."[^ch12-foxair] The House of Representatives later asked the central
+bank to recover N35.5 billion of public money lent to the airline, which
+it said had been diverted.[^ch12-voicereps] Ibrahim denied before a
+Senate committee in 2016 that he or the airline had ever taken the
+loan. A lawyer for the bank told the same committee that the airline
+had.[^ch12-ubapunch]
+
+Nine of thirty. Three of eleven. Two of eleven. Those are the
+proportions of three fleets that could fly on the day somebody counted.
+
+## Twenty five years old
+
+The Minister of Aviation in the time of General Sani Abacha, Air
+Commodore Nsikak Eduok, is said to have called the aircraft of the
+domestic airlines "flying coffins".[^ch12-aligbe] They were certainly
+old. The records of the Aviation Safety Network give the year in which
+each aircraft in the main airline disasters of this book was built. The
+ADC jet lost in 1996 was 27 years old. The one that fell on Kano in 2002
+was 22, and had come from the national airline of Romania the year
+before. The Sosoliso jet was 32 and belonged on paper to the airline of
+Yugoslavia. Bellview was flying one of 24, ADC in 2006 one of 23, and
+Dana one of 22.[^ch12-asn086][^ch12-asn4226][^ch12-sosoliso][^ch12-asn210][^ch12-asn053][^ch12-asn992]
+The average is 25 years.
+
+Kema Chikwe acted on that thought within days of the crash at Kano. On 8
+May 2002 she suspended every BAC 1-11 in the country. There were
+between twenty and thirty of them. No aircraft older than 22 years would
+be registered again, and those already flying had five years to go. "We
+are building the operations of airlines in Nigeria, we do not intend to
+do so with geriatric aircraft," she said.[^ch12-bbc2002][^ch12-iol] The airlines
+objected. Harro Ranter of the Aviation Safety Network told Reuters that
+age by itself was the wrong test. If an aircraft was well maintained, he
+said, "it should fly for 30 or 40 years."[^ch12-bbc2002]
+
+The accident reports support him. Of those six disasters, none was put
+down by the investigators to the age of the aircraft. The causes were a
+radar controller, a takeoff roll that was too long, a descent without
+sight of the runway, a takeoff into a storm, and two dead engines
+handled badly. For Bellview no cause was
+found.[^ch12-asn086][^ch12-asn4226][^ch12-sosoliso][^ch12-asn210][^ch12-asn053][^ch12-asn992]
+Akin Olateru, an aircraft engineer who then headed the accident bureau,
+called the age limit "an over kill" in 2018. What mattered, he said, was
+whether a company had the money and the habits to look after what it flew.
+Then he added the part that belongs in this chapter. "Older aircraft are
+too costly to maintain."[^ch12-olateru]
+
+That is where age does its work. An old aircraft is cheap to buy and
+expensive to keep, and it goes to the buyer who can afford the first and
+may not manage the second. In 2018 a survey of fleets by Vanguard found
+the average aircraft at Air Peace to be 19 years old, and the average
+Boeing at Aero more than 26. Ethiopian Airlines averaged under six.
+The youngest Nigerian fleet belonged to Arik, which had bought new. It
+was also the airline with the largest known debt.[^ch12-vanguardage]
+
+## What a check costs
+
+The work that keeps an airliner safe comes in layers. The lightest formal
+inspection, called an A check, is due every 400 to 600 hours of flight
+and is often done overnight. The C check comes roughly every two years.
+It can take thousands of hours of labour and up to a month. The D check,
+every six to ten years, means taking the aircraft apart in a hangar to
+look for cracks and wear in the metal. SKYbrary, a reference library kept
+for the industry, notes that it can cost millions of dollars, and that as
+an aircraft ages the checks "can cost more than an aircraft is
+worth."[^ch12-ccheck][^ch12-dcheck][^ch12-acheck]
+
+![The layers of aircraft maintenance. The lettered tier here is the A check, and the heavy tier is the C and D checks described in the text.](figures/fig-06-pyramid.png)
+
+The intervals are set with a cushion. Engineers estimate how long a crack
+would take to grow from the size at which it can be seen to the size at
+which it is dangerous. American guidance divides that time by at least
+two, so that there are "at least two opportunities" to find
+it.[^ch12-ac9182] An airline that postpones the inspection uses up the
+second opportunity. Nothing happens that day. That is what makes it
+tempting.
+
+The heavy work mostly had to be done abroad and paid for in foreign
+money, because only Arik and Aero had maintenance hangars at home and
+Aero could not go beyond a C check. In July 2016 BusinessDay
+put the cost of a C check on a Boeing 737 at 500,000 to 700,000 dollars. At
+the street price of the dollar that was N180 million to N253 million. The
+naira had just fallen by 29 percent. Sources at the
+regulator told the paper that about a quarter of the aircraft of the
+commercial airlines were out of use, many of them held at workshops in
+Europe, South Africa, the Middle East and the United
+States.[^ch12-bdfx] By September 2023 the count was more than forty
+grounded, over thirty of them abroad, for lack of dollars. The managing
+director of Dana Air, Jacky Hathiramani, said four of his had been
+waiting for about two years for four million
+dollars.[^ch12-punchfx]
+
+These figures come from airlines that wanted cheaper dollars from the
+government, and they should be read with that in mind. Even so they
+answer the old charge that Nigerian airlines simply would not pay for
+maintenance. Many aircraft were on the ground precisely because the
+airline had sent them for the check and could not pay to get them back.
+The ones that ought to worry an inspector are the others, still flying,
+with the same owner and the same empty account.
+
+## Service Bulletin 6452
+
+One corner can be followed from the drawing office to the crash.
+
+In 2001 the engine maker Pratt and Whitney knew that a fuel tube on one
+family of its engines was cracking. Heat made the metal expand, and it
+tired. The company had counted 94 engines removed early, one shut down in
+flight, two aircraft turned back, and one fire that stayed inside its
+casing. In October 2003 it issued Service Bulletin 6452. The bulletin
+offered a new tube in better metal that would last about twice as
+long.[^ch12-dana]
+
+A bulletin of this kind carries a code that says how urgent it is. This
+one was given code 6. The Nigerian investigators later wrote that an alert
+bulletin would have been more suitable, and asked for the change to be
+made compulsory within a set time, which tells the reader that it was
+not.[^ch12-dana]
+
+Eight years passed. On 3 August 2011 a workshop in Miami, Millenium Engine
+Associates, approved by both the American and the Nigerian authorities,
+finished overhauling an engine for Dana Air. The records showed that the
+bulletin "was not accomplished on this engine during all the shop
+visits." On 2 December the same shop finished a second engine. On that one
+the new tube had been fitted. The two engines went on to the same
+aircraft, 5N-RAM.[^ch12-dana]
+
+On 3 June 2012 both failed. The first to go was the engine without the
+change. But the second, the one with the better tube, lost power as well.
+Inside both, and inside an engine from a sister aircraft that misbehaved
+sixteen months later, the investigators found the tubes broken, bent or
+pinched, and in the sister engine signs that the part had been badly
+fitted at the same workshop. They could not prove that the leaking fuel
+had stopped the engines of 5N-RAM, because the crash and the fire had
+destroyed the evidence. They said so.[^ch12-dana] Dana Air replied that its
+engineers had no way of inspecting fuel lines inside an assembled
+engine.[^ch12-ap]
+
+It is often told as the story of an airline that ignored a warning. The
+report describes something more ordinary. A manufacturer knew of a defect
+and marked the cure as optional. A workshop left it out of one engine and
+put it in another. The records said so, for anyone who looked. A
+regulator in Lagos had approved the workshop. The report does not say
+that any rule was broken by leaving the old tube where it was.
+
+## Money that could not leave
+
+The shortage of foreign money worked in the opposite direction too.
+Foreign airlines sold tickets in Nigeria for naira and could not turn the
+naira into dollars to take home. The International Air Transport
+Association kept the score. At its peak in June 2023 the sum trapped in
+Nigeria was 850 million dollars. Some airlines cut their flights, and one
+stopped coming for a time. By April 2024 the association reported that
+98 percent had been cleared, leaving 19 million. The airlines had lost
+heavily on the way, because the naira had been
+devalued.[^ch12-iata]
+
+A leasing company looks at a country in the same way. If it lends an
+aircraft, can it get it back? Chris Aligbe, an aviation consultant, dates the damage to
+the early 1990s. A leasing company placed three Boeing 737s with a
+Nigerian airline called Barnax. The airline did not operate them and would
+not release them. It took a lawsuit to recover them, and by then the
+company had told the story at conference after conference. The cost of
+insuring against such a loss doubled, Aligbe wrote, and domestic airlines
+"could no longer bear the cost of leasing healthy
+aircraft."[^ch12-aligbe]
+
+There is a treaty meant to prevent that. The Cape Town Convention of 2001
+gives the owner of an aircraft a quick route to repossess it, and Nigeria
+signed it and wrote it into its law.[^ch12-fmino26] The courts were
+another matter. The Aviation Working Group, which speaks for makers and
+lenders, scored Nigeria at 49 percent for how well it kept the treaty and
+put it on a watchlist. In September 2024 the Chief Judge of the Federal
+High Court issued new directions to judges and the score rose to 70.5. In
+October, when the regulator signed the rules for handing an aircraft back,
+it went to 75.5 and Nigeria came off the
+list.[^ch12-fmino26][^ch12-fmino24] The government says more than 80
+percent of the aircraft on the Nigerian register are leased, so the
+number matters.[^ch12-fmino26] A better score does not maintain an
+aircraft. It lets a careful airline rent a younger one.
+
+## The register
+
+When the regulator opened for business in January 2000 there were about
+150 airlines on its books. By 2006 there were 28. In February 2017 there
+were eight or nine. Sam Adurogboye, who spoke for the authority, offered
+this as proof that it was doing its work. Had it not regulated, he said,
+the airlines would have been "dropping from the
+sky."[^ch12-pruned] The operators gave other reasons, among them the
+price of the dollar, the lack of a workshop at home and the weight of
+taxes.[^ch12-pruned]
+
+Among the dead airlines he listed are Bellview, Sosoliso, ADC and EAS,
+whose crashes fill much of the second part of this book. There are more
+than twenty others, and the reasons offered for them were rules and
+money, not wreckage.[^ch12-pruned] A company that is running out of cash
+does not have to be wicked to be dangerous. It only has to choose, each
+month, which bill can wait.
+
+The choosing goes on. In December 2026 the regulator held a meeting in
+Lagos on whether the airlines could pay their way. Its own economic audits
+showed many of them struggling, with bank loans at up to 30 percent, and
+unable to hand over the charges they had collected from
+passengers.[^ch12-arise] A few days earlier Allen Onyema, the chairman of
+Air Peace and new president of the airline operators, had told a
+conference that 79 of the 123 aircraft in the country were reported
+grounded in 2025.[^ch12-onyema] That leaves 44 to fly, a little more
+than one in three.

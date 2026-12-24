@@ -91,8 +91,8 @@ east. They were flying in opposite directions on tracks that were only
 
 Sama wanted to start down. Approach made him wait, because a small
 aircraft coming the other way was passing underneath. The equipment on
-the ADC jet had seen it already. "We have the man on our TCAS," Sama
-told the controller.[^ch06-report] The delay had a price. By the time
+the ADC jet had seen it already, and the crew told the controller that
+they had it on their display.[^ch06-report] The delay had a price. By the time
 he was allowed to descend, he was so close in that he would have to
 come down fast.[^ch06-report]
 
