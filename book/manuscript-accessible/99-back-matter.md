@@ -127,7 +127,11 @@ after using it. The safety of a flight is one.[^fm-credence]
 **Culvert.** A drain, usually of concrete. One beside the runway broke
 open the Sosoliso jet in 2005.[^ch08-sosreport]
 
+**Decision speed.** The speed on the runway, called V1 by pilots, after which a crew must take off and can no longer safely stop. See the pages before Chapter 1.
+
 **Flaps.** Panels that extend from the back of the wing at takeoff and landing, so that the aircraft can fly slowly without falling.
+
+**Go around.** To give up a landing, climb away and try again.
 
 **Harmattan.** The dry wind that carries dust off the Sahara and can
 hide a runway.
@@ -152,9 +156,7 @@ money.
 
 **Spoilers.** Panels that rise from the top of the wing to destroy its lift and help an aircraft slow down.
 
-**Stall.** The moment when a wing meets the air at too steep an angle and
-stops holding the aircraft up. It has nothing to do with the engines
-stopping.
+**Stall.** The sharp loss of lift when a wing meets the air at too steep an angle. It has nothing to do with the engines stopping. See Chapter 9.
 
 **TCAS.** A device in the cockpit that listens for other aircraft and
 tells the pilots how to avoid them.[^ch06-report]

@@ -400,7 +400,166 @@ def fig_successors():
     finish(fig, "fig-09-successors")
 
 
+# ---------------------------------------------------------------- map
+def fig_map():
+    """Twelve accidents, numbered as in the table after chapter 10. Outlines from
+    Natural Earth (public domain). Crash positions are approximate, set from the
+    distances and place names in the reports."""
+    import json
+    from matplotlib.patches import Polygon as Poly
+    with open(f"{OUT}/outlines.json") as f:
+        land = json.load(f)
+    fig = plt.figure(figsize=(7.2, 8.9))
+    top = fig.add_axes([0.02, 0.33, 0.96, 0.66])
+    lag = fig.add_axes([0.02, 0.02, 0.56, 0.31])
+    jed = fig.add_axes([0.62, 0.02, 0.36, 0.31])
+    SEA, OTHER, HOME = "#eef3f8", "#f4f3ef", "#ffffff"
+
+    def base(ax, x0, x1, y0, y1):
+        ax.set_facecolor(SEA)
+        for name, rings in land.items():
+            for r in rings:
+                ax.add_patch(Poly(r, closed=True, zorder=2 if name == "Nigeria" else 1,
+                                  facecolor=HOME if name == "Nigeria" else OTHER,
+                                  edgecolor=MUTED if name == "Nigeria" else BASE,
+                                  linewidth=1.0 if name == "Nigeria" else 0.5))
+        ax.set_xlim(x0, x1); ax.set_ylim(y0, y1)
+        ax.set_aspect(1.01)
+        ax.set_xticks([]); ax.set_yticks([])
+
+    def crash(ax, x, y, label, lx, ly, ha="left"):
+        ax.plot([x, lx], [y, ly], color=INK2, linewidth=0.7, zorder=5)
+        ax.scatter([x], [y], s=46, color=ACCENT2, edgecolor=SURFACE, linewidth=1.0, zorder=6)
+        ax.annotate(label, (lx, ly), xytext=(3 if ha == "left" else -3, 0),
+                    textcoords="offset points", fontsize=8, ha=ha, va="center",
+                    color=INK, zorder=7, linespacing=1.3)
+
+    def town(ax, x, y, name, dx=5, dy=0, ha="left"):
+        ax.scatter([x], [y], s=11, color=INK2, zorder=4)
+        ax.annotate(name, (x, y), xytext=(dx, dy), textcoords="offset points",
+                    fontsize=7.6, color=INK2, ha=ha, va="center", zorder=4)
+
+    base(top, 2.2, 15.2, 3.7, 14.3)
+    for x, y, n, dx, dy, ha in [
+        (7.263, 9.007, "Abuja", 6, -4, "left"),
+        (8.525, 12.048, "Kano", -6, 0, "right"), (6.950, 5.015, "Port Harcourt", -5, 9, "center"),
+        (7.562, 6.474, "Enugu", 5, 0, "left"), (5.600, 6.317, "Benin City", 5, 4, "left"),
+        (4.494, 8.440, "Ilorin", 5, 0, "left"), (7.320, 10.696, "Kaduna", 5, 0, "left"),
+        (8.869, 9.640, "Jos", 5, 0, "left"), (5.207, 12.916, "Sokoto", 5, 0, "left"),
+        (13.081, 11.855, "Maiduguri", -5, 0, "right")]:
+        town(top, x, y, n, dx, dy, ha)
+    crash(top, 8.53, 12.03, "2  Pilgrim charter, 1973\n6  EAS 4226, 2002", 9.3, 12.5)
+    crash(top, 7.26, 8.97, "9  ADC 053, 2006", 5.75, 9.55, "right")
+    crash(top, 6.95, 5.015, "8  Sosoliso 1145, 2005", 7.35, 4.15)
+    crash(top, 4.80, 6.35, "12  Air force ATR 42,\nIgbokoda, 2026", 4.6, 5.15, "right")
+    for x, y, n in [(4.0, 10.6, "BENIN"), (9.0, 13.75, "NIGER"), (13.6, 7.1, "CAMEROON"),
+                    (10.2, 8.35, "NIGERIA"), (14.75, 13.0, "CHAD")]:
+        if n == "BENIN": x, y = 2.55, 9.4
+        top.text(x, y, n, fontsize=7.5 if n != "NIGERIA" else 11, color=MUTED, ha="center",
+                 rotation=90 if n == "BENIN" else 0, zorder=3)
+    top.text(3.2, 4.0, "Gulf of Guinea", fontsize=8, color=MUTED, style="italic", ha="center")
+    top.add_patch(Rectangle((2.95, 6.28), 1.2, 0.66, fill=False, edgecolor=INK, linewidth=0.9, zorder=8))
+    top.text(2.95, 7.03, "Lagos, enlarged below", fontsize=7.6, color=INK, ha="left", zorder=8)
+    top.plot([12.9, 12.9 + 200 / 109.0], [4.1, 4.1], color=INK2, linewidth=1.4)
+    top.text(12.9 + 100 / 109.0, 4.22, "200 km", fontsize=7.4, color=INK2, ha="center")
+
+    base(lag, 2.80, 4.18, 6.27, 6.97)
+    town(lag, 3.321, 6.577, "", 0, 0, "left")
+    lag.plot([3.321, 3.40], [6.577, 6.625], color=INK2, linewidth=0.7, zorder=4)
+    lag.text(3.405, 6.63, "Lagos airport", fontsize=7.6, color=INK2, va="center", zorder=4)
+    crash(lag, 3.30, 6.81, "7  Bellview 210, Lisa, 2005", 3.50, 6.88)
+    crash(lag, 3.345, 6.70, "1  Nigeria Airways VC10, 1969", 3.50, 6.79)
+    crash(lag, 3.315, 6.67, "10  Dana 992, Iju Ishaga, 2012", 3.50, 6.70)
+    crash(lag, 3.85, 6.60, "5  ADC 086, 1996", 3.80, 6.49)
+    crash(lag, 3.29, 6.55, "4  Air force C-130,\nEjigbo, 1992", 3.20, 6.47, "right")
+    crash(lag, 3.325, 6.60, "11  Associated\nAirlines, 2013", 3.20, 6.67, "right")
+    lag.plot([3.95, 3.95 + 20 / 110.0], [6.31, 6.31], color=INK2, linewidth=1.4)
+    lag.text(3.95 + 10 / 110.0, 6.325, "20 km", fontsize=7.4, color=INK2, ha="center")
+    lag.set_title("Around Lagos", fontsize=8.5, loc="left", color=INK, pad=4)
+
+    base(jed, -1, 46, -2, 38.5)
+    crash(jed, 39.157, 21.68, "3  Nationair 2120,\nJeddah, 1991", 24, 33.5, "center")
+    jed.texts[-1].set_position((0, 9))
+    jed.text(8.2, 9.2, "Nigeria", fontsize=7.6, color=INK2, ha="center", zorder=5)
+    jed.set_title("Outside Nigeria", fontsize=8.5, loc="left", color=INK, pad=4)
+    finish(fig, "fig-10-map")
+
+
+# ---------------------------------------------------------------- wing helpers
+def _airfoil(chord, thick=0.13, camber=0.035, n=80):
+    """NACA four digit outline, leading edge at the origin, pointing left."""
+    import numpy as np
+    x = (1 - np.cos(np.linspace(0, np.pi, n))) / 2
+    yt = 5 * thick * (0.2969 * np.sqrt(x) - 0.126 * x - 0.3516 * x**2 + 0.2843 * x**3 - 0.1036 * x**4)
+    yc = np.where(x < .4, camber / .16 * (.8 * x - x**2), camber / .36 * (.2 + .8 * x - x**2))
+    xs = np.concatenate([x, x[::-1]]); ys = np.concatenate([yc + yt, (yc - yt)[::-1]])
+    return xs * chord, ys * chord
+
+
+def fig_forces():
+    """Four forces, schematic. Lengths of arrows are equal in level flight."""
+    fig, ax = plt.subplots(figsize=(6.2, 3.1))
+    from matplotlib.patches import Ellipse
+    ax.add_patch(Ellipse((0, 0), 5.6, 0.72, facecolor=DEEMPH, edgecolor=MUTED, linewidth=0.9, zorder=3))
+    ax.add_patch(Polygon([(1.9, 0.2), (2.75, 0.2), (3.05, 1.25), (2.65, 1.25)], closed=True,
+                         facecolor=DEEMPH, edgecolor=MUTED, linewidth=0.9, zorder=2))
+    ax.add_patch(Polygon([(-0.75, -0.1), (0.75, -0.1), (1.35, -0.38), (0.85, -0.38)], closed=True,
+                         facecolor=BASE, edgecolor=MUTED, linewidth=0.9, zorder=4))
+    def arrow(x0, y0, x1, y1):
+        ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=15,
+                                     color=ACCENT, linewidth=2.2, zorder=5))
+    arrow(0, 0.42, 0, 1.9); arrow(0, -0.45, 0, -1.93)
+    arrow(-2.95, 0, -4.6, 0); arrow(3.05, 0, 4.7, 0)
+    ax.text(0.2, 1.6, "Lift", fontsize=10, weight="bold"); ax.text(0.2, 1.27, "the wing holds it up", fontsize=8, color=INK2)
+    ax.text(0.2, -1.45, "Weight", fontsize=10, weight="bold"); ax.text(0.2, -1.78, "gravity pulls it down", fontsize=8, color=INK2)
+    ax.text(-4.75, 0.42, "Thrust", fontsize=10, weight="bold"); ax.text(-4.75, 0.17, "the engines push", fontsize=8, color=INK2)
+    ax.text(4.8, 0.42, "Drag", fontsize=10, weight="bold", ha="right"); ax.text(4.8, 0.17, "the air resists", fontsize=8, color=INK2, ha="right")
+    ax.set_xlim(-5, 5); ax.set_ylim(-2.1, 2.1); ax.set_aspect("equal"); ax.axis("off")
+    finish(fig, "fig-11-forces")
+
+
+def fig_stall():
+    """Wing below and beyond the critical angle, schematic airflow."""
+    import numpy as np
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9))
+    for ax, deg, title, sub in [(axes[0], 6, "Below the limit", "the air follows the top of the wing"),
+                                (axes[1], 24, "Past the limit", "the air breaks away and the wing stalls")]:
+        a = np.radians(-deg); c = 3.0
+        xs, ys = _airfoil(c)
+        R = lambda x, y: (x * np.cos(a) - y * np.sin(a), x * np.sin(a) + y * np.cos(a))
+        X, Y = R(xs - .3 * c, ys)
+        ax.fill(X, Y, facecolor=DEEMPH, edgecolor=INK2, linewidth=1.0, zorder=4)
+        le = R(-.3 * c, 0); te = R(.7 * c, 0)
+        def flow(pts):
+            pts = np.array(pts, float)
+            s = np.linspace(0, 1, len(pts)); u = np.linspace(0, 1, 160)
+            k = np.polyfit(s, pts[:, 0], min(4, len(pts) - 1)), np.polyfit(s, pts[:, 1], min(4, len(pts) - 1))
+            qx, qy = np.polyval(k[0], u), np.polyval(k[1], u)
+            ax.plot(qx, qy, color=ACCENT, linewidth=1.4, zorder=3)
+            ax.add_patch(FancyArrowPatch((qx[-6], qy[-6]), (qx[-1], qy[-1]), arrowstyle="-|>",
+                                         mutation_scale=9, color=ACCENT, linewidth=1.4, zorder=3))
+        n = np.linspace(0, 1, 7)
+        def over(h):
+            top = [R((f - .3) * c, (0.13 * np.sin(np.pi * min(1, f ** .6)) + .02) * c + h) for f in (0.12, .4, .7, 1.0)]
+            return [(-3.6, le[1] + .12 + h * .9), (-2.2, le[1] + .16 + h)] + top + [(3.7, te[1] - .28 + h * .8)]
+        if deg < 10:
+            flow(over(.12)); flow(over(.42)); 
+            flow([(-3.6, -.28), (-1.6, -.30), (.4, -.42), (2.2, -.62), (3.7, -.86)])
+        else:
+            flow([(-3.6, le[1] - .1), (-2.2, le[1] + .12), (-1.0, le[1] + .52), (.6, le[1] + .72), (2.2, le[1] + .72), (3.7, le[1] + .66)])
+            flow([(-3.6, le[1] + .3), (-2.2, le[1] + .46), (-1.0, le[1] + .84), (.6, le[1] + 1.04), (2.2, le[1] + 1.04), (3.7, le[1] + 1.0)])
+            flow([(-3.6, le[1] - .62), (-1.8, le[1] - .72), (0, -.72), (te[0], te[1] - .38), (3.7, te[1] - .62)])
+            for x, y, r in [(.55, .62, .2), (1.35, .35, .27), (2.25, .1, .3), (3.0, -.45, .26), (1.95, .85, .17), (3.05, .55, .22)]:
+                th = np.linspace(.3, 1.75 * np.pi + .3, 60); rr = r * np.linspace(1, .35, 60)
+                ax.plot(x + rr * np.cos(th), y + rr * np.sin(th), color=ACCENT2, linewidth=1.3, zorder=3)
+        ax.set_title(title, fontsize=9.5, weight="bold", loc="left", pad=14)
+        ax.text(0, 1.02, sub, transform=ax.transAxes, fontsize=8, color=INK2)
+        ax.set_xlim(-3.7, 3.8); ax.set_ylim(-1.9, 2.1); ax.set_aspect("equal"); ax.axis("off")
+    fig.subplots_adjust(wspace=0.06)
+    finish(fig, "fig-12-stall")
+
+
 if __name__ == "__main__":
     for f in (fig_toll, fig_microburst, fig_pyramid, fig_triangle, fig_sorting,
-              fig_successors):
+              fig_successors, fig_map, fig_forces, fig_stall):
         f()

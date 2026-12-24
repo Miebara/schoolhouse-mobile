@@ -45,6 +45,10 @@ have said so.
 The book closes on 23 December 2026. Some of the stories in it were
 still moving that week.
 
+# The Places in This Book
+
+![The twelve accidents told in this book, numbered in the order in which they happened. The table after Chapter 10 uses the same numbers. Crash positions are approximate and are set from the distances and place names in the accident reports. Outlines are from Natural Earth.](figures/fig-10-map.png)
+
 # Introduction. Two Pieces of Paper
 
 The first is a form filled in at Accra in July 1991. A specialist had
@@ -149,10 +153,115 @@ seldom enough.
 
 ## How the book runs
 
-Part One goes from the polo ground at Kano in 1925 to the slow failure
-of Nigeria Airways and the people it left unpaid. Part Two takes the
-great crashes in order, from Jeddah to Igbokoda. Part Three looks across
-them for what repeats, in the office of the regulator, in the accounts
-of the airlines, in rescue and in silence. Part Four goes to four other
-countries that faced the same problem and follows the attempts to build
-a new national airline. It ends in the rain at Benin City in July 2026.
+A few pages before Chapter 1 explain how an aircraft flies and who keeps
+it safe, for readers who have never been told. Part One goes from the
+polo ground at Kano in 1925 to the slow failure of Nigeria Airways and
+the people it left unpaid. Part Two takes the great crashes in order,
+from Jeddah to Igbokoda, and ends by setting them side by side. Part
+Three looks across them for what repeats, in the office of the
+regulator, in the accounts of the airlines, in rescue and in silence.
+Part Four goes to four other countries that faced the same problem and
+follows the attempts to build a new national airline. It ends in the
+rain at Benin City in July 2026.
+
+# Before Takeoff. How an Aircraft Stays Up
+
+Most people who fly have never been told why an aircraft leaves the
+ground, or who decided that it could. The accidents in this book are
+hard to judge without knowing. So these few pages take one ordinary
+flight from Lagos to Abuja, in good weather, and follow it from one
+airport to the other. The flight is an example and not a real one.
+Anything that belongs to a particular crash is explained in the chapter
+about that crash.
+
+## Before the passengers
+
+The flight begins with a book. In the cockpit is a technical log, in
+which the last crew wrote down whatever they noticed that was not right.
+An engineer reads it. Some faults have to be repaired before the
+aircraft moves. Others may wait, but only if they are on an approved
+list. When maintenance has been done, someone whom the rules allow to do
+so must approve the aircraft for return to service. In Nigeria that is
+usually a licensed engineer or an approved workshop.[^fm-cars5]
+
+The regulator stands behind that signature. The Nigerian Civil Aviation
+Authority sets the rules, and it licenses the people and the companies
+that work under them.[^ch11-act] It cannot look at every aircraft every
+morning. What it can do is make sure that the person who does look is
+qualified and that the record is true.
+
+## The wing
+
+Four forces act on an aircraft in the air. The engines push it forwards,
+which is called thrust. The air holds it back, which is called drag.
+Weight pulls it down and lift holds it up. When it is flying level at a
+steady speed, each pair is in balance.[^fm-phak5]
+
+![The four forces on an aircraft in level flight. When the speed and height are steady, lift balances weight and thrust balances drag.](figures/fig-11-forces.png)
+
+Lift comes from the wing and not from the engines. A wing is shaped and
+tilted so that it turns the air downwards as it passes, and the air
+pushes back. The air moving over the curved top also speeds up, and its
+pressure falls.[^fm-phak4] What the engines do is keep the wing moving
+through the air. The faster it moves, the more lift it can
+make.[^fm-phak5]
+
+Two things follow, and they come up again and again in this book. The
+first is that loss of speed is dangerous, and most dangerous when the
+aircraft is near the ground. The second is that an aircraft whose
+engines stop does not drop like a stone. It can glide, because by coming
+down it lets its own weight pull it along.[^fm-phak5] Height is
+therefore a kind of reserve. A pilot who has plenty of it has time to
+think.
+
+## The takeoff
+
+There are two pilots, and they do different jobs. One flies. The other
+watches the instruments and calls out the speeds as they
+come.[^fm-afh16]
+
+The most important call is the decision speed, which pilots call V1. The
+crew work it out before every flight from the weight of the aircraft,
+the length of the runway, the heat, the wind and the state of the
+surface. Below that speed, if something serious goes wrong, they stop.
+There is enough runway left to do it. Once they have passed it they go,
+even if an engine has failed, because the aircraft has been designed to
+climb away on what is left and there may no longer be room to
+stop.[^fm-afh16] The choice is made in advance so that nobody has to
+reason it out in the second when it matters.
+
+A moment later the pilot raises the nose, the wing meets the air at a
+steeper angle, and the aircraft leaves the ground.
+
+## The journey
+
+The wheels fold away. So do the flaps, the panels at the back of the
+wing that help it fly slowly but also hold it back.[^fm-afhg]
+Controllers on the ground now have the job of keeping this aircraft
+apart from all the others.[^fm-phak14]
+
+For the passenger the long middle of the flight is when sleep comes, and
+that trust is well placed. Boeing counts accidents to commercial jets
+all over the world. In the ten years to 2025 cruising took up more than
+half the time of a typical flight and accounted for 10 percent of the
+fatal accidents. Landing took up 1 percent of the time and accounted for
+35 percent of them.[^fm-boeing]
+
+## The landing
+
+Coming down is harder than it looks, because the pilot has to lose
+height and speed together and run out of both at the right place.
+Airlines teach their crews to be settled early, with the wheels down,
+the flaps set, the speed steady and the engines at a constant setting,
+all the way to the edge of the runway. Jet engines are slow to answer
+when power is called for, so an aircraft that is badly placed near the
+ground is hard to rescue.[^fm-afh16]
+
+If the approach is not right, the crew climb away and try again. This is
+called a go around.[^fm-afhg] It costs fuel and time and it may alarm
+the passengers. It is also exactly what a careful pilot is supposed to
+do.
+
+At Abuja the passengers collect their bags. The pilots write down
+anything that was not right, an engineer reads it, and the aircraft is
+made ready to do it all again.

@@ -165,8 +165,14 @@ def add_table(rows):
             add_runs(cell.paragraphs[0], txt)
             for run in cell.paragraphs[0].runs:
                 run.font.size = Pt(9)
-                if i == 0:
-                    run.bold = True
+                run.bold = i == 0 or j == 0
+            cell.paragraphs[0].paragraph_format.space_after = Pt(2)
+            cell.paragraphs[0].paragraph_format.line_spacing = 1.0
+            if ncols == 4: cell.width = Inches((1.35, 1.7, 1.75, 1.5)[j])
+        trpr = t.rows[i]._tr.get_or_add_trPr()
+        trpr.append(OxmlElement("w:cantSplit"))
+        if i == 0: trpr.append(OxmlElement("w:tblHeader"))
+    if ncols == 4: t.autofit = False
     doc.add_paragraph()
 
 

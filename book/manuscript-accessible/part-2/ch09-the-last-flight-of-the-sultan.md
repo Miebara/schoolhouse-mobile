@@ -22,13 +22,38 @@ like 35 kts to me," he said. He added that he was going to wait for the
 weather to improve, and he waited.[^ch09-report]
 
 Inside the ADC cockpit the captain told his first officer that they
-should be ready for windshear.[^ch09-report] The word means a wind that
-changes speed or direction over a very short distance. An aircraft that
-has just left the ground is slow and low, and a headwind that turns
-suddenly into a tailwind takes away speed and lift together, at the one
-moment when there is no height to trade for either.[^ch09-shear] The
-captain had named the danger. Then the crew asked for clearance to take
+should be ready for windshear. Then the crew asked for clearance to take
 off, and the tower gave it.[^ch09-report]
+
+## What the captain had named
+
+Windshear is a wind that changes speed or direction over a very short
+distance. The most violent kind comes from under a storm, where a column
+of air falls to the ground and spreads out in every direction. An
+aircraft that takes off into it meets the wind from ahead first. The
+speed rises and all seems well. Then it is in the falling air, and then
+the same wind is behind it. Speed drops away and lift goes with it, at
+the one moment when there is no height to trade for
+either.[^ch09-shear][^ch09-phak12]
+
+![A general diagram of the windshear trap. Speed rises first, then collapses. The official report on flight 053 records a headwind that shifted to a tailwind just after liftoff.](figures/fig-05-microburst.png)
+
+A pilot who is sinking wants to raise the nose, and up to a point that
+works. The wing meets the air at a steeper angle and makes more lift.
+But every wing has a limit. On most aircraft it comes when the angle
+between the wing and the oncoming air is somewhere from 16 to 20
+degrees. Past it the air can no longer follow the top of the wing. It
+breaks away, and the lift falls sharply. This is a stall. It can happen
+at any speed, and with both engines running perfectly. The cure is to
+lower the nose, which is the last thing a frightened person wants to do
+with the ground so close.[^fm-phak5]
+
+![A wing below its limit and a wing past it. The limit depends on the angle at which the wing meets the air and not on the engines.](figures/fig-12-stall.png)
+
+So the crew of a jet in windshear have a narrow path to fly. The nose
+must be high enough to climb and not so high that the wing gives up.
+Nobody works that out for the first time in the few seconds available.
+It has to have been practised.
 
 ## Seventy six seconds
 
@@ -67,8 +92,6 @@ that a plane had come down there.[^ch09-report]
 Ten firefighters set out. Their vehicle stuck on the way, and they went
 on with extinguishers carried by hand. They used twenty of them. By
 11.53 they had put out some of the fire.[^ch09-report]
-
-![A general diagram of the windshear trap. Speed rises first, then collapses. The official report on flight 053 records a headwind that shifted to a tailwind just after liftoff.](figures/fig-05-microburst.png)
 
 ## The tail
 
