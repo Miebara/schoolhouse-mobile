@@ -6,7 +6,7 @@ import numpy as np
 from shapely.geometry import Polygon, LineString, Point, box
 from shapely import contains_xy
 UP = .34; TIP = 5.5
-GROUND = "cmyk(82%, 36%, 62%, 59%)"; DEEP = "cmyk(84%, 45%, 66%, 74%)"; BONE = "cmyk(5%, 5%, 12%, 0%)"; ORANGE = "cmyk(0%, 72%, 96%, 0%)"
+GROUND = "cmyk(82%, 36%, 62%, 59%)"; DEEP = "cmyk(84%, 45%, 66%, 74%)"; BONE = "cmyk(5%, 5%, 12%, 0%)"
 rnd = random.Random(11); rg = np.random.default_rng(11)
 _t = rg.uniform(-1, 1, (64, 64))
 def noise(x, y=0.):
@@ -177,25 +177,26 @@ def outline(piece):
         s = 4.75 + (TIP - 4.75) * np.sin(np.linspace(0, math.pi / 2, 50)); a, b = limits(s); pen(np.r_[np.c_[at(s, a)], np.c_[at(s, b)][::-1]], .014, BONE, piece)
         for q in (3.9, 4.18, 4.44, 4.70):                                             # static wicks
             x, y = map(float, at(q, 1.0)); pen([(x, y), (x + .012, y + .085)], .0075, BONE, piece)
-def orange(piece):
+def edge(piece):
+    """The torn edge, a thin bright line of bare metal."""
     y0, y1 = (float(at(3.42, 0.0)[1]), float(at(3.05, 1.0)[1])); P = np.array([p for p in ZIG if y0 - .01 <= p[1] <= y1 + .02])
     L = np.r_[0, np.cumsum(np.hypot(*np.diff(P, axis=0).T))]; q = np.arange(0, L[-1], .008)
-    P = np.c_[np.interp(q, L, P[:, 0]), np.interp(q, L, P[:, 1])]; brush(P, .027 * (1 + .55 * noise(q * 7, 50 + piece * 5)) * np.clip(np.minimum(q, L[-1] - q) / .06 + .3, 0, 1), ORANGE, piece)
+    P = np.c_[np.interp(q, L, P[:, 0]), np.interp(q, L, P[:, 1])]; brush(P, .012 * (1 + .55 * noise(q * 7, 50 + piece * 5)) * np.clip(np.minimum(q, L[-1] - q) / .06 + .3, 0, 1), BONE, piece)
 def debris():
     R = random.Random(3)
     for x, y, r in ((3.86, 5.12, .040), (3.60, 5.42, .020), (3.42, 6.36, .046), (3.30, 6.72, .024), (3.97, 4.92, .018), (3.56, 6.62, .015)):
         n = R.choice((4, 5)); a0 = R.uniform(0, 6); P = np.array([(x + r * R.uniform(.55, 1.25) * math.cos(a0 + 6.28 * i / n), y + r * .7 * R.uniform(.5, 1.2) * math.sin(a0 + 6.28 * i / n)) for i in range(n)])
         shape(P, BONE)
         if r > .028: pen([P[0], P[2]], .007, GROUND)
-def art(FX, B, SPINE):
+def art(FX, B, SPINE, down=0.):
     layers.clear()
     for piece in (0, 1):
-        rails(piece); torn_inside(piece); hatch(piece); details(piece); outline(piece); petals(piece); orange(piece)
+        rails(piece); torn_inside(piece); hatch(piece); details(piece); outline(piece); petals(piece); edge(piece)
     debris(); out = []; n = 0
     for col, ps in layers:
         c = []
         for P in ps:
-            n += 1; P = [(x + FX, y + B) for x, y in P]
+            n += 1; P = [(x + FX, y + B + down) for x, y in P]
             c.append(f"curve.move(({P[0][0]:.4f}in,{P[0][1]:.4f}in))," + ",".join(f"curve.line(({x:.4f}in,{y:.4f}in))" for x, y in P[1:]) + ',curve.close(mode:"straight")')
         for i in range(0, len(c), 60): out.append(f"#place(top + left, curve(fill: {col}, fill-rule: \"non-zero\", " + ",".join(c[i:i + 60]) + "))")
     print("strokes", n); return out
