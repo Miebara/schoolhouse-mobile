@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Typeset the interior of Broken Wings (6 x 9 in, one ink) from manuscript-accessible."""
+from isbn import ISBN
 import glob, os, re, sys
 import typst
 HERE = os.path.dirname(os.path.abspath(__file__)); BOOK = os.path.dirname(HERE); MS = BOOK + "/manuscript-accessible"
@@ -206,6 +207,8 @@ All rights reserved. No part of this book may be reproduced, stored or transmitt
 
 First edition
 
+ISBN @ISBN@
+
 The charts and diagrams were drawn for this book. Map outlines are from Natural Earth, which is in the public domain.
 
 This book reports on accidents, inquiries and court cases from published sources, which are listed at the back. An allegation or a charge is not a finding of guilt.
@@ -238,7 +241,7 @@ Set in Source Serif, Libre Caslon Display and Barlow Condensed.]
 @PAD@
 #[#metadata(none)<last>]
 '''
-typ = TPL.replace("@AUTHOR@", AUTHOR).replace("@YEAR@", YEAR).replace("@BODY@", body)
+typ = TPL.replace("@AUTHOR@", AUTHOR).replace("@YEAR@", YEAR).replace("@ISBN@", ISBN).replace("@BODY@", body)
 typ = typ.replace("#mainmatter()", '#turn("odd")\n#set page(numbering: "1")\n#counter(page).update(1)\n#[#metadata(none)<main>]')
 import pikepdf
 def compile_(pad):

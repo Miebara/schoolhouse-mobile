@@ -4,6 +4,7 @@ Change SPINE when the printer gives the thickness for its paper, then run again.
 A jet with a wing torn off falls towards a black ground. The aircraft is a general rear engine
 type drawn for this book and copies no airline or model."""
 import json, os, sys
+from isbn import barcode
 import typst
 HERE = os.path.dirname(os.path.abspath(__file__)); AUTHOR = "Miebara Rommel"
 B, W, H = .125, 6.0, 9.0; PAGES = 224
@@ -58,7 +59,7 @@ TPL = f'''
   This book tells the story of that flight and of others Nigeria has lost, from the fog at Lagos in 1969 to a swamp at Igbokoda in October 2026. It also follows the fall of Nigeria Airways, closed in 2003 with its workers unpaid, and the fate of the report on the air force Hercules that crashed at Ejigbo in 1992, which has never been published.
 ])
 #bk(.6, 8.36, text(size: 10.5pt, weight: 500, tracking: .1em, fill: {ORANGE}, top-edge: "cap-height")[HISTORY  /  AVIATION  /  NIGERIA])
-#bk({W - .6 - 2.0}, {H - .5 - 1.2}, rect(width: 2in, height: 1.2in, fill: cmyk(0%, 0%, 0%, 0%)))
+{barcode(B + W - .6 - 2.0, B + H - .5 - 1.2, 2.0, 1.2)}
 '''
 open(HERE + "/cover.typ", "w", encoding="utf-8").write(TPL)
 typst.compile(HERE + "/cover.typ", output=HERE + "/cover-raw.pdf", font_paths=[HERE + "/fonts"], ignore_system_fonts=True)

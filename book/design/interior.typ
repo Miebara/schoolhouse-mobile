@@ -102,6 +102,8 @@ All rights reserved. No part of this book may be reproduced, stored or transmitt
 
 First edition
 
+ISBN 978-0-00-000000-2
+
 The charts and diagrams were drawn for this book. Map outlines are from Natural Earth, which is in the public domain.
 
 This book reports on accidents, inquiries and court cases from published sources, which are listed at the back. An allegation or a charge is not a finding of guilt.
