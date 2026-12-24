@@ -48,6 +48,15 @@ denial is in the text, and where a court has not ruled I have said so.
 For every person accused of something here I looked for a published
 reply, and where I found none the text usually says that too.
 
+While I was putting the finishing touches to this book, in October 2026,
+there was another accident. On Monday 5 October an ATR 42 of the
+Nigerian Air Force, on its way from Benin City to Lagos, crashed into a
+swamp near the naval base at Igbokoda, on the coast of Ondo State. All
+25 people on board died.[^ch10-reuters][^ch10-board][^ch11-names] I
+postponed the publication of the book so that it could be brought up to
+date and they could be included. Chapter 11 tells what is known of the
+crash and gives their names.
+
 The book closes on 23 December 2026. Some of the stories in it had not
 ended by that date. One of the two trials of Hadi Sirika was adjourned
 to 4 February 2027, and some former workers of Nigeria Airways had still
@@ -121,10 +130,9 @@ Lagos on 3 June 2012, 21 months later, but no scheduled passenger
 airliner is known to have had a fatal accident in the country
 since.[^ch09-journey][^ch10-digest]
 
-None of this covers the armed forces. On 5 October 2026, while this book
-was still unfinished, 25 people died when an air force ATR 42 transport
-crashed at Igbokoda in Ondo State. I have found no full report on any
-Nigerian military crash that the public can read.[^ch10-reuters]
+None of this covers the armed forces. The ATR 42 that crashed at Igbokoda
+in October 2026 belonged to the air force, and I have found no full
+report on any Nigerian military crash that the public can read.[^ch10-reuters]
 
 ## The toll
 
