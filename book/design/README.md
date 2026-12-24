@@ -4,6 +4,7 @@
 - `build_cover.py [spine in inches]` draws the cover wrap. The spine defaults to 224 pages of cream book paper at 0.0025 in a page.
 - `build_cover_green.py` draws the earlier green cover, which is kept but not used.
 - `jet_model.py` models and lights the falling jet in Blender (`pip install bpy scikit-image scipy`) and writes `figures/jet.json`, which `build_cover.py` places. Set `JET_RES=2800`. Run it only to change the drawing.
+- The second design, one broken wing: `JET_SCENE=wing JET_RES=2400 python3 design/jet_model.py` writes `figures/wing.json`, and `COVER_ART=wing python3 design/build_cover.py` draws the whole wrap with it as `cover-wing-raw.pdf`.
 - `isbn.py` holds the ISBN for the copyright page and the barcode. **It is a placeholder of zeros.** Put the real number there and rebuild before printing.
 - `finish.py` writes the three files in `../print`. It reads the spine from the same argument, for example `python3 design/finish.py 0.45`.
 

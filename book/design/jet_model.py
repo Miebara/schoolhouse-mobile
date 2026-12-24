@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Models and lights the falling jet on the cover. Needs Blender as a module (pip install bpy scikit-image scipy).
 Writes figures/jet.json, the vector artwork that build_cover.py places. Run only to change the drawing.
+With JET_SCENE=wing it draws one broken wing by itself, and writes figures/wing.json.
 The aircraft is a general rear engine type, drawn for this book. It copies no airline or model."""
 import bpy, bmesh, math, os, sys, json, random
 import numpy as np
 from mathutils import Vector, Matrix
 HERE = os.path.dirname(os.path.abspath(__file__)); TMP = os.environ.get("JET_TMP", "/tmp")
-RES = int(os.environ.get("JET_RES", "1100"))
+RES = int(os.environ.get("JET_RES", "1100")); SOLO = os.environ.get("JET_SCENE") == "wing"; NAME = "wing" if SOLO else "jet"
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 def mat(name, col, emit=False, rough=.5):
@@ -78,12 +79,17 @@ for s in (1, -1):
     loft("spin", [[(EX + .16 + .26 * t, s * EY + .075 * math.sqrt(t) * math.cos(a), EZ + .075 * math.sqrt(t) * math.sin(a)) for a in ang] for t in np.linspace(.01, 1, 10)])
     loft("pylon", [[(EX + .22 + u * 1.5, s * y, EZ + v * 1.5) for u, v in foil(t=.085)] for y in (.25, .66)])
 # ---- the break in the left wing
+if SOLO:                                                      # keep the wing, and give it the rails that carry its flaps
+    for o in list(sc.collection.objects):
+        if o is not wl: bpy.data.objects.remove(o)
+    RAILS = [loft("rail", [[(WING.le(y) + WING.ch(y) * (.52 + .68 * t), y + .066 * math.sin(math.pi * t) ** .42 * math.cos(a), WING.zz(y) - .10 + .08 * math.sin(math.pi * t) ** .42 * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 28, endpoint=False)] for t in np.linspace(.004, .996, 40)]) for y in (.98, 1.72, 2.42)]
 rnd = random.Random(5)
 def ragged(p, q, r, d): 
     if d == 0: return [p]
     m = ((p[0] + q[0]) / 2 + rnd.uniform(-r, r), (p[1] + q[1]) / 2 + rnd.uniform(-r, r) * .5)
     return ragged(p, m, r * .55, d - 1) + ragged(m, q, r * .55, d - 1)
 CUT = [(2.0, 1.95), (5.02, 2.12), (5.45, 1.93), (5.8, 2.16), (6.12, 1.98), (9.0, 2.1)]          # x, y
+if SOLO: CUT = [(2.0, 2.78), (5.28, 2.98), (5.62, 2.72), (5.86, 3.02), (6.1, 2.80), (6.3, 2.96), (9.0, 2.88)]
 pts = [q for a, b in zip(CUT, CUT[1:]) for q in ragged(a, b, .075, 4)] + [CUT[-1]]
 def cutter(outward):
     far = 9 if outward else -9
@@ -99,34 +105,42 @@ c1, c2 = cutter(True), cutter(False); cut(wl, c1); cut(lost, c2)
 for c in (c1, c2): bpy.data.objects.remove(c)
 P = Vector((5.6, 3.2, 0))
 LOST = Matrix.Translation(P + Vector((.10, .78, .10))) @ Matrix.Rotation(math.radians(24), 4, "Z") @ Matrix.Rotation(math.radians(-24), 4, "X") @ Matrix.Rotation(math.radians(10), 4, "Y") @ Matrix.Translation(-P)
+if SOLO:
+    P = Vector((5.9, 3.5, 0)); LOST = Matrix.Translation(P + Vector((.10, .52, .12))) @ Matrix.Rotation(math.radians(-15), 4, "Z") @ Matrix.Rotation(math.radians(-14), 4, "X") @ Matrix.Rotation(math.radians(8), 4, "Y") @ Matrix.Translation(-P)
+    # the ends of the spars, left standing out of the tear
+    for x, a, b, t in ((5.60, 2.55, 3.17, 24), (5.98, 2.55, 3.07, 17)):
+        o = loft("spar", [[(x + dx + math.tan(math.radians(t)) * (y - a), y + jag * dx * 1.6 + jag * dz * .8, WING.zz(y) + dz) for dx, dz in ((-.026, -.03), (.026, -.03), (.026, .03), (-.026, .03))] for y, jag in ((a, 0), (b, .6))])
+        for q in o.data.polygons: q.use_smooth = False
+        o.data.materials[0] = TEAR
 lost.matrix_world = LOST
 # ---- camera and light: seen from above, a little to one side, falling away nose down
 def look(cam, at, roll):
     d = (at - cam.location).normalized(); q = d.to_track_quat("-Z", "Y"); cam.matrix_world = Matrix.Translation(cam.location) @ q.to_matrix().to_4x4() @ Matrix.Rotation(roll, 4, "Z")
 cd = bpy.data.cameras.new("c"); cam = bpy.data.objects.new("c", cd); sc.collection.objects.link(cam); sc.camera = cam
-V = [float(v) for v in os.environ.get("JET_VIEW", "8.5,-5.0,15.5,61").split(",")]
-cam.location = Vector(V[:3]); cd.lens = 40; cd.sensor_width = 36
-look(cam, Vector((5.4, .25, .3)), 0); bpy.context.view_layer.update()
+AIM = Vector((5.4, 2.55, 0)) if SOLO else Vector((5.4, .25, .3))
+V = [float(v) for v in os.environ.get("JET_VIEW", "4.6,7.5,13.5,-170" if SOLO else "8.5,-5.0,15.5,61").split(",")]
+cam.location = Vector(V[:3]); cd.lens = 92 if SOLO else 40; cd.sensor_width = 36
+look(cam, AIM, 0); bpy.context.view_layer.update()
 # turn the picture so that the nose points down and to the right
 from bpy_extras.object_utils import world_to_camera_view as w2c
 sc.render.resolution_x = sc.render.resolution_y = RES
 a, b = w2c(sc, cam, Vector((0, 0, -.1))), w2c(sc, cam, Vector((9, 0, .2)))
 cur = math.atan2(a.y - b.y, a.x - b.x)
-look(cam, Vector((5.4, .25, .3)), cur - math.radians(-V[3])); bpy.context.view_layer.update()
+look(cam, AIM, cur - math.radians(-V[3])); bpy.context.view_layer.update()
 def sun(name, d, e, ang):
     l = bpy.data.lights.new(name, "SUN"); l.energy = e; l.angle = math.radians(ang); o = bpy.data.objects.new(name, l); sc.collection.objects.link(o)
     o.matrix_world = cam.matrix_world.to_3x3().to_4x4() @ Vector(d).to_track_quat("Z", "Y").to_matrix().to_4x4()   # given in the picture: right, up, towards us
-sun("key", (.80, .62, .34), 3.4, 3)
-sun("rim", (-.9, .2, -.15), 1.2, 3)
+sun("key", (-.70, .62, .25) if SOLO else (.80, .62, .34), 3.4, 3)
+sun("rim", (.9, -.1, .05) if SOLO else (-.9, .2, -.15), 1.2, 3)
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; w.node_tree.nodes["Background"].inputs[0].default_value = (.03, .03, .03, 1)
 sc.render.engine = "CYCLES"; sc.cycles.samples = 24; sc.cycles.use_denoising = True; sc.render.film_transparent = True
 sc.view_settings.view_transform = "Raw"; sc.render.image_settings.file_format = "OPEN_EXR"; sc.render.image_settings.color_depth = "32"
-sc.render.filepath = TMP + "/jet.exr"; REUSE = os.environ.get("JET_REUSE") and os.path.exists(TMP + "/jet.npy")     # trace again without a new render
-if REUSE: A = np.load(TMP + "/jet.npy"); RES = A.shape[0]
+sc.render.filepath = TMP + "/jet.exr"; REUSE = os.environ.get("JET_REUSE") and os.path.exists(TMP + f"/{NAME}.npy")     # trace again without a new render
+if REUSE: A = np.load(TMP + f"/{NAME}.npy"); RES = A.shape[0]
 else:
     bpy.ops.render.render(write_still=True)
     im = bpy.data.images.load(TMP + "/jet.exr"); A = np.array(im.pixels[:], dtype=np.float32).reshape(RES, RES, 4)[::-1]
-    np.save(TMP + "/jet.npy", A)
+    np.save(TMP + f"/{NAME}.npy", A)
 # ---- fine lines, worked out on the surface and kept where the camera can see them
 dg = bpy.context.evaluated_depsgraph_get()
 def visible(p):
@@ -162,28 +176,29 @@ for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
         x, y = x0 + (x1 - x0) * k / 4, y0 + (y1 - y0) * k / 4; f = (x - WING.le(y)) / WING.ch(y)
         if .004 < f < .996: edge.append(WING.pt(1, y, f, up(WING, y, f) + .01))
 tear = project([p - Vector((0, .012, 0)) for p in edge]) + project([p + Vector((0, .012, 0)) for p in edge], LOST)
-for s in (1, -1):
-    for a, b in [((.12, .68), (1.6, .68)), ((1.6, .68), (1.6, 1)), ((.12, .68), (.12, 1))]: lines += project(on(TAIL, s, a, b))
-def ringline(x, k=1.006): return [Vector((x, k * rad(x) * math.cos(t), float(zc(x)) + 1.04 * k * rad(x) * math.sin(t))) for t in np.linspace(0, 2 * math.pi, 140)]
-for x in (1.62, 6.6): lines += project(ringline(x))
-for s in (1, -1):
-    for x in (.30, 1.45): lines += project([Vector((EX + x, s * EY + (float(nac(x)) + .004) * math.cos(t), EZ + (float(nac(x)) + .004) * math.sin(t))) for t in np.linspace(0, 2 * math.pi, 120)])
-# cabin windows, cockpit glass and the front door, as small shapes on the skin
-def skin(x, t, k=1.004): return Vector((x, k * rad(x) * math.cos(t), float(zc(x)) + 1.04 * k * rad(x) * math.sin(t)))
 shapes = []
-def patch(corners, k=5):
-    ps = []
-    for (x0, t0), (x1, t1) in zip(corners, corners[1:] + corners[:1]):
-        for i in range(k): ps.append(skin(x0 + (x1 - x0) * i / k, t0 + (t1 - t0) * i / k))
-    n_ = (ps[len(ps) // 3] - ps[0]).cross(ps[2 * len(ps) // 3] - ps[0]).normalized(); d_ = (cam.location - ps[0]).normalized()
-    if abs(n_.dot(d_)) > .30 and sum(visible(p) for p in ps) > len(ps) * .8: shapes.append([(v.x, 1 - v.y) for v in (w2c(sc, cam, p) for p in ps)])
-for s in (1, -1):
-    T = lambda t: t if s == 1 else math.pi - t
-    for i in range(33):
-        x = 2.02 + .145 * i
-        c = [(x + .036 * math.cos(q) * (abs(math.cos(q)) ** -.3 if abs(math.cos(q)) > .01 else 1), T(.36 + .085 * math.sin(q))) for q in np.linspace(0, 2 * math.pi, 14, endpoint=False)]
-        patch(c, 1)
-    patch([(.60, T(1.50)), (.46, T(1.18)), (.70, T(1.10)), (.80, T(1.50))]); patch([(.455, T(1.12)), (.50, T(.72)), (.78, T(.74)), (.70, T(1.04))]); patch([(.53, T(.67)), (.70, T(.42)), (.90, T(.50)), (.80, T(.69))])
+if not SOLO:
+    for s in (1, -1):
+        for a, b in [((.12, .68), (1.6, .68)), ((1.6, .68), (1.6, 1)), ((.12, .68), (.12, 1))]: lines += project(on(TAIL, s, a, b))
+    def ringline(x, k=1.006): return [Vector((x, k * rad(x) * math.cos(t), float(zc(x)) + 1.04 * k * rad(x) * math.sin(t))) for t in np.linspace(0, 2 * math.pi, 140)]
+    for x in (1.62, 6.6): lines += project(ringline(x))
+    for s in (1, -1):
+        for x in (.30, 1.45): lines += project([Vector((EX + x, s * EY + (float(nac(x)) + .004) * math.cos(t), EZ + (float(nac(x)) + .004) * math.sin(t))) for t in np.linspace(0, 2 * math.pi, 120)])
+    # cabin windows, cockpit glass and the front door, as small shapes on the skin
+    def skin(x, t, k=1.004): return Vector((x, k * rad(x) * math.cos(t), float(zc(x)) + 1.04 * k * rad(x) * math.sin(t)))
+    def patch(corners, k=5):
+        ps = []
+        for (x0, t0), (x1, t1) in zip(corners, corners[1:] + corners[:1]):
+            for i in range(k): ps.append(skin(x0 + (x1 - x0) * i / k, t0 + (t1 - t0) * i / k))
+        n_ = (ps[len(ps) // 3] - ps[0]).cross(ps[2 * len(ps) // 3] - ps[0]).normalized(); d_ = (cam.location - ps[0]).normalized()
+        if abs(n_.dot(d_)) > .30 and sum(visible(p) for p in ps) > len(ps) * .8: shapes.append([(v.x, 1 - v.y) for v in (w2c(sc, cam, p) for p in ps)])
+    for s in (1, -1):
+        T = lambda t: t if s == 1 else math.pi - t
+        for i in range(33):
+            x = 2.02 + .145 * i
+            c = [(x + .036 * math.cos(q) * (abs(math.cos(q)) ** -.3 if abs(math.cos(q)) > .01 else 1), T(.36 + .085 * math.sin(q))) for q in np.linspace(0, 2 * math.pi, 14, endpoint=False)]
+            patch(c, 1)
+        patch([(.60, T(1.50)), (.46, T(1.18)), (.70, T(1.10)), (.80, T(1.50))]); patch([(.455, T(1.12)), (.50, T(.72)), (.78, T(.74)), (.70, T(1.04))]); patch([(.53, T(.67)), (.70, T(.42)), (.90, T(.50)), (.80, T(.69))])
 # ---- from light to flat tones, traced as outlines
 from scipy.ndimage import gaussian_filter, distance_transform_edt
 from skimage.measure import find_contours, approximate_polygon
@@ -201,8 +216,8 @@ torn_ = trace(np.where(blue, 1., 0), .5, .8 * k)
 ok = (al > .98) & ~blue; idx = distance_transform_edt(~ok, return_distances=False, return_indices=True)
 lum = np.clip(A[..., 0], 0, 1)[tuple(idx)]
 def keep(g, m): return unary_union([Polygon(p.exterior, [h for h in p.interiors if Polygon(h).area > m]) for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon" and p.area > m])
-tones = [keep(trace(lum, q, sm * k).intersection(sil), m * k * k) for q, sm, m in ((.052, 11, 2500), (.10, 5, 900), (.30, 2.6, 260), (.60, 2.6, 260))]
+tones = [keep(trace(lum, q, sm * k).intersection(sil), m * k * k) for q, sm, m in ((.064 if SOLO else .052, 11, 2500), (.10, 5, 900), (.30, 2.6, 260), (.60, 2.6, 260))]
 def enc(g): return [[[(round((x - 1.5) / RES, 6), round((y - 1.5) / RES, 6)) for x, y in r.coords] for r in [p.exterior, *p.interiors]] for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon"]
 rd = lambda ls: [[(round(x, 6), round(y, 6)) for x, y in l] for l in ls]
-json.dump({"silhouette": enc(sil), "tones": [enc(t) for t in tones], "torn": enc(torn_), "tear": rd(tear), "lines": rd(lines), "shapes": rd(shapes)}, open(HERE + "/figures/jet.json" if RES > 2000 else TMP + "/jet.json", "w"))
+json.dump({"silhouette": enc(sil), "tones": [enc(t) for t in tones], "torn": enc(torn_), "tear": rd(tear), "lines": rd(lines), "shapes": rd(shapes)}, open(HERE + f"/figures/{NAME}.json" if RES > 2000 else TMP + f"/{NAME}.json", "w"))
 print("bounds", [round(v / RES, 3) for v in sil.bounds], "shapes", len(shapes))

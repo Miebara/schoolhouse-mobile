@@ -15,8 +15,9 @@ ORANGE = "cmyk(0%, 72%, 96%, 0%)"; BLACK = "cmyk(60%, 45%, 45%, 95%)"; BONE = "c
 INK = "cmyk(0%, 72%, 96%, 100%)"                            # black type on orange, with the orange kept under it
 GROUND = 5.32                                              # top of the black ground, trim inches
 # ---- the aircraft, modelled and lit in jet_model.py and kept as flat vector tones
-J = json.load(open(HERE + "/figures/jet.json"))
-FR, JX, JY = 7.9, -.78, -.98                              # frame size and its corner, in trim inches
+ART = os.environ.get("COVER_ART", "jet")                   # "wing" draws the second design, one broken wing
+J = json.load(open(os.environ.get("ART_FILE", HERE + f"/figures/{ART}.json")))
+FR, JX, JY = (8.1, -1.28, -1.02) if ART == "wing" else (7.9, -.78, -.98)                              # frame size and its corner, in trim inches
 TONES = ["cmyk(45%, 55%, 60%, 80%)", "cmyk(28%, 70%, 80%, 62%)", "cmyk(12%, 78%, 98%, 26%)", BONE]
 X, Y = lambda x: x * FR + JX + FX, lambda y: y * FR + JY + B
 out = []
@@ -30,7 +31,7 @@ for t, c in zip(J["tones"], TONES): area(t, c)
 stroke(J["lines"], f'(paint: {ORANGE}, thickness: .5pt, cap: "round", join: "round")')
 area([[p] for p in J["shapes"]], BLACK)
 area(J["torn"], BONE)
-stroke(J["tear"], f'(paint: {BONE}, thickness: 2.4pt, cap: "round", join: "round")')
+stroke(J["tear"], f'(paint: {BONE}, thickness: {3.6 if ART == "wing" else 2.4}pt, cap: "round", join: "round")')
 TPL = f'''
 #set document(title: "Broken Wings. Cover", author: "{AUTHOR}")
 #set page(width: {TW}in, height: {TH}in, margin: 0pt, fill: {ORANGE})
@@ -61,6 +62,7 @@ TPL = f'''
 #bk(.6, 8.36, text(size: 10.5pt, weight: 500, tracking: .1em, fill: {ORANGE}, top-edge: "cap-height")[HISTORY  /  AVIATION  /  NIGERIA])
 {barcode(B + W - .6 - 2.0, B + H - .5 - 1.2, 2.0, 1.2)}
 '''
-open(HERE + "/cover.typ", "w", encoding="utf-8").write(TPL)
-typst.compile(HERE + "/cover.typ", output=HERE + "/cover-raw.pdf", font_paths=[HERE + "/fonts"], ignore_system_fonts=True)
+OUTN = HERE + ("/cover" if ART == "jet" else f"/cover-{ART}")
+open(OUTN + ".typ", "w", encoding="utf-8").write(TPL)
+typst.compile(OUTN + ".typ", output=OUTN + "-raw.pdf", font_paths=[HERE + "/fonts"], ignore_system_fonts=True)
 print(f"cover {TW:.3f} x {TH:.3f} in, spine {SPINE} in")
