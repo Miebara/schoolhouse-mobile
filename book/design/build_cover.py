@@ -17,8 +17,9 @@ GROUND = "cmyk(82%, 36%, 62%, 59%)"; LINE = "cmyk(77%, 33%, 58%, 50%)"
 BONE = "cmyk(5%, 5%, 12%, 0%)"; SHADE = "cmyk(14%, 12%, 22%, 3%)"; ORANGE = "cmyk(0%, 72%, 96%, 0%)"
 
 # ---- the wing, in front cover inches, root at the spine
-LE = lambda x: 3.62 + 0.52 * x                                    # leading edge
-def TE(x): return 6.38 + 0.045 * x if x < 1.75 else 6.459 + 0.20 * (x - 1.75)   # trailing edge
+UP = .34                                 # the wing is lifted clear of the subtitle
+LE = lambda x: 3.62 - UP + 0.52 * x                                    # leading edge
+def TE(x): return 6.38 - UP + 0.045 * x if x < 1.75 else 6.459 - UP + 0.20 * (x - 1.75)   # trailing edge
 R, T = -0.0, 5.32
 chord = lambda x, f: LE(x) + f * (TE(x) - LE(x))
 def strip(x0, x1, f0, f1, n=24):
@@ -45,11 +46,12 @@ def torn(p, q, rough, depth, rnd):                               # midpoint disp
     return torn(p, m, rough * .56, depth - 1, rnd) + torn(m, q, rough * .56, depth - 1, rnd)
 rnd = random.Random(SEED)
 stops = [(3.42, 5.0), (3.47, 5.47), (3.24, 5.86), (3.36, 6.10), (3.06, 6.44), (3.10, 6.72), (3.0, 7.4)]
-zig = [(3.42, 3.0)] + [q for a, b in zip(stops, stops[1:]) for q in torn(a, b, .062, 4, rnd)] + [(2.95, 7.6)]
+stops = [(x, y - UP) for x, y in stops]
+zig = [(3.42, 3.0 - UP)] + [q for a, b in zip(stops, stops[1:]) for q in torn(a, b, .062, 4, rnd)] + [(2.95, 7.6 - UP)]
 inner = Polygon([(-1, 2)] + [(3.42, 2)] + zig + [(2.95, 8), (-1, 8)])
 outer = Polygon([(8, 2), (3.42, 2)] + zig + [(2.95, 8), (8, 8)])
-ANG, DX, DY = 11, .24, .30
-move = lambda g: affinity.translate(affinity.rotate(g, ANG, origin=(3.2, 6.1)), DX, DY)
+ANG, DX, DY = 12, .37, .33
+move = lambda g: affinity.translate(affinity.rotate(g, ANG, origin=(3.2, 6.1 - UP)), DX, DY)
 def halves(g): return [x for x in (g.intersection(inner), move(g.intersection(outer))) if not x.is_empty]
 
 out = []
@@ -66,17 +68,17 @@ def line(g, stroke, ox=0, mirror=False):
         if l.geom_type != "LineString": continue
         c = [((-x if mirror else x) + ox, y + B) for x, y in l.coords]
         out.append(f"#place(top + left, curve(stroke: {stroke}, curve.move(({c[0][0]:.4f}in, {c[0][1]:.4f}in)), " + ", ".join(f"curve.line(({x:.4f}in, {y:.4f}in))" for x, y in c[1:]) + "))")
-# back cover: the other wing, whole, as a drawing in the ground colour
-BX = B + W
-st = f".7pt + {LINE}"
-for g in [wing] + slats + flaps + ailer + spoil: poly(g, "none", BX, st, mirror=True)
-for l in lines + ribs: line(l, f".5pt + {LINE}", BX, mirror=True)
-# spine: the root of the wing, carried across
-def spinebox(f0, f1, fill, stroke="none", e=.012):
-    y0, y1 = chord(0, f0), chord(0, f1)
-    poly(Polygon([(-SPINE - (0 if fill == BONE else -e), y0), (0.01 if fill == BONE else 0, y0), (0.01 if fill == BONE else 0, y1), (-SPINE - (0 if fill == BONE else -e), y1)]), fill, FX, stroke)
-spinebox(0, 1, BONE); spinebox(0, .085, SHADE); spinebox(.76, 1, SHADE)
-for f in (.085, .11, .60, .76): line(LineString([(-SPINE, chord(0, f)), (0, chord(0, f))]), f".55pt + {GROUND}", FX)
+# spine, and a torn stub that runs on to the back so that a small drift of the fold does not show
+STUB = .30
+srnd = random.Random(4)
+y0, y1 = LE(0), TE(0)
+edge = [q for a, b in zip([(-STUB + .05, y0), (-STUB - .06, y0 + .8), (-STUB + .05, y0 + 1.5), (-STUB - .04, y0 + 2.2)], [(-STUB - .06, y0 + .8), (-STUB + .05, y0 + 1.5), (-STUB - .04, y0 + 2.2), (-STUB + .03, y1)]) for q in torn(a, b, .05, 4, srnd)] + [(-STUB + .03, y1)]
+stub = Polygon([(x - SPINE, y) for x, y in edge] + [(.01, y1), (.01, y0)])
+poly(stub, BONE, FX)
+band = lambda f0, f1: stub.intersection(Polygon([(-3, chord(0, f0)), (0, chord(0, f0)), (0, chord(0, f1)), (-3, chord(0, f1))]))
+poly(band(0, .085), SHADE, FX); poly(band(.76, 1), SHADE, FX)
+for f in (.085, .11, .60, .76): line(LineString([(-3, chord(0, f)), (0, chord(0, f))]).intersection(stub), f".55pt + {GROUND}", FX)
+line(LineString([(x - SPINE, y) for x, y in edge]), f'(paint: {ORANGE}, thickness: 3.6pt, cap: "butt", join: "miter")', FX)
 # front cover: the broken wing
 for g in halves(wing): poly(g, BONE, FX)
 for g in slats + flaps + ailer + spoil:
@@ -87,13 +89,13 @@ from shapely.geometry import Point
 for x, y in rivets:
     for i, part in enumerate((inner, outer)):
         p = Point(x, y)
-        if wing.contains(p) and part.contains(p) and p.distance(LineString(zig)) > .05:
+        if wing.contains(p) and part.contains(p) and p.distance(LineString(zig)) > .07:
             q = p if i == 0 else move(p)
             out.append(f"#place(top + left, dx: {q.x + FX - .008:.4f}in, dy: {q.y + B - .008:.4f}in, circle(radius: .008in, fill: {GROUND}))")
 # the torn faces, in the orange of a flight recorder
 tear = LineString(zig).intersection(wing)
 for l in (tear, move(tear)):
-    line(l, f'(paint: {ORANGE}, thickness: 1.7pt, cap: "butt", join: "miter")', FX)
+    line(l, f'(paint: {ORANGE}, thickness: 4.2pt, cap: "butt", join: "miter")', FX)
 
 TPL = f'''
 #set document(title: "Broken Wings. Cover", author: "{AUTHOR}")
@@ -105,26 +107,24 @@ TPL = f'''
 #let at(x, y, b) = place(top + left, dx: x * 1in, dy: y * 1in, b)
 {chr(10).join(out)}
 // front
-#at({FX + .56}, {B + .62}, par(leading: 27pt, text(font: disp, size: 99pt, tracking: -.012em)[Broken \\ #h(.05in)Wings]))
-#at({FX + .6}, {B + 7.55}, text(size: 15pt, style: "italic")[A History of Aviation Crises in Nigeria])
-#at({FX + .6}, {B + 8.08}, sans(size: 21pt, t: .1em)[{AUTHOR}])
+#at({FX + .56}, {B + .56}, par(leading: 31pt, text(font: disp, size: 121pt, tracking: -.012em)[Broken \\ #h(.05in)Wings]))
+#at({FX + .6}, {B + 7.13}, par(leading: 9.5pt, text(size: 27pt, style: "italic")[A History of Aviation \\ Crises in Nigeria]))
+#at({FX + .6}, {B + 8.2}, sans(size: 29pt, t: .08em)[{AUTHOR}])
 // spine, reads from head to foot
 #place(top + left, dx: {B + W}in, dy: 0in, box(width: {SPINE}in, height: {TH}in, align(center + horizon, rotate(90deg, reflow: true,
   box(width: {TH - 1.3}in, height: {SPINE}in, align(horizon, grid(columns: (auto, 1fr, auto), align: horizon,
-    text(font: disp, size: 25pt)[Broken Wings], [], sans(size: 13pt)[{AUTHOR}])))))))
+    text(font: disp, size: 25pt)[Broken Wings], [], sans(size: 17pt, t: .08em)[{AUTHOR}])))))))
 // back
-#at({B + .62}, {B + .72}, block(width: 4.8in)[
+#at({B + .62}, {B + .72}, block(width: 4.75in)[
   #par(leading: 9pt, text(font: disp, size: 26pt)[The tyres were too low. \\ Somebody changed the numbers.])
-  #v(.2in)
+  #v(.16in)
+  #set par(leading: .66em, spacing: 1.55em)
+  #text(size: 12.6pt)[In July 1991 a specialist at Accra checked the tyres of an old DC-8 hired from the Canadian airline Nationair, and wrote two low pressures on a form in blue ink. Later, higher figures were written over them in black. Four days after the check the aircraft left Jeddah with Nigerian pilgrims on board. Its tyres failed, fire broke out, and all 261 people died.]
+
   #set text(size: 11.2pt)
-  #set par(leading: .66em, spacing: 1.05em)
-  In July 1991 an old DC-8 hired to carry Nigerian pilgrims home took off from Jeddah on soft tyres and caught fire. All 261 on board died.
+  That is one of the twelve accidents told here, from the fog at Lagos in 1969 to a swamp at Igbokoda in October 2026. Together they killed more than 1,400 people. The book also follows the fall of Nigeria Airways, closed in 2003 with its workers unpaid, and the fate of the report on the air force Hercules that crashed at Ejigbo in 1992, which has never been published.
 
-  That was one of the twelve accidents told in this book. Together they killed more than 1,400 people, from the fog at Lagos in 1969 to a swamp at Igbokoda in October 2026. {AUTHOR} follows the paper they left behind, in accident reports, court rulings and diplomatic cables, and sets beside it the words that survivors, widows and ministers spoke in public.
-
-  Around the crashes runs another story, of Nigeria Airways, closed in 2003 with its workers still unpaid, of a regulator that won the highest American safety grade in 2010 and had to defend it, and of crash reports, like the one on the Hercules lost at Ejigbo in 1992, that families have never been allowed to read.
-
-  Every fact that matters carries a source. Where the trail stops, the book says so.
+  #text(style: "italic", size: 12.6pt)[Every fact that matters carries a source. \\ Where the trail stops, the book says so.]
 ])
 #at({B + .62}, {B + 8.0}, line(length: .5in, stroke: 1.7pt + {ORANGE}))
 #at({B + .62}, {B + 8.17}, sans(size: 9.5pt)[History  /  Aviation  /  Nigeria])
