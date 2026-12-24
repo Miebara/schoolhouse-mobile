@@ -2,368 +2,349 @@
 
 # Chapter 4. Fire Over Jeddah
 
-The pilgrims boarded in Jeddah wearing the white of ihram, the cloth
-of consecration. Most were farmers and traders from northern
-Nigeria at the end of the journey of their lives. The aircraft that
-would carry them home wore three flags at once. Built in America.
-Owned and crewed in Canada. Painted in the green and white of
-Nigeria Airways. Departing a Saudi runway. It was 11 July 1991, the
-morning already furnace hot, and Flight 2120 was one more rotation
-in the annual machinery of the Hajj airlift. The flying Nigerian
-institutions oversaw least, performed by strangers, under
-arrangements nobody fully owned.
+At ten minutes to five on the morning of 10 July 1991 a DC-8 jet from
+Montreal landed at Accra, in Ghana. Two of its mechanics were already
+at the airport waiting for it. They had a job planned. The aircraft
+was due to stay on the ground for four hours, and in that time they
+meant to change both nose wheels and three of the eight main wheels,
+numbers 1, 2 and 4.[^ch04-report]
 
-The aircraft was a DC-8, twenty three years old, operated by the
-Canadian charter company Nationair under wet lease. A wet lease, to
-define it once, means renting an aircraft together with its crew,
-maintenance, and insurance. The plane flies under one flag while
-answering in every working detail to another. Nigeria Airways, by
-1991 unable to mount the Hajj surge from its own decaying fleet, had
-contracted the lift. Nationair, a Montreal operator whose fast
-growth had outrun its cash, needed the revenue badly. Two desperate
-institutions met in a marketplace. Two hundred and sixty one people
-boarded the result.
+The job went badly from the start. The spare wheels were in locked
+storage and the mechanics could not get at them. By the time the
+wheels were brought out, a fax had arrived from Jeddah. It was from
+the project manager, the man who ran the schedule. It was headed "TOP
+URGENT". It asked them to do everything possible to bring the aircraft
+back by 11 that morning, Jeddah time. "Situation with Nigerian Airways
+critical," it said. Passengers were being given to other carriers
+because of the delay. Then came the instruction. "Do not let maint
+change wheels in Acc."[^ch04-report]
 
-What happened next took twenty nine minutes from pushback to
-impact. The evidence began building before the aircraft left the
-ground.
+The mechanics, the flight engineers and the aircrew talked it over.
+Witnesses later said that everyone agreed the change could wait. The
+spare wheels were loaded into the hold, and the aircraft left at
+7.30.[^ch04-report]
 
-## The operator, the contract, and the surge
+There was something that at least some of them knew and that nobody
+had told the managers in Canada. Three days before, in the same city,
+a specialist had put a gauge on those tyres. Two of them were
+low.[^ch04-report]
 
-To understand why the tires were soft, begin with why the aircraft
-was there.
+## The gauge
 
-Nationair was a child of the deregulated 1980s. Founded in 1984, it
-grew in seven years into one of the largest charter operators in
-Canada. Its model was the model of every ambitious charter firm of
-the era. Buy old aircraft cheap. Fly them hard. Chase the seasonal
-spikes of the world, and above all the greatest spike, the Hajj.
-Growth that fast is bought on margin. By 1991 the company finances
-were strained and its labor relations poisonous. None of this was
-hidden. The question the wreckage would pose was who in the world
-system was responsible for reading that profile and acting on it.
-The answer was everyone slightly and no one sufficiently.
+The aircraft was 23 years old and had flown more than 49,000 hours. It
+belonged to the business of Nationair, a charter airline based near
+Montreal.[^ch04-report] It had left Canada on 2 July with three full
+crews, three maintenance men and the project manager, to spend the
+season after the Hajj carrying pilgrims home from Jeddah to West
+Africa.[^ch04-report]
 
-The Hajj contract explains the pressure. Hajj lift is boom economics
-squeezed into six weeks. Revenue arrives per flight flown. Every day
-an aircraft sits broken, the costs run while the revenue stops, and
-pilgrims with calendar bound visas pile up in terminals. The client
-measures the contractor in departures achieved. Everything in the
-design rewards flying and punishes stopping. Aviation has a word for
-the force that is supposed to push back. Airworthiness. The flat
-rule that the machine meets specification or does not move. Rules
-like that survive only inside institutions built to enforce them
-against money. At the Jeddah ramp in July 1991 no such institution
-was present. The rule met the money alone and lost.
+The gauge reading came about through another delay. On 6 July the
+weather radar failed and the aircraft was stuck in Accra for 34 hours.
+An avionics specialist used the time to begin a routine inspection
+early. It included the tyres. The company standard was 180 pounds per
+square inch. On number 2 he found 160. On number 4 he found 155. He
+wrote the figures on the form in blue ink, put a mark in the margin
+beside each, and did not sign for them. He said afterwards that he had
+told the lead mechanic and a flight engineer.[^ch04-report]
 
-The Nigerian state was also in this transaction, as the charterer.
-Its Hajj apparatus was itself improvised. Pilgrim boards of uneven
-competence. Agent networks. A federal machine that measured success
-in seats moved. The state wrote no real technical conditions into
-its charter. It sent no oversight presence to the operation it had
-bought. This was the starved regulator of Chapter 3 behaving abroad
-exactly as it behaved at home. The wet lease did not defeat Nigerian
-oversight. There was no Nigerian oversight to defeat. The lease
-merely gave the vacuum a foreign address.
+At some later point the form was changed. Saudi investigators
+recovered most of it from the wreck and sent it for forensic
+examination. Under the figure of 180 for tyre number 2 the examiners
+found the original 160. Tyre number 4 had been altered as well,
+probably to 185. The new figures were in black ink, over the initials
+of a second mechanic who had not been in Accra when the readings were
+taken. He acknowledged his initials. He could not say when or why he
+had made them. The investigators found no evidence that anyone added
+gas to any tyre at any time during the whole deployment.[^ch04-report]
 
-## The panorama. The gray middle of world aviation
+They did not claim to know the motive. Their best guess was that the
+men simply did not understand what a low tyre could do, and knew that
+new wheels were coming soon anyway.[^ch04-report] That explanation is
+less dramatic than a plot and more worrying, because it could be true
+of any hangar.
 
-Widen the lens. The world aviation of 1991 was two industries
-wearing one name. The visible industry, the scheduled majors of the
-rich world, was completing its great safety transformation. The
-other industry lived in the gaps. Charter brokers and lease
-merchants. Aging airliners moving through second and third
-registries. Serving the demand the majors would not touch. Pilgrim
-surges. Labor migrations. War zone freight.
+The danger was one that most people in the business had got wrong. The
+investigators asked a cross section of airline staff about soft tyres
+and heard about uneven wear and shorter life. Most of them also
+believed that a low tyre could be spotted by eye. So the investigators
+took a DC-8 and let the air out of tyre number 2 in steps,
+photographing as they went. At the level where the danger begins there
+was no difference to see. Even at 40 pounds there was no clear visual
+sign.[^ch04-report]
 
-This gray middle was not criminal, mostly, and not unregulated,
-nominally. It was diluted across jurisdictions, often by design, so
-that no single authority saw the whole picture. The early 1990s
-were its golden age. What determined which customers bled was the
-depth of scrutiny in the receiving state. The strong states skimmed
-the genuinely serviceable capacity of the gray market. The weak
-states took delivery of its risk. Flight 2120 was not an African
-accident that happened to involve a Canadian airline. It was a gray
-market accident delivered, as the worst ones systematically were, to
-the customer least equipped to inspect the merchandise. The market
-has since been substantially cleaned by lease rules, ban lists, ramp
-inspections, and insurers. Making your country a hard place for the
-gray market to land is among the most undervalued services a
-regulator performs. In 1991 Nigeria performed the opposite.
+What happens instead is hidden. The wheels sit in pairs on an axle.
+When one tyre goes soft, its partner takes the extra load and bends
+further than it was made to. The bending makes heat inside the rubber.
+A shortfall of about 15 percent in one tyre can be enough to bring its
+partner to a critical temperature.[^ch04-report]
 
-## Timeline
+## Forget it
 
-The DC-8 taxied out heavy, near its maximum weight, loaded with 247
-passengers, their belongings, fuel, and the July heat that thins air
-and lengthens takeoff rolls. What neither the passengers nor in any
-real sense the crew had been given the chance to weigh was the state
-of the tires. Pressure checks days earlier had found two main gear
-tires far below limits. The nitrogen rig needed to service them was
-broken. Proper servicing would have delayed the rotation. Management,
-under schedule pressure, let the aircraft keep flying.
+The DC-8 reached Jeddah at two in the afternoon of 10 July. It should
+have left again that day with a load of pilgrims for Sokoto, but the
+passengers took too long to process and the flight was put back to the
+morning. The mechanics worked on the aircraft for about three hours
+and went to the hotel. They fixed several small faults, none of which
+they entered in the log. One of them said later that he had reminded
+the lead mechanic that the tyre pressures must be checked before the
+next flight.[^ch04-report]
 
-An underinflated aircraft tire does not simply risk going flat.
-Under load at speed it flexes beyond its design, and flexing rubber
-makes heat with terrible efficiency. During the long hot takeoff
-roll one tire failed. Its neighbor, overloaded, followed. Rims
-ground along the runway in a plume of sparks. The crew, feeling
-vibration but seeing no engine warning, flew the aircraft off the
-runway and retracted the landing gear.
+The crew were woken at three in the morning. The captain was William
+Allan. The first officer was Kent Davidge, and the flight engineer was
+Victor Fehr.[^ch04-cvr] Allan was 47 and had spent 21 years as a
+military pilot in Canada. Fehr had 24 years in the military behind
+him.[^ch04-report] Kay Smith led the cabin crew.[^ch04-memorial]
 
-Into the wheel wells, packed among hydraulic lines and beneath the
-cabin floor, came wheels that were on fire.
+The pilgrims boarded, 247 of them. A little before eight, with every
+seat filled and about half an hour left on the ground, the lead
+mechanic told a coordinator at the ramp that he needed nitrogen for a
+tyre. A supervisor drove him to a workshop that served other airlines.
+The bottles there were empty. The only other supply was with the Saudi
+national carrier, and asking for it would take time.[^ch04-report]
 
-The DC-8 has no fire detection in its main wheel wells. The first
-clear warnings arrived as system failures. Hydraulics dying.
-Pressure faltering. Then smoke. The crew turned back toward Jeddah.
-Behind them the fire burned through the cabin floor. In the final
-minutes, as the aircraft descended toward the runway it had left
-half an hour before, the floor failed progressively. Witnesses saw
-bodies and debris fall from the burning aircraft along the last
-miles. Control was lost short of the runway. All 261 aboard died.
+They drove back. The lead mechanic told the project manager. The
+coordinator was standing near enough to hear the answer, and he
+repeated it to the investigators. The project manager, he said,
+consulted nobody. He said, "Forget it."[^ch04-report]
 
-It remains the deadliest accident in Canadian aviation history, the
-deadliest involving a DC-8, and the deadliest single disaster ever
-suffered by a Nigerian operation. Almost no public place in any of
-the three countries commemorates it.
+The official report leaves out the names of the two men. Former
+colleagues who keep a memorial page name them as Aldo Tettamanti, the
+project manager, and Jean-Paul Phillipe, the lead
+mechanic.[^ch04-memorial] By the account of the investigators neither
+was equipped for the choice that fell to him that morning. Tettamanti
+had come from passenger services and had only recently joined the
+planning department. The vice president he worked for told
+investigators that he had recognised the lack of operational
+experience, and had arranged for an experienced captain to be sent out
+as well. That captain was given no authority over anyone. Phillipe did
+not yet hold a Canadian maintenance licence.[^ch04-report]
 
-## The investigation
+Under Canadian rules the flight engineers were the only people on the
+team who could sign the aircraft as fit to fly. They signed, but took
+no part in the maintenance. Fehr had signed that morning at 5.40, more
+than two hours before anyone went looking for nitrogen. The
+investigators found no evidence that he or either pilot was ever told
+about the tyre. The cockpit recorder, which ran on through the taxi
+and the takeoff, contains no mention of one.[^ch04-report]
 
-Jurisdiction followed the Chicago Convention. Saudi Arabia led the
-investigation as the state where the accident occurred, with
-Canadian and American participation. Nigeria, whose citizens made up
-nearly all the dead and whose flag was on the fin, took part at the
-margins.
+Then the project manager and the lead mechanic climbed aboard with
+everyone else. Their names are on the list of the
+dead.[^ch04-memorial]
 
-The Saudi findings were unusually direct. The aircraft had been
-dispatched with tires known to be below limits. Maintenance staff
-had flagged the problem. Serviceable equipment was unavailable. And
-management, under commercial pressure, permitted continued operation
-rather than ground the aircraft. The technical chain was established
-in forensic detail. The accident became a canonical case study,
-taught worldwide to this day, of how a minor ground handling economy
-becomes a hull loss. The fatal decision was made not in a cockpit
-but at a desk, days earlier, by someone who never boarded.
+## Ten minutes
 
-Nationair did not long survive its reputation. It collapsed into
-bankruptcy in 1993.
+The DC-8 pushed back at about ten past eight and taxied for 11
+minutes, just over five kilometres, on the soft tyre and its
+overloaded partner.[^ch04-report] At two minutes to 8.30 Davidge, who
+was flying, released the brakes.[^ch04-fsf]
 
-## What the industry learned
+The runway kept a record of what followed. Tyre number 1 began laying
+down patches of rubber 160 metres from the start. By 290 metres it was
+gone and the bare rim was on the concrete. Then number 2 began to
+fail.[^ch04-report]
 
-The global profession did learn from 2120. The accident became a
-foundation stone of maintenance human factors training. It supplied
-the standard answer to a question every maintenance organization
-must decide in advance. What happens in our company when the correct
-action is unavailable and the schedule is waiting. The Jeddah
-answer, fly it anyway, entered the textbooks precisely because tires
-had seemed so minor. The lesson generalized. There are no minor
-systems on a loaded transport aircraft. Only systems whose failure
-modes have not been imagined vividly enough. Tire pressure
-monitoring spread on later designs. Dispatch rules tightened around
-landing gear defects.
+In the cockpit, about 15 seconds into the roll, there was a flapping
+noise. Fehr asked what it was. "We gotta flat tyre, you figure?" said
+Davidge. Allan asked whether he was leaning on the brakes. Davidge
+said he was not.[^ch04-report] The aircraft was moving at around 50
+knots when the noise began, and it would not reach the speed at which
+a pilot is committed to fly until 45 seconds after brake
+release.[^ch04-report] There was time to stop. Nobody suggested it.
+Davidge remarked on "sort of a shimmy". Six seconds after the
+commitment speed, Allan called for the nose to come up.[^ch04-report]
 
-Note the asymmetry that defines this chapter. The international
-learning loop closed. Montreal and Washington converted Jeddah into
-worldwide practice within a few years. The national loop never
-engaged. No Nigerian public inquiry examined how the national
-carrier came to place a quarter thousand citizens on an aircraft
-whose operator was visibly strained. No reform of charter oversight
-followed in Lagos. A state can ride free on the physics lessons of
-world aviation, because those travel inside the airframe. The
-governance lessons have to be built at home.
+Witnesses beside the runway saw sparks and flame around the left main
+wheels. Then the wheels folded into the belly and the flames
+disappeared from view.[^ch04-report] They had not gone out. The
+burning rubber was now in a closed space with the hydraulic lines and
+the wiring, with the centre fuel tank just in front and the floor of
+the cabin directly above. The DC-8 had no fire detector there and
+nothing to put a fire out.[^ch04-report]
 
-## The dead
+What reached the pilots was a series of small puzzles. Two minutes and
+16 seconds after the brakes came off, Fehr reported low pressure
+lights. Twelve seconds later he reported that they were losing cabin
+pressure. Then a spoiler light, a landing gear light, and the
+hydraulics.[^ch04-report]
 
-Unfold the number, because numbers this size defeat the
-imagination.
+Allan called the tower and asked to stop climbing. He was flying as
+Nigerian 2120 that day, but he gave the name of his own airline and
+said "Nationair Two One Two Zero". The controller asked him to confirm
+who he was. He got no reply. By chance a Saudi airliner was coming
+back to the same airport with a pressure problem of its own, and the
+controller took the voice for that one. For about three minutes the
+two men talked past each other. Allan told him that he was losing
+hydraulics, that he believed he had blown tyres, that he was declaring
+an emergency. The controller offered him a runway that suited the
+other aircraft.[^ch04-report]
 
-Two hundred and forty seven passengers, drawn overwhelmingly from
-Sokoto and its region. The Hajj pilgrim of that time and place was
-typically not young and not rich. The pilgrimage came at the end of
-decades of saving, often financed by selling land or cattle. Whole
-village savings groups traveled together. Their deaths subtracted
-not individuals but a stratum. The pilgrim as village elder, as
-arbiter, as the person whose standing reorganized a community. They
-died in the white of ihram, which is also the color of the shroud.
-The north understood that terrible symmetry at once, and the
-mourning carried a consolation the state found convenient. Grief
-that resolves into the will of God files no lawsuits.
+Five minutes into the flight Kay Smith came through the cockpit door.
+Her words are only partly clear on the tape. "Smoke in the back," she
+said, "real bad." The investigators believed that this was the first
+the pilots knew of a fire. Allan told her they were going back. Soon
+afterwards Davidge reported that he had lost the ailerons, the
+surfaces that bank the wings. Allan answered that he had it. The
+cockpit recorder stopped there.[^ch04-report]
 
-Fourteen crew. Canadians, mostly Montreal based. Their names are
-recorded, their families litigation traceable, their memorials
-locatable. The ordinary forensic dignity of a country whose
-institutions count its dead. The asymmetry between the two halves of
-the passenger list is not a detail of the aftermath. It is the
-aftermath. The institutional weight of a death in this story depends
-on which state was responsible for remembering the life.
+The tower tapes went on. The controller, still thinking of two
+separate problems, told Nigerian 2120 to climb. "OK sir I cannot
+climb, I cannot climb," said Allan. "We are at two thousand feet now
+declaring an emergency, we have flight control
+problems."[^ch04-report] Only then did the controller realise which
+aircraft was in trouble. He began to steer it home.[^ch04-report]
 
-In Sokoto the returning flights of that season landed into a city
-where nearly every extended family had a claim on the list. No
-bodies came home. The scholars resolved it as they had for centuries
-of pilgrims lost at sea, with the funeral prayer in absence,
-performed for the collective dead in the great mosque and repeated
-through the wards. The federal delegation came, condoled, and left.
-What remained was a specific residue in northern attitudes. The Hajj
-flight became an act of faith in both senses, undertaken in trust of
-God because trust of the system would have been eccentric.
+About 11 miles from the airport, where a pilot would normally lower
+the wheels, the first of the bodies fell. The investigators worked out
+the reason afterwards. The fire had burned through the floor above the
+wheel wells. When the doors below opened and the air rushed in, the
+floor went.[^ch04-report]
 
-## The accountability triangle
+Allan was by now apparently both flying the aircraft and working the
+radio. Three times the controller called and got no answer. Then the
+voice came back. "Nigeria Two One Two Zero declaring an emergency, we
+are on fire, we are on fire, we are returning to base
+immediately."[^ch04-report] He asked for emergency vehicles. He said
+they would be evacuating on the ground. About 40 seconds before the
+end he said that they were lined up with the centre runway. The
+controller cleared him to land on any runway he liked.[^ch04-report]
 
-Wet leasing is not a scandal. It is a tool, and world aviation could
-not function without it. The scandal is a tool used without a
-jurisdiction to own its risks. Flight 2120 is the purest specimen in
-this book of the accountability triangle. Three states each held a
-corner of responsibility and the object at the center belonged to
-none.
+The DC-8 came down at 8.38, some 2,875 metres short. Witnesses saw it
+pitch forward and break. All 261 people on board
+died.[^ch04-report][^ch04-fsf]
 
-Canada licensed the operator and its maintenance, but the operation
-ran nine time zones away under a contract Canada had no reason to
-examine. Saudi Arabia owned the runway, but held only the blunt
-instrument of ramp checks over a foreign transient. Nigeria owned
-the passengers, the brand, and the contract, and had persuaded
-itself that the whole point of chartering was to buy capacity and
-shed accountability in one transaction. Each corner could point
-honestly at the other two. The center, where 261 people sat, was
-sovereign to nobody.
+## Whose fault
 
-International law has spent the decades since narrowing this gap. An
-amendment to the Chicago Convention now lets states formally
-transfer oversight duties in lease arrangements. Serious
-jurisdictions run foreign carrier assessment programs that treat a
-foreign registry as the beginning of oversight rather than its end.
-The reform, as usual in aviation, is written in the blood of the
-uncompensated. The deeper Nigerian lesson is not about leases. A
-state too weak to perform a function does not escape the risks of
-that function by contracting it out. It reimports them, unregulated
-and marked up. Nigeria in 1991 was buying safety oversight the way
-it bought aircraft. Second hand, sight unseen, from whoever would
-extend credit. Flight 2120 was the price discovery.
+The Presidency of Civil Aviation of Saudi Arabia led the inquiry and
+issued its report in June 1993.[^ch04-fsf] It was blunt about the
+ground. The aircraft had left the ramp unfit to fly. The mechanics had
+known of the low tyres and had not dealt with them. The only record of
+the true pressures had been altered. The project manager knew that a
+tyre was low, was not qualified to judge what that meant, and
+"directed that the aircraft depart without servicing the tyre". The
+lead mechanic, who did know that the tyre needed attention, did not
+overrule him.[^ch04-report]
 
-## The long settlement
+Elsewhere in the report the investigators called the project manager
+"a totally unqualified person in terms of aircraft safety" who had
+been allowed to take technical decisions.[^ch04-report] It is a hard
+sentence about a dead man. The more important word in it is allowed.
+There was no written structure for the deployment, no single person in
+charge of it, and a planning team that had been given four days to
+prepare. The mechanics reported to one company office, the operations
+officer to another and the project manager to a third. Head office was
+told by telephone that all was going well.[^ch04-report]
 
-Money is the coldest chapter of any aftermath and the most
-revealing. The settlement geometry followed the accountability
-geometry exactly.
+On the pilots, the investigators disagreed among themselves. The Saudi
+report found that the captain had not been given enough warning to
+justify stopping, and noted that his airline had never trained him to
+stop for a tyre. The National Transportation Safety Board of the
+United States read the report before it was issued and objected. The
+crew had suspected a flat tyre at low speed with plenty of runway
+left, it wrote, and the captain had not reacted. Had they left the
+wheels down after takeoff, "the accident might have been averted". The
+American worry was that the report would send the wrong message to
+other crews.[^ch04-fsf]
 
-The claims of the fourteen Canadian families proceeded through
-Canadian channels against an airline sliding into bankruptcy, which
-turned their cases into positions in a creditors queue. At least
-the trail was documented. The claims of the 247 pilgrim families
-entered a different universe. A lattice of insurers, the troubled
-underwriting of Nigeria Airways, the political promises of the Hajj
-apparatus, and the old Warsaw Convention liability caps, which
-valued a human life at figures that read today as obscene. Families
-navigated this from villages without lawyers, against counterparties
-paid to wait. Partial disbursements came years late and diminished.
-Other claims simply exhausted into silence. No Nigerian document
-states anywhere what the families of Flight 2120 were finally paid.
+Both readings can be true. Allan did what he had been taught, and what
+he had been taught was not enough. The Saudi report recommended that
+every public transport aircraft carry fire detectors in the wheel
+wells and pressure sensors on the tyres, that crews be trained in how
+tyres fail, and that anyone taking a decision about airworthiness be
+qualified to take it.[^ch04-report]
 
-The wider point outlives the case. Compensation is part of the price
-system of safety. Where deaths cost carriers and states dearly, the
-cost flows upstream into maintenance and dispatch decisions. Where
-deaths are cheap, cheapness flows upstream too. The families of 2120
-were failed three times. By a maintenance economy. By an oversight
-vacuum. And by a settlement system that priced those failures at
-almost nothing.
+## The chain of contracts
 
-## What Nigeria could have done
+To ask who was responsible for Flight 2120 is to follow the paper. The
+report sets the contracts out one by one. The Nigerian Pilgrim Board
+hired a Nigerian company, Holdtrade, to carry its pilgrims. Holdtrade
+hired a Saudi company, Al Rajhi, to find aircraft. Al Rajhi went to a
+broker, and the broker went to the parent company of Nationair. One
+term of the deal was that flights would be operated "under the
+auspices of Nigerian Airways", which supplied its name and flight
+number, permission to cross borders and support on the ground. The
+ground handling it passed to another firm in Jeddah.[^ch04-report]
 
-It is fair to ask what a competent state would have done
-differently. The answer fits on an index card, and every element
-existed somewhere in 1991.
+So the pilgrims flew under a national name with a crew the national
+airline had not chosen, on an aircraft it had not hired. Nigeria
+Airways officials told reporters in private that week that they were
+angry about how this had come to be. Two years earlier the government
+had ended the monopoly of the airline on pilgrim traffic, saying that
+it could not cope with the numbers.[^ch04-deseret2]
 
-A charterer with functioning oversight writes technical conditions
-into the contract and enforces audit rights. It stations a small
-technical team with the operation, with authority to ground. It
-requires its regulator, not its airline sales office, to approve the
-operator. It prepares for the worst in advance. A manifest system
-that knows who boarded. A family assistance protocol. A standing
-arrangement for joining any foreign investigation. The cost of the
-whole apparatus, per Hajj season, was less than the catering bill.
-India ran a larger pilgrim airlift through the same decades with
-approximately this machinery, imperfect but present.
+Canada, which had licensed the operator, did not know the operation
+existed. Its transport department examined foreign charters only if
+they lasted more than 21 days. This one was for 20. Nobody had to tell
+the inspectors, and nobody did.[^ch04-report]
 
-The card was not expensive. It was institutionally impossible,
-because every line presumes an agency able to impose costs on
-politically connected commerce. Chapter 3 described what stood in
-that place. The difference between the disaster that happened and
-the routine season that could have happened was one institution able
-to say no and make it stick. That is the cheapest and rarest
-component in the whole machinery of flight.
+![Canada held the operating certificate, Saudi Arabia held the runway, Nigeria held the passengers and the brand.](figures/fig-07-triangle.png)
 
-## Two countries read one report
+My argument in this chapter rests on that single day. Nothing in the
+report suggests that the contract was cut to 20 days in order to avoid
+attention.[^ch04-report] It did not need to be. There were three
+governments and at least six companies in the chain, each with a real
+but limited duty, and the question of whether the tyres were safe
+belonged in practice to a man with a schedule and a man without a
+licence.
 
-The most instructive comparison is not another crash but another
-readership. What Canada and Nigeria each did with the same document.
+## Two countries afterwards
 
-In Canada the disaster brought press investigation, regulatory soul
-searching, litigation, and a public record of books and
-documentaries. The dead of Jeddah entered the national aviation
-conscience. The operator was destroyed by exposure. Ask a Canadian
-aircraft engineer about Nationair a generation later and you receive
-a short course on dispatch pressure and the duty to say no.
+Nigerian state radio carried the news late in the afternoon, hours
+after the crash. In Sokoto hundreds of people went to the offices of
+Nigeria Airways and Holdtrade. The airport in Lagos was overrun.
+Officials had no list of names to give. Around 10,000 Nigerians had
+made the pilgrimage that year, and any of their families might have
+been waiting for someone on that aircraft. President Ibrahim Babangida
+declared a day of national mourning, and the radio asked people to go
+to the mosques and pray.[^ch04-deseret][^ch04-deseret2]
 
-In Nigeria, the state of the victims, the report went substantially
-unread. It was not translated into policy, testimony, curriculum, or
-memorial. The airlift continued under successor arrangements of
-varying quality. One document. Two national digestions. The
-difference between them is nearly the whole subject of this book.
-Aviation safety is often described as a technology or a budget. It
-is more fundamentally a reading practice. The institutional habit of
-treating every report as addressed to oneself. Canada, which lost
-fourteen citizens, read the report as an indictment of Canada.
-Nigeria, which lost two hundred and forty seven, read it as news
-about a Canadian airline.
+Even the number was uncertain. The two governments said 261. The
+travel firm in Jeddah said 249 passengers, and Nationair said
+250.[^ch04-ap] At the crash site it was so hot that the remains were
+collected at once, without a plan of where each had lain. Nine of the
+crew were identified. About the pilgrims the report has one sentence.
+"No attempt was made to identify the passengers."[^ch04-report]
 
-## The Hajj after Jeddah
+The Nigerian magazine Newswatch asked in its issue of 29 July whether
+the civil aviation authority had ever certified the DC-8 to operate in
+Nigeria, and reported that a team led by the head of that authority,
+Ado Dahiru, was investigating.[^ch04-newswatch] I have found no
+published report from that team. I have also found no public record of
+what, if anything, the families of the 247 were paid. That is a
+statement about what can be found and not proof that nothing exists.
 
-The airlift did not pause long. Through the 1990s and 2000s it
-continued on the same architecture and kept generating incidents and
-scandals. Stranded pilgrims became a near annual news genre. The
-turn came when external requirement met domestic reform. The post
-2006 regulator brought Hajj charters inside real certification
-discipline. The Saudis tightened admission standards for the
-airlift. A permanent national Hajj commission finally gave the
-operation an institutional owner. The airlift of recent decades,
-flown substantially by Nigerian carriers on modern aircraft, is one
-of the least celebrated successes of the reform era, because its
-success consists of the absence of news.
+In Canada the story lasted longer but not by much. Lina Colacci lost
+her sister Dolores, a flight attendant aged 23. She said later that
+Dolores had kept a journal, had written that the safety of the airline
+frightened her, and was getting ready to quit. She said that relatives
+had brought a lawsuit which came to nothing when the company failed,
+and that Nationair never sent "even an apology".[^ch04-citynews]
 
-So the dead of 2120 did purchase their reforms. A generation late,
-by the indirect route, without acknowledgment. The pattern recurs at
-every crash in this Part. The system learns eventually, obliquely,
-and the learning arrives unsigned, never traced publicly to the
-event that taught it, never credited to the dead who paid its
-tuition. A country that cannot connect its reforms to its
-catastrophes cannot teach its own history. Memory is not sentiment.
-It is the medium in which learning either persists or evaporates.
+Four months after the crash the airline locked out its cabin crew in a
+dispute that ran for more than a year. It went bankrupt in 1993 owing
+the Canadian government over 60 million dollars. Its founder, Robert
+Obadia, had always rejected claims that his airline was unsafe. He
+later pleaded guilty to eight counts of fraud connected with the
+business and was ordered to pay 234,000 dollars to creditors. In 1998,
+seven years after the fire, the federal government declared that there
+had been deficiencies at Nationair, especially in
+maintenance.[^ch04-citynews][^ch04-simple][^ch04-wiki]
 
-![Three states each held a corner of Flight 2120. The centre was sovereign to nobody.](figures/fig-07-triangle.png)
+The flight attendants of the Toronto base raised money among
+themselves for a plaque and planted a cherry tree. The memorial stands
+by the offices of the airport authority, and it honours the crew and
+the pilgrims together.[^ch04-memorial] In 2011, twenty years on, a
+reporter found that few Canadians remembered the
+crash.[^ch04-citynews]
 
-## Reflection
+In 2006 Nigeria passed a law creating a National Hajj Commission with
+the duty to license and supervise everyone who organises the movement
+of pilgrims.[^ch04-nahcon] The law does not mention Flight 2120. But
+it puts one named body where, in 1991, there had been a chain of
+contracts, and it holds travel agents liable for pilgrims they
+abandon.[^ch04-nahcon]
 
-Every July the anniversary passes with little notice in the country
-the pilgrims came from. There is a bitter symmetry in that silence.
-They died of arrangements designed so that no one had the duty to
-notice.
-Flags borrowed. Oversight assumed away. Responsibility priced out of
-the contract line by line.
-
-Flight 2120 stands first among the seven crashes because it shows
-the pattern naked, before weather or piloting can blur the view. A
-known deficiency. A commercial pressure. A decision to defer. An
-institutional vacuum where the refusal should have come from. Then
-physics, which negotiates with no one. Every disaster that follows
-will be more Nigerian in its mechanics. None will be different in
-kind. The fire always starts in the part of the machine nobody can
-see, that everybody deferred, that somebody decided could wait. By
-the time it is visible from the cabin the only questions left are
-for the investigators. The work of safety, like the work of
-institutions, is done or not done in the dark, before the doors
-close.
-
-Fourteen months after Jeddah the pattern repeated in a different
-costume. Not a leased airliner but a military transport. Not
-pilgrims but the officer corps of the Nigerian armed forces. And not
-a foreign report unread but a domestic one never written for the
-public at all.
+The spare wheels that had waited behind a locked door in Accra flew
+back to Jeddah unused. The lead mechanic was thinking of fitting them
+in Sokoto, at the end of the next flight. When the investigators
+sorted the wreckage they could tell the spares from the other tyres at
+once. The tread was still full.[^ch04-report]

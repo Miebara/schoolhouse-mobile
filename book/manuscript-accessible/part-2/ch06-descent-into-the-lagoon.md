@@ -1,372 +1,316 @@
 # Chapter 6. Descent into the Lagoon
 
-Air traffic control is a conversation in which everyone must tell
-the truth at the same time. Over Lagos in 1996 the instruments that
-kept that conversation honest had been broken for years.
+On the afternoon of 7 November 1996 Mr Ogungbamila was fishing with
+his son in the lagoon near the village of Oriba, east of Lagos.
+Aircraft went over all the time and he paid no attention to the sound
+of one. Without any warning the water around him heaved. His canoe
+almost turned over. While he was fighting to keep it upright he heard
+an explosion, and then another, from a point about a hundred yards
+away.[^ch06-report]
 
-In the last daylight of 7 November 1996, ADC Airlines Flight 086, a
-Boeing 727 inbound from Port Harcourt with 144 people aboard, began
-its descent toward Lagos. ADC was one of the good ones. A serious
-company from the first wave of private carriers, with real engineers
-and real training. Its crews were largely alumni of the flag carrier
-and Zaria. If you were a Lagos businessman in 1996 choosing an
-airline on reputation, there was a fair chance you chose ADC. Many
-aboard 086 had.
+After a few seconds the water was calm again. There was nothing on it,
+no wing and no tail. He told investigators that he suspected an
+aircraft had gone in, but that he could not be sure. He pushed some
+sticks into the bottom to mark the place, and when he had finished
+fishing he went home.[^ch06-report]
 
-The airspace those passengers descended into was an anachronism
-bordering on fiction. The radar that should have painted every
-aircraft within two hundred miles onto a screen was unserviceable,
-and had been for years. One of the quiet casualties of the dollar
-famine of Chapter 3. The controllers of Lagos worked procedurally,
-in the language of the trade. They built a mental picture from
-position reports by pilots, stacked aircraft by time and altitude,
-and separated what they could not see by arithmetic, memory, and
-trust. Procedural control is a legitimate discipline. The oceans are
-run on it. But it is designed for sparse traffic in slow motion, not
-for a converging swarm of jets over one of the busiest cities in
-Africa. And it has one absolute dependency. Every reported position
-must be right. That evening the arithmetic failed. Flight 086 and an
-opposing aircraft climbing out of Lagos were converging with a
-closure speed near a thousand miles an hour, and the paper picture
-had them safely apart until the sky disagreed.
+He was the nearest witness to the death of 144 people, and he had not
+seen it. Nobody in the villages had. The person who came closest to
+seeing was in a room at the airport in Lagos, 32 nautical miles away.
+A radar controller was watching a label with the number of the flight
+beside it. He said that it dropped off his screen.[^ch06-report]
 
-## The men in the tower
+## The best in the country
 
-Public anger after the crash fell first on the controllers. The
-record redirects it.
+ADC Airlines Flight 086 had taken off from Port Harcourt at 3.52 that
+afternoon.[^ch06-randle] It was a Boeing 727 built in 1969, with 134
+passengers and a crew of ten.[^ch06-report] Port Harcourt is the
+centre of the oil industry, and the route was popular with foreign oil
+staff. The British government thought that six of its citizens were on
+board.[^ch06-ap]
 
-A controller produces exactly one thing. Separation. And produces it
-entirely from inputs others provide. Surveillance. Radios that work.
-Navigation aids the aircraft can trust. Staffing. Strip those inputs
-and the controller does not become lazy. He becomes a virtuoso of
-the workaround, running a jet terminal area on paper strips, mental
-math, and the honesty of pilots. Nigerian controllers of the 1990s
-did exactly this daily for years. The archives of their association
-are a chronicle of warnings filed upward with bureaucratic
-correctness and answered with silence. Radar unserviceable. Radios
-degraded. Staffing below establishment. The inputs never came. The
-traffic did.
+One of the Nigerians was Claude Ake, 57, a political scientist who was
+teaching that term at Yale. The year before, he had resigned from a
+study of the Niger Delta set up by Shell, in protest at the execution
+of the activist Ken Saro-Wiwa. A colleague at Yale called him the
+leading political scientist in Africa "and its most
+courageous".[^ch06-yale] Another passenger was Feniobu Ajumogobia, who
+had once been acting principal of the Kings College school in Lagos.
+He was 82, and was on his way to see his family.[^ch06-randle]
 
-The controllers of that evening were performing a task the state had
-already decided, by its budgets, was optional. Keeping a truthful
-picture of the Lagos sky. When the picture failed, the first blame
-fell on the men who had been reporting its decay through every
-channel the system offered. The eventual report distributed
-causation more honestly. But the first week reflex taught the
-workforce a lesson about the price of candor, and recruitment into
-Nigerian air traffic control carried the memory for a generation.
+The airline had a good name. In 1995 it had been rated the best in
+Nigeria, partly because nobody had ever died on it.[^ch06-ap] Its
+former spokesman, Utibe Ukim, wrote later that by October 1996 it was
+carrying just over half of all domestic passengers.[^ch06-ukim] The
+investigators went through its records and found that the aircraft was
+airworthy and properly maintained, and that the crew were qualified
+and rested.[^ch06-report]
 
-## Timeline
+ADC had also bought something that the law did not ask for. The 727
+carried a device called TCAS, which listens for the signals of other
+aircraft and warns the pilots when one is too close. No Nigerian
+regulation required it.[^ch06-report] It works by itself, without any
+help from the ground.[^ch06-skybrary]
 
-The final minutes of Flight 086 run as follows.
+There were four men in the cockpit. The captain was Dafe Sama, an
+instructor on the 727. Babajide Afonja was the first officer. The man
+flying was Lawrence Usen, a former air force pilot in the last part of
+his training. The flight engineer was named
+Folorunsho.[^ch06-ukim][^ch06-report] The voice recorder caught Sama
+teasing a colleague from the cabin, who had come to say that there was
+no juice left.[^ch06-report]
 
-Descending through the middle altitudes, the crew received traffic
-information that put the opposing aircraft in conflict with their
-descent. The controllers, working without radar, issued instructions
-built on reported positions. The geometry those reports described
-was wrong, and the error surfaced in the worst possible form.
-Visually, at closure speed, in the haze of a West African evening.
-As traffic where no traffic was supposed to be.
+## The room
 
-What happened next took less than a minute. The captain, responding
-to what looked like an imminent collision, threw the 727 into an
-evasive maneuver of extreme aggression. A steep rolling descent that
-within seconds passed the limits of the aircraft. In the turn, with
-night falling and the horizon over the lagoon a rumor, the crew lost
-their sense of up and down. The aircraft entered a spiral dive,
-nearly supersonic in its final seconds, and struck the shallow water
-near Ejirin at an energy that fragmented it totally. All 144 aboard
-died instantly. The opposing aircraft landed without incident, its
-crew at first unaware how close the evening had come to a collision
-over the largest city in Africa.
+Lagos had two sets of controllers for arriving traffic. Approach
+control worked by radio, from the positions that pilots reported.
+Radar control worked from a screen and was responsible for everything
+within 65 nautical miles of the airport and below 14,500 feet. The two
+were supposed to pass aircraft to each other with care.[^ch06-report]
 
-The fishermen of the lagoon villages were the first responders, and
-there was nothing to respond to. The debris field defied the
-instincts of rescue. No fuselage. No seats. An aircraft reduced to
-confetti across water and swamp. Recovery of remains ran for days
-and was never complete. Identification was partial. Burial of the
-unidentified was collective. Once again the passenger list was
-reconciled to reality after the fact. Once again families learned
-the news from radio bulletins that could not confirm their
-particular grief.
+That evening the radio itself was a problem. The recorded weather
+broadcast kept breaking into the channels the controllers were using,
+and the transcripts are full of notes about it.[^ch06-report] Pilots
+were a problem too. A Kabo Air flight was following ADC along the same
+route and gave a position that was wrong. The panel of inquiry found
+that this was common. Most airline pilots, it said, were in the habit
+of giving false positions in order to get ahead of others in the
+queue.[^ch06-report]
 
-## The body in the dark
+At about two minutes to five the radar controller finished with
+another 727. This was Triax Airlines Flight 185, which had just left
+for Enugu. He told it that it was ten miles east of the field, that
+radar service was ended, and that it should call approach. The Triax
+crew were still climbing, and still well inside the area that he was
+supposed to watch. The panel found that he had let them go too
+early.[^ch06-report]
 
-The final link of the chain deserves explanation, because pilot
-error is where lazy accounts of this accident stop and where honest
-ones begin.
+Triax was going out to the east. ADC was coming in from the south
+east. They were flying in opposite directions on tracks that were only
+24 degrees apart.[^ch06-report]
 
-Human orientation is built for walking. It integrates the inner ear,
-vision, and the pressure senses of the body, and flight deceives all
-three. The inner ear detects only changes in rotation. A smooth
-sustained bank feels, within seconds, like level flight. A rapid
-roll and pull floods the senses beyond integration. Deprived of a
-visual horizon, the balance system does not report that it does not
-know. It reports wrong answers with total confidence. The classic
-result is the graveyard spiral. A descending turn feels level. The
-pull to level tightens the spiral. Speed builds toward structural
-failure while the body swears the wings are level. Recovery requires
-the act aviation trains hardest and humans do worst. Disbelieving
-your own inner ear in favor of instruments, within seconds, under
-terror, at night.
+Sama wanted to start down. Approach made him wait, because a small
+aircraft coming the other way was passing underneath. The equipment on
+the ADC jet had seen it already. "We have the man on our TCAS," Sama
+told the controller.[^ch06-report] The delay had a price. By the time
+he was allowed to descend, he was so close in that he would have to
+come down fast.[^ch06-report]
 
-The training that today drills airline crews on exactly this trap
-was two decades away in 1996. It became a world standard only after
-loss of control was recognized as the biggest killer in commercial
-aviation. The crew of 086 met the hardest known trap in human
-performance, without the training the industry had not yet invented,
-inside the airspace failure their state had not repaired. Those
-three layers assign the weight of the accident correctly. None of
-the three is carried by the two men who died disbelieving their
-instruments.
+The next minute on the approach channel was confused. The controller
+called one aircraft by the wrong number, called again, and got no
+answer. The pilot of the Kabo flight broke in to complain that the
+traffic was being muddled. He wanted to know how the crews could be
+sure that the right people were being given the right
+clearance.[^ch06-report] Nobody had time to answer the question.
 
-## The 727 and its era
+## Seventy one seconds
 
-The aircraft deserves its own paragraph. The Boeing 727 was the
-great workhorse of the 1960s, rugged and everywhere. It was also
-engineered to the ideas of its decade. Three crew. Cable and pulley
-controls. And none of the protective layers that later generations
-made universal. No collision avoidance system to paint the
-conflicting traffic. No enhanced ground warning. Instruments a
-generation before the displays that make an unusual attitude
-legible. Each absence was an era, not a defect. The wealthy fleets
-retrofitted or retired against those absences. The sorted down
-fleets of Chapter 12 flew them as standard equipment. The crew of
-086 met a 1990s traffic environment with 1960s tools, because the
-economics of the era assigned the oldest defenses to the newest
-risks.
+At 5.00 and 39 seconds ADC 086 called the radar controller, going down
+through 21,000 feet. He asked for its signal and found it. The
+transcript puts this at 5.01 and 57 seconds. The flight was identified
+41 miles out to the south east. He told the crew to steer 320 degrees,
+to go round other traffic, and to go down to 5,000 feet.[^ch06-report]
 
-## The investigation
+To steer 320 the ADC jet had to turn right. Triax was on the
+right.[^ch06-report]
 
-The Accident Investigation Bureau, the AIB, the body whose successes
-and silences run through the rest of this book, completed its report
-on ADC 086 years after the accident. On its technical merits it is a
-competent document and its account has held. It distributed the
-accident across the system with unusual candor. The loss of
-separation built on wrong position reports and the fragility of
-procedural control. The evasive maneuver, right in impulse and fatal
-in execution, flown without the situational picture that radar or a
-collision avoidance system would have supplied. And behind both,
-stated plainly, the infrastructure dereliction that had put one of
-the busiest terminal areas on the continent on stopwatch and trust
-for years.
+The panel stated the error in one sentence. "The Radar Controller
+should have turned ADK 086 left on initial contact but he turned him
+right thereby setting up a possible midair collision situation with
+TIX 185."[^ch06-report] ADK was the code for ADC. Going left, or
+simply going straight on, would have been better.[^ch06-report] The
+two jets were also closing on each other in height. The panel worked
+out that at the moment they crossed ADC would have been near 16,000
+feet on the way down and Triax near 15,000 on the way up, and that the
+distance between them was shrinking to nothing.[^ch06-report]
 
-Read today, the most striking feature of the report is how little of
-it is about ADC. The aircraft was airworthy. The crew was qualified.
-The dispatch was orderly. Flight 086 was killed by the commons. By
-the shared infrastructure whose maintenance is the state side of the
-aviation bargain. A private airline can buy its own aircraft and
-train its own crews. It cannot buy itself a radar picture. Chapters
-4 and 5 showed the state absent as regulator and as self regulator.
-086 showed it absent as operator of the commons. No airline can
-exceed the airspace it flies in.
+He saw it. At 5.02 and 41 seconds he asked the crew what their heading
+was at that moment. They were at 315, turning to 320. "Maintain
+heading 300, maintain heading 300," he told them. The panel heard
+urgency in his voice.[^ch06-report] That would have taken them back to
+the left.
 
-## The panorama. The darkest month
+Six seconds later the machine in the cockpit spoke. "Traffic,
+Traffic."[^ch06-report]
 
-Five days after 086 went into the lagoon, a Saudi 747 departing
-Delhi and a Kazakh freighter inbound collided in midair over Charkhi
-Dadri in India, killing 349. The same autumn had seen a Peruvian
-airliner fly into the sea with its instruments taped over, and a
-hijacked Ethiopian jet ditch off the Comoros. November 1996 remains
-the nadir of the decade in aviation memory. The cluster was not
-coincidence. Every one of those accidents came from the same seam
-this chapter mines. Delhi was procedural airspace under explosive
-traffic growth. One corridor. No adequate radar. Aircraft without
-collision avoidance. The arithmetic of Lagos at Indian volume.
+Sama took the controls. "I have it," he said. By the transcript of the
+voice recorder it was 5.02 and 58 seconds. He had two instructions to
+choose between, the one from the ground and the one from his own eyes.
+He told the controller that he had the traffic, and that he would keep
+turning, to 330, to avoid it. The controller did not object. He said
+that was better.[^ch06-report]
 
-The response is the instructive half. India, stung before the world,
-mandated collision avoidance systems and accelerated its airspace
-modernization on a timetable of years, not decades. The mid 1990s
-were the moment world traffic outgrew mid century infrastructure
-everywhere. What distinguished outcomes was never exposure to the
-seam. It was speed in closing it. America closed it by 1965. India
-substantially by 2000. Nigeria not until 2010. Rank the systems of
-the world by that single number, years from proven lethal deficiency
-to installed remedy, and they sort into exactly the order their
-accident records show.
+Then the device gave its real order. It was to reduce the descent and
+climb.[^ch06-report] A system of this kind can only tell a crew to go
+up or down. It cannot tell them to turn.[^ch06-skybrary] In that
+second the 727 was in a turn, and the turn was getting steeper.
 
-## Reaction
+Between the moment the flight was found on the radar and those last
+words from Sama on the radio, 71 seconds had passed.[^ch06-report]
 
-The crash of 086 landed closest to home for the Lagos professional
-class. The dead included prominent figures, and public anger ran
-higher and more articulate than after Jeddah or Ejigbo. It fixed,
-correctly, on the radar. The Abacha government responded with the
-forms of action. An inquiry announced. Officials redeployed.
-Promises of modernization. Some motion followed. But the tempo tells
-the story. Full radar coverage of Nigerian airspace was not
-commissioned until 2010. Fourteen years and several disasters lie
-inside that gap. The interval measures the half life of national
-resolve after a crash. Commitments must be executed inside it before
-attention and budgets turn over and the promise reverts to paper.
+The data recorder shows how fast the rest went. For the first ten
+seconds or so the turn was steady. Then the wings were at 43 degrees,
+and stayed there for about ten seconds. Then 65 degrees, then 68, then
+past 83, almost on edge. The panel concluded that it stalled at high
+speed and rolled over with its nose down.[^ch06-report]
 
-There was a second reaction, quieter and more consequential. The
-professionals inside the system absorbed the confirmation that their
-warnings carried no weight until validated by corpses. The lesson
-taught to the workforce was the most corrosive a safety system can
-learn. The reporting channels are decorative. Modern safety practice
-rests on the assurance that hazards flagged from below will be
-answered. Every unanswered radar complaint before November 1996 was
-tuition in the opposite curriculum.
+It passed 490 knots. It pulled a load of 8.4 times the force of
+gravity on a frame designed for 2.5. The wings were coming level and
+the load was easing when it reached the water. The panel thought the
+crew had been recovering and had run out of height. The last sounds on
+the tape are a warning clacker, a scream, and a knocking noise at 5.03
+and 40 seconds.[^ch06-report]
 
-## What the tower knew and when the country learned it
+The weather was not to blame. The official report for the hour gave a
+dust haze and visibility of eight kilometres.[^ch06-report]
 
-Inside the control room the essential facts were known within
-minutes. Within the system, the radar unserviceability was not news
-at all. It was the working environment, documented in years of
-internal letters. The public record was built in the opposite order.
-First a void, hours without official confirmation while radio ran
-the accounts of fishermen. Then ritual reassurance. Then fragments
-shaped to push responsibility outward. Weather implied. Crew action
-foregrounded. Infrastructure absent. The full context reached the
-public years later in the fine print of the report, long after the
-story had set.
+Triax flew on and landed safely at Enugu. Its crew had never known
+that ADC was there.[^ch06-report]
 
-The cost of that sequence was not only truth deferred. It was the
-waste of the one asset a disaster briefly creates. Attention. In the
-weeks when the nation was listening, the radar budget would have
-been politically trivial to grant. The state spent its
-communications on containment instead. By the time the facts were
-public the attention was gone, and the radar waited fourteen years.
-Mature systems run the opposite doctrine. Fill the vacuum
-immediately with verified fact and visible process. A crisis is a
-budget window. Nigeria closed it personally, for decades, every
-time.
+## Where is 086
 
-## Fourteen years to a picture
+The tapes from Lagos ran on for several minutes. The radar controller
+calls ADC 086 again and again. Approach calls it. The tower calls it.
+Another pilot asks why he has been stopped at a higher level, and is
+told that there is traffic somewhere below him whose position cannot
+be determined. A little later the same pilot asks whether the
+controller does not have the aircraft on his radar. The controller
+answers that he had it last at 32 miles.[^ch06-report]
 
-The radar story between the promise of 1996 and the switch on of
-2010 is a core sample of the state drilled through three regimes.
-The Abacha government announced modernization. A contract
-materialized amid the opacity of the era and dissolved with the
-regime. The restored democracy rescoped the project. Years passed in
-committee purgatory. The eventual program, total radar coverage of
-Nigeria, was contracted in the middle 2000s and driven to completion
-inside the reform atmosphere after 2006. By 2010 the picture the
-controllers of 1996 had worked without was finally on their screens.
-Veterans describe the commissioning without joy. The screens simply
-showed what had always been there.
+At the airline Ukim was waiting for his own flight when an operations
+manager ran in and grabbed the radio.[^ch06-ukim] It took about 24
+hours to find the wreck. Six helicopters searched, most of them lent
+by oil companies. The Associated Press pointed out that Nigeria had no
+agency for the job, and that people had been demanding one since a
+military transport was lost for a night in a swamp near Lagos in
+1992.[^ch06-ap]
 
-Three observations turn the anecdote into evidence. The technology
-was never the constraint. Radar of the required class was a catalog
-purchase in 1996 as in 1986. The gap was purely institutional.
-Second, the project completed only when it found shelter inside a
-protected reform with watchers. Infrastructure advances in Nigeria
-when someone powerful is measured on it. Third, the dead of 086 are
-inside that radar the way the dead of Jeddah are inside the tire
-monitors of the world fleet. The improvements of the system are
-cemeteries reorganized as capability.
+What was brought up from the lagoon could not be matched to
+individuals, and the remains were buried together beside the road at
+Itoikin.[^ch06-report][^ch06-ukim] When the panel reported, the
+airline had still not settled exactly who had been on
+board.[^ch06-report]
 
-## The commons and the queue
+Because Claude Ake had been a critic of the military government, there
+was talk of a bomb.[^ch06-wiki] A police bomb team examined the
+wreckage and found no sign of explosives. The debris lay in an area
+100 metres by 25, which ruled out an explosion in the air. "The Panel
+is satisfied that the aircraft was not bombed," the report says, and
+that it was not sabotage.[^ch06-report]
 
-Two structural readings of 086 point at different reforms.
+## What the panel found
 
-The first is fiscal and familiar. Infrastructure is the deferrable
-expense par excellence. Decay is invisible until the day it is
-decisive. Ministers who defer harvest the savings now and lottery
-the catastrophe onto a successor. The remedy is known. Dedicated,
-protected funding for safety critical infrastructure. Nigeria
-eventually adopted versions of it.
+The minister of aviation, Ita Udo Imeh, appointed the panel early in
+December. It adopted its report on 24 February 1997, less than four
+months after the crash.[^ch06-report]
 
-The second is harder. Procedural control failed under load, and the
-load was itself an institutional artifact. Deregulation had
-multiplied movements severalfold in a decade while the carrying
-capacity of the airspace stayed static. Nobody owned the question of
-how much traffic the system could safely carry. The regulator could
-not cap the market. The airspace agency could not refuse the
-traffic. The airlines could not restrain themselves. So the true
-capacity was discovered the way unmanaged commons always price
-themselves. By collision. Mature states meter demand to fit
-infrastructure, the airspace equivalent of a load limit on a bridge.
-The absence was not a technology gap but a governance gap. Nobody
-had the authority to say the sky is full.
+It named two causes. The immediate one was "the untidy traffic
+separation by the radar controller", who had steered ADC towards the
+track of the oncoming Triax. The remote one was the error of judgement
+of the captain in carrying on to 330, and the manoeuvre that
+followed.[^ch06-report] The families of the crew would hear those
+words for years. The chairman of ADC, Captain Augustine Okon, put it
+his own way at a memorial in 2021. It was an air traffic control
+error, he said, and it might have cost two aircraft.[^ch06-radio]
 
-## The airline that tried
+Then the panel wrote down what it had seen at the airport. The radar
+"breaks down more often than not due to the old age of the equipment".
+The last spare of one part had been used up. There was no tape to
+record what the screen had shown. There were too few controllers, they
+sat too long at their positions, and they were not being sent on
+refresher courses. There were no direct telephone lines to the
+operational rooms. The safety directorate that licensed the
+controllers did not employ anyone who was an expert in their work, and
+so the airports authority was left to judge itself.[^ch06-report]
 
-The fate of ADC completes the accounting. The crash destroyed the
-meaning of the brand. Bookings collapsed. Insurance repriced. The
-airline spiraled through retrenchment toward suspension and clawed
-back years later as a diminished thing. Its end belongs to Chapter
-9. ADC Flight 053, Abuja, October 2006. The good airline of 1996, by
-then struggling under every pressure this Part catalogs, making the
-departure decision that killed a Sultan. The company did not survive
-the second wound.
+None of this is listed among the causes. The radar was working at the
+moment that mattered. The controller himself described how the label
+of Flight 086 dropped off his screen as the two aircraft
+crossed.[^ch06-report]
 
-Read as a pair, the two ADC disasters frame the central injustice of
-the era, which is also its incentive problem. Costs were assessed on
-whoever the lightning found, almost without reference to desert. The
-1996 crash punished ADC for the radar of the state. Meanwhile the
-true cowboy operators of the era exited with their capital intact
-when their licenses died of paperwork rather than catastrophe. A
-market that cannot tell its good actors from its bad ones cannot
-reward diligence. An industry that cannot reward diligence attracts
-less of it, generation by generation. The serious operators
-understood this precisely. It is why, after 2006, the good airlines
-became the loudest constituency for publishing audit results.
-Markets, like publics, can only love what they can see.
+That is why this accident is harder to learn from than it looks. If
+the radar had been dead, the lesson would be to buy a radar. It was
+not dead. The failure lay in what surrounded it, in a flight handed
+over too soon, two desks that did not talk, a radio with a weather
+report running through it, pilots who could not be relied on to say
+where they were, and a decision made in seconds by a service that had
+stopped retraining its controllers.
 
-## Grand Canyon 1956
+## The report in the drawer
 
-The canonical comparison is American, and Nigerian reformers
-themselves invoked it. In June 1956 two airliners collided over the
-Grand Canyon, killing 128. They had been cruising in uncontrolled
-airspace, invisible to a system that ran on position reports and
-arithmetic while traffic outgrew it. The institutional yield was
-extraordinary. Within two years America passed the act that created
-an independent aviation agency with unified authority and the budget
-to build a continental radar system. Crash to law to agency to
-infrastructure in roughly four years.
+The magazine Flight International printed the main findings in May
+1997.[^ch06-flight] In Nigeria the report itself stayed out of sight,
+and the affair ended up in court. The airline had been grounded after
+the crash, although Ukim says that the checks found nothing wrong with
+its aircraft, and it lost the money it had put down on five
+more.[^ch06-ukim][^ch06-randle] Ukim has also alleged that officials
+tried to hide what had happened, and that the details of the
+controller on duty were removed from the record.[^ch06-ukim] I have
+found no official answer to that allegation. The published report does
+not give the name of the controller.[^ch06-report]
 
-The Nigerian sequence ran crash in 1996, law in 2006, infrastructure
-in 2010. Fourteen years, with two further mass casualty disasters
-inside the gap. The comparison is not offered to sneer. The American
-reform was also written in blood. It is offered for its mechanism.
-What compressed the American timeline was transmission. A public
-investigation that converted the crash into findings within months.
-A legislature that owned the findings. A press that priced delay in
-careers. A budget process capable of multiyear commitment. Each link
-existed weakly or not at all in the Nigeria of 1996. The speed at
-which a nation converts wreckage into infrastructure is a property
-of its institutional drivetrain, not of its wealth.
+Judgment came on 10 November 2009, thirteen years after the crash.
+Justice Charles Archibong found that the government bodies he was
+dealing with had failed in their duties. He was hardest on the
+silence. To hold back the report after it was finished, he said, was
+"negligent in the extreme and reckless". That passage is quoted in a
+newspaper column, which is the only form in which I have been able to
+read the judgment.[^ch06-randle] I do not know whether it was
+appealed.
 
-## The unclaimed and the named
+One recommendation did turn into law. The panel had asked for a
+national body to deal with disasters.[^ch06-report] In March 1999 a
+decree set up the National Emergency Management Agency.[^ch06-nema]
 
-The identification aftermath became a quiet legal landmark. With
-remains fragmentary, the courts confronted at scale a question the
-law had rarely met. How the unrecovered dead are certified dead. For
-probate. For insurance. For remarriage. Families navigated
-procedures designed for sailors lost in the nineteenth century.
-Estates froze for years. The crash generated case law and
-administrative practice that later tragedies inherited. The learning
-of the state, when it happens, happens first in the least visible
-registers. And the administrative aftermath of a disaster, the paper
-machinery of a suddenly absent person, is itself a response system.
-Testable in advance. Cheap to fix. Met by every bereaved family at
-the exact moment of least capacity to fight it.
+## The new screens
 
-## Reflection
+The panel had also asked for better radar for Lagos.[^ch06-report] The
+record of what happened next is patchy, and I set down the pieces as I
+found them. The Sun newspaper has said that the old radar dated from
+the middle of the 1960s.[^ch06-sun18] Another report calls it an
+Alenia, after the Italian manufacturer.[^ch06-pprune] A thesis
+completed in 2003 says that the approach radars at Lagos, Abuja and
+Kano had been refurbished as a stopgap, and that control in the
+country as a whole was still largely done from position
+reports.[^ch06-thesis]
 
-There is a particular cruelty in dying of the commons. Many
-passengers of 086 had made careful private choices. The good
-airline. The experienced crew. Every private choice was overridden
-by a public failure no passenger could see, price, or avoid. That is
-what infrastructure decay does. It converts the shared deferrals of
-a society into individual fates, distributed by lottery among
-exactly the people who behaved most responsibly.
+In April 2003 the federal cabinet approved a new system to cover the
+whole of the country, called TRACON.[^ch06-thesis] The contract went
+to the French company Thales and was meant to take 36
+months.[^ch06-trust] It took seven years. In that time there were
+seven ministers of aviation and seven project teams.[^ch06-vanguard10]
 
-It also explains a social pattern that runs through the rest of this
-book. The progressive secession of the Nigerian elite from the
-public system into charter and private flying. The airborne version
-of the generator and the borehole. Individually rational.
-Collectively fatal. Every decision maker who exited the shared
-airspace took with him a fraction of the political demand for fixing
-it. By the 2000s the people with the power to fund the radar mostly
-did not fly in the traffic it would have watched.
+While they waited, a Bellview Airlines jet disappeared after takeoff
+from Lagos on a Saturday night in October 2005. An aviation consultant
+who had sat on a ministerial safety committee, John Ojikutu, later
+told a coroner what had been discovered about the radar that night. It
+was working, he said. There was nobody on duty to look at
+it.[^ch06-ojikutu] A newspaper has given another version, that there
+were no radar controllers at weekends because there was no
+radar.[^ch06-bday] Chapter 8 returns to that flight.
 
-The lagoon gave back what it gave back and kept the rest. Fourteen
-years later, when the radar finally lit, some of the controllers who
-switched it on were the same men and women who had worked the paper
-picture of 7 November 1996. Institutions forget. The professionals
-inside them rarely do. The next chapter moves north to Kano, where
-the price of the other great deferral of the era, the geriatric
-fleet, was about to be paid not by passengers at all but by a
-neighborhood.
+The new system took over in Lagos in August 2009, and the old radar
+was kept as a reserve.[^ch06-pprune] President Goodluck Jonathan
+opened the full network in October 2010. It had nine radar stations
+and had cost 66.5 million euros.[^ch06-vanguard10] For a while it was
+something to be proud of.
+
+The support contract with Thales ended in 2014 and was not renewed.
+Four years later the engineer in charge told a public meeting that he
+could no longer get spare parts. His agency said that he had been
+quoted out of context.[^ch06-sun18] ThisDay reported that stations at
+Kano and Talata Mafara had been stripped to keep others
+going.[^ch06-thisday18] In April 2026 the same engineer, Farouk Umar,
+was running the agency. Most of the parts, he said, were working
+without any backup, and the country was at risk of losing its radar
+service.[^ch06-cable]
+
+It is almost what the panel had written 29 years before, about a
+different radar in the same city.[^ch06-report]
+
+There is a memorial at Itoikin with the names on it. A reporter who
+went there in 2013 found it open to the road, overgrown and used as a
+toilet.[^ch06-vanguard13] In 2021 the widow of Babajide Afonja and his
+best friend had it repaired. She had been pregnant when he died, with
+a son who was not yet two.[^ch06-afonja] On the anniversary the
+families came and the names were read aloud.[^ch06-radio]

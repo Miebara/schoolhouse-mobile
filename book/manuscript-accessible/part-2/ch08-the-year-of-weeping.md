@@ -1,412 +1,358 @@
 # Chapter 8. The Year of Weeping
 
-Grief can be an accident of geography. In December 2005 it
-concentrated, with terrible precision, on the parents of one school.
+On the evening of Saturday 22 October 2005 a captain at the Lagos
+airport asked another pilot about the weather. The other man had just
+flown in from Port Harcourt and warned of a line of storms near Benin.
+The captain said he had met the same weather on his way down from
+Abuja.[^ch08-belreport]
 
-But the weeping of the year began seven weeks earlier, on the night
-of 22 October, when Bellview Airlines Flight 210, a Boeing 737 bound
-from Lagos to Abuja with 117 people aboard, took off into a line of
-thunderstorms and, within minutes, ceased to exist as far as the
-Nigerian state could tell. Not crashed. Vanished. Contact was lost
-in the climb. Then, for the better part of a night and a morning,
-the Federal Republic of Nigeria could not locate a Boeing 737 that
-had fallen within a few dozen miles of its largest city. The search
-looked in the wrong places. At one stage officials announced a crash
-site over a hundred kilometers away, and families began driving
-toward a place where nothing had happened. The real site was found
-the next morning by villagers at Lisa, in Ogun State, barely thirty
-kilometers from the airport. A crater in the forest. The aircraft
-driven into the earth nearly vertically. No survivors. No fire
-visible above the canopy to guide anyone in the night. The
-passengers had been dead since minutes after takeoff. The search had
-been a search for the situational awareness of the state itself, and
-it took twelve hours.
+The captain was Lambert Imasuen of Bellview Airlines.[^ch08-imasuen]
+The aircraft waiting for him was a Boeing 737 built in 1981. It had been
+to Abidjan that day and come back through Accra, and had one leg left,
+to Abuja. On the way home its crew had noticed low pressure
+in the reserve that feeds the brakes. Engineers in Lagos traced it to
+a faulty part, consulted the list of defects with which an aircraft
+may legally fly, and released it. It was flight 210. There were 117
+people on board.[^ch08-belreport]
 
-Seven weeks later, on the afternoon of 10 December, Sosoliso
-Airlines Flight 1145 from Abuja arrived over Port Harcourt in heavy
-weather. Aboard were 110 people, and their composition is the fact
-around which Nigerian memory of the year has crystallized ever
-since. Sixty were students of Loyola Jesuit College in Abuja, one of
-the finest secondary schools in the country, flying home as a group
-for Christmas in the custom of a boarding school nation whose
-children commute by air. On approach, in a thunderstorm, the
-aircraft hit windshear, struck the ground short of the runway, broke
-up along the grass, and burned. And then the second disaster began.
-The airport fire service reached the burning wreck late, and reached
-it, by the convergent testimony of survivors and inquiry, without
-adequate water or foam. Passengers who survived the impact died in
-the fire. One hundred and eight people were lost. Two survived,
-among them a teenage girl, Kechi Okwuchi, whose long recovery from
-her burns, and eventual appearance years later singing on an
-American television stage, became the one publicly bearable thread
-of the tragedy.
+Just before 8.30 the pilot asked for a left turn after takeoff. A
+minute later he changed his mind. "And correction, Bellview 210,
+please we will take a right turn out," he said. "We just had a sweep
+around the weather and right turn out will be okay for us." The tower
+controller saw the aircraft turn right into the dark. It sounded and
+looked normal to him. At 8.32 the pilot called the approach
+controller. "Approach, Bellview 210 is with you on a right turn coming
+out of 1600," he said, meaning 1,600 feet. He was told to call again at
+13,000. He acknowledged.[^ch08-belreport]
 
-Sixty children of one school. A headmaster reading names at a carol
-service that became a funeral. A mass grave on the school grounds
-because some of the children could not be told apart. The Loyola
-parents did not disperse into private grief. They organized. Their
-organization, more than any other single force, converted 2005 from
-another entry in the ledger of sorrow into the political crisis that
-finally broke the system open.
+That was the last known transmission. The controller tried to raise
+him again after about ten minutes, and got no answer.[^ch08-belreport]
 
-## The night of the search
+## The search
 
-The hours after Flight 210 disappeared deserve reconstruction at the
-pace they were lived. No other dataset shows every component of the
-disaster machinery of the state, under load, at once.
+The controller could not look for the aircraft on a screen. The
+official report states in a single line that the radar at Lagos was
+switched off "for routine weekend maintenance".[^ch08-belreport]
 
-At the moment contact was lost, the system knew, or held the means
-to know, a departure time, a cleared route, a last radar return, and
-a fuel endurance. The circle of possibility was small. What the
-system did with it was nothing coherent. The airline reported the
-aircraft missing. The night duty layers of the agencies activated as
-separate organisms, each calling its own chain, none commanding the
-others. No joint rescue center took charge. Into the vacuum came the
-new information ecology of phones and morning radio. A report placed
-the crash near a town in Oyo State, three hundred kilometers north.
-Officials repeated it. The machinery lurched toward it. For much of
-the night the Republic searched the wrong forest at the wrong end of
-the country while the actual wreckage smoldered under canopy thirty
-kilometers from the departure runway. The farmers of Lisa found it
-at first light, walking toward the smoke their government had flown
-past. For hours more the site belonged to whoever arrived.
-Villagers. Journalists. Crowds. The state reached its own
-catastrophe behind the general public.
+This matters because of what was announced that night. Officials told
+reporters that the pilots had sent a distress call and that the
+aircraft had vanished from the radar over the sea, some 15 miles west
+of Lagos. Helicopters went out to search the water.[^ch08-ap] The
+transcript in the report contains no distress call.[^ch08-belreport]
+The accident bureau was told of the disappearance at 9.53 in the
+evening, more than an hour after the last contact. Aircraft carry an
+automatic beacon that should signal after a crash, but the search
+agency said it had picked up nothing from this one.[^ch08-belreport]
 
-The counterfactual gives the night its full weight. The impact at
-Lisa was unsurvivable. But nobody knew that during the night. Had
-the aircraft gone down in a survivable configuration, everyone alive
-at impact would have owed their outcome to a search that took twelve
-hours to find a Boeing inside the Lagos commuter belt. Search and
-rescue is insurance written before the event. The policy of Nigeria,
-the night revealed, had lapsed decades earlier, and nobody had told
-the passengers paying premiums in trust.
+On Sunday morning a police spokesman said the wreck had been found
+near Kishi, a town far to the north in Oyo State.[^ch08-ap] A spokesman
+for that state said more than half of the people on board had
+survived.[^ch08-ajfirst] Reporters set off for the place, and so did a
+team from the American embassy in Abuja.[^ch08-ajait][^ch08-cable1]
+At the Lagos airport hundreds of relatives were waiting for
+news.[^ch08-bbcfirst]
 
-## The school
+Nothing had happened at Kishi. The aircraft was in Ogun State, just 14
+nautical miles north of the runway it had left, on a plantation of
+cocoa and kola trees at a village called Lisa.[^ch08-belreport] A
+farmer there, Hammed Ijalaye, said that people had heard a very loud
+noise and then a very big bang, and had taken it for a
+bomb.[^ch08-abc] A villager told investigators that people went to the
+place early on Sunday. The police arrived at about nine.[^ch08-belreport] The country learned the truth from a private
+television station. Reporters from African Independent Television found
+the site and broadcast it, and journalists on the road to Kishi turned
+round.[^ch08-ajait] The spokesman in Oyo withdrew his survivors and
+blamed confusion at the scene.[^ch08-ap] In the middle of the afternoon
+the American embassy cabled Washington with the correct location and
+called its team back.[^ch08-cable1]
 
-Loyola Jesuit College sits on the Abuja plain like the argument for
-Nigerian possibility made in brick. A Jesuit boarding school, founded
-in 1996, that had become within a decade one of the academically
-fiercest institutions in the country. Its families were the
-professional class in miniature. Civil servants and doctors,
-officers and entrepreneurs, north and south, Muslim and Christian in
-a school run by Catholic fathers. The December flight was a ritual
-of that world. The school run south for Christmas, seats booked in
-blocks, younger children chaperoned by older ones.
+On Monday the National Broadcasting Commission ordered the station off
+the air. It objected to pictures of bodies, and to the station having
+said that nobody survived before the government had said so. The
+broadcaster was back by evening. The information minister said the
+commission had acted without his clearance.[^ch08-cpj]
 
-Sixty of the students boarded 1145. The scale of the loss has few
-peacetime parallels anywhere. Whole class cohorts halved. Sibling
-pairs taken together. The choir, the debate team, and the football
-side each with specific nameable holes. The Jesuits buried the
-unidentifiable together on the school grounds. That decision,
-wrenching at the time, created the memorial garden where the grief
-of the community found its permanent address.
+There was nobody at Lisa to save. The aircraft had struck at high speed
+and at a steep angle, leaving a crater 57 feet long, 54 feet wide and
+30 feet deep. No whole body was recovered, and the report calls the
+accident not survivable.[^ch08-belreport] Yet for half a day the
+government did not know that. It had reported survivors, and it was
+looking for them in the wrong part of the country.
 
-What the Loyola families did next distinguishes 2005 from every
-prior chapter. They organized as the school community, not as
-scattered claimants. Among them were senior lawyers who understood
-process, officials who understood ministries, and mothers who
-understood, as one told the press, that they had nothing left to
-threaten. They formed associations. They attended every adjournment
-of every proceeding. They built memorial scholarship funds. They
-made themselves the permanent institutional witness of the disaster.
-They demanded the Sosoliso report and got it. They turned each
-anniversary into an audit. Organized, articulate grief is the only
-force in this history that has ever outlasted a news cycle. In 2006,
-when the aircraft of a Sultan fell, it was waiting, fully
-assembled.
+## Three entries in a logbook
 
-The survivors complete the story of the school. Two people lived
-through 1145, both terribly burned. The younger, Kechi Okwuchi,
-endured years of reconstructive surgery abroad, because Nigerian
-burn medicine could not provide it. That too is a finding. Her
-testimony about the fire, the impact survivable, the flames arriving
-before help, is the survival section of the official report given a
-voice. It has done more than any document to keep the dry fire
-trucks of Port Harcourt in the national memory. A country that will
-not read reports will sometimes still listen to a survivor.
+Neither recorder was found.[^ch08-belreport] Early reports said they
+had been,[^ch08-bbcmourn] and the error has been repeated ever since.
+The investigators had wreckage, paper and one wristwatch, which had
+stopped at 8.40.[^ch08-avherald]
 
-## Two timelines
+The paper was damning, though it did not solve the case. On 29
+September a pilot had written that the controls were heavy and stiff
+when part of the autopilot was engaged. The reply from maintenance was
+one word, "noted". On 5 October a pilot reported that the right engine
+had surged on takeoff. The space for the remedy was left blank. On 14
+October the fuel flow gauges of both engines were out of order. That
+too was "noted". On the day before the crash a warning light for the
+left thrust reverser came on in flight, and the entry says the switch
+was "being looked into".[^ch08-belreport] An aircraft may fly with some
+defects and not with others. Any one of the first three should have
+kept this one on the ground.[^ch08-avherald]
 
-Flight 210. The 737 departed Lagos at night into known thunderstorm
-activity. Within about three minutes, radar and radio contact ended.
-No distress call. The aircraft came down at extreme velocity and
-steep angle. The flight data recorder was never recovered in usable
-condition. The cockpit voice recorder yielded nothing. The
-investigation, deprived of its two primary witnesses, could never
-establish the sequence. Storm upset. Instrument failure. Spatial
-disorientation. Some compound of them. The final report could only
-bound the possibilities. Flight 210 is the crash about which Nigeria
-knows least, and the proof that a state which cannot find a wreck
-for twelve hours and cannot read a recorder from its own soil has
-forfeited even the consolation of understanding its disasters.
+There was paper on the captain as well. He had been out of active
+flying for 12 years. He trained on the 737 in Florida in August 2004,
+joined Bellview that October, and was released to command on 9
+November. Nine months before he was hired he had been seriously injured
+in a criminal attack, though the bureau found no medical evidence that
+this had affected his flying. The company rule required 500 hours on
+the type before command.[^ch08-belreport] He had 47.[^ch08-avherald]
+When investigators asked the training school in Denver directly for his
+latest simulator results, they did not match the ones that had been
+given to the regulator.[^ch08-belreport] By the time of the crash he
+did have more than 1,000 hours on the type. The report added up his
+flying over ten months and came to 1,864 hours, where the limit was
+1,000 in a year.[^ch08-avherald]
 
-Flight 1145. The aircraft flew a stormy afternoon approach into Port
-Harcourt. The investigation found it descended into windshear from a
-thunderstorm cell over the field. The crew continued the approach
-when the conditions called for abandoning it. The go around was
-available and not taken. The aircraft touched down catastrophically
-short. The impact was survivable for many. The fire was not, because
-the response failed in speed, in equipment, and in extinguishing
-agent. The detail Nigeria has never forgotten. Fire trucks that came
-without water.
+One theory would not go away. Villagers spoke of an explosion in the
+air.[^ch08-abc] A burnt piece of the fuselage lay about 100 feet from
+the crater, and the bureau took the suspicion seriously enough to call
+in the State Security Service and the American FBI. The FBI laboratory
+found no trace of explosives. It could not tell whether the fire had
+begun before the impact or after it.[^ch08-belreport] In 2012 a former
+aviation minister, Femi Fani-Kayode, said publicly that American
+findings pointed to something beyond the airline, which he declined to
+name. The newspaper that carried his remarks had not seen the documents
+he described.[^ch08-doctoring]
 
-## The boxes that would not speak
+The report ended with no cause. The bureau "could not identify
+conclusive evidence". It listed what might have mattered, which was the
+training of the captain, his workload and the defects, and said the
+aircraft should not have been dispatched for that flight or for earlier
+ones. It added that supervision by the civil aviation authority had
+been inadequate.[^ch08-belreport]
 
-The recorders of Flight 210 failed the investigation, and the
-failure carries a policy lesson precise enough to legislate from.
+## The report in the drawer
 
-Recorders are built around armored memory units rated to survive
-defined crash forces and an hour of fire. Rated, that is, against
-the envelope of typical accidents. A near vertical high speed impact
-into hard laterite concentrates energy at the extreme edge of any
-rating. The units recovered from the crater emerged with damage
-beyond the readout capacity then reachable by Nigeria. No domestic
-laboratory existed. The foreign laboratories work miracles routinely
-but not always. The era compounded the loss. Recorders of that
-generation captured fewer parameters, and the site custody of the
-first days, a looted and trampled excavation, degraded what
-remained.
+The Bellview report is numbered 2 of 2009. The public was not shown it
+until February 2013.[^ch08-avherald]
 
-Had 210 carried the recorder fit of a decade later, or had the site
-been secured, or had a regional readout laboratory existed, this
-chapter would contain a causation section. The translations are
-direct. Recorder standards are worth regulating ahead of minimums in
-high risk registries. Site custody is a trainable discipline. And a
-regional African recorder laboratory, long proposed and perennially
-unfunded, would repay its cost with the first mystery it retired.
-Nigeria has since built real readout capability in Abuja. The
-families of 210, fifteen years too early, received instead the word
-undetermined. That is what infrastructure gaps are called after they
-happen to someone.
+What happened in between can be followed in the newspapers. In October
+2010 the chairman of the Senate aviation committee, Anyim Udeh, asked
+at a conference where the reports on the crashes of 2005 and 2006 were.
+"Probably, they are still in the shelf," he said. The head of the
+bureau, Sam Oduselu, replied that they were ready and that
+international procedure had to be followed first.[^ch08-senate] In June
+2012 a new head of the bureau, Captain Yusuf Lawal, told a joint
+committee of the National Assembly that the Bellview investigation was
+still going on.[^ch08-notready] The report he was speaking of had by
+then carried a 2009 number for three years.
 
-## The go around that was not flown
+On Saturday 16 February 2013 the bureau put more than 20 old reports on
+its website at once. Channels Television said the investigations had
+long been finished, and that successive ministers had failed to release
+the results.[^ch08-channels] Bellview rejected
+the findings and said they had been shaped by politics inside the
+bureau.[^ch08-nation]
 
-The Sosoliso cockpit in its last ninety seconds held a decision
-structure that psychology has since mapped so well it has a name in
-every training syllabus. Plan continuation bias. The deepening
-commitment to a course of action as the evidence against it
-accumulates, strongest exactly when the plan is nearly complete.
+The family of Captain Imasuen was meanwhile suing the airline and its
+directors for unpaid compensation. In May 2014 the National Industrial
+Court ruled that it could hear the case.[^ch08-imasuen] I have not
+found the outcome.
 
-An approach is the textbook habitat. The crew has briefed it and
-configured for it. The runway is two minutes ahead. Every new
-adverse cue arrives incrementally. None crosses the threshold that
-would have forbidden the approach outright had it appeared at the
-start. The go around, meanwhile, is priced by the brain as an event.
-Fuel. Delay. Explanation. The subtle confession of misjudgment. The
-continuation is priced as nothing. It is the plan.
+## Eight miles to touchdown
 
-The industry answer, hardened worldwide in exactly the years after
-2005, was to abolish the judgment call. Defined gates on every
-approach. Speed, configuration, descent rate. Any deviation mandates
-the go around. No diagnosis permitted. The decision is made in the
-briefing room where thinking is cheap, not at four hundred feet
-where it is impossible. Airlines that enforce the doctrine have
-driven approach accidents, historically the largest category, toward
-the floor. The crews of 1145, and ten months later of 053, flew
-before it reached Nigerian operations. Between them the two crashes
-taught the industry the sentence its training departments now repeat
-as liturgy. A go around is never an admission of failure. It is the
-system working.
+Seven weeks after Lisa, on Saturday 10 December 2005, the pupils of
+Loyola Jesuit College in Abuja went home for Christmas. The night
+before, they had sung carols in a candlelit procession.[^ch08-america]
+Sixty one of them were booked to Port Harcourt on Sosoliso Airlines
+flight 1145.[^ch08-jmc] They waited in the airport lounge, buying food
+and talking. Kechi Okwuchi, who was 16, spent the time with a close
+friend called Toke. On the aircraft they had seats across the aisle
+from each other, just behind first class.[^ch08-trust]
 
-## The investigations
+There were 110 people aboard the DC-9. It was 32 years old, and its
+papers were in order. The report found that it had been maintained on
+schedule and was airworthy that day.[^ch08-sosreport]
 
-The two inquiries mark the exact state of Nigerian accident
-investigation at its lowest point. After the decay. Before the
-reform.
+What follows comes from the official report. At 1.42 in the afternoon
+the approach controller at Port Harcourt read the crew what he called
+the 12.30 weather. It was in fact the noon weather. The real 12.30
+report contained an extra line warning of a temporary thunderstorm, and
+the crew were never told of it. At two they asked whether it was
+raining at the airport. The answer was no, though there were scattered
+storm clouds. At 2.04, eight miles out, they reported that they were
+lined up on the radio beams that guide an aircraft to the runway, and
+heard that rain was coming in from the direction of their approach. At
+2.05 the tower cleared them to land and warned that the surface was
+slightly wet. It gave no wind. They did not ask.[^ch08-sosreport]
 
-The Bellview investigation failed forensically, as described, and
-the failure had architecture behind it. Recorder recovery was a
-capability question. Site management degraded evidence
-irrecoverably. The final report, when it surfaced years later, was
-an honest document about its own defeat. Its real finding, never
-phrased this way, was that Nigeria had been operating a jet airline
-system without the investigative infrastructure the world treaty
-assumes. The duty to investigate had been budgeted as a contingency
-to be improvised when the day came. The day had been coming
-annually.
+Between two and 2.08 the wind swung right round. A headwind helps a
+landing aircraft. This one now had the wind behind it, in rain, with
+visibility falling. A guard at a radio station near the end
+of the runway said it had become dark and that the approach lights were
+not on. He heard the engines rise as the aircraft passed over him,
+unsteady.[^ch08-sosreport]
 
-The Sosoliso report was completable and completed. Windshear.
-Continued approach. Inadequate emergency response. Findings clear
-enough to act on. Note what the two reports jointly established
-about the state in 2005. It could not reliably prevent. It could not
-find. It could not rescue. And in the worst case it could not even
-explain. Prevention, response, and explanation are the three duties
-a state owes the flying public. 2005 was the year Nigeria was seen,
-by its own citizens, in real time, to be failing all three at once.
-That comprehensive visibility is what made 2005 politically
-different from everything before it.
+At 307 feet above sea level the crew had to see the runway or climb
+away. The recorder shows the aircraft going through 307 feet and
+levelling off at about 204, which is 117 feet above the ground. It
+stayed there for some 14 seconds. The captain had probably handed the
+flying to the first officer, who had 920 hours in all, and was working
+the radio. Sixteen seconds before impact he called for a climb, with
+wheels and flaps up. It was too late, and it was not done in the right
+order. The aircraft sank.[^ch08-sosreport]
 
-## The operator and the mystery
+People began to scream. Okwuchi reached across the aisle, took the hand
+of her friend and said that they "should pray". Before they could, she
+recalled, there was a loud screeching sound, and then the impact.[^ch08-trust]
 
-Bellview deserves a closer look, because its profile complicates the
-morality tale. By 2005 it was the closest thing the deregulated era
-had produced to a success story. A private carrier that had outlived
-the cull of the 1990s, expanded into regional international routes,
-passed the industry operational audit, and cultivated exactly the
-business traveler respectability ADC had owned a decade earlier. The
-airline the public boarded that October was the reputational upper
-tier of the industry.
+## The culvert
 
-That is what made the aftermath so corrosive. The forensic defeat
-meant no authoritative account ever separated the possibilities, and
-into the permanent ambiguity flowed everything an information famine
-supplies. Sabotage theories. Hidden structural failure. Causes known
-and suppressed. The airline, brand destroyed, staggered into decline
-and ceased operations within a few years, its corporate records
-dispersing with it, which guaranteed the questions would never
-close.
+It came down at 2.08 on the grass 70 metres to the left of the runway.
+Sixty metres further on, the tail struck a concrete drain that stood
+exposed in the ground. One engine tore off and lodged there. The
+aircraft broke apart and burned along a trail more than a kilometre
+long. The report said the drain was badly placed and a real danger to
+anything landing there, and counted it among the causes of the
+break up and the fire.[^ch08-sosreport]
 
-For the argument of this book, the Bellview mystery performs one
-essential function. It shows that investigative capacity is not a
-service to blame. It is a service to innocence. Had the state owned
-the laboratory and the site discipline of a mature system, the
-likeliest beneficiaries would have been the professionals of the
-airline itself. The crew who could not defend themselves. The
-engineers suspected forever without evidence. In the absence of
-findings, everyone is convicted of something by someone, forever.
-The families received no cause. The professionals no vindication.
-The public no reason to believe that boarding the best airline of
-the era differed from boarding the worst. That last conclusion,
-statistically false and experientially irresistible, may have been
-the deepest damage of the season. A public that cannot tell good
-operators from bad ones cannot reward safety with custom, and the
-market loses its one organic safety instrument.
+Families were watching. They had come to collect their children. "We
+watched it happen. It was terrible. We just watched our children
+burning without being able to help," said Ngozi Ugochukwu, whose son
+was 13.[^ch08-bbcshake]
 
-## The children of the boarding school nation
+Rescuers brought out seven people alive and 103 bodies. Five of the
+seven died in hospital.[^ch08-sosreport] The dead numbered 108. Sixty
+were from the one school, among them three children of a single
+family.[^ch08-jmc] In the first days the newspapers printed other
+figures for the pupils, from 50 to 75, and some of them still
+circulate.
 
-One structural fact beneath the Sosoliso tragedy converts terrible
-chance into systemic finding. The children were on that plane
-because of how the Nigerian elite educates.
+On the lights the report left little doubt. The airport had lost power
+that day. Officials of the airports authority said the fault had been
+repaired an hour before the crash, but controllers and firemen both
+said the runway lights were off. That was normal. At Port Harcourt they
+were kept off by day to save the cost of running generators, unless a
+pilot or a controller asked for them. No notice had been issued to warn
+pilots of the practice. In failing light nobody asked.[^ch08-sosreport]
 
-Nigeria is a boarding school nation. A legacy of colonial education,
-reinforced by unity schools that deliberately mix the regions, and
-by the dispersal of the professional class across a federation whose
-distances defeat weekend parenting. The result by the 2000s was
-that at every term boundary thousands of minors crossed the country
-in concentrated waves on predictable dates. The school run. Every
-airline scheduled for it. Every parent of means funded it as a
-safety purchase, the flight being judged, reasonably, safer than the
-highway.
+On the fire service the evidence conflicts. The report says it reached
+the scene in about one minute, which it calls reasonable. It says the
+crews were then hampered by strong wind, by the spread of the fire and
+by "inadequate resources". The airport claimed category 8 cover, but it
+had no proper ambulance, no rapid intervention vehicle and too few
+trained people, and its emergency plan had not been tested for a very
+long time.[^ch08-sosreport]
 
-The system had thereby aggregated its most precious and least
-consenting passengers into peak density cohorts, and attached to
-that concentration no special diligence at all. No enhanced dispatch
-conservatism for school wave flights. No seasonal weather review for
-the December wave flying into the turn of the seasons. The tenth of
-December 2005 was the arithmetic of that inattention. One aircraft.
-One storm. One continued approach. Sixty children of one school,
-because the concentration that made the school run efficient made
-its worst case unbearable. Schools and parents diversified bookings
-across flights in later years. Grief performed, once again, the risk
-management the system had not. A transport system is trusted with
-whatever the structure of its society loads onto it. Its diligence
-owes proportion to the cargo. The boarding school nation loaded its
-children. The system priced them as seats.
+The American consulate in Lagos was blunter. It cabled Washington the
+next day that of four fire trucks at the airport "only one functioned
+and that vehicle lacked water".[^ch08-cable2] At a gathering of
+families and students the president of the college, Father Peter
+Schineller, heard classmates of the dead say "No water, no water!" He
+wrote that many of the children were not badly burned, that their
+uniforms were still on them, and that doctors said they had
+suffocated.[^ch08-america]
 
-## The winter of accounting
+So the common memory needs one correction. By the official account the
+firemen were not slow. They came at once, without what they needed.
+Whether more could have lived is a question the report does not really
+answer. It says that survival was "reduced to the barest minimum" by
+the breaking up of the aircraft.[^ch08-sosreport] Seven people did come
+out of it alive, which seems to me reason enough to have asked harder.
 
-The weeks between the two crashes, and the weeks after the second,
-deserve their chronology, because they show a state deciding under
-maximum pressure how much to change.
+The official cause was the decision of the crew to continue below the
+minimum height without sight of the runway. The contributing factors
+were the late and mishandled climb, the weather, the unlit runway and
+the drain. The report also noted that Sosoliso had never trained its
+pilots to recognise or escape a sudden change of wind near the
+ground.[^ch08-sosreport]
 
-After Bellview the machinery produced its standard outputs. Mourning
-declared. A probe announced. The minister summoned. Officials
-contradicting each other on consecutive days. But two nonstandard
-things happened. First, the press did not move on. The private
-broadcasters and the matured newspapers kept the search fiasco and
-the radar questions on the front pages for weeks, and began the
-cumulative coverage that converts events into a record. Second, the
-international layer engaged. The ICAO audit cycle was already
-scheduled. Foreign carrier concerns about Lagos were leaking into
-the trade press. The World Bank transport review was circulating.
-The state was being watched by audiences it could not manage.
+One further fact lies in the same pages without comment. The aircraft
+was built in 1973 and entered the Nigerian register on 12 June
+2003.[^ch08-sosreport] The minister had announced in May 2002 that
+nothing over 22 years old would be registered again.[^ch08-irin9]
 
-Sosoliso detonated inside that charged field. Within days the
-president was at Port Harcourt and at the school, photographed amid
-sixty caskets. Within weeks the government convened the aviation
-summit the industry had requested for a decade, with terms of
-reference that became the skeleton of the 2006 law. Regulator
-autonomy. Investigation independence. Infrastructure funding. The
-professional diaspora was recruited into the drafting. The
-international agencies were invited into the room. And the political
-class, facing elections with the images of 2005 fresh, discovered
-that aviation reform had become that rarest commodity. A policy with
-no organized opposition. Even the operators the coming purge would
-kill could not argue publicly against reform across the graves of
-sixty children. The window that the royal funeral of 2006 would
-fling fully open was, by January, already unlatched. States change
-when the cost of not changing is made legible to the people who
-govern them. The terrible achievement of 2005 was legibility.
+## The mothers
 
-## The second disaster
+On Tuesday 13 December the president grounded Sosoliso and a second
+airline and ordered every aircraft in the country checked. On live
+television he told the head of the civil aviation authority, Fidelis
+Onyeyiri, who was listing his duties, "If you have nothing to say go
+and sit down".[^ch08-bbcshake]
 
-Chapter 13 treats emergency response in full. Here the evidence of
-2005 needs only precise entry, because it is the strongest in the
-book.
+On the Friday about 200 women dressed in black gathered in Lagos to
+carry a letter to the government. They had written to the police
+beforehand to ask for protection. The police blocked the road, fired
+teargas and arrested 17 of them. One of those arrested, Bola Belgore,
+said they had come in solidarity with the mothers of the dead. The
+police first denied using gas. Then the inspector general, Sunday
+Ehindero, apologised for it, while maintaining that the rally had been
+illegal.[^ch08-teargas]
 
-Search and rescue first. The twelve hours to Lisa were not a
-technology failure. The aircraft crashed inside one of the most
-densely populated regions in Africa. They were a coordination
-failure among bodies whose disaster roles had never been drilled,
-under a doctrine never written, with communications improvised
-across personal phone networks. The benchmark to hold. Mature
-systems measure the interval from lost contact to dispatched rescue
-in minutes, because the survivable crash literature says the first
-hour is where the saveable die.
+A few weeks later 557 pupils returned to a school that had held
+617.[^ch08-america] The bereaved parents formed a group and called it
+the 1012 Parents, after the date.[^ch08-guardian] They also went to
+court, against the airline and against the federal government. Isaac
+Okemini, who had lost a daughter and led a committee of the parents,
+told the columnist Donu Kogbara ten years later how that had gone.
+"Judges kept adjourning our case at the request of government," he
+said. In the end they gave up on the state and settled with the
+airline, which he said was not properly insured. "We only got $35,000
+each," he said.[^ch08-kogbara]
 
-Firefighting second. The international standard specifies, for an
-airport of that size, response to any point of the runway within
-about three minutes with rated quantities of water and foam. The
-numbers are not decoration. They are calibrated to fuel fire physics
-and the survival window of an intact cabin. The difference between
-two minutes and ten is not eight minutes. It is everyone the fire
-reaches second. The Sosoliso gap between standard and delivery was
-therefore not a shortfall but a category change, and it had been
-purchasable in advance for the price of trucks, maintenance, and
-drills. The state had bought the vocabulary of the standard. The
-airport was certified. The category was declared on paper. It had
-not bought the substance. Certification as costume is the purest
-expression of the pathology this book tracks, and 2005 displayed it
-at the exact point where costume meets fire.
+Others tell it differently. In 2009 the newspaper Vanguard reported
+that the airline had offered 10,000 dollars a family, which was
+refused, against a legal entitlement of 100,000.[^ch08-fleecing] In
+December 2010 the regulator said Sosoliso had sold all its aircraft and
+raised 2.1 million dollars, soon to be shared out.[^ch08-demuren] In
+2012 Professor Charles Ofoegbu, who had lost his wife, Beatrice, said he
+had received nothing at all.[^ch08-ofoegbu] As late as 2022 a newspaper
+claimed that no family had ever been paid.[^ch08-independent] The
+statement of Okemini, who was there, contradicts that, but plainly not
+everybody was treated alike.
 
-## What unsolved means elsewhere
+Ofoegbu made another complaint. Six and a half years on, he said, there
+was still no report explaining the crash.[^ch08-ofoegbu] There was. It
+had been signed on 20 July 2006, seven months after the
+accident.[^ch08-sosreport] The head of the bureau told the National
+Assembly in that same summer of 2012 that it had been released in
+2006.[^ch08-notready] If so, a bereaved professor who had written to
+ministers and met the attorney general had never been told. It went
+onto the public website in 2013, with the others.[^ch08-channels]
 
-The forensic defeat of Bellview invites one specific comparison.
-What do strong systems do when they cannot determine a cause? The
-American practice treats undetermined as a status requiring more
-public process, not less. Dockets published. Hearings held.
-Hypotheses tested openly. Interim safety recommendations issued
-regardless. The designers understood that public confidence attaches
-to the visible integrity of the process, not to the availability of
-an answer. An unsolved crash handled openly leaves the institution
-stronger. Handled opaquely, it converts every future assurance into
-speculation. Bellview was the Nigerian test of that principle. The
-decade long journey of the report to an inconclusive publication,
-with families learning more from anniversary journalism than from
-their government, taught the public a durable lesson in the opposite
-direction. The reflexive conspiracy theories that attend every
-Nigerian aviation event to this day are the interest on that
-lesson. Trust, once taught to fail, compounds like debt.
+The parents built things instead. The state of Rivers gave land and
+money for a second Jesuit school at Port Harcourt, at the request of
+the families there, and it took its first pupils in October
+2013.[^ch08-jmc] Some of the parents went on paying school fees, for
+children in need, in place of the ones they had lost.[^ch08-tears]
 
-## Reflection
+## The hand across the aisle
 
-Nations, like people, have years that divide their lives into before
-and after. For Nigerian aviation 2005 is the wound that finally
-taught, though the teaching required one more mass funeral to
-complete. What 2005 changed was not the facts of the system, which
-Chapters 3 through 7 had established in full. It changed the
-witnesses. For the first time the failure was total, simultaneous,
-televised, and inflicted on a constituency organized enough to
-refuse consolation. The children of Loyola did not die because the
-system of 2005 was worse than the system of 1996. They died because
-it was the same. And the country, at last, could see it.
+Kechi Okwuchi woke in Milpark Hospital in South Africa about five weeks
+after the crash, with burns over some 65 percent of her
+body.[^ch08-trust][^ch08-punch][^ch08-essence] She believed for months
+that her friends were alive. She dreamed of them at first, walking with
+her around the school at her own slow pace and then waving goodbye. In
+the fourth month her family told her that no other pupil had
+lived.[^ch08-sun]
 
-At the memorial garden on the school grounds sixty names are carved,
-and visitors describe the particular silence of the place. It is the
-silence this book has argued against from its first page. The
-silence of the unpublished report. The unanswered hazard log. The
-undrilled airport. The state that mourns fluently and reforms only
-under compulsion. In October 2006, ten months after the carol
-service that became a funeral, one more aircraft would fall,
-carrying a king. The compulsion would finally arrive.
+In 2019 she put the number of her operations at about 125 or 130. The
+only other survivor, she said, was a woman named Bunmi, who had not been
+burned but who remembered everything, and whom she thought the more
+heavily burdened of the two.[^ch08-punch] Okwuchi finished school, took
+a degree with first class honours in Texas, and in 2017 sang her way to
+the final of an American television contest.[^ch08-legit]
+
+She calls the pupils who died the 60 Angels. Asked in 2018 why she had
+worked so hard, she spoke of the people they had left behind. "I needed
+to show them that this life that had been saved that day had not been
+saved in vain," she said.[^ch08-sun]
+
+On the twentieth anniversary, in December 2025, she spoke again about
+the last moments on the aircraft and the friend whose hand she had
+held. "I was thinking that this was the end for real," she
+said.[^ch08-legit]
+
+In the weeks after Port Harcourt, wrote a later president of the
+college, promises that such a crash must not happen again were made in
+public and in private.[^ch08-guardian] The next airliner came down near
+Abuja on 29 October 2006.[^ch08-nation]

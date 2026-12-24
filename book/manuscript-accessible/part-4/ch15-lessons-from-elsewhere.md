@@ -2,374 +2,294 @@
 
 # Chapter 15. Lessons from Elsewhere
 
-When the dark decades of Nigerian aviation come up in conversation,
-in Lagos as readily as in London, the explanation that eventually
-surfaces, in polite or impolite form, is cultural. Something about
-national character. Fatalism. The way we are.
-
-The claim wears a costume of evidence and it dissolves on contact
-with the record.
-
-The same Nigerians, in the same country, produced 2005 and 2010 five
-years apart. Nigerian pilots and engineers, transplanted into
-Emirates and British Airways and Delta, perform to world standards
-immediately, which is why those airlines keep hiring them. And the
-league table of world aviation safety reshuffles far too quickly for
-any explanation as slow moving as culture to fit the data. Indonesia
-moved from a European ban to full rehabilitation inside a decade.
-Korea transformed itself in less.
-
-What actually varies, at the speed the data varies, is institutional
-arrangement.
-
-This chapter holds up the mirrors and asks of each one a disciplined
-question. What exactly is the mechanism, and does it travel.
-
-## Ethiopia, or continuity as a policy
-
-The Ethiopian mirror has shadowed this book since Chapter 1, and its
-lesson is routinely mis summarized as proof that state ownership
-works. The state of Congo owned airlines. So did the state of
-Nigeria.
-
-The Ethiopian mechanism is narrower and stranger. It is continuity
-as an explicit and defended policy.
-
-Since the founding bargain of 1945, which was an American management
-contract with a written mandate to train Ethiopians into every seat,
-and through an emperor, a Marxist junta, and a federal republic,
-three regimes that agreed on nothing else, Ethiopian Airlines has
-kept the same institutional spine. Professional management promoted
-from within. An aviation academy feeding every cockpit and hangar.
-Fleet renewal on commercial logic. And a sovereign compact holding
-that the airline is a national asset whose raiding sits close to
-treason.
-
-Every regime arriving in Addis Ababa faced the temptation that the
-rulers of Nigeria never resisted. Every one of them independently
-concluded that the machine was worth more intact than raided. Sixty
-years of compounding later the result is the largest carrier in
-Africa, its hub, its maintenance industry, and its trainer, with a
-safety record that no African peer approaches.
-
-Now the panel that Nigerian discussion habitually crops out of the
-photograph. The excellence of that airline has coexisted, for its
-entire history, with a state that has been by turns an autocracy, a
-Marxist dictatorship, a famine stricken war economy, and a
-federation at war with itself.
-
-Ethiopian Airlines is not the product of good governance in general.
-It is the product of one protected institution inside governance
-that has often been dreadful.
-
-Which cuts both ways, and both cuts matter.
-
-Encouragingly, Nigeria does not have to fix Nigeria in order to fix
-its aviation. The island strategy works, and Chapter 9 showed a
-Nigerian island briefly rising.
-
-Cautionarily, the island has to be defended forever. And the defence
-in Ethiopia has been a state interest in hard currency, prestige,
-and strategic connectivity that every regime independently
-recomputed and reaffirmed.
-
-Which produces the most uncomfortable finding in this chapter, and
-one that Nigerian readers may find genuinely unwelcome. The oil of
-Nigeria was the quiet curse of its aviation system. Not through
-corruption. Through the arithmetic of alternatives.
-
-A state that earns foreign exchange from petroleum does not need its
-airline to earn foreign exchange. The recomputation in Addis Ababa
-always returned the instruction to protect the machine, because the
-machine was one of very few reliable sources of dollars in a poor
-economy. The recomputation in Lagos always returned the other
-answer, because the dollars came out of the ground.
-
-This is the literature on the resource curse applied to a specific
-institution, and it generalizes. Petroleum states systematically
-underinvest in the institutions that non petroleum states have to
-build in order to survive. Not because their officials are worse,
-but because the marginal return to building institutions is lower
-when rents are available. The prediction is testable, and it holds
-across the comparison set in this chapter with uncomfortable
-consistency.
-
-## Indonesia, or the full arc
-
-Indonesia remains the master mirror, because it ran the entire arc
-of Nigeria and then completed the recovery that Nigeria half ran.
-
-It is a sprawling, populous, oil exporting archipelago. It
-deregulated aviation in the 1990s. It grew traffic explosively on
-the hand me down jets of the rich world. And it paid in a drumbeat
-of disasters that ended, in 2007, in a European Union ban on its
-carriers and an American downgrade of its oversight. The parallel to
-Nigeria through 2007 is close enough to be eerie.
-
-Then comes the second act, and its four components are worth listing
-because together they constitute a replicable programme.
-
-The state fused aviation reform to its growth strategy, because the
-economy of an archipelago physically requires flight, and the ban
-was costing tourism and investment in measurable amounts, and those
-losses had constituencies.
-
-The regulator was rebuilt with international partners on published
-and dated compliance plans, which applied the transparency ratchet
-of Chapter 11 to the reform itself.
-
-The market consolidated around carriers with balance sheets capable
-of buying new aircraft at record scale, which threw the sorting
-machine of Chapter 12 into reverse through sheer financing depth
-rather than through regulation alone.
-
-And the exit milestones were treated as national projects with
-presidential ownership, which is the same manoeuvre Demuren executed
-with Category 1, at larger scale.
-
-By 2016 to 2018, Indonesia had left the ban lists and regained its
-American Category 1 rating.
-
-Two states with the same disease took the same medicine. Only one of
-them stayed on it. The difference was not knowledge, money, or
-culture. It was the political decision to make aviation a growth
-strategy rather than a patronage arena, which gave the reformers of
-Jakarta the one thing the reformers of Abuja never durably had. A
-constituency richer than the constituency for decay.
-
-Grief starts reforms. Only interest finishes them.
-
-## Korea, or the transformation nobody expected
-
-One more great mirror, because it answers the question the others
-leave open. Can the culture of a national aviation system, since the
-sceptics insist on the word, actually be rebuilt, fast, and on
-purpose.
-
-South Korea is the documented yes.
-
-Korean aviation in the 1990s was the problem child of the developed
-world. A loss record across the decade that made the flag carrier a
-byword. An American downgrade in 2001. Foreign partners suspending
-codeshare agreements. Military personnel restricted from flying the
-national airline.
-
-The diagnosis that entered the popular literature was cultural.
-Cockpit hierarchy steepened by language and deference, with first
-officers structurally unable to challenge captains. There was real
-truth in that diagnosis and the cockpit voice recordings supported
-it. But the lesson usually drawn from it, which is that culture is
-fate, was refuted decisively by what happened next.
-
-Under regulatory and commercial siege, the airline rebuilt its
-training system root and branch. Foreign examiners were given real
-authority. English was standardized on the flight deck. Crew
-resource management training was applied across the fleet. Checking
-was made genuinely adversarial. Hiring was diversified. The
-regulator rebuilt alongside.
-
-Category 1 returned within sixteen months. The two decades that
-followed rank among the safer records in the industry, and the
-cultural cockpit of the diagnosis was, within a single professional
-generation, simply gone.
-
-Koreans did not become less Korean. Their cockpits became places
-where the cost of hierarchy had been priced and engineered out.
-
-Which yields the sentence this chapter exists to deliver. No
-grandmother has ever crashed an airplane. Systems do. And systems
-can be rebuilt by anybody willing to pay their political price.
-
-## The near mirrors
-
-Three smaller reflections, all close to Nigeria, sharpen details
-that the great ones blur.
-
-Ghana ran the history of Nigeria in miniature and wrote a different
-final chapter. The same colonial parent. The same romance of the
-flag carrier. The same patronage death, being banned from American
-skies in 2004 and liquidated afterward, followed by a second flag
-carrier that repeated the cycle within a decade.
-
-Then, quietly, Accra stopped buying fuselages and started buying
-oversight. A rebuilt regulator that became a regional reference.
-Category 1 in the 2010s. And a policy of growing traffic on the
-capital of other people, with its airport a secondary regional hub
-and its market served profitably by foreign and private carriers.
-
-Ghana today flies more safely and more connectedly than at any point
-in its flag carrier era, on a state aviation budget that is a
-rounding error against the launch cost of a national airline. Fly
-the flag on the certificate rather than on the fuselage.
-
-Angola is the negative control. An oil state with weak institutions
-and the profile of a grey market magnet, which is the situation of
-Nigeria with a civil war on top, and it sat under a total European
-ban for years. Its partial rehabilitation in the 2020s tracked,
-precisely, the fiscal need of an oil state to rejoin polite aviation
-society.
-
-Angola prices the alternative. Staying grey is possible
-indefinitely. The cost is paid in lease rates, insurance premiums,
-connectivity, and the slow export of an aviation economy to the hubs
-of other people.
-
-Rwanda is the aspirational miniature. No oil, no scale, and a two
-decade old decision to make institutional credibility the national
-export. A small, unprofitable, impeccably managed flag carrier. An
-authority that audits clean. Treaty grade aircraft finance law
-marketed like a tourism campaign. It is the pure strategy version of
-what this book recommends, operating one border crossing from
-Nigerian airspace.
-
-## The secret of the league table
-
-The single most liberating dataset in aviation governance hides in
-plain sight on the international audit dashboards, and it deserves
-to be stated as directly as possible.
-
-Plot the states of the world by their aviation oversight audit
-scores against their national income, and the two decouple. The
-correlation exists, and it is also loose to the point of scandal for
-every fatalist theory of development.
-
-Singapore and the Emirates sit at the summit, above most of old
-Europe. Middle income states, including Indonesia after its climb
-and several African authorities among them Nigeria in its best
-cycles, outscore wealthy countries whose oversight has coasted on
-reputation.
-
-And the movement happens at the speed of reform rather than at the
-speed of growth. States have gained tens of points of effective
-implementation in a single audit cycle of a few years, while their
-income per person barely moved. Entry to and exit from the American
-categories and the European ban list track governance events. A new
-act. A new leadership. A crisis metabolized. They do not track
-macroeconomic ones.
-
-Whatever aviation oversight is made of, the data says, it is not
-made of money beyond a threshold Nigeria crossed decades ago. It is
-made of the things this book has spent its pages itemizing.
-Statutes. Tenure. Publication. Witnesses. Constituencies. Each of
-which is a decision, and none of which is a dividend of development
-that has to be awaited.
-
-The league table is posted publicly, updated continuously, and open
-to any country that decides to climb it. It has no waiting room.
-
-## What does not travel
-
-Honesty about the comparative method requires the negative list,
-because the world is littered with transplanted institutions that
-died on arrival, and the failures have their own pattern.
-
-Organograms do not travel. The aviation authorities of Africa are,
-on paper, near clones, with the same directorates and the same board
-structures, largely drafted from the same international model
-legislation, and their actual performance spans the full range from
-excellent to fictional. The form is the cheapest part of an
-institution to copy and the least of what it is. Development
-scholars call the result isomorphic mimicry, meaning the camouflage
-of capability without its function, and audit driven fields are
-especially prone to it, because the audit itself begins with the
-paper.
-
-Personnel do not travel as institutions. Consultant missions,
-seconded inspectors, and returned diaspora can all transfer
-knowledge, and none of them can transfer the surrounding field of
-incentives, and the entire argument of Chapter 11 was that the field
-rather than the knowledge sets behaviour. The reform of Nigeria
-succeeded not when it acquired knowledgeable people, because it
-always had them, but when it rearranged what their knowledge cost
-them to apply.
-
-And crisis does not travel, which is the most important negative in
-the chapter. The American reform of 1958, the Nigerian reform of
-2006, and the Indonesian reform of 2007 each ran on the political
-energy of a domestic catastrophe. Countries cannot borrow the
-funerals of other countries.
-
-Which leaves exactly one thing that is genuinely portable, and it is
-the item every reformer reading this book should take from it. The
-prepared design. The statute drafted before the window opens. The
-reform plan on the shelf. The costed programme waiting in a drawer.
-
-The deepest common fact about every successful reform in this
-chapter is that, at the moment of its crisis, it had already been
-substantially written, by professionals who had been waiting,
-sometimes for decades, with the file open. The Nigerian Act of 2006
-passed in weeks because its substance had existed for years.
-
-Reform by preparedness is not a slogan. It is the only strategy in
-this book that a professional without political power can execute
-alone.
-
-## How to read a mirror
-
-One methodological caution completes the foundation of Part Four,
-because comparison is a powerful instrument and a corruptible one,
-and Nigerian public argument has long been fluent in its
-corruptions.
-
-The same five mirrors can be, and in ministerial speeches regularly
-are, used to prove anything at all. Ethiopia proves that state
-ownership works, so order a flag carrier. America proves that
-deregulation works, so license everybody. Indonesia proves that bans
-are colonial bullying, so denounce the list. Korea proves that
-culture is destiny, so sigh and change nothing.
-
-The discipline that separates analysis from advocacy has three
-rules.
-
-Compare mechanisms rather than outcomes, by asking what specific
-arrangement produced the result and whether its preconditions exist
-or can be built at home.
-
-Examine the failures too, because every mirror in this chapter has
-them, and a case study that reports only successes is a brochure.
-
-And insist on the full set, because any single comparison is an
-anecdote with a flag attached. It is the pattern across five or
-eight, with the same terms surfacing in every recovery and the same
-absences in every stagnation, that carries evidential weight.
-
-## The algebra
-
-Reduce the mirrors to their common terms and three survive every
-border crossing.
-
-The first is architecture over intention. Funding by fee, tenure,
-independence, and published records outperform every quantum of
-sincerity. The split verdict of South Africa makes the point
-domestically, because the same state, in the same decades, kept a
-fee funded and professionally staffed aviation regulator performing
-to world standard while its politically boarded and budget funded
-flag carrier was looted into liquidation. No cultural theory
-explains why one institution endured and the other was devoured.
-Architecture explains it exactly.
-
-The second is legibility to power. Institutions survive predation
-when their value is visible and attributable in the currency the
-sovereign actually counts. The dollars of Ethiopian. The Category 1
-of Nigeria. That is the reason the most sophisticated move of the
-reform was aiming at an external, dated, adjudicated target.
-
-The third is a coalition richer than decay. Somebody with an ongoing
-interest has to be structurally attached to the rigour of the
-system, because attention is mortal and grief has a half life.
-
-Culture appears nowhere in the algebra, and the omission is the
-finding of this chapter.
-
-What the professional literature calls safety culture is real, and
-it is downstream. It is the residue that forms inside professionals
-after architecture, legibility, and coalition have held long enough
-to be believed.
-
-Nigerians did not lack that residue for cultural reasons. They were
-never, until recently, governed by arrangements capable of
-depositing it.
-
-The next chapter turns from mirrors to blueprint, and examines what
-the arrangements would actually cost, who would have to build them,
-and what stands in the way.
+On the afternoon of 17 August 2001 the Federal Aviation Administration
+in Washington put out a news release about South Korea. It said the
+country "does not comply with international safety standards" and had
+been moved from Category 1 to Category 2, the grade the Americans give
+when they conclude that a government does not properly supervise its own
+airlines.[^ch15-faakorea]
+
+Seoul already knew. Prime Minister Lee Han-dong had called an emergency
+meeting with his foreign and transport ministers. The country was less
+than a year from hosting the football World Cup with Japan. Its two big
+airlines expected to lose 180.5 million dollars a year between them. The
+deputy prime minister, Jin Nyum, went on a radio talk show and said of
+the effort to satisfy the inspectors, "It was a bit late, but we did as
+much as we could."[^ch15-reuterskorea]
+
+The new grade lasted 111 days. On the evening of 6 December 2001 the
+agency announced that South Korea was back in Category 1.[^ch15-upi]
+
+Nigeria has its own history with that grade. It was awarded Category 1
+in August 2010 and dropped from the list in September 2022, because, its
+regulator says, no Nigerian airline had flown to the United States under
+the required conditions in the two years before.[^ch15-ncaadelist]
+This chapter looks at four other countries that were judged from
+outside, and at what each of them did next. None of the four is a simple
+success. That is the use of them.
+
+## Korea, and the partner that walked away
+
+The trouble in Korea had been building for years. On 6 August 1997
+Korean Air Flight 801, a Boeing 747 from Seoul, flew into a hill three
+miles short of the runway at Guam with 254 people aboard. The dead
+numbered 228. The American investigators found that the captain had not
+properly briefed or flown the approach, and that the first officer and
+the flight engineer had failed to monitor him and challenge what he was
+doing. The fatigue of the captain and inadequate training by the airline
+contributed. So did the American agency itself, which had deliberately
+restricted a warning system at Guam that might have alerted the
+controllers.[^ch15-ntsb]
+
+Two years later, on 15 April 1999, a Korean Air cargo jet crashed just
+after leaving Shanghai. It was the twelfth serious accident at the
+airline since 1990. Delta Air Lines and Air Canada, which sold seats on
+Korean flights to their own customers, stopped putting those customers
+on Korean aircraft at once. The founder and chairman, Cho Choong-Hoon,
+resigned, "taking the entire responsibility", in the words the airline
+used. President Kim Dae-Jung said publicly that the family style of
+management was at fault and that control should pass to "professional
+managers". The accidents, he said, had dealt a "serious blow" to the
+image of the country. Some months earlier he had refused to fly with the
+airline and had taken its rival instead.[^ch15-upheaval]
+
+There was scepticism at the time, and it was reasonable. The new
+chairman was the son of the old one.[^ch15-upheaval]
+
+But the list of changes that the airline published that July was
+specific, and it cost 200 million dollars. Time in the simulator would be doubled. More than 100 additional foreign training captains were to be
+hired. Pilots would be taught English. A new course in how crews should
+speak up and share decisions was written with the University of Texas
+and Delta. Most unusually, the airline signed a five year contract
+handing the training and checking of its pilots to an outside company,
+FlightSafety Boeing, whose instructors would test every crew every six
+months.[^ch15-reforms]
+
+A captain at Korean Air would now be examined by somebody who did not
+work for Korean Air and had no reason to be polite.
+
+The state was slower than the airline. When American inspectors visited
+in May 2001 they found unskilled technical staff, weak rules and a lack
+of objectivity in the investigation of crashes.[^ch15-reuterskorea] The
+August downgrade was a judgment on the government. The government put on extra staff, promised to revise the law, and had
+its grade back in under four months.[^ch15-reuterskorea][^ch15-upi] Delta
+sent its own safety team to look again. Its vice president for safety,
+John Marshall, reported that "Korean Air has made significant
+improvements in all areas of flight operations", and the partnership was
+set to resume.[^ch15-upi]
+
+It is common to tell this as a story about Korean culture, and about
+junior pilots too respectful to contradict their elders. The official
+finding on Guam does say that two men in the cockpit failed to challenge
+a third.[^ch15-ntsb] But nobody changed the culture of a nation between
+August and December. What had changed was a training contract, a set of rules, a staff of
+inspectors and the price of failure. I find that more encouraging
+than the cultural story, because those are things a government can buy.
+
+There is a later chapter to it. On 29 December 2024 a Jeju Air Boeing
+737 slid off the end of the runway at Muan, in the southwest of the
+country, and struck a concrete mound that carried a landing aerial. Of
+the 181 people aboard, 179 died. In January 2026 the transport ministry
+told the National Assembly that the mound had not met the standard. It
+stood 199 metres from the end of the runway, inside the zone where such
+a structure is supposed to break when it is hit.[^ch15-muan] On the American list of April 2025, four months after the crash, South
+Korea was still in Category 1.[^ch15-iasalist] The grade measures whether
+a government is able to supervise. It does not promise that every airport
+has been looked at.
+
+## Indonesia, and the long way back
+
+On New Year Day 2007 an Adam Air Boeing 737 disappeared off Sulawesi with
+102 people aboard. On 7 March a Garuda 737 overshot the runway at Yogyakarta and burned, and 21 people were killed. The Aviation
+Safety Network had by then counted 48 air accidents in Indonesia in ten
+years, 23 of them fatal, with more than 700 dead. The industry had been
+opened to competition in the 1990s and had grown very fast on old
+aircraft.[^ch15-aljazeera07]
+
+The government did something in March 2007 which deserves more credit than
+it has received. It audited its own airlines and published the answer.
+Not one of them fully complied with the safety
+regulations.[^ch15-aljazeera07]
+
+The outside world read the audit too. In April 2007 the American agency
+lowered Indonesia to Category 2.[^ch15-faaindo] On 28 June the European
+Commission announced that all 51 Indonesian airlines would be barred from
+Europe, although none of them was flying there at the
+time.[^ch15-dawn] The regulation, dated 4 July, quoted the audit back at
+its authors. It found verified evidence of "serious safety deficiencies"
+in every carrier, and said the authorities in Jakarta "did not reply
+adequately and in a timely manner" when Brussels had raised
+concerns.[^ch15-eureg]
+
+Some of the first repairs came quickly. By late June four small
+operators had lost their licences and five more had been given three
+months to improve. Garuda alone had climbed to the top grade of the new
+national scale, having been, an official said, "quick to improve
+technical, material and personnel support".[^ch15-aljazeera07] In 2009
+parliament passed a new aviation act to replace the law of
+1992.[^ch15-icaowp]
+
+Then came the slow part. Europe released the airlines a few at a time.
+Garuda and a handful of others came off the list from 2009 onward. Lion
+Air, Batik Air and Citilink waited until 2016.[^ch15-jakpost] In August
+of that year the United States restored Category 1, nine years and four
+months after taking it away.[^ch15-faaindo] On 14 June 2018 the Commission
+cleared every remaining airline in the country.[^ch15-jakpost] The
+Indonesian government reported that its score in the audit of the
+International Civil Aviation Organization, the United Nations body known
+as ICAO, had passed 80 percent.[^ch15-icaowp] The foreign minister, Retno
+Marsudi, wrote on Instagram, "The long fight eventually delivered a
+satisfying result."[^ch15-jakpost]
+
+Four and a half months later, in October 2018, Lion Air Flight 610 went
+into the Java Sea with 189 people aboard.[^ch15-lionnine] The Indonesian
+investigators, in a report that named nine contributing factors, put the
+design of new flight control software by Boeing and its approval by the
+American agency near the centre of the chain. They also found fault with
+the maintenance of the airline and the actions of the
+crew.[^ch15-lion]
+
+In January 2021 a Sriwijaya Air Boeing 737 crashed minutes after leaving
+Jakarta and killed all 62 aboard. In that case the investigators found
+that trouble with the system that sets engine power had been written up
+in the maintenance logs 65 times since 2013. It was still not fixed. The
+pilots had not noticed in time what it was doing.[^ch15-sriwijaya]
+
+An entry repeated 65 times in a logbook is not a failure of law. The act was on the statute book and the audit
+score was good.[^ch15-icaowp] Indonesia had done
+almost everything this book will ask of Nigeria, and an old aircraft
+with a known defect still went flying. The reform was real, and it was
+not enough by itself. Both halves of that sentence are the lesson.
+
+## Ghana, and the airline it stopped trying to save
+
+On Friday 23 July 2004 the American agency telephoned Accra. After months
+of warnings about safety, it had barred one of the DC-10 jets of Ghana Airways from the United States.[^ch15-accra]
+
+The next day Ghana Airways flew the aircraft to America and back. On
+Monday 26 July it flew it in again, and this time the Americans grounded
+it on arrival. On the Tuesday the Department of Transportation informed
+the airline that its licence to serve the United States had expired about
+two weeks before. According to the embassy cable that records all this,
+officials of the airline did not seem to know what the licence was. They
+said the fax confirming the ban had come too late. Passengers were
+stranded on both sides of the Atlantic.[^ch15-accra]
+
+The embassy did not hide its opinion. "Unfortunately, GA management is
+currently spending more time avoiding blame than addressing the
+problems," the cable said. It predicted that "Business as usual will
+likely result in the death of the airline."[^ch15-accra]
+
+It did. By one account the airline failed in December
+2004.[^ch15-gia] The country had got through 39 chief executives in about
+40 years of running it.[^ch15-soas] The comparison with Lagos is close.
+Nigeria Airways, a report of 2003 noted, had used up 12 managing
+directors in 18 years.[^ch15-mg]
+
+Ghana then repeated the mistake at smaller scale. Ghana International
+Airlines, owned 70 percent by the government and 30 percent by American
+investors, began flying to London in October 2005 with a single leased
+Boeing 757. The partners fell out within a year and went to arbitration.
+In May 2010 the airline stopped, and angry passengers threw stones at its
+offices in Accra.[^ch15-gia]
+
+Worse, in January 2008 the American agency was reported to have cut Ghana
+to Category 2, citing serious concerns about government
+oversight.[^ch15-ghanacat2] There was now no national airline worth the
+name and no clean bill of health for the regulator either.
+
+What followed drew little attention because there was nothing to
+photograph. The Ghana Civil Aviation Authority worked through the ICAO
+audit questions one by one. In April 2019 an ICAO team spent its visit
+checking the answers, and the country came out with 89.89 percent, the
+highest score in Africa. The chairman of the regional safety group said
+Ghana had moved from fifteenth place on the continent to first. He also
+warned his hosts not to relax, because South Africa had once been first
+and had relaxed.[^ch15-graphic]
+
+I looked for the end of the American part of this story and did not find one. In 2015 the United
+States transport secretary was still saying that Ghana would get its
+Category 1 back.[^ch15-foxx] A later trade bulletin still listed Ghana in Category 2.[^ch15-opsgroup] On the American list dated 18 April 2025 Ghana
+does not appear in either category. Neither does Nigeria, and neither
+does Indonesia.[^ch15-iasalist] I found no record of a restoration.
+
+So the evidence from Ghana is narrower than its admirers claim, and
+still useful. A country can lose its airline twice and go on to build a
+regulator that scores better than its neighbours. The second task does
+not depend on the first.
+
+## Ethiopia, and a condition of employment
+
+The fourth country is the one Nigerians mention most, and it was chosen
+to supply the national carrier that is the subject of the next chapter.
+
+Ethiopian Airlines was founded in December 1945 with five surplus
+military transports, by an emperor whose country had no aircraft
+technicians. An American company, TWA, was hired to run it. The contract
+of 1953 contained a sentence that turned out to matter more than any
+aircraft. "The ultimate aim is that Ethiopian Air Lines (EAL) shall
+eventually be operated by Ethiopian personnel." A maintenance and
+training academy opened in 1956 and a pilot school in 1964. In 1971,
+Semret Medhane became the first Ethiopian to run the
+airline.[^ch15-soas]
+
+In 1974 soldiers overthrew the emperor. The new rulers put a general in
+charge of the airline.[^ch15-soas] What happened next will be familiar to
+anybody who has read the third chapter of this book. Staff were added
+until there were nearly 3,400 of them, the service collapsed, and the
+airline began to lose money.[^ch15-encyc]
+
+Here the two histories separate. The managers of the airline pressed the
+government to remove the general, and in 1980 the government gave way. It
+offered the post to a man who had spent his career in the company,
+Captain Mohammed Ahmed. He did not simply accept. He agreed on condition
+that interference by the state would stop and that the airline would be
+run by international practice.[^ch15-soas] Then he cut the staff by more
+than a tenth. A Marxist government allied to Moscow went on letting him
+buy Boeings.[^ch15-encyc]
+
+The bargain held through worse things. In 1991, as a rebel army closed on
+Addis Ababa, the managers moved the fleet and the operation to Nairobi on
+their own authority.[^ch15-soas] The airline still made a
+profit.[^ch15-encyc] In the financial year that ended in July 2026 it
+carried 20.7 million passengers and took in 9.1 billion
+dollars.[^ch15-et2026]
+
+It is not a tale without grief. On 10 March 2019 Ethiopian Airlines
+Flight 302, a new Boeing 737 MAX, dived into the ground minutes after
+leaving Addis Ababa. All 157 people aboard were killed.[^ch15-et302dead]
+Ethiopian investigators blamed the same Boeing software that had figured
+in the Lion Air crash. American and French investigators agreed about the
+software, and took the rare step of publishing separate statements to say
+that the Ethiopian report had left out the performance of the
+crew.[^ch15-et302] A national airline investigated by its own state is an
+awkward arrangement even when the airline is admired.
+
+People who point to Ethiopia usually draw one of two conclusions, that a
+state can run an airline or that Africans can. Both are true and neither
+explains much, since Ghana and Nigeria also had states and also had
+Africans. What the record shows is a particular man in 1980 putting a condition to
+a military government, and the government largely keeping to it.[^ch15-soas]
+
+## What the four have in common
+
+The easy thing to say is that crises produce reform. The dates do not
+support it. Korean Air had a dozen serious accidents in nine years before
+it handed its training to outsiders.[^ch15-upheaval] Nigeria, as Part Two
+has shown, had crises enough.
+
+What the four share is somebody outside with the power to impose a cost,
+and somebody inside with the authority to act on the complaint. Delta
+took its passengers away. Brussels closed a continent. ICAO sent people
+to check the answers. In Ethiopia the outside pressure came from the
+managers of the airline itself, facing a government that valued the foreign money they
+earned.[^ch15-soas]
+
+They share a second thing, which is that the improvement could be lost.
+Indonesia passed its audit and lost two airliners in the next three
+years.[^ch15-lion][^ch15-sriwijaya] Korea won back its grade in 2001 and still had a concrete mound at the end
+of a runway in 2024.[^ch15-muan]
+
+Nigeria has had both halves of that formula at once, for a time. What its
+ministers of aviation reached for, again and again, was something else. It
+was a new national airline, with a new name on the tail.

@@ -1,478 +1,323 @@
 # Chapter 16. Rebuilding Trust
 
-The reform agenda for Nigerian aviation fits on one page, and it has
-fitted on one page for thirty years. The page is not the problem.
-
-Every element of what follows has appeared in some ministerial
-roadmap, audit response, or national aviation policy since the
-1990s, and several elements exist in law today. The purpose of this
-chapter is therefore not discovery but specification. Each item is
-stated with its mechanism, its cost, its owner, and its predictable
-enemy, because an agenda without named enemies is a communique.
-
-And it opens with the great cautionary tale of the era. The project
-that consumed a decade of ministerial attention while the page went
-unexecuted.
-
-## Farnborough, July 2018
-
-The unveiling had everything. A stand at the most important air show
-in the world. A livery in green and white with the national colours
-sweeping the tail. A minister holding a scale model for the cameras.
-
-Nigeria Air. The national carrier was returning, fifteen years after
-Nigeria Airways had been liquidated with its workers unpaid.
-
-What followed instead of an airline was five years of procurement
-opera. The project was suspended within months and then revived. A
-strategic partner was selected, and it was Ethiopian Airlines, the
-mirror of Chapter 15 now summoned as a vendor, chosen over the
-objections and the litigation of the association of domestic
-carriers, whose members correctly understood that a subsidized state
-competitor would destroy them.
-
-And then, in May 2023, days before the administration left office,
-came the launch. A Boeing 737 landed at Abuja in the colours of
-Nigeria Air. It was an Ethiopian Airlines aircraft, chartered,
-repainted, and flown in for the ceremony. It flew home afterward.
-
-The committee of the House of Representatives that investigated the
-project delivered its verdict in the harshest parliamentary language
-available. The succeeding administration suspended the project.
-Anti corruption authorities later brought charges connected to
-projects of the ministry, contested in court as this book went to
-press, and on which this book takes no position.
-
-The livery survives as a photograph.
-
-## Four attempts and one template
-
-Nigeria Air was not the first attempt to conjure a successor to
-Nigeria Airways. It was the fourth. And four failures on a single
-template constitute a dataset rather than a run of bad luck.
-
-The first came before the old airline was formally dead. Around
-2001, with Nigeria Airways in terminal decline, the aviation
-minister of the day, Kema Chikwe, championed the flotation of a new
-national carrier announced under the name Nigeria Global, which was
-to rise alongside the dying flag and then replace it.
-
-It was launched with ministerial fanfare and it acquired the
-trappings of an airline. A name. Designated aircraft arrangements.
-Inaugural ambitions on the London route. It never became a
-functioning carrier. It dissolved within a couple of years amid
-controversy over its leasing arrangements and its funding, leaving
-behind legislative queries and a summary of every error the later
-attempts would repeat.
-
-The second was the most serious of the era. Virgin Nigeria was
-launched in 2004 and 2005 as a joint venture with Virgin Atlantic,
-the British carrier supplying management, brand, and operational
-standards. This was a deliberate borrowing of external institutional
-quality on the model of Kenya Airways, and it deserves credit,
-because it flew, and for a period it flew well.
-
-Then the arrangement met the Nigerian political economy. Disputes
-over terminal allocation. Friction over brand and control. The exit
-of Virgin. Rebranding as Nigerian Eagle and then as Air Nigeria
-under new private ownership. And collapse into unpaid salaries and
-grounding by 2012.
-
-The lesson is the lesson of Chapter 15 in reverse. Rented
-institutional quality works exactly as long as the landlord state
-honours the lease.
-
-The third was a succession of paper carriers and announcements
-through the 2010s that never reached a runway.
-
-And the fourth was Nigeria Air, the project of Hadi Sirika, minister
-of state and then minister of aviation across the Buhari years, and
-its most determined champion.
-
-Four attempts. Four ministries. One method. The airline summoned
-from the ministry outward. Capitalized in announcements. And
-delivered to a state that had still not performed the unglamorous
-repairs beneath it.
-
-## Why the flag carrier keeps returning
-
-The recurrence deserves explanation rather than mockery, because
-four ministers across two decades and three parties are not simply
-four fools. The project of a flag carrier has a political economy
-that makes it almost irresistible, and understanding that economy is
-necessary to resisting it.
-
-Its benefits are concentrated, visible, and immediate. A livery at
-an air show. A ribbon. A photograph on every front page. National
-pride invoked at negligible marginal cost. And, in the procurement
-itself, contracts with identifiable beneficiaries.
-
-Its costs are diffuse, delayed, and technical. The competitive
-damage to existing carriers. The subsidy that will be required
-indefinitely. The opportunity cost of the ministerial attention
-consumed.
-
-That is the identical asymmetry Chapter 8 identified in the
-economics of neglect, operating here in the opposite direction to
-produce action rather than inaction, but on the same principle.
-Politics systematically overweights the visible.
-
-There is a second driver, subtler and more sympathetic. A flag
-carrier is legible as an achievement in a way that regulatory
-capacity is not. A minister can point to an aircraft. He cannot
-point to a crash that did not happen.
-
-Which returns us to the deepest structural finding in this book. The
-things that keep people alive in aviation are invisible, and the
-things that are visible do not keep anybody alive.
-
-The counter model exists, it is unglamorous, and it is working one
-border away. Ghana, after liquidation, grew its traffic on the
-capital of other people while investing its scarce public attention
-in its regulator. Fly the flag on the certificate rather than on the
-fuselage. Let the insignia of the state mean rigorous oversight, and
-let the market own the metal.
-
-The applause line the politicians keep searching for is the one
-Chapter 10 identified. A decade without funerals.
-
-![Four attempts at a successor to Nigeria Airways, and the debt none of them settled.](figures/fig-09-successors.png)
-
-## The people the state forgot
-
-There is one more piece of unfinished business from the first flag
-carrier, and Chapter 3 told its beginning. It belongs here as well,
-because the two stories are the same story.
-
-When Nigeria Airways was liquidated in 2003 and 2004, roughly five
-thousand serving staff and a longer tail of retirees became
-creditors of a dead airline owned by the state that had killed it.
-The associations of the retrenched picketed ministries through four
-administrations. Their leaders grew old in the role. The roll of
-members who had died waiting ran, by the counts the unions kept,
-into the thousands.
-
-Settlement came in 2017 and 2018, at a package reported at roughly
-forty five billion naira, paid in tranches from 2018, with
-verification disputes running on for years afterward. It arrived
-some fifteen years late in a currency that had lost most of its
-value across the interval.
-
-And every serving professional in the industry watched it happen.
-
-That is why the item belongs in a reform agenda rather than in a
-chapter of history. A state that defaults on its aviation pensions
-is teaching its own workforce that deferred compensation is a
-lottery ticket, and it is therefore degrading its own future
-inspectorate.
-
-Any credible programme for rebuilding trust in Nigerian aviation has
-to begin by noticing that the people the system most needs to
-recruit have already watched it break a promise to their
-predecessors, in public, for twenty years.
-
-## The page
-
-The first item is to finish the investigator.
-
-The safety investigation bureau has the statute. Give it the
-substance. A statutory publication clock, requiring an interim
-statement within thirty days and a public docket within a year. A
-register of recommendations, held in public, in which every
-addressee must answer within ninety days, either accepting with
-funding and a date or refusing with reasons. And the shield of just
-culture drafted in Chapter 14.
-
-The cost is trivial. The owners are the board of the bureau and the
-National Assembly for the shield. The enemy is the blame system,
-which is to say everybody with something pending. This is the
-keystone. It is cheap, it compounds, and the honesty of every other
-item depends on it.
-
-The second item is to ring fence the regulator, permanently this
-time.
-
-The settlement of 2006 has eroded at the margins, with treasury
-consolidation drives eyeing the levies and appointment politics
-reclaiming the leadership. Restore and entrench it. Levies protected
-at the highest legal altitude available. A director general
-appointed from a professionally qualified shortlist to protected
-tenure. Staggered board terms that no single administration can
-sweep. And technical salaries benchmarked to the market that
-actually bids for inspectors, which is the Gulf and the
-international agencies rather than the civil service scale.
-
-The cost is self funding from existing levies. The enemy is every
-future minister of aviation, structurally, since the item exists to
-outlive them.
-
-The third item is to fill the trucks and run the drills, which is
-the package of Chapter 13 repeated word for word. Firefighting
-substance audited without warning. One full scale mass casualty
-exercise per international airport per year, with hospitals in the
-loop and after action findings published. A national rescue
-coordination centre with a tested contact tree. Manifest integrity
-enforced digitally. A family assistance act.
-
-The cost is pocket change against any terminal project. The enemy is
-nobody, which is precisely why it starves. Assign a single
-accountable coordinator by statute.
-
-The fourth item is to keep capital cheap by making promises legible.
-That means full performance of the aircraft finance treaty Nigeria
-has ratified, with repossession timelines guaranteed through a
-designated commercial court list and registry operations at world
-standard, which recaptures the financing discount for every Nigerian
-lessee. Add transparent allocation of slots and routes, so that
-carriers compete on operations rather than on access. The cost is
-administrative and the payoff is basis points on every financed
-airframe, which is the cheapest fleet safety money in existence.
-
-The fifth item is to consolidate without cartelizing. Higher capital
-floors and honest mergers, paired with continental open skies so
-that the pricing power of consolidation is disciplined by
-competition rather than by a regulator who will lose that fight. Add
-resolution planning for the carriers now too large to ground, which
-is the living will of Chapter 12, so that the safety decision is
-never again hostage to the schedule decision.
-
-The sixth item is to bring the military inside the perimeter, which
-is the unfinished chapter running from Ejigbo to Attahiru. That
-means an independent military airworthiness authority on the British
-model, sitting inside the defence establishment and outside the
-operating chain of command, with published summaries of mishaps as
-its minimum floor of transparency. The enemy here is the deepest in
-this book, being the informational sovereignty of the barracks, so
-sequence the item accordingly. Transparency floor first. Authority
-second. No Nigerian aviation reform is complete while the aircraft
-of the state answer to nobody.
-
-The seventh item is to rebuild the pipeline. Zaria re equipped
-against a dated plan for fleet and simulators. Instructor pay
-unhooked from the civil service scale. And a national cadetship
-financing scheme, so that the pilot pipeline stops depending on
-family wealth and diaspora remittance. The cost is the largest line
-in the agenda and it is still small against one year of fuel
-subsidy. The enemy is nobody, because pipelines have no constituency
-until they are empty.
-
-The eighth item is to publish everything. Registers, audit outcomes,
-inspection results, and enforcement logs, machine readable, on the
-web, by default. Transparency is the only regulator that works
-weekends.
-
-The ninth item is to manufacture the constituency.
-
-The binding constraint throughout this entire book has been the
-absence of anybody to demand the other eight items between funerals.
-So build the demand deliberately.
-
-An annual statutory report on the state of aviation safety, debated
-in public session with the heads of the agencies on the record,
-importing on a fixed calendar the scrutiny that currently arrives
-only by catastrophe.
-
-A standing advocate for consumers and victims, with docket standing
-before the agencies, as the institutionalized descendant of the
-parents of Loyola.
-
-And continued deliberate coupling to the external witnesses, whose
-audits remain, until domestic demand matures, the rented spine of
-the system.
-
-## What the page costs
-
-Sum the programme generously and it remains below the published cost
-estimates for the launch of the stillborn national carrier. It
-remains below, for a sharper comparison, the value of the ticket
-revenues of foreign airlines trapped in Nigerian accounts during a
-single bad year of the currency queue, which ran to several hundred
-million dollars.
-
-Against that stand the returns this Part has assembled. The treaty
-discount on every financed airframe. The insurance rerating that
-follows investigative transparency. The route economics of a durable
-Category 1. The hub revenues that Chapter 17 will quantify. And the
-unquantified one, which is the funerals not held.
-
-State the conclusion plainly, because the framing matters more than
-the numbers. Nigerian aviation reform is not an expenditure
-competing with schools and clinics. It is among the highest yielding
-fiscal instruments the federation owns, mispriced for sixty years
-because its dividends are paid in absences.
-
-The budget office that finally prices the absences will wonder what
-the country thought it was saving.
-
-## Who holds the pen
-
-An agenda addressed to Nigeria fails. Every item has a desk, and the
-desks have interests that can be engaged rather than exhorted.
-
-The presidency owns what nothing else can move. The appointments
-that make or unmake the tenure of the regulator. The military
-perimeter. And the political air cover that Chapter 9 proved is the
-actual fuel of reform. What it gets in exchange is what Obasanjo
-got, which is a legacy asset that outlived every rival achievement
-of his final term. The pitch to any Nigerian president is not
-safety. It is that aviation reform is the most reliably completable
-monument the republic owns.
-
-The National Assembly owns the statutes and the annual hearing. Its
-interest is the one that 2002 discovered. Aviation oversight is high
-in salience, telegenic, and, unusually among committee subjects,
-scored by external referees whose findings a legislator can
-brandish.
-
-The industry owns the commercial items and is the natural financier
-of the advocacy the sector lacks. A trade association that lobbied
-for the quality of the system rather than against its own regulation
-would be pursuing the lease rates, the insurance premiums, and the
-route rights of its members by the most direct route available. Self
-interest, properly organized, is the third algebraic term of Chapter
-15. It has simply never been organized.
-
-The professions own the content. The reporting culture. The design
-of the pipeline. The technical memory that has outlasted every
-ministry in this book. Their instrument is credibility, and their
-historic error has been spending it only on wages.
-
-And the families own the conscience.
-
-Every reform in this history moved when those five hands briefly
-held the same pen. The real sequencing of the agenda, beneath the
-phases, is to get them to the same table, and to keep a chair for
-the representatives of the funerals so that the table never again
-needs new ones.
-
-## The first hundred days
-
-For concreteness, here is the opening programme of a reforming
-administration or a newly protected director general, sequenced for
-momentum rather than for importance.
-
-In the first thirty days come the publications. Order the register
-of recommendations, the registry of certificates, the results of
-firefighting inspections, and the enforcement log onto the public
-web in whatever state they currently exist, because imperfect data
-published beats perfect data promised, and the act itself signals
-the terms of the era. At the same time, run one unannounced
-firefighting audit at every international airport and publish the
-results within the month. The cost is server space and nerve.
-
-In the second thirty days come the clocks. Agree and publish
-timelines for interim statements and public dockets on all open
-investigations, with the backlog scheduled and dated. Convene the
-first quarterly briefing on safety performance, with cameras
-present, agency heads on the record, and questions taken.
-Institutions learn tempo from the calendar of the people at the top.
-
-In the last forty days the entrenchments begin. Transmit the
-prepared bills, meaning the shield of just culture, the family
-assistance act, and the levy protections, while the honeymoon lasts.
-Announce the pay parity mechanism for inspectors and the diaspora
-recruitment round. Commission the full scale exercise at the busiest
-airport, and attend it.
-
-None of that completes anything. All of it makes the reversal of the
-programme visible and therefore expensive, which the Demuren tenure
-demonstrated is the entire art of the opening.
-
-## The ways this fails
-
-An agenda that cannot name its own failure modes is propaganda. Here
-are the failure modes of this one, with the mitigations that exist
-and the residual risks that do not.
-
-It fails by consolidation of the wrong kind. The treasury raid
-dressed as fiscal discipline, meaning the periodic drive to sweep
-agency levies into the consolidated revenue fund, which would
-reverse the second item in a single appropriations act and recreate
-the begging regulator of the first regime inside a budget cycle. The
-mitigation is drafting altitude and noise. The residual risk is
-real, because a sufficiently determined fiscal centre beats any
-statutory fence, and that is what the ninth item is for.
-
-It fails by success. The quiet decade lulls the very coalition it
-ought to recruit. No funerals means no urgency. The annual hearing
-degenerates into mutual congratulation and the drills become
-pageants again. This is the plateau extending itself, which is the
-likeliest single future, and its only structural antidote is the
-coupling of safety to money, because where nobody profits from
-vigilance, vigilance is a mood, and moods end.
-
-It fails by federal drift. The reform is captured at the centre
-while the periphery of state airstrips, charter operators, general
-aviation, and the drone economy grows faster than oversight reaches
-it. The charter crash of 2013 and the military losses of 2021 were
-peripheral failures in precisely this sense, and the periphery is
-where the next Part Two begins.
-
-And it fails by personalization. The reform gets identified with a
-champion and rises and falls with one career. This is the Demuren
-pattern, which this book has praised and must therefore also flag as
-the known vulnerability of the design.
-
-A reform is finished not when its champion wins. It is finished when
-its champion becomes replaceable without event. That is the dullest
-possible test, and the only one that matters.
-
-The honest summary of the risk register is short. The engineering is
-solved. The politics is unsolved. And the politics is the project.
-
-## What trust actually is
-
-Rebuilding trust is the phrase every Nigerian aviation roadmap uses,
-and before this chapter closes the phrase should be cashed out,
-because trust in a technical system is not a sentiment. It is an
-inference from evidence, and it can be specified.
-
-A passenger trusts an aviation system when she can reason, even
-without putting it into words, through four propositions.
-
-That the people operating this machine were qualified by an examiner
-who cannot be bought.
-
-That the machine is maintained on a schedule that somebody
-independent verifies.
-
-That if something goes wrong tonight, trained help will arrive
-inside the window in which help still matters.
-
-And that if the worst happens, the cause will be found, published,
-and acted upon.
-
-Four inferences, covering competence, verification, response, and
-learning. Each one rests on an institution. Each one is checkable in
-principle.
-
-The Nigerian public of 1996 could make none of the four. The public
-of the quiet decade can make perhaps two and a half, which is
-exactly why its trust remains provisional, cheap to shake, and
-expressed in the dark humour that has always been the actuarial
-instrument of the Nigerian passenger.
-
-The agenda on the preceding pages is, item by item, a machine for
-making those four inferences severally true and severally visible.
-The publication clauses matter as much as the substance, because an
-inference requires evidence, and invisible rigour builds no trust at
-all.
-
-And the same specification explains why trust, once built, is an
-economic asset of the first order. Aviation is the advance purchase
-of a promise, and every doubt about the promise is priced. In demand
-suppressed. In the insurance and lease premiums this book has
-tracked. In the diversion of the elite of the country to foreign
-carriers. And in the transfer traffic that connects through Addis
-Ababa because a connection through Lagos still carries a discount
-for uncertainty.
-
-A single percentage point of restored trust is worth more to the
-growth arithmetic of Nigerian aviation than any terminal ever
-commissioned.
-
-Governments understand buildings. The case this chapter has tried to
-make is that trust is also infrastructure. It is the only kind that
-compounds. It is the only kind that cannot be commissioned with a
-ribbon. And it is the only kind whose construction schedule lies
-entirely and permanently within the control of the state itself.
+On the afternoon of Friday 26 May 2023 a Boeing 737 in the colours of
+Nigeria Air came in to land at Abuja. The government of President
+Muhammadu Buhari had three days left in office. The minister of aviation,
+Hadi Sirika, announced the arrival on Twitter. "We are here. To Almighty
+God be all the glory," he wrote. "It has been a very long, tedious,
+daunting, and difficult path."[^ch16-landing]
+
+At the airport he told reporters that the aircraft was the first of 35
+planned over five years. "This airplane will be here and we will commence
+the demonstration flight to show that we can do it," he said. On
+television that night the spokesman of the private airlines, Obiora
+Okonkwo, said the aircraft belonged to Ethiopian Airlines and had a
+Nigeria Air sticker on it.[^ch16-landing]
+
+Within days it was gone. The head of the airspace agency later told a
+House of Representatives committee, "It was a chartered flight, and it
+left the next day."[^ch16-reps]
+
+Nigeria Air was the last in a line of attempts to replace Nigeria
+Airways that had begun 22 years earlier.[^ch16-aligbe] The names changed and the
+ministers changed. Of all the attempts, one flew.
+
+## A company worth one pound
+
+Kema Chikwe became minister of aviation in 2000.[^ch16-cable] Nigeria Airways was
+dying, and the government had asked the International Finance Corporation,
+an arm of the World Bank, to advise on what to do with it. The report
+offered three choices, which were to close it, to repair it, or to build
+a new company with a small state holding. The privatisation bureau
+preferred the third.[^ch16-flight2003]
+
+The minister had a plan of her own. It was called Air Nigeria, and the
+fullest account of it comes from Chris Aligbe, who had been the spokesman
+of Nigeria Airways and was no friend of the idea. By his account it was
+floated in 2001. The main investor was to be Air Wing Aerospace, a
+company registered in Britain with a paid up capital of one pound. He
+says it was appointed two months before it was incorporated, that six
+properties of Nigeria Airways were pledged to help it raise money, and
+that the regulator issued an operating certificate to an airline that had
+no aircraft.[^ch16-aligbe] These are the claims of a critic, set down in
+2015. I have not seen the documents.
+
+A record made at the time supports the outline. In early 2003 the American
+embassy in Abuja reported to Washington on a meeting with Mrs Chikwe. It
+described Airwing as "a heretofore unknown U.K. company" that was to have
+bought 49 percent of Nigeria Airways in a joint venture planned in the
+middle of 2002. The privatisation bureau had not been told. Its director
+general, Nasir El-Rufai, blocked the deal in late September 2002, saying
+publicly that it lacked transparency.[^ch16-cable]
+
+The embassy also recorded the side of the minister. She had wanted to
+settle with Airwing first and then approach Singapore Airlines as a
+partner on the routes to Britain and America. The bureau had sabotaged
+her, she said, and the reports in the press were "just blackmail".
+Nigeria Airways should have been closed ten years before. She had advised
+the president not to put another dollar into it. But President Olusegun
+Obasanjo wanted a national airline.[^ch16-cable]
+
+There was one more line in the cable that belongs in this book. Mrs Chikwe
+told the Americans that the aviation college at Zaria had not trained a
+single pilot in ten years.[^ch16-cable]
+
+## The aircraft that came for the cameras
+
+Her second attempt had a new partner, a Swiss company called Triation,
+and a new name. On 17 April 2003 an Airbus A310 carrying the emblem of
+Nigerian Global landed in Nigeria. A news agency reported that eight
+such aircraft were expected. Nigeria Airways by then had one aircraft
+left, and a London court had ordered it wound up. Senior managers had
+resigned over what they called interference by the
+government.[^ch16-mg]
+
+Mr Aligbe puts the arrival in early May and says the Airbus was leased
+and 20 years old. He writes that the minister gathered the press at the
+Lagos airport to welcome it, that it left when the cameras had finished,
+and that no airline company had yet been registered and no licence
+applied for.[^ch16-aligbe]
+
+He has also described the meeting at which it ended. In May 2003, at the
+last cabinet meeting of the first Obasanjo term, Mrs Chikwe presented two
+papers. The first was to liquidate Nigeria Airways. The president asked
+for comments, and when there were none he declared it approved. The second
+was to create Nigerian Global. Two senior ministers, Adamu Ciroma and
+Theophilus Danjuma, attacked it. The president tried to help her and
+turned to his deputy, Atiku Abubakar, who had been sitting with his head
+bent to the table. The vice president said the matter should go to the
+privatisation council. The other ministers found their voices, and the
+second paper was lost.[^ch16-journal] Mr Aligbe was not in the room and
+credits people who were.
+
+"So Nigeria Airways was liquidated without any replacement," he
+wrote.[^ch16-journal]
+
+The next minister, Isa Yuguda, began again. The British trade press
+reported in September 2003 that South African Airways was the front
+runner, with an offer of about 60 million dollars and 16 aircraft for a
+stake of 30 percent.[^ch16-flight2003] Mr Yuguda wanted to call the
+airline Nigerian Eagle. The end came, according to Mr Aligbe, when the
+minister took a team from British Airways to see the president and heard
+him ask, in front of them, which airline they were talking about. Some
+weeks later the president was on the television news with Richard Branson
+and a model aircraft.[^ch16-aligbe]
+
+## The one that flew
+
+In September 2004 the government chose the Virgin Group. Virgin would hold
+49 percent of the new carrier and Nigerian investors 51
+percent.[^ch16-flight2005] The first service left Lagos for London on 28
+June 2005 with a large Airbus A340.[^ch16-wiki] "Nigeria has waited a long
+time for a new airline like this," said its chief executive, Simon
+Harford.[^ch16-flight2005]
+
+He was right, and passengers liked it. Even Mr Aligbe concedes that it was
+easily the first choice at home and along the West African coast. His
+complaint is about the terms. Virgin ran the management, chose and leased
+the aircraft, and was given first call on the international route rights
+of the country, as well as the use of the international terminal in Lagos
+for its domestic flights.[^ch16-aligbe] American officials, for their
+part, declined to accept that the airline was really owned by
+Nigerians.[^ch16-flight2005]
+
+Then the government that had made those promises left office, and its
+successor took a different view of the terminal. The airline was ordered
+to move its domestic flights to the new building next door. It refused
+twice, citing its agreement with the previous administration, and
+lost.[^ch16-wiki] In August 2008 Virgin Atlantic was reported to be
+negotiating the sale of its share.[^ch16-exit] In January 2009 the airline
+gave up London and Johannesburg.[^ch16-traveller] In September 2009 the
+Virgin name came off and the airline became Nigerian Eagle, the title Mr
+Yuguda had wanted six years before. In June 2010 a new majority owner, the
+businessman Jimoh Ibrahim, renamed it Air Nigeria, the title Mrs Chikwe
+had wanted nine years before.[^ch16-wiki]
+
+In June 2012 the regulator suspended it over its finances. On 10 September
+it stopped flying. Mr Ibrahim blamed "staff disloyalty and environmental
+challenges" and dismissed more than 500 people, whose unions protested
+over unpaid wages. "Corporations are like individuals, who can naturally
+get sick," he said, and he hoped to revive the company in a
+year.[^ch16-shutdown] It did not come back. Mr Aligbe puts the debts left
+behind at about 35 billion naira, and says much of that was carried from
+the Virgin years.[^ch16-aligbe]
+
+![Attempts at a successor to Nigeria Airways. Air Nigeria was blocked in 2002 and Nigerian Global was rejected in 2003. Virgin Nigeria flew from 2005 and closed as Air Nigeria in 2012. Nigeria Air was unveiled in 2018, shown in 2023, and voided by a court in 2024.](figures/fig-09-successors.png)
+
+## Farnborough
+
+At 1.18 in the afternoon of 18 July 2018, at the Farnborough air show in
+England, Hadi Sirika unveiled the name and the logo of Nigeria Air. He was
+then minister of state for aviation. The slogan was "Bringing Nigeria
+closer to the world." Flights would begin in December. He was at pains to
+say that this time would be different. "It is a business, not a social
+service. The government will not be involved in running it or deciding who
+runs it."[^ch16-farnborough]
+
+Sixty three days later the cabinet suspended it. "The suspension was
+strategic and had nothing to do with politics," Mr Sirika
+said.[^ch16-suspended] No reason was given.
+
+He did not let it go. In September 2022, by now the minister, he announced
+that a group led by Ethiopian Airlines was the preferred bidder.
+Ethiopian would have 49 percent, Nigerian investors 46 and the government
+5.[^ch16-bid] The private airlines went to the Federal High Court in Lagos
+to stop it. They said they had been shut out of an unfair contest and that
+the new carrier would destroy them.[^ch16-void]
+
+That case was still open, and by the account of the House committee an
+order of the court was in force, when the aircraft landed in Abuja on 26
+May 2023.[^ch16-reps] Mr Sirika was asked about it at the airport. He said
+that people were within their rights to go to court and that the
+government was within its own rights to promote
+development.[^ch16-landing]
+
+Eleven days afterwards, on 6 June, committees of both houses called the
+officials in. The acting head of Nigeria Air was Captain Dapo Olumide. He
+had been the chief operating officer of Virgin Nigeria when Virgin walked
+out, and by the account of Mr Aligbe had fought to keep that airline alive
+as Nigerian Eagle.[^ch16-aligbe] Now he told the Senate committee that the
+aircraft had been a legitimate charter from Ethiopian Airlines, that it
+had gone back, and that the purpose had been to show Nigerians the project
+was not a fluke. The ministry said that Nigeria Air had been unveiled and
+not launched.[^ch16-channels]
+
+The permanent secretary, Emmanuel Meribole, told the House committee that
+the airline did not yet hold an operating certificate and that no more
+than 3.8 billion naira had been spent since 2017. A representative of the private airlines, Rowland Iyayi, alleged that the
+project had swallowed about 85 billion naira, which he said was the sum
+voted for it in budgets.[^ch16-reps] Part of that enormous gap may lie
+between money voted and money spent. I found no audit that settles it.
+
+The House committee did not wait for one. Its chairman, Nnolim Nnaji,
+called the unveiling a fraud.[^ch16-reps] The written resolution found the
+exercise "highly opaque, shrouded in secrecy, shoddy and capable of
+ridiculing and tarnishing the image of Nigeria before the international
+community". It asked for the project to stop and for those involved to be
+prosecuted. It also said that the lawmakers had no objection to a national
+carrier, which they thought "highly desirable".[^ch16-channels]
+
+Mr Sirika answered on television the following Sunday. The unveiling had
+been the decision of the owners of the airline, as part of their
+marketing. He had been invited and he went. The bidding had been open and
+its papers had been published.[^ch16-arise] More than two years later he
+said the same. The full budget was five billion naira, of which three
+billion was released, and the records were with the government commission
+that supervises concessions. He denied that there had been any fraud and
+said that he had not gained from the project.[^ch16-defends]
+
+## In court
+
+Two courts have since dealt with the matter, and a reader needs to keep
+them apart.
+
+The first was the civil case. On 5 August 2024 Justice Ambrose
+Lewis-Allagoa of the Federal High Court in Lagos ruled for the private
+airlines. He declared the sale of the 49 percent stake to Ethiopian
+Airlines null and void and said the plan for the carrier should be halted.
+He refused the two billion naira in damages that the airlines had
+asked for.[^ch16-cablecourt]
+
+The second is criminal, and it is about contracts. On 9 May 2024 the
+Economic and Financial Crimes Commission brought Mr Sirika before the High
+Court of the Federal Capital Territory with his daughter Fatima, his son
+in law Jalal Hamma and a company, Al Buraq Global Investment. They pleaded
+not guilty to six counts and were given bail.[^ch16-arraign] The
+prosecution says that he used his office to steer a contract of 1.5
+billion naira, for work at the airport in Katsina, to the company of his
+daughter and her husband. It says he steered another of 1.3 billion naira,
+for advice on starting Nigeria Air, to the firm of a
+friend.[^ch16-efcc] A separate trial concerns contracts said to be worth
+19.4 billion naira and a company linked to his brother. They too have
+pleaded not guilty.[^ch16-brother]
+
+So no charge asks the court to decide whether the show in Abuja was a
+fraud. But the show came up. On 10 June 2026 an investigator, Christopher
+Odofin, read out part of what he said was the agreement with Ethiopian
+Airlines, signed on 24 May 2023, five days before the government left. The
+aircraft was to stand at Abuja for "static display of Nigeria Air livery".
+It would leave early on 29 May. "The chartered flight will be operated by
+the Ethiopian Airlines crew in Ethiopian Airlines uniform." The Nigerian
+side "may put together local models who will be in Nigeria Air uniforms to
+pose for ceremonial pictures".[^ch16-models]
+
+The defence has had its days too. In April the judge refused to admit
+statements that the daughter of Mr Sirika and her husband had made to
+investigators, because the law had not been followed in taking
+them.[^ch16-models] In November, under questioning, Mr Odofin agreed that
+he had not known there was money for a national carrier in the budget of
+2017.[^ch16-november]
+
+The prosecution closed its case on 15 December 2026 after 13 witnesses. The
+next hearing is fixed for 4 February 2027, when the defence may call its
+own witnesses or ask the judge to rule that there is no case to answer.
+All the defendants deny all the charges.[^ch16-efcc] As this book closes
+there is no verdict, and nobody should write as though there were.
+
+## The minister who said no
+
+Festus Keyamo, who followed Mr Sirika, suspended the project in August
+2023.[^ch16-cablecourt] The following May he told reporters what he
+thought of it. "It was only painted Nigeria Air. It was Ethiopian Airlines
+trying to flag our flag."[^ch16-keyamo2024]
+
+His position since has been narrower than the headlines. He has not
+abandoned a national carrier. In February 2026 he said the idea remained
+open. "However, the FG will not invest in such a venture," he
+added.[^ch16-keyamo2026] On 7 December he said it again on television.
+Private investors could apply, a government commission would test whether
+they had the money, and the name of Nigeria Airways would be made available to those who qualified.[^ch16-keyamodec][^ch16-furor] He explained why he
+would not run one himself. "Who will authorise the pilot to take off when
+the minister has not come?" he asked.[^ch16-furor]
+
+A few days earlier, at a conference in Lagos, another voice had called for
+a new national carrier, professionally managed and protected from
+politics. It was that of Harold Demuren, the former head of the
+regulator.[^ch16-furor] When a man with his record wants one, the idea is
+not foolish. The question his own career raises is what should come first.
+
+The workers of Nigeria Airways, whose story is told in Chapter 3, waited
+through every one of these attempts. In September 2026 the government
+began paying 18 billion naira to 2,700 of them. The finance minister apologised for the delay. Union leaders have
+said that nearly 2,000 of their members died waiting.[^ch16-workers]
+
+## What still needs doing
+
+It would be easy to end with a grand design. The record suggests something
+smaller. Each item below is a thing that a named institution has said, on
+paper or in public, in the past few months, is not yet done.
+
+The first is inspectors. The trade press reported this year that the Nigeria
+Civil Aviation Authority was desperately short of them, that senior pilots
+would have to take a pay cut of 60 to 70 percent to join, and that
+airlines hired away the young ones once they were
+trained.[^ch16-inspectors] In October the unions said that training for
+2026 had been halted. The authority blamed late budgets and debts owed by
+the airlines.[^ch16-training] A bill in the National Assembly would cut
+its share of the charge on tickets, and in July its spokesman warned that
+safety would suffer.[^ch16-tsc] The money that pays for supervision should
+be settled in law and left alone.
+
+The second is follow up. On 30 November 2026 the Nigerian Safety
+Investigation Bureau published 14 reports on accidents by air, water, rail
+and road, with 81 recommendations.[^ch16-nsib81] Those who receive them
+are not bound to act. I found no public register that shows, for each
+one, what was done, and an aviation columnist asked in December for
+exactly that.[^ch16-tribune] It would cost very little.
+
+The third is in one of those reports. At Ilorin airport the bureau had to
+recommend that an ambulance be provided.[^ch16-tribune] The report on the
+crash at Port Harcourt in 2005 listed a missing ambulance
+too.[^ch16-sosoliso]
+
+The fourth is the American grade. Officials of the regulator met the
+Federal Aviation Administration in Cairo in July 2026 and said Nigeria was
+ready to be assessed again for Category 1. They also asked for technical
+help in getting ready.[^ch16-cat1] The assessment has not been reported.
+
+The fifth is radar and landing aids, and the next chapter begins with
+those.
+
+None of this needs a logo. If every item were finished there would still
+be nothing to unveil at an air show, and that may be the best explanation
+of why they are on the list.
