@@ -42,11 +42,6 @@ TPL = f'''
 
   #set text(size: 11.2pt)
   This book tells the story of that flight and of others Nigeria has lost, from the fog at Lagos in 1969 to a swamp at Igbokoda in October 2026. It also follows the fall of Nigeria Airways, closed in 2003 with its workers unpaid, and the fate of the report on the air force Hercules that crashed at Ejigbo in 1992, which has never been published.
-
-  #v(.2in)
-  #sans(size: 9.5pt)[The author]
-  #v(-.05in)
-  #text(size: 11.2pt)[Miebara Rommel is the author of _Broken Wings_, a history built from accident reports, court rulings, diplomatic cables and the work of newspaper reporters who were there. Rommel looks past the last minutes of each flight to the tyres, logbooks, licences and budgets behind it.]
 ])
 #at({B + .62}, {B + 8.0}, line(length: .5in, stroke: 1pt + {BONE}))
 #at({B + .62}, {B + 8.17}, sans(size: 9.5pt)[History  /  Aviation  /  Nigeria])
