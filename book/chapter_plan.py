@@ -43,11 +43,11 @@ S = [
  "The Eagle Online, from the News Agency of Nigeria, 11 June 2013.", "Were they ever paid? Find two or three who marched. Ask for a photograph, a payslip and the letter they carried."),
 ("2. The first owners", "Go back to Kano and Benin. Kabo flew from 1981 and Okada from 1983. By 1989 private airlines carried about three quarters of domestic passengers, and by 1993 Okada was credited with 32 aircraft. Then it was gone.",
  "Already in Chapter 3. Wikipedia and Historical Nigeria add details.", "Nobody credible explains why Okada stopped. One source says 1997 and another says 2002. Ask the Igbinedion family, a former pilot and a former engineer."),
-("3. Seven that missed the date", "The government told airlines to raise new capital by 30 April 2007 or stop. About seven failed. Vanguard names ADC, Fresh Air, Sosoliso, Albarka, Chrome, Dasab and Space World. ADC and Sosoliso had also crashed. Others on the list closed with no famous crash.",
- "Vanguard, 29 July 2022.", "The amount of capital demanded, from the regulation itself. Which of the seven were already on the ground before the date."),
+("3. The thirteen that passed", "Chapter 12 already tells of the capital test of 30 April 2007 and the seven that failed. This part follows the thirteen that passed. Afrijet, Virgin Nigeria, Chanchangi and IRS were all gone within seven years.",
+ "This Day of 1 May 2007 as copied to a forum, Vanguard, ch-aviation.", "What each company showed the government as proof of its capital. When Bellview, Nicon and Air Midwest stopped."),
 ("4. The rescue", "This is the centre of the chapter. In 2010 the Central Bank set up a fund for power and airlines. About 120 billion naira went to ten airlines. Air Nigeria is listed at 35.5 billion, Aero at 20, Arik at 15, Kabo at 6.66, and IRS and Chanchangi at 3.4 each. By September 2016 only 39.5 billion had been recovered. Three of the ten had closed and Aero had stopped its flights. The head of AMCON, Ahmed Kuru, later called the fund a fraud. The airlines said that most of the money was never theirs, because old bank loans were only moved to the Bank of Industry at a lower rate.",
  "Central Bank of Nigeria. Aviation Metric, 13 September 2016 and 15 October 2018.", "The full list of who got what. The amounts I found add up to about 87 billion, so about 33 billion is not explained. Ask the Bank of Industry and the Central Bank in writing."),
-("5. The case of Air Nigeria", "One airline, told closely. A bank official tells the Senate that Jimoh Ibrahim asked the bank to apply for the fund, and shows a letter of 9 July 2010. Ibrahim says he did not benefit from it. The airline closes in September 2012. In January 2016 the National Industrial Court rules that the dismissal of more than 800 workers was illegal.",
+("5. The case of Air Nigeria", "One airline, told closely. A bank official tells the Senate that Air Nigeria asked the bank to apply for the fund. Jimoh Ibrahim says he did not benefit from it. The airline closes in September 2012. In January 2016 the National Industrial Court rules that the dismissal of more than 800 workers was illegal.",
  "BusinessDay, 22 January and 23 June 2016. National Daily, 21 January 2016. Also Chapters 14 and 16.", "The judgment, suit NICN/LA/481/2012. Was it paid? Was there an appeal? Meet Livinus Olisakwe and the other four who sued. Offer Ibrahim a full reply."),
 ("6. Nine of thirty", "Arik and Aero under AMCON. This moves here from the present Chapter 13. The new fact is that nine years later, in February 2026, ThisDay reported that Arik was down to two aircraft in use. State control did not save it.",
  "Present Chapter 13. ThisDay, 6 February 2026.", "The Arik trial goes on. The founder and AMCON disagree on the debt and on the number of aircraft handed over, so print both."),
@@ -71,6 +71,7 @@ T(("Fact", "What the sources say", "What to do"), [
  ("How long they lived", "From the dates in the Wikipedia list, half of those that started from 1981 lasted about four years or less.", "Do not print until the list is checked"),
  ("The size of the fund", "300 billion on the page of the Central Bank, 500 billion in most newspapers. The start is given as 2009 or 2010.", "Use the Central Bank and explain the rest"),
  ("The loan to Air Nigeria", "The bank says it was from the fund. Ibrahim said it was an ordinary loan from UBA Capital. A Senate committee was reported to have cleared him.", "Print all three. No court ruling was found"),
+ ("The letter of 9 July 2010", "BusinessDay says the owner wrote to the bank to ask for the loan. The Punch says the bank wrote that the airline owed nothing.", "Ask the Senate for the letter"),
  ("The court award", "475.3 million naira and 309,270 dollars. One paper says for five people, but the five also sued for the others.", "Read the judgment"),
  ("Workers dismissed at Air Nigeria", "The book says more than 500. The court report says more than 800.", "Settle it from the judgment, then correct Chapter 16"),
  ("The end of Kabo and Okada", "Kabo stopped in 2016 or 2017, or before September 2016. Okada stopped in 1997 or 2002.", "Ask the families and the regulator")], (1.5, 3.4, 1.6))
@@ -94,8 +95,8 @@ for t in ["The text grows by about 6 to 10 pages, because some of the chapter is
  "The printer needs pages in groups of eight, so the book will probably be 240 pages with a spine of 0.60 inches. The cover must be made again.",
  "One new figure is possible, a line for each airline from its first year to its last. It needs the checked list.",
  "Two photographs of old private airlines may be free to use. Your own pictures at Benin would be better."]: B(t)
-d.add_heading("Is there enough to write it now?", 1)
-P("There is enough for a sound draft of parts 1, 3, 4, 5 and 6 from published sources. Parts 2, 7 and 8 need your interviews. My advice is to wait and write the chapter once, after the trip, because a draft with no founder and no worker in it would read like the newspapers it came from.")
+d.add_heading("What is written so far", 1)
+P("Parts 1, 3, 4, 5 and 6 are drafted from published sources in a separate file. Parts 2, 7 and 8 need your interviews.")
 d.add_heading("Sources to open again", 1)
 for t in ["theeagleonline.com.ng/chanchangi-airline-workers-protest-non-payment-of-salary-arrears", "vanguardngr.com/2022/07/how-nigeria-lost-131-airlines-to-poor-management-accidents-investigation. It has some wrong dates, so check each one.",
  "cbn.gov.ng/DFD/energy/paif.html", "aviationmetric.com/aviation-funds-pill-fails-cure", "aviationmetric.com/aviation-intervention-fund-fraudulent-says-amcon", "businessday.ng/companies/article/court-orders-jimoh-ibrahim-to-pay-ex-air-nigeria-workers-n475m-nullifies-sack",
