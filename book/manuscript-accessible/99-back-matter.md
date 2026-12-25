@@ -156,7 +156,7 @@ money. See Chapter 13.
 
 **Spoilers.** Panels that rise from the top of the wing to destroy its lift and help an aircraft slow down.
 
-**Stall.** The sharp loss of lift when a wing meets the air at too steep an angle. It has nothing to do with the engines stopping. See Chapter 9.
+**Stall.** The sharp loss of lift when a wing meets the air at too steep an angle. It has nothing to do with the engines stopping. See Chapters 6 and 9.
 
 **TCAS.** A device in the cockpit that listens for other aircraft and
 tells the pilots how to avoid them.[^ch06-report]

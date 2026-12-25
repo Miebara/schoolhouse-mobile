@@ -151,7 +151,8 @@ then the second engine had stopped responding.[^ch10-report]
 
 The flight data recorder had burned and could not be read, so the
 investigators worked from the voices alone. One of the parts they wanted
-to test, the fuel manifold of the right engine, never came back from the
+to test, the fuel manifold of the right engine, which is the pipework that shares
+out the fuel among the burners,[^ch10-manifold] never came back from the
 firm that took the engines apart.[^ch10-report]
 
 ![The two recorders of flight 992 after the fire.](figures/photos/dana-recorders.jpg "Accident Investigation Bureau, Nigeria.")

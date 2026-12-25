@@ -42,10 +42,8 @@ A pilot who is sinking wants to raise the nose, and up to a point that
 works. The wing meets the air at a steeper angle and makes more lift.
 But every wing has a limit. On most aircraft it comes when the angle
 between the wing and the oncoming air is somewhere from 16 to 20
-degrees. Past it the air can no longer follow the top of the wing, and
-it breaks away, and the lift falls sharply. This is a stall. It can
-happen at any speed, and with both engines running perfectly. The cure
-is to lower the nose, which is the last thing a frightened person wants
+degrees. Past it the wing stalls, as the wing of ADC 086 had done in its steep
+turn above the lagoon. The cure is to lower the nose, which is the last thing a frightened person wants
 to do with the ground so close.[^fm-phak5]
 
 ![A wing below its limit and a wing past it. The limit depends on the angle at which the wing meets the air and not on the engines.](figures/fig-12-stall.png)

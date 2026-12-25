@@ -121,7 +121,21 @@ every six to ten years. The aircraft is stripped down in a hangar so
 that engineers can see the bare structure, which is where cracks and
 rust hide. The B check has mostly been dropped, and some airlines and
 makers no longer use the letters at all, but the light, heavy and very
-heavy layers remain.[^ch12-acheck][^ch12-ccheck][^ch12-dcheck]
+heavy layers remain.[^ch12-acheck][^ch12-ccheck][^ch12-dcheck] Each
+airline has a schedule of its own, which the regulator approves. That of
+Bellview in 2005 put its light checks as close together as 125 hours or
+30 days.[^ch08-belreport]
+
+All of these are planned in advance and done by engineers, but there are two other checks which are in different hands. Before a flight one of the pilots walks round the
+aircraft and looks at such things as the tyres, the brakes and any
+damage to the skin, and in the cockpit the crew test the controls and
+the instruments.[^ch12-walkround] An inspector of the regulator may also
+come out to an aircraft that is ready to leave, without notice, and look
+it over, which is called a ramp inspection. The report on Bellview 210
+says that visits of that kind should have found the defects the airline
+had left unrepaired.[^ch08-belreport] None of these can stand in for
+another. A pilot on the tarmac cannot see a crack inside the wing, and a
+D check done four years ago says nothing about the tyres this morning.
 
 A passenger cannot tell a jet that has just had its C check from one
 that is due for it, but an accountant can. For up to a month the

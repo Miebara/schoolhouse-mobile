@@ -99,10 +99,13 @@ at 8.40.[^ch08-avherald]
 
 The paper told them a good deal, though it did not solve the case. On 29
 September a pilot had written that the controls were heavy and stiff
-when part of the autopilot was engaged. The reply mentioned a servo
+when part of the autopilot, the system that holds an aircraft level or
+keeps it on its course,[^ch08-phak6] was engaged. The reply mentioned a servo
 motor and the word noted, and recorded no repair. On 5 October a pilot
 reported that the right engine had surged on takeoff, and the space for
-the remedy was left blank. On 14 October the fuel flow gauges of both
+the remedy was left blank. In a surge the front blades of an engine
+stall, in the way described in the last chapter, and the air inside
+falters or even flows backwards, often with a bang.[^ch07-phak7] On 14 October the fuel flow gauges of both
 engines were out of order, and the reply to that was the single word
 "Noted". On the day before the crash a warning light came on in flight
 for the left thrust reverser, the device that turns the push of an
@@ -110,8 +113,18 @@ engine forward to slow the aircraft after landing, and the entry says
 the switch was "being looked into".[^ch08-belreport] An aircraft may fly
 with some defects and not with others.
 
-By the analysis in the report, any one of the first three should have
-kept this one on the ground.[^ch08-avherald]
+By the rules this one should have stayed on the ground from 14 October
+until at least one of the two gauges had been replaced. Three days later
+there was a chance to do that and more. On 17 October, five days before
+the crash, the engineers of Bellview gave the jet an A check, one of the
+short, planned inspections that are explained in Chapter 14. The airline
+numbered them from one to six, and this was the fifth. The investigators
+wrote that it gave the time that was needed to trace the fault in the
+autopilot, and an opportunity to clear the other defects. The aircraft
+went back into service with both gauges still out of order and the
+autopilot unrepaired. The report calls this a missed opportunity, but it
+also says that the investigation had not proved that any of these
+defects, alone or together, had caused the accident.[^ch08-belreport]
 
 The paper on the captain showed that he had been out of active flying
 for 12 years when he trained on the 737 in Florida in August 2004. He

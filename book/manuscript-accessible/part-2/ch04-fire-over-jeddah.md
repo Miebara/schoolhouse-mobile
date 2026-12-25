@@ -161,11 +161,18 @@ centre fuel tank just in front and the floor of the cabin directly
 above. The DC-8 had no fire detector there and nothing to put a fire
 out.[^ch04-report]
 
+Hydraulic lines carry fluid that is kept under pressure by pumps, and on
+a large jet it is this fluid that works the flaps, the surfaces that steer the aircraft,
+and the spoilers, which are the panels on the wings that help to slow it
+down. The cabin overhead depends on pressure
+of another kind. Air is pumped into it because the air outside is too
+thin to breathe safely at the heights where jets fly, and a loss of
+cabin pressure means that this air is getting out.[^ch04-phak7]
+
 The pilots had only a series of small puzzles to go on. Two minutes and
 16 seconds after the brakes came off, Fehr reported low pressure lights.
 Twelve seconds later he reported a loss of cabin pressure. Then came a
-warning light for the spoilers, the panels on the wings that help an
-aircraft slow down, then a landing gear light, and then the
+warning light for the spoilers, then a landing gear light, and then the
 hydraulics.[^ch04-report]
 
 When Allan called the tower and asked to level off, the call sign of his

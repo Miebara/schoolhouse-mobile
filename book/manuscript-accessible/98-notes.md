@@ -55,8 +55,9 @@ and not a complete census.[^ch10-digest]
 Chapter 13 is about living people and companies who dispute what is said
 of them. I have put to none of them a question of my own. Each criticism
 is given to the person or the newspaper that made it, and where an
-answer was printed the answer stands beside it. Some of the dates at
-which small airlines closed rest on a single report. The case over Arik
+answer was printed the answer stands beside it. Some of the dates at which small airlines closed rest on a single report. Of the six studies named
+there, three were open in full and the other three only through a
+summary or a newspaper report. The case over Arik
 Air was still in court when this was written.
 
 Where naira are turned into dollars I have used the average official

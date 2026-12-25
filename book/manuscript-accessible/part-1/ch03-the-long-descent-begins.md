@@ -104,8 +104,9 @@ Authority. At the end of 1995 the authority was scrapped and its safety
 work returned to the ministry, and a new regulator, the Nigerian Civil
 Aviation Authority, began work only on 1 January 2000.[^ch03-ncaa] Chris
 Aligbe, a former spokesman of Nigeria Airways who has written about that
-period, says that ministers took decisions on airworthiness without
-asking their own inspectors.[^ch03-aligbe] His is one account and some
+period, says that ministers took decisions on airworthiness, which is the question of whether an
+aircraft still matches its approved design and is safe to
+fly,[^ch03-airworthy] without asking their own inspectors.[^ch03-aligbe] His is one account and some
 of those he criticises may dispute it. In the busiest ten years private
 aviation had yet seen, Nigeria changed its regulator three times.
 

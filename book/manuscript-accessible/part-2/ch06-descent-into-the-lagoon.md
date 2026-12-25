@@ -118,8 +118,15 @@ over, part of its lift is spent on pulling it round, and the wing has to
 make more to hold the aircraft up. In a level turn with the wings at 60
 degrees it must carry twice the weight of the aircraft. At 80 degrees it
 must carry nearly six times the weight. The more it has to carry, the
-faster it must fly to avoid a stall.[^fm-phak5] So a jet can stall at a
-speed that would be ample in straight flight.
+faster it must fly to avoid a stall.[^fm-phak5]
+
+Drivers know a stall as the moment when the engine dies, but in the air
+the word is about the wing, and the engines may be running perfectly. It
+happens when the wing meets the air at so steep an angle that the air
+can no longer follow the curve of its upper surface. The flow breaks
+away and the lift falls sharply.[^fm-phak5] In a hard turn a pilot pulls
+the wing towards that angle in order to hold the aircraft up, so a jet
+can stall at a speed that would be ample in straight flight.
 
 ## Seventy one seconds
 
