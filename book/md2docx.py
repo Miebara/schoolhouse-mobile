@@ -176,25 +176,30 @@ def add_table(rows):
     doc.add_paragraph()
 
 
-IMAGE = re.compile(r"^!\[(?P<cap>[^\]]*)\]\((?P<src>[^)]+)\)\s*$")
+IMAGE = re.compile(r"^!\[(?P<cap>[^\]]*)\]\((?P<src>[^)\s]+)(?: \"(?P<credit>[^\"]+)\")?\)\s*$")
 
 fig_counter = {"n": 0}
 
-def add_figure(caption, src):
+def add_figure(caption, src, credit=None):
     path = src if os.path.isabs(src) else os.path.join(BASE, src)
     if not os.path.exists(path):
         path = os.path.join(os.path.dirname(BASE.rstrip("/")), src)
     if not os.path.exists(path):
         print("  MISSING IMAGE", src)
         return
-    fig_counter["n"] += 1
+    wide = 5.7
+    if credit:
+        from PIL import Image
+        im = Image.open(path); wide = min(5.7, im.width / 160, 4.6 * im.width / im.height)
+    else: fig_counter["n"] += 1
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.space_before = Pt(12)
     p.paragraph_format.space_after = Pt(0)
-    p.add_run().add_picture(path, width=Inches(5.7))
+    p.add_run().add_picture(path, width=Inches(wide))
+    p.paragraph_format.keep_with_next = True
     c = doc.add_paragraph(style="FigCaption")
-    add_runs(c, f"Figure {fig_counter['n']}. {caption}")
+    add_runs(c, f"{caption} (Photograph. {credit})" if credit else f"Figure {fig_counter['n']}. {caption}")
 
 
 # ---- pre-scan all top-level headings for a static Contents page ----
@@ -206,7 +211,7 @@ for fname in files:
         if t.startswith("# ") and t[2:].strip() != "BROKEN WINGS":
             toc_entries.append(t[2:].strip())
         m = IMAGE.match(t)
-        if m:
+        if m and not m.group("credit"):
             fig_entries.append(m.group("cap"))
 
 if SRC: toc_entries.append("Sources by Chapter")
@@ -256,7 +261,7 @@ for fname in files:
         m = IMAGE.match(s)
         if m:
             flush_para(buf)
-            add_figure(m.group("cap"), m.group("src"))
+            add_figure(m.group("cap"), m.group("src"), m.group("credit"))
             i += 1
             continue
         if s.startswith("# "):

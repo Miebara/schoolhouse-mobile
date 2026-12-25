@@ -101,6 +101,8 @@ one was a member of the cabin crew who had been seated at the back.
 Around their seats, the report says, and almost nowhere else, the body
 of the aircraft had kept its shape.[^ch09-report]
 
+![The field near Abuja where flight 053 came down. The tail, with the letters ADC on it, is still upright at the back.](figures/photos/abuja-tail.jpg "Accident Investigation Bureau, Nigeria.")
+
 Esther Jeyibo was 24, a ticketing clerk for ADC who was in Sokoto for
 her year of national service. She had been put in the last rows because
 the flight out of Lagos was full. At Abuja another young woman on

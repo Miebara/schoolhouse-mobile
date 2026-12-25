@@ -86,6 +86,8 @@ more buildings. One was a printing press stacked with paper. There were
 still about 18,000 pounds of fuel in the tanks. All 153 people on board
 died, and the report confirmed six deaths on the ground.[^ch10-report]
 
+![A crane lifts the tail of Dana flight 992 from the ruins at Iju Ishaga.](figures/photos/dana-tail.jpg "Accident Investigation Bureau, Nigeria.")
+
 Maria Okwulehie was the principal of the Federal Government Girls
 College at Bwari, outside Abuja. Her husband, Paul Okwulehie, would
 become the chairman of the families and spend the next years asking the
@@ -151,6 +153,8 @@ The flight data recorder had burned and could not be read, so the
 investigators worked from the voices alone. One of the parts they wanted
 to test, the fuel manifold of the right engine, never came back from the
 firm that took the engines apart.[^ch10-report]
+
+![The two recorders of flight 992 after the fire.](figures/photos/dana-recorders.jpg "Accident Investigation Bureau, Nigeria.")
 
 Behind the captain they found a trail of paper that should have stopped
 him. In 2009 the American Federal Aviation Administration had suspended
@@ -220,3 +224,5 @@ they came home. The man who kept the garden had complained of not being
 paid, she said, and had stopped cutting the grass. People told stories
 of ghosts and of voices at night. "That is a lie," she
 said.[^ch10-ojasope]
+
+![The gate of the memorial garden at Iju Ishaga on 8 June 2024.](figures/photos/iju-memorial.jpg "Taoheedah. Creative Commons BY-SA 4.0.")

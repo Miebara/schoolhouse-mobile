@@ -66,6 +66,10 @@
     par(justify: false, first-line-indent: 0pt, leading: .5em, text(font: sans, size: 9pt, hyphenate: false, [#text(weight: 600)[Figure #n.] #cap])) }))
   if pos == none { b } else { place(pos, float: true, clearance: 1.5em, b) }
 }
+#let photo(file, cap, credit, w) = place(auto, float: true, clearance: 1.5em, block(width: 100%, breakable: false, align(left, { [#metadata(none)<photo>]
+  align(center, image(file, width: w)); v(.5em)
+  align(if w < 3.6in { center } else { left }, block(width: calc.max(w, 3.4in), align(left, { par(justify: false, first-line-indent: 0pt, leading: .5em, text(font: sans, size: 9pt, hyphenate: false, cap)); v(.35em)
+    par(justify: false, first-line-indent: 0pt, leading: .45em, text(font: sans, size: 7.6pt, fill: luma(30%), hyphenate: false, credit)) }))) })))
 #let cell(b, w: 400) = block(breakable: false, par(justify: false, first-line-indent: 0pt, leading: .45em, text(font: sans, size: 9pt, weight: w, hyphenate: false, b)))
 #let tbl4(..c) = { v(.6em); table(columns: (1.05fr, 1.25fr, 1.35fr, 1.1fr), inset: (x: 4pt, y: 5pt), stroke: none, align: left + top,
   table.hline(stroke: .8pt), table.header(..c.pos().slice(0, 4).map(b => cell(b, w: 600))), table.hline(stroke: .5pt),
@@ -105,6 +109,8 @@ First edition
 ISBN 978-0-00-000000-2
 
 The charts and diagrams were drawn for this book. Map outlines are from Natural Earth, which is in the public domain.
+
+The photographs belong to the people and archives named beside them, or are in the public domain. They are listed at the back with the terms on which they are used. The Creative Commons photographs are printed here in black and white and keep their own licences.
 
 This book reports on accidents, inquiries and court cases from published sources, which are listed at the back. An allegation or a charge is not a finding of guilt.
 
@@ -258,7 +264,11 @@ In a version that has circulated in #nh[Nigeria] for years, the aircraft were se
 
 #flushp[For ten years very little followed that an ordinary resident would have noticed. The #nh[Royal] Air #nh[Force] came back about once a year, by the account of #nh[Decker], and carried some mail. In 1930 a delegation from the Air #nh[Ministry] toured #nh[Nigeria] to choose landing grounds.#nt[3]]
 
+#photo("../figures/photos/kano-1930-emir.jpg", [Abdullahi Bayero, the Emir of Kano, steps down after a flight in the last days of 1930. The aircraft was the Fokker of the Swiss pilot Walter Mittelholzer, who had stopped at Kano on his way to Lake Chad.], [Walter Mittelholzer. ETH Library, Zurich. Public domain.], 4.45in)
+
 The first scheduled commercial flight is dated to 1936, although some sources put the start of regular service in 1935. The aircraft was a de #nh[Havilland] DH86 of #nh[Imperial] #nh[Airways], the company that carried the mails of the #nh[British] #nh[Empire]. The Emir of Kano met it with a durbar of four hundred men.#nt[3] A passenger from #nh[London] in those years flew to #nh[Paris], took a train to #nh[Brindisi] in #nh[Italy], crossed to #nh[Alexandria] by flying boat, flew up the Nile to #nh[Khartoum] and changed there for the smaller aircraft that crossed the #nh[Sudan] to Kano and #nh[Lagos].#nt[3]
+
+#photo("../figures/photos/kano-1930-emirs.jpg", [The Emir of Kano, second from left, and Muhammadu Dikko, the Emir of Katsina, with the other tall staff, after their first flight. Behind them is the side of the Fokker.], [Walter Mittelholzer. ETH Library, Zurich. Public domain.], 4.45in)
 
 On the ground the new thing had to be fitted into an old city. #nh[People] were used to walking across the open land where the runway now lay, and one man was struck and killed by an aircraft. #nh[After] a second death the #nh[British] divisional officer went to the Emir. #nh[Decker] names neither the dead nor the officer. The Emir stationed a herald beside the field. When an aircraft was sighted the herald mounted his camel, rode to the parking area and blew a trumpet six feet long to warn people off, the same signal that had once announced the caravans from across the #nh[Sahara]. The herald was given a hut and a salary, and the upkeep of the camel went into the budget. When the animal died in 1958 public money was approved for another.#nt[3]
 
@@ -286,11 +296,15 @@ The figures cover all four colonies and do not say who the passengers were, so t
 
 Five days later, on 10 #nh[February], the government of the #nh[Federation] of #nh[Nigeria] convened a board of inquiry that included the #nh[Director] of #nh[Civil] #nh[Aviation] in West #nh[Africa], an officer from the accidents branch in #nh[London] and a surveyor of the #nh[British] Air #nh[Registration] #nh[Board], the body that certified aircraft as fit to fly.#nt[12] The left wing was found three quarters of a mile from the rest of the wreck. #nh[Rivets] inside it had failed, then a main beam, and the wing had come off in the air.#nt[9]
 
+#photo("../figures/photos/calabar-1955-wing.jpg", [Men recover the left wing of the Bristol Freighter from the forest near Calabar, in a plate from the report that the government published in 1955.], [Government of the Federation of Nigeria, 1955. Public domain.], 2.44in)
+
 On 3 May the #nh[Colonial] #nh[Secretary], Alan #nh[Lennox]\-Boyd, answered a question in the #nh[House] of #nh[Commons]. The board had found that neither the airline nor the crew were in any way to blame. #nh[Every] aircraft of the same type in the fleet had been withdrawn until it was modified, and the failed parts had gone to the #nh[Royal] #nh[Aircraft] #nh[Establishment] at #nh[Farnborough]. The government in #nh[Nigeria], he added, “has decided to publish the #nh[Report] of the #nh[Board] of #nh[Investigation], and this will be done as soon as possible”.#nt[12]
 
 It was published within months.#nt[9] Few of the crashes in the rest of this book were explained so openly.
 
 #nh[Openness] did not mean that every warning was taken up. When on 24 June 1956 an #nh[Argonaut] of the #nh[British] #nh[Overseas] #nh[Airways] #nh[Corporation] took off from Kano beside a thunderstorm, the wind reversed at about 250 feet, the aircraft lost its speed and it came down among trees. Of the 45 people on board 32 were killed. The #nh[Nigerian] board asked for an international committee to study the danger of taking off and landing near thunderstorms. #nh[London] answered that a great deal was known already and that “the real problem is to apply the known lessons”.#nt[13]
+
+#photo("../figures/photos/argonaut-1954.jpg", [An Argonaut of the British Overseas Airways Corporation at London in 1954. The aircraft lost at Kano two years later was of this type.], [RuthAS. Creative Commons BY 3.0.], 2.50in)
 
 The answer in the #nh[Commons] also showed what the system rested on. For eight years, #nh[Lennox]\-Boyd said, a surveyor of the #nh[British] board had been employed in #nh[Lagos] to make sure the aircraft were kept to the standards of the #nh[United] #nh[Kingdom].#nt[12]
 
@@ -325,6 +339,8 @@ The VC10 had worn the colours of the airline for only weeks or months. The histo
 The minister who pushed hardest for full ownership was #nh[Samuel] #nh[Ladoke] #nh[Akintola], who had held the aviation and communications portfolio before he became premier of the #nh[Western] #nh[Region]. #nh[Decker] writes that he was moved by the example of #nh[Kwame] #nh[Nkrumah] in #nh[Ghana]. On 1 May 1961 the government bought the remaining shares, and according to #nh[Decker] the name #nh[Nigeria] #nh[Airways] dates from then. The #nh[Guardian] of #nh[Nigeria] and other later histories say that the formal change of name came only in 1971.#nt[3,2]
 
 The early growth was cautious. The jets to #nh[London] belonged to the #nh[British] #nh[Overseas] #nh[Airways] #nh[Corporation], known as BOAC, and were flown on behalf of the #nh[Nigerian] company.#nt[2]
+
+#photo("../figures/photos/cabin-crew-1962.jpg", [Three Nigerian flight attendants at Schiphol, the airport of Amsterdam, on 25 October 1962. A Dutch press agency gave their names as Miss Emdin, O Koro and Miss Fynch, and said they were the first African cabin crew seen there.], [Jac. de Nijs, Anefo. National Archives of the Netherlands. CC0.], 4.23in)
 
 #section[The school at Zaria]
 
@@ -364,6 +380,8 @@ In a report of fourteen pages, numbered CA\/04\/151\/C, the investigators said t
 
 #flushp[In #nh[March] 1970 the airline had 2,191 employees and owned eight aircraft, none of them a jet.#nt[2] Then came the oil years. By July 1980 it had 26 aircraft of seven different types, from a light twin to two large McDonnell #nh[Douglas] DC\-10s that had been bought for cash.#nt[2] The pilgrim flights to #nh[Saudi] #nh[Arabia] had their own 300 seat jet.#nt[2]]
 
+#photo("../figures/photos/calabar-1981.jpg", [Passengers walk out to a Boeing 737 of Nigeria Airways at Calabar on 8 November 1981.], [RuthAS. Creative Commons BY\-SA 3.0.], 4.45in)
+
 On 15 #nh[March] 1979 the head of state, #nh[General] #nh[Olusegun] #nh[Obasanjo], opened a new international terminal at #nh[Lagos], built by the #nh[Dutch], modelled on #nh[Schiphol] at #nh[Amsterdam] and named after the murdered head of state #nh[Murtala] #nh[Muhammed].#nt[9,3] It had cost 300 million naira, which at the official rate of that year was about 500 million dollars.#nt[3,10]
 
 #nh[Through] the 1970s, #nh[Decker] writes, the transport ministry controlled the airline directly. #nh[Aircraft] were bought on ministry decisions, sometimes against the advice of technical experts. #nh[Services] had to run to every airport in the country whether or not there were passengers, pay followed the civil service, and boards and chief executives were chosen with an eye to politics.#nt[3]
@@ -375,6 +393,8 @@ In the mid 1970s, in what is the clearest case, the government promised newly in
 #flushp[The worst day of the decade had come early in it.]
 
 The pilgrims were coming home on #nh[Monday] 22 #nh[January] 1973. #nh[Nigeria] #nh[Airways] had hired aircraft from abroad to help carry the 30,000 or so #nh[Nigerians] who had gone to #nh[Mecca] that season. One was a #nh[Boeing] 707, two years old, owned by the #nh[Royal] #nh[Jordanian] airline Alia. It left #nh[Jeddah] with 202 people on board, bound for #nh[Lagos].#nt[11,12]
+
+#photo("../figures/photos/alia-707.jpg", [The Boeing 707 that burned at Kano, JY\-ADO of the airline Alia, at London in August 1971, seventeen months before.], [RuthAS. Creative Commons BY 3.0.], 4.45in)
 
 At Kano airport there was already a large crowd, because word had gone round that eighty pilgrims had died during the season in #nh[Saudi] #nh[Arabia], and none had been named. #nh[Hundreds] of soldiers and policemen were there to manage the relatives and friends who had come to wait.#nt[11]
 
@@ -464,6 +484,8 @@ It was a grievance that millions shared. On 12 June #nh[Nigerians] had voted for
 
 They wanted #nh[Frankfurt], where the press would be, but #nh[Captain] #nh[Anthony] #nh[Makpo], a former air force pilot, told them he did not have the fuel.#nt[19,24] Chad refused to let them land. By the account of Archivi.ng, #nh[Gabon] and #nh[Ghana] refused as well. The #nh[Airbus] came down at #nh[Niamey], the capital of #nh[Niger], and stopped there.#nt[23,20]
 
+#photo("../figures/photos/a310-auh.jpg", [The hijacked Airbus, 5N\-AUH, photographed in 1994, the year after it was stormed at Niamey.], [Pedro Aragão. Creative Commons BY\-SA 3.0.], 4.45in)
+
 On board, by choice or by luck, were senior #nh[Nigerian] officials and Rong #nh[Yiren], the vice president of #nh[China]. #nh[Within] hours the hijackers let him go with most of the others. The #nh[Associated] #nh[Press] at the time put 159 people on the aircraft at the start and 34 still held that night. The database of the #nh[Aviation] #nh[Safety] #nh[Network] says 149 were aboard.#nt[23,25]
 
 By radio from the tarmac they listed what they wanted. The interim government must resign and #nh[Abiola] be named president. The murder of the editor Dele Giwa by a parcel bomb in 1986 must be explained. So must the crash of the air force #nh[Hercules] at #nh[Ejigbo] in #nh[September] 1992, which had killed about 160 people, most of them officers, and which is the subject of #nh[Chapter] 5. If nothing was done within 72 hours they would set the aircraft on fire.#nt[20,26] #nh[Abiola] himself denounced the hijack.#nt[23] #nh[Tuesday] passed. The hijackers asked for breakfast and released a passenger who was ill.#nt[27] By #nh[Wednesday] night they held twenty passengers and three crew. #nh[People] on board had just eaten and had begun to joke with their captors when, at about midnight, commandos of the #nh[Niger] army broke in through the rear hatch with tear gas and gunfire.#nt[26]
@@ -475,6 +497,8 @@ The four served nine years and four months in #nh[Niger].#nt[28] #nh[Three] week
 #section[The last aircraft]
 
 #flushp[The rest of the story of #nh[Nigeria] #nh[Airways] can be told in numbers of aircraft. The figure usually quoted for 1984 is 32. By #nh[October] 2000 there were three, and in May 2003 one #nh[Boeing] 737 was fit to fly.#nt[5]]
+
+#photo("../figures/photos/dublin-1993.jpg", [A Boeing 707 of Nigeria Airways outside a hangar at Dublin in February 1993.], [Ardfern. Creative Commons BY\-SA 3.0.], 4.45in)
 
 In #nh[January] 2002 the airline announced the dismissal of 1,000 of its 2,300 employees and promised that they would have their money within three months.#nt[29] In May 2003 the federal cabinet met for the last time before a new term. The information minister, #nh[Jerry] Gana, came out and told reporters what it had decided. “#nh[Nigeria] #nh[Airways] is hereby liquidated,” he said. #nh[Workers] had obtained a court order against it, and the government went ahead. #nh[President] #nh[Olusegun] #nh[Obasanjo] met union leaders afterwards and promised that labour matters would be sorted out.#nt[30] The #nh[Daily] #nh[Independent] dates the formal end to #nh[September] 2004.#nt[31]
 
@@ -519,6 +543,8 @@ At least some of them knew something that nobody had told the managers in #nh[Ca
 #section[The gauge]
 
 #flushp[The aircraft was 23 years old and had flown more than 49,000 hours. It was operated by #nh[Nationair], a charter airline based near #nh[Montreal].#nt[1] It had left #nh[Canada] on 2 July with three full crews, three maintenance men and the project manager, to carry pilgrims home from #nh[Jeddah] to West #nh[Africa] in the season after the Hajj.#nt[1]]
+
+#photo("../figures/photos/nationair-dc8.jpg", [The DC\-8 that was lost at Jeddah, C\-GMXQ of Nationair, at Gatwick, near London, on 9 April 1989.], [Lewis Grant. Creative Commons BY\-SA 4.0.], 4.45in)
 
 The gauge reading had come about through another delay, when on 6 July the weather radar failed and the aircraft was stuck in #nh[Accra] for 34 hours. An avionics specialist used the time to begin a routine inspection early, and it included the tyres. The company standard was 180 pounds per square inch. On number 2 he found 160, and on number 4 he found 155. He wrote the figures on the form in blue ink, put a mark in the margin beside each, and did not sign for them. He said afterwards that he had told the lead mechanic and a flight engineer.#nt[1]
 
@@ -623,6 +649,8 @@ That account comes from Nowa #nh[Omoigui], a doctor and military historian who q
 They should have left on the #nh[Friday], but the #nh[Hercules] developed a fault and did not go,#nt[4] and on the #nh[Saturday] it was put off again. #nh[According] to #nh[Omoigui], word had come that the aircraft had suffered engine trouble on flights to other cities.#nt[1] Some officers gave up waiting and bought airline tickets, or went home. #nh[Others] climbed aboard who were not on the course at all.#nt[1]
 
 The aircraft was a #nh[Lockheed] C\-130, a transport with four propeller engines, delivered to #nh[Nigeria] in the 1970s and numbered NAF 911. It was built to seat 92 soldiers. More than 150 people got in. #nh[Omoigui] wrote that most had no seat belts and that some of the luggage was loose.#nt[1] The two pilots were Wing #nh[Commanders] J. P. #nh[Alabesunu] and A. S. #nh[Mamadi].#nt[1,4]
+
+#photo("../figures/photos/c130.jpg", [A C\-130 of the Nigerian Air Force, the type that was lost at Ejigbo. The record of the picture does not say which aircraft of the fleet this is, or when it was taken.], [Bob Adams. Creative Commons BY\-SA 2.0.], 4.45in)
 
 They took off late in the afternoon, and what happened next was over in about three minutes. One engine failed, and then a second. The pilots seem to have been trying to come down in the #nh[Ejigbo] canal when a third engine failed. The nose dropped and the aircraft went into a mangrove swamp.#nt[3] The air had been clear and visibility good.#nt[5]
 
@@ -888,6 +916,8 @@ He was #nh[Lambert] #nh[Imasuen] of #nh[Bellview] #nh[Airlines],#nt[2] and his a
 
 Just before 8.30 the pilot asked for a left turn after takeoff. A minute later he changed his mind. “And correction, #nh[Bellview] 210, please we will take a right turn out,” he said. “We just had a sweep around the weather and right turn out will be okay for us.” The tower controller saw the aircraft turn right into the dark, and it sounded and looked normal to him. At 8.32 the pilot called the approach controller. “#nh[Approach], #nh[Bellview] 210 is with you on a right turn coming out of 1600,” he said, meaning 1,600 feet. He was told to call again at 13,000, and he acknowledged.#nt[1]
 
+#photo("../figures/photos/bellview-lagos.jpg", [A Boeing 737 of Bellview Airlines, 5N\-BFM, below the control tower at Lagos. The aircraft lost at Lisa, 5N\-BFN, was of the same model.], [oneVillage Initiative. Creative Commons BY\-SA 2.0.], 4.45in)
+
 That was the last known transmission. The controller tried to raise him again after about ten minutes, and got no answer.#nt[1]
 
 #section[The search]
@@ -903,6 +933,8 @@ The aircraft was nowhere near #nh[Kishi]. It was in Ogun #nh[State], just 14 nau
 On #nh[Monday] the #nh[National] #nh[Broadcasting] #nh[Commission] ordered #nh[African] #nh[Independent] #nh[Television] off the air. It objected to pictures of bodies, and to the station having said that nobody survived before the government had said so. The broadcaster was back by evening, and the information minister said that the commission had acted without his clearance.#nt[11]
 
 #nh[There] had never been anybody to save at Lisa, where the aircraft had struck at high speed and at a steep angle, and left a crater 57 feet long, 54 feet wide and 30 feet deep. No whole body was recovered, and the report calls the accident not survivable.#nt[1] Yet for half a day officials had spoken of survivors, and had placed them in the wrong part of the country.
+
+#photo("../figures/photos/lisa-crater.jpg", [The crater at Lisa, still smoking.], [Accident Investigation Bureau, Nigeria.], 2.50in)
 
 #section[Three entries in a logbook]
 
@@ -945,6 +977,8 @@ At 307 feet above sea level the crew had to see the runway or climb away. The re
 #section[The culvert]
 
 #flushp[The DC\-9 came down at 2.08 on the grass 70 metres to the left of the runway. #nh[Sixty] metres further on, the tail struck a concrete drain that stood exposed in the ground. One engine tore off and lodged there. The aircraft broke apart and burned along a trail more than a kilometre long. The report said the drain was badly placed and a real danger to anything landing there, and listed it as a contributory factor.#nt[20]]
+
+#photo("../figures/photos/dc9-1997.jpg", [The DC\-9 that crashed at Port Harcourt, eight years earlier. It was then YU\-AJH of the Yugoslav airline JAT, and is seen here at Zurich on 28 September 1997.], [Aero Icarus. Creative Commons BY\-SA 2.0.], 4.45in)
 
 #nh[Families] who had come to collect their children saw it happen. “We watched it happen. It was terrible. We just watched our children burning without being able to help,” said #nh[Ngozi] #nh[Ugochukwu], whose son was 13.#nt[22]
 
@@ -1032,6 +1066,8 @@ Ten firefighters set out. When their vehicle stuck on the way they went on with 
 
 #flushp[#nh[Ninety] six people died. Of the nine who lived, eight were passengers and one was a member of the cabin crew who had been seated at the back. #nh[Around] their seats, the report says, and almost nowhere else, the body of the aircraft had kept its shape.#nt[1]]
 
+#photo("../figures/photos/abuja-tail.jpg", [The field near Abuja where flight 053 came down. The tail, with the letters ADC on it, is still upright at the back.], [Accident Investigation Bureau, Nigeria.], 2.50in)
+
 #nh[Esther] #nh[Jeyibo] was 24, a ticketing clerk for ADC who was in #nh[Sokoto] for her year of national service. She had been put in the last rows because the flight out of #nh[Lagos] was full. At #nh[Abuja] another young woman on national service came aboard, also called #nh[Esther], and #nh[Jeyibo] called her over to the empty seat beside her. In 2021 she described what she saw from there. The front rows dropped below her, and she shouted a prayer and blacked out. When she came round it was dark and silent and a bag had fallen across her back. The two of them walked out of the only part of the cabin that was still whole. Then, in shock, she climbed back in to look for her handbag, found it, and telephoned her father. “#nh[Daddy], #nh[Daddy], the plane has crashed!” she told him.#nt[5]
 
 The other #nh[Esther] has told it too, and not in quite the same way. She was #nh[Esther] #nh[Amoda] then, aged 21, and is #nh[Esther] #nh[Longe] now. In #nh[October] 2026, on the twentieth anniversary, she said that she never lost consciousness. She looked in front of her for the inside of an aircraft and saw grass. As she remembers it, #nh[Jeyibo] screamed for help beside her, and it was she who helped #nh[Jeyibo] out. #nh[Another] passenger, a woman whom she did not name and whose hands and legs were badly broken, was caught by her wrapper in the seat belt. #nh[Longe] freed her. “At least you’re alive,” she told her. “They can fix your body.” On the #nh[Wednesday] she had to fly home to #nh[Lagos], and she cried at the back of the aircraft all the way.#nt[6] She went on to take a doctorate in marketing.
@@ -1090,6 +1126,8 @@ The first officer told the cabin to prepare for landing. The captain saw the run
 
 #flushp[It hit an unfinished building, a mango tree, a coconut tree and three more buildings. One was a printing press stacked with paper. #nh[There] were still about 18,000 pounds of fuel in the tanks. All 153 people on board died, and the report confirmed six deaths on the ground.#nt[1]]
 
+#photo("../figures/photos/dana-tail.jpg", [A crane lifts the tail of Dana flight 992 from the ruins at Iju Ishaga.], [Accident Investigation Bureau, Nigeria.], 2.50in)
+
 #nh[Maria] #nh[Okwulehie] was the principal of the #nh[Federal] #nh[Government] #nh[Girls] #nh[College] at #nh[Bwari], outside #nh[Abuja]. Her husband, Paul #nh[Okwulehie], would become the chairman of the families and spend the next years asking the state for an explanation.#nt[4,5] #nh[Maimuna] #nh[Anyene], who had just gone back from maternity leave to her job in #nh[Connecticut], was on her way with her husband and their four children, the youngest a few months old, to the wedding of her brother. #nh[Josephine] and #nh[Jennifer] #nh[Onita], sisters from #nh[Texas] aged 23 and 28, had just been to a wedding in #nh[Abuja]. A cousin who had grown up with #nh[Jennifer], an engineer, used to tell his friends that he knew a rocket scientist.#nt[2] On the ground, seven families lost their homes, among them that of #nh[Daniel] #nh[Omowunmi], a pastor whose house and furniture factory were destroyed.
 
 Four months later he still lived in his church, and the airline said that claims had yet to be processed.#nt[6]
@@ -1106,6 +1144,8 @@ An outsider may wonder why a man with 18,000 hours should need a list. #nh[Airli
 
 The flight data recorder had burned and could not be read, so the investigators worked from the voices alone. One of the parts they wanted to test, the fuel manifold of the right engine, never came back from the firm that took the engines apart.#nt[1]
 
+#photo("../figures/photos/dana-recorders.jpg", [The two recorders of flight 992 after the fire.], [Accident Investigation Bureau, Nigeria.], 4.45in)
+
 #nh[Behind] the captain they found a trail of paper that should have stopped him. In 2009 the #nh[American] #nh[Federal] #nh[Aviation] #nh[Administration] had suspended him over a heavy landing and the repair of some panels, neither of which had been reported or entered in the log. The reference letters he gave to Dana were unsigned, and the airline had made background checks that the report calls inadequate. In five days of training flights in #nh[April] his instructors wrote one adverse remark after another, and there was no sign that anything had been corrected before he was passed.#nt[1] So why the engines failed was never proved. Thin tubes that carry fuel to the burners were found broken, bent or pinched in both of them, but the bureau was “unable to confirm” a leak or a blockage in either.#nt[1] #nh[Another] Dana jet lost an engine at Port #nh[Harcourt] in #nh[October] 2013, sixteen months later, and #nh[Chapter] 13 follows the history of the part they had in common.
 
 #section[What the families were told]
@@ -1120,6 +1160,8 @@ Over the next years the airline was stopped and started several times. Its licen
 
 A memorial garden stands on the ground where the aircraft fell. In June 2015 a reporter from #nh[Encomium] magazine found the woman who lives on the other side of its wall, a widow whom her neighbours called #nh[Alhaja]. #nh[After] the crash her children had been afraid to stay, and had told her to come away with them. She refused, and lived there alone for nine months until they came home. The man who kept the garden had complained of not being paid, she said, and had stopped cutting the grass. #nh[People] told stories of ghosts and of voices at night. “That is a lie,” she said.#nt[21]
 
+#photo("../figures/photos/iju-memorial.jpg", [The gate of the memorial garden at Iju Ishaga on 8 June 2024.], [Taoheedah. Creative Commons BY\-SA 4.0.], 4.45in)
+
 #chapter([11], [The Soldiers])
 
 #flushp[#lead[ONE OF THE CO\-PILOTS,] #nh[Squadron] #nh[Leader] Man\-#nh[Ugwueje], had been married for about two weeks, to a flight lieutenant in the same air force. #nh[Among] the passengers was #nh[Flying] #nh[Officer] #nh[Adeshina], commissioned nine days earlier as the best cadet of the course. #nh[Flight] #nh[Lieutenant] #nh[Akinloye] had been to see his mother on her birthday.#nt[1] On the morning of #nh[Monday] 5 #nh[October] 2026 they were aboard an ATR 42 of the #nh[Nigerian] Air #nh[Force], which had left #nh[Benin] City on a routine mission to #nh[Lagos].#nt[2]]
@@ -1127,6 +1169,8 @@ A memorial garden stands on the ground where the aircraft fell. In June 2015 a r
 #nh[Among] the six civilians on board, Joy and #nh[Sunday] #nh[Micheal] were on their way to #nh[Lagos] for the visits between families that come before a wedding. #nh[Ukeme] #nh[David] had just finished a diploma in accounting and had stopped in #nh[Benin] City to see his father. #nh[Godstmine] #nh[Tarabina] was the son of a woman in uniform and was on his way home.#nt[3]
 
 When controllers lost contact at about 9.13 the aircraft had gone into a swamp near the naval base at #nh[Igbokoda], on the coast of Ondo #nh[State].#nt[1] The aviation minister said that 32 people had been on board. The next day the air force corrected the number to 25, five crew and twenty passengers, and gave out their names.#nt[4,2] #nh[There] were no survivors. It was the worst air accident in #nh[Nigeria] since Dana Air flight 992 in June 2012.#nt[5]
+
+#photo("../figures/photos/atr-naf931.jpg", [The ATR 42 that was lost at Igbokoda, NAF 931, at Mönchengladbach in Germany on 20 September 2024.], [Tom Kowalski. Creative Commons BY\-SA 4.0.], 4.45in)
 
 #section[The swamp]
 
@@ -1718,7 +1762,7 @@ The history of #nh[Nigeria] #nh[Airways] in Part One leans heavily on one book, 
 
 #section[What is not here]
 
-#flushp[#nh[There] are no photographs, because I would rather leave a gap than print a picture whose origin or permission is in doubt. The charts and diagrams were drawn for this book. The diagrams of windshear and maintenance are general explanations and do not show one particular event.]
+#flushp[Only photographs that are free of copyright, or whose owners have already given leave for anybody to print them, appear here, and the list at the back says which is which. That is why some of the worst days in the book have no picture. I found none that I could use of the wreck of the VC10 in 1969, of #nh[Ejigbo], of the lagoon at #nh[Ejirin] or of Kano in 2002. #nh[Where] a photograph shows an aircraft of the same type and not the one that was lost, the caption says so. The charts and diagrams were drawn for this book. The diagrams of windshear and maintenance are general explanations and do not show one particular event.]
 
 The largest gap could still be filled. #nh[Hardly] any of the engineers who sign for aircraft are heard in these pages, because hardly any have spoken in public. The widows of #nh[Ejigbo], the retired controllers, the engineers of #nh[Nigeria] #nh[Airways] and the families of Dana have told their stories to reporters for years. They could tell more.
 
@@ -1807,6 +1851,20 @@ The largest gap could still be filled. #nh[Hardly] any of the engineers who sign
 #entry[#strong[TRACON.] The national radar network, taken into use at #nh[Lagos] in 2009 and commissioned in 2010.#nt[51,52]]
 
 #entry[#strong[Windshear.] A sudden change in the speed or direction of the wind over a short distance. See #nh[Chapter] 9.]
+
+#chapter([], [The Photographs], kicker: [Appendix D])
+
+#flushp[Each photograph is listed here with its owner and the terms on which it is used. All were converted to black and white for printing, and some were cropped. #nh[Nothing] else was changed. The numbers at the end lead to the page of the picture on #nh[Wikimedia] #nh[Commons], at commons.wikimedia.org, where the original can be seen.]
+
+#entry[#strong[Free of copyright.] The Emir of Kano, and the two emirs, #nh[December] 1930, #nh[Walter] #nh[Mittelholzer], ETH #nh[Library], #nh[Zurich] (?curid\=50746267 and ?curid\=50746281). The wing of the #nh[Bristol] #nh[Freighter], 1955, #nh[Government] of the #nh[Federation] of #nh[Nigeria] (?curid\=175111023). #nh[Cabin] crew at #nh[Schiphol], 1962, Jac. de Nijs, #nh[Anefo], #nh[National] #nh[Archives] of the #nh[Netherlands], released under CC0 (?curid\=74099375).]
+
+#entry[#strong[From published accident reports.] The crater at Lisa (?curid\=112433812), the field near #nh[Abuja] (?curid\=112407977), the tail of flight 992 (?curid\=115626608) and its two recorders (?curid\=115835276), #nh[Accident] #nh[Investigation] #nh[Bureau], #nh[Nigeria], now the #nh[Nigerian] #nh[Safety] #nh[Investigation] #nh[Bureau]. The reports say that readers may copy and reprint them if the bureau is named as the source.]
+
+#entry[#strong[Creative Commons, earlier versions.] The #nh[Argonaut] (?curid\=6019572) and the #nh[Boeing] 707 of Alia (?curid\=31266053), RuthAS, BY 3.0. #nh[Nigeria] #nh[Airways] at #nh[Calabar] (?curid\=7438737), RuthAS, BY\-SA 3.0. The #nh[Airbus] 5N\-AUH (?curid\=26983839), #nh[Pedro] Aragão, BY\-SA 3.0. The #nh[Boeing] 707 at #nh[Dublin] (?curid\=11574124), #nh[Ardfern], BY\-SA 3.0. The C\-130 (?curid\=36411023), Bob #nh[Adams], BY\-SA 2.0. #nh[Bellview] at #nh[Lagos] (?curid\=5694204), oneVillage #nh[Initiative], BY\-SA 2.0. The DC\-9 at #nh[Zurich] (?curid\=26738236), Aero #nh[Icarus], BY\-SA 2.0.]
+
+#entry[#strong[Creative Commons, version BY\-SA 4.0.] The DC\-8 at #nh[Gatwick] (?curid\=171702874), #nh[Lewis] #nh[Grant]. The memorial garden (?curid\=149174014), #nh[Taoheedah]. The ATR 42 (?curid\=201179412), Tom #nh[Kowalski].]
+
+The words of the licences are at creativecommons.org\/licenses, under by\/3.0, by\-sa\/2.0, by\-sa\/3.0 and by\-sa\/4.0. #nh[Anyone] may copy these photographs on the same terms, and nothing in the copyright notice of this book takes that right away. The photographers have not endorsed the book.
 
 #chapter([], [Acknowledgments], kicker: [])
 
@@ -2502,6 +2560,8 @@ Any mistakes that remain are my own. The sources are listed so that readers can 
 ]
 
 #[#metadata(none)<end>#metadata(none)<fin>]
+#pagebreak()
+#pagebreak()
 #pagebreak()
 #pagebreak()
 

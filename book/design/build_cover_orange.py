@@ -7,7 +7,7 @@ import json, os, sys
 from isbn import barcode
 import typst
 HERE = os.path.dirname(os.path.abspath(__file__)); AUTHOR = "Miebara Rommel"
-B, W, H = .125, 6.0, 9.0; PAGES = 224
+B, W, H = .125, 6.0, 9.0; PAGES = 232
 SPINE = float(sys.argv[1]) if len(sys.argv) > 1 else round(PAGES * 0.0025, 3)   # cream book paper, inches
 TW = 2 * W + SPINE + 2 * B; TH = H + 2 * B
 FX = B + W + SPINE                                         # left edge of the front cover

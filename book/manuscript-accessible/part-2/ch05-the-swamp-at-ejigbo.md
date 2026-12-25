@@ -51,6 +51,8 @@ that most had no seat belts and that some of the luggage was
 loose.[^ch05-omoigui] The two pilots were Wing Commanders J. P.
 Alabesunu and A. S. Mamadi.[^ch05-omoigui][^ch05-vanguard12]
 
+![A C-130 of the Nigerian Air Force, the type that was lost at Ejigbo. The record of the picture does not say which aircraft of the fleet this is, or when it was taken.](figures/photos/c130.jpg "Bob Adams. Creative Commons BY-SA 2.0.")
+
 They took off late in the afternoon, and what happened next was over in
 about three minutes. One engine failed, and then a second. The pilots
 seem to have been trying to come down in the Ejigbo canal when a third

@@ -32,6 +32,8 @@ The early growth was cautious. The jets to London belonged to the
 British Overseas Airways Corporation, known as BOAC, and were flown on
 behalf of the Nigerian company.[^ch02-wiki]
 
+![Three Nigerian flight attendants at Schiphol, the airport of Amsterdam, on 25 October 1962. A Dutch press agency gave their names as Miss Emdin, O Koro and Miss Fynch, and said they were the first African cabin crew seen there.](figures/photos/cabin-crew-1962.jpg "Jac. de Nijs, Anefo. National Archives of the Netherlands. CC0.")
+
 ## The school at Zaria
 
 The country also built a school. Talks with the International Civil
@@ -143,6 +145,8 @@ had 26 aircraft of seven different types, from a light twin to two large
 McDonnell Douglas DC-10s that had been bought for cash.[^ch02-wiki] The
 pilgrim flights to Saudi Arabia had their own 300 seat jet.[^ch02-wiki]
 
+![Passengers walk out to a Boeing 737 of Nigeria Airways at Calabar on 8 November 1981.](figures/photos/calabar-1981.jpg "RuthAS. Creative Commons BY-SA 3.0.")
+
 On 15 March 1979 the head of state, General Olusegun Obasanjo, opened a
 new international terminal at Lagos, built by the Dutch, modelled on
 Schiphol at Amsterdam and named after the murdered head of state Murtala
@@ -176,6 +180,8 @@ had hired aircraft from abroad to help carry the 30,000 or so Nigerians
 who had gone to Mecca that season. One was a Boeing 707, two years old,
 owned by the Royal Jordanian airline Alia. It left Jeddah with 202
 people on board, bound for Lagos.[^ch02-nyt73][^ch02-asnkano]
+
+![The Boeing 707 that burned at Kano, JY-ADO of the airline Alia, at London in August 1971, seventeen months before.](figures/photos/alia-707.jpg "RuthAS. Creative Commons BY 3.0.")
 
 At Kano airport there was already a large crowd, because word had gone
 round that eighty pilgrims had died during the season in Saudi Arabia,

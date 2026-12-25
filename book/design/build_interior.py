@@ -3,6 +3,7 @@
 from isbn import ISBN
 import glob, os, re, sys
 import typst
+from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); BOOK = os.path.dirname(HERE); MS = BOOK + "/manuscript-accessible"
 AUTHOR = "Miebara Rommel"; YEAR = "2026"
 files = [MS + "/00-front-matter.md"] + [f for p in range(1, 5) for f in sorted(glob.glob(f"{MS}/part-{p}/*.md"))] + [MS + "/98-notes.md", MS + "/99-back-matter.md"]
@@ -39,7 +40,7 @@ def lead(t, cited):
     q = quotes(t); w = q[:len(head[1])].rstrip()
     return "#lead[" + esc(w.upper()) + "] " + inline("\u0001" + t[len(head[1]):], cited).replace("\u0001", "")
 
-out, notes, figs = [], [], []
+out, notes, figs, photos = [], [], [], []
 def table(rows, cited):
     cells = [[c.strip() for c in r.strip().strip("|").split("|")] for r in rows]
     cells = [r for r in cells if not all(set(c) <= set("-: ") for c in r)]
@@ -61,6 +62,10 @@ for f in files:
         body = lead(t, cited) if first else inline(t, cited)
         out.append(("#flushp[" + body + "]\n") if (first or after) else body + "\n"); first = after = False
     for l in lines:
+        ph = re.match(r'!\[(.*)\]\((figures/photos/\S+) "(.*)"\)$', l.strip())
+        if ph:
+            flush(); w = Image.open(f"{BOOK}/{ph[2]}"); wid = min(4.45, w.width / 200, 3.7 * w.width / w.height)      # never larger than the picture can bear
+            photos.append(ph[2]); out.append(f'#photo("../{ph[2]}", [{esc(quotes(ph[1]))}], [{esc(quotes(ph[3]))}], {wid:.2f}in)\n'); continue
         im = re.match(r"!\[(.*)\]\((.+)\)", l.strip())
         if l.startswith("|"): tab.append(l); continue
         if im:
@@ -171,6 +176,10 @@ TPL = r'''
     par(justify: false, first-line-indent: 0pt, leading: .5em, text(font: sans, size: 9pt, hyphenate: false, [#text(weight: 600)[Figure #n.] #cap])) }))
   if pos == none { b } else { place(pos, float: true, clearance: 1.5em, b) }
 }
+#let photo(file, cap, credit, w) = place(auto, float: true, clearance: 1.5em, block(width: 100%, breakable: false, align(left, { [#metadata(none)<photo>]
+  align(center, image(file, width: w)); v(.5em)
+  align(if w < 3.6in { center } else { left }, block(width: calc.max(w, 3.4in), align(left, { par(justify: false, first-line-indent: 0pt, leading: .5em, text(font: sans, size: 9pt, hyphenate: false, cap)); v(.35em)
+    par(justify: false, first-line-indent: 0pt, leading: .45em, text(font: sans, size: 7.6pt, fill: luma(30%), hyphenate: false, credit)) }))) })))
 #let cell(b, w: 400) = block(breakable: false, par(justify: false, first-line-indent: 0pt, leading: .45em, text(font: sans, size: 9pt, weight: w, hyphenate: false, b)))
 #let tbl4(..c) = { v(.6em); table(columns: (1.05fr, 1.25fr, 1.35fr, 1.1fr), inset: (x: 4pt, y: 5pt), stroke: none, align: left + top,
   table.hline(stroke: .8pt), table.header(..c.pos().slice(0, 4).map(b => cell(b, w: 600))), table.hline(stroke: .5pt),
@@ -211,6 +220,8 @@ ISBN @ISBN@
 
 The charts and diagrams were drawn for this book. Map outlines are from Natural Earth, which is in the public domain.
 
+The photographs belong to the people and archives named beside them, or are in the public domain. They are listed at the back with the terms on which they are used. The Creative Commons photographs are printed here in black and white and keep their own licences.
+
 This book reports on accidents, inquiries and court cases from published sources, which are listed at the back. An allegation or a charge is not a finding of guilt.
 
 Set in Source Serif, Libre Caslon Display and Barlow Condensed.]
@@ -246,10 +257,10 @@ typ = typ.replace("#mainmatter()", '#turn("odd")\n#set page(numbering: "1")\n#co
 import pikepdf
 def compile_(pad):
     open(HERE + "/interior.typ", "w", encoding="utf-8").write(typ.replace("@PAD@", "#pagebreak()\n" * pad))
-    typst.compile(HERE + "/interior.typ", output=HERE + "/interior-raw.pdf", font_paths=[HERE + "/fonts"], ignore_system_fonts=True)
+    typst.compile(HERE + "/interior.typ", output=HERE + "/interior-raw.pdf", root=BOOK, font_paths=[HERE + "/fonts"], ignore_system_fonts=True)
     return len(pikepdf.open(HERE + "/interior-raw.pdf").pages)
 if __name__ == "__main__":
-    n = compile_(0); total = -(-n // 16) * 16              # fill the last printing section
+    n = compile_(0); total = -(-n // 8) * 8                # sections of sixteen pages, with a half section at the end
     got = compile_(total - n)
     assert got == total, (n, got)
-    print("text pages", n, "total", got, "figures", len(figs), "notes", sum(len(c) for _, c in notes))
+    print("text pages", n, "total", got, "figures", len(figs), "photographs", len(photos), "notes", sum(len(c) for _, c in notes))

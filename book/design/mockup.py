@@ -1,13 +1,13 @@
 """Studio picture of the book, standing on a violet to orange backdrop. Needs bpy.
 python mockup.py front.png out.png [width] [samples]. front.png is the trimmed front cover.
-The book is the paperback at its true size, 6 x 9 in with a spine of 0.56 in."""
+The book is the paperback at its true size, 6 x 9 in with a spine of 0.58 in."""
 import sys, math, os
 import bpy, numpy as np
 from mathutils import Vector
 FRONT, OUT = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
 WID = int(sys.argv[3]) if len(sys.argv) > 3 else 600; SAMP = int(sys.argv[4]) if len(sys.argv) > 4 else 48
 HEI = round(WID * 1.4142)
-W, H, T, BD = 6.0, 9.0, .56, .013                    # width, height, whole thickness, thickness of the card
+W, H, T, BD = 6.0, 9.0, .58, .013                    # width, height, whole thickness, thickness of the card
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
 def mat(name, col, rough=.5, img=None, spec=.11):
     m = bpy.data.materials.new(name); m.use_nodes = True; n = m.node_tree.nodes; l = m.node_tree.links; b = n["Principled BSDF"]

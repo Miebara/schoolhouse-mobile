@@ -5,7 +5,7 @@ import pikepdf
 from pikepdf import Name, Array, Dictionary, Operator
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE) + "/print"; os.makedirs(OUT, exist_ok=True)
-from build_cover import SPINE, B, W, H, TW, TH
+from build_cover import PAGES, SPINE, B, W, H, TW, TH
 def grey(pdf):
     """Every fill and stroke in the interior becomes DeviceGray, so it prints in black ink alone."""
     seen, odd = set(), set()
@@ -28,6 +28,8 @@ def grey(pdf):
             if x.objgen in seen: continue
             seen.add(x.objgen)
             if x.get("/Subtype") == "/Form": x.write(conv(x)); forms(x.get("/Resources"))
+            elif x.get("/ColorSpace") == Name.DeviceGray: pass
+            elif int(x.get("/BitsPerComponent")) == 8 and str(x.get("/Filter")) == "/DCTDecode" and b"\xff\xc0" in x.read_raw_bytes() and x.read_raw_bytes().split(b"\xff\xc0", 1)[1][7] == 1: x.ColorSpace = Name.DeviceGray      # a photograph with one channel
             else: odd.add("image")
     for pg in pdf.pages: pg.Contents = pdf.make_stream(conv(pg)); forms(pg.get("/Resources"))
     for pg in pdf.pages:
@@ -35,7 +37,7 @@ def grey(pdf):
     assert not odd, odd
 box = lambda a, b, c, d: Array([round(x * 72, 3) for x in (a, b, c, d)])
 # 1 interior for the printer
-pdf = pikepdf.open(HERE + "/interior-raw.pdf"); grey(pdf); n = len(pdf.pages); assert n == 224
+pdf = pikepdf.open(HERE + "/interior-raw.pdf"); grey(pdf); n = len(pdf.pages); assert n == PAGES, "set PAGES in build_cover.py to %d" % n
 for pg in pdf.pages:
     pg.TrimBox = pg.BleedBox = pg.MediaBox
 pdf.save(HERE + "/interior-grey.pdf")
@@ -54,5 +56,5 @@ for x0, at in ((B + W + SPINE, 0), (B, None)):
     else: bk.pages.append(src.pages[0])
     pg = bk.pages[0 if at == 0 else -1]
     pg.MediaBox = pg.CropBox = pg.TrimBox = pg.BleedBox = box(x0, B, x0 + W, B + H)
-bk.Root.PageLabels = Dictionary(Nums=Array([0, Dictionary(P=pikepdf.String("Cover")), 1, Dictionary(S=Name.r), 13, Dictionary(S=Name.D), 225, Dictionary(P=pikepdf.String("Back cover"))]))
+bk.Root.PageLabels = Dictionary(Nums=Array([0, Dictionary(P=pikepdf.String("Cover")), 1, Dictionary(S=Name.r), 13, Dictionary(S=Name.D), n + 1, Dictionary(P=pikepdf.String("Back cover"))]))
 bk.save(OUT + "/Broken Wings - Complete Book.pdf")

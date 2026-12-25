@@ -24,6 +24,8 @@ Bellview 210 is with you on a right turn coming out of 1600," he said,
 meaning 1,600 feet. He was told to call again at 13,000, and he
 acknowledged.[^ch08-belreport]
 
+![A Boeing 737 of Bellview Airlines, 5N-BFM, below the control tower at Lagos. The aircraft lost at Lisa, 5N-BFN, was of the same model.](figures/photos/bellview-lagos.jpg "oneVillage Initiative. Creative Commons BY-SA 2.0.")
+
 That was the last known transmission. The controller tried to raise him
 again after about ten minutes, and got no answer.[^ch08-belreport]
 
@@ -85,6 +87,8 @@ long, 54 feet wide and 30 feet deep. No whole body was recovered, and
 the report calls the accident not survivable.[^ch08-belreport] Yet for
 half a day officials had spoken of survivors, and had placed them in the
 wrong part of the country.
+
+![The crater at Lisa, still smoking.](figures/photos/lisa-crater.jpg "Accident Investigation Bureau, Nigeria.")
 
 ## Three entries in a logbook
 
@@ -243,6 +247,8 @@ aircraft broke apart and burned along a trail more than a kilometre
 long. The report said the drain was badly placed and a real danger to
 anything landing there, and listed it as a contributory
 factor.[^ch08-sosreport]
+
+![The DC-9 that crashed at Port Harcourt, eight years earlier. It was then YU-AJH of the Yugoslav airline JAT, and is seen here at Zurich on 28 September 1997.](figures/photos/dc9-1997.jpg "Aero Icarus. Creative Commons BY-SA 2.0.")
 
 Families who had come to collect their children saw it happen. "We
 watched it happen. It was terrible. We just watched our children burning

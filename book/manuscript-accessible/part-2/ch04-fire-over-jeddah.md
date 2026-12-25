@@ -38,6 +38,8 @@ crews, three maintenance men and the project manager, to carry pilgrims
 home from Jeddah to West Africa in the season after the
 Hajj.[^ch04-report]
 
+![The DC-8 that was lost at Jeddah, C-GMXQ of Nationair, at Gatwick, near London, on 9 April 1989.](figures/photos/nationair-dc8.jpg "Lewis Grant. Creative Commons BY-SA 4.0.")
+
 The gauge reading had come about through another delay, when on 6 July
 the weather radar failed and the aircraft was stuck in Accra for 34
 hours. An avionics specialist used the time to begin a routine

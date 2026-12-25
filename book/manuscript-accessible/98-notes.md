@@ -58,9 +58,14 @@ worse, so the dollar figures are if anything too high.[^ch03-wbfx]
 
 ## What is not here
 
-There are no photographs, because I would rather leave a gap than print
-a picture whose origin or permission is in doubt. The charts and
-diagrams were drawn for this book. The diagrams of windshear and
+Only photographs that are free of copyright, or whose owners have
+already given leave for anybody to print them, appear here, and the list
+at the back says which is which. That is why some of the worst days in
+the book have no picture. I found none that I could use of the wreck of
+the VC10 in 1969, of Ejigbo, of the lagoon at Ejirin or of Kano in 2002.
+Where a photograph shows an aircraft of the same type and not the one
+that was lost, the caption says so. The charts and diagrams were drawn
+for this book. The diagrams of windshear and
 maintenance are general explanations and do not show one particular
 event.
 

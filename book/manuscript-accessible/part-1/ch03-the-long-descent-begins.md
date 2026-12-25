@@ -197,6 +197,8 @@ account of Archivi.ng, Gabon and Ghana refused as well. The Airbus came
 down at Niamey, the capital of Niger, and stopped
 there.[^ch03-nyt26][^ch03-archivi]
 
+![The hijacked Airbus, 5N-AUH, photographed in 1994, the year after it was stormed at Niamey.](figures/photos/a310-auh.jpg "Pedro Aragão. Creative Commons BY-SA 3.0.")
+
 On board, by choice or by luck, were senior Nigerian officials and Rong
 Yiren, the vice president of China. Within hours the hijackers let him
 go with most of the others. The Associated Press at the time put 159
@@ -239,6 +241,8 @@ The rest of the story of Nigeria Airways can be told in numbers of
 aircraft. The figure usually quoted for 1984 is 32. By October 2000
 there were three, and in May 2003 one Boeing 737 was fit to
 fly.[^ch03-wiki]
+
+![A Boeing 707 of Nigeria Airways outside a hangar at Dublin in February 1993.](figures/photos/dublin-1993.jpg "Ardfern. Creative Commons BY-SA 3.0.")
 
 In January 2002 the airline announced the dismissal of 1,000 of its
 2,300 employees and promised that they would have their money within

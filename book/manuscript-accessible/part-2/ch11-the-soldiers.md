@@ -23,6 +23,8 @@ names.[^ch10-reuters][^ch11-names] There were no survivors. It was the
 worst air accident in Nigeria since Dana Air flight 992 in June
 2012.[^ch10-digest]
 
+![The ATR 42 that was lost at Igbokoda, NAF 931, at Mönchengladbach in Germany on 20 September 2024.](figures/photos/atr-naf931.jpg "Tom Kowalski. Creative Commons BY-SA 4.0.")
+
 ## The swamp
 
 At Ejigbo in 1992 the aircraft had lain within reach of iron bars and

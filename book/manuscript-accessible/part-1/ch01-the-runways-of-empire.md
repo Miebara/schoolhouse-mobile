@@ -75,6 +75,8 @@ noticed. The Royal Air Force came back about once a year, by the account
 of Decker, and carried some mail. In 1930 a delegation from the Air
 Ministry toured Nigeria to choose landing grounds.[^ch01-decker]
 
+![Abdullahi Bayero, the Emir of Kano, steps down after a flight in the last days of 1930. The aircraft was the Fokker of the Swiss pilot Walter Mittelholzer, who had stopped at Kano on his way to Lake Chad.](figures/photos/kano-1930-emir.jpg "Walter Mittelholzer. ETH Library, Zurich. Public domain.")
+
 The first scheduled commercial flight is dated to 1936, although some
 sources put the start of regular service in 1935. The aircraft was a de
 Havilland DH86 of Imperial Airways, the company that carried the mails
@@ -83,6 +85,8 @@ hundred men.[^ch01-decker] A passenger from London in those years flew
 to Paris, took a train to Brindisi in Italy, crossed to Alexandria by
 flying boat, flew up the Nile to Khartoum and changed there for the
 smaller aircraft that crossed the Sudan to Kano and Lagos.[^ch01-decker]
+
+![The Emir of Kano, second from left, and Muhammadu Dikko, the Emir of Katsina, with the other tall staff, after their first flight. Behind them is the side of the Fokker.](figures/photos/kano-1930-emirs.jpg "Walter Mittelholzer. ETH Library, Zurich. Public domain.")
 
 On the ground the new thing had to be fitted into an old city. People
 were used to walking across the open land where the runway now lay, and
@@ -170,6 +174,8 @@ three quarters of a mile from the rest of the wreck. Rivets inside it
 had failed, then a main beam, and the wing had come off in the
 air.[^ch01-waac]
 
+![Men recover the left wing of the Bristol Freighter from the forest near Calabar, in a plate from the report that the government published in 1955.](figures/photos/calabar-1955-wing.jpg "Government of the Federation of Nigeria, 1955. Public domain.")
+
 On 3 May the Colonial Secretary, Alan Lennox-Boyd, answered a question
 in the House of Commons. The board had found that neither the airline
 nor the crew were in any way to blame. Every aircraft of the same type
@@ -191,6 +197,8 @@ international committee to study the danger of taking off and landing
 near thunderstorms. London answered that a great deal was known already
 and that "the real problem is to apply the known
 lessons".[^ch01-argonaut]
+
+![An Argonaut of the British Overseas Airways Corporation at London in 1954. The aircraft lost at Kano two years later was of this type.](figures/photos/argonaut-1954.jpg "RuthAS. Creative Commons BY 3.0.")
 
 The answer in the Commons also showed what the system rested on. For
 eight years, Lennox-Boyd said, a surveyor of the British board had been

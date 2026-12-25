@@ -164,6 +164,28 @@ and commissioned in 2010.[^ch06-thesis][^ch09-defenceweb]
 
 **Windshear.** A sudden change in the speed or direction of the wind over a short distance. See Chapter 9.
 
+# Appendix D. The Photographs
+
+Each photograph is listed here with its owner and the terms on which it
+is used. All were converted to black and white for printing, and some
+were cropped. Nothing else was changed. The numbers at the end lead to
+the page of the picture on Wikimedia Commons, at commons.wikimedia.org,
+where the original can be seen.
+
+**Free of copyright.** The Emir of Kano, and the two emirs, December 1930, Walter Mittelholzer, ETH Library, Zurich (?curid=50746267 and ?curid=50746281). The wing of the Bristol Freighter, 1955, Government of the Federation of Nigeria (?curid=175111023). Cabin crew at Schiphol, 1962, Jac. de Nijs, Anefo, National Archives of the Netherlands, released under CC0 (?curid=74099375).
+
+**From published accident reports.** The crater at Lisa (?curid=112433812), the field near Abuja (?curid=112407977), the tail of flight 992 (?curid=115626608) and its two recorders (?curid=115835276), Accident Investigation Bureau, Nigeria, now the Nigerian Safety Investigation Bureau. The reports say that readers may copy and reprint them if the bureau is named as the source.
+
+**Creative Commons, earlier versions.** The Argonaut (?curid=6019572) and the Boeing 707 of Alia (?curid=31266053), RuthAS, BY 3.0. Nigeria Airways at Calabar (?curid=7438737), RuthAS, BY-SA 3.0. The Airbus 5N-AUH (?curid=26983839), Pedro Aragão, BY-SA 3.0. The Boeing 707 at Dublin (?curid=11574124), Ardfern, BY-SA 3.0. The C-130 (?curid=36411023), Bob Adams, BY-SA 2.0. Bellview at Lagos (?curid=5694204), oneVillage Initiative, BY-SA 2.0. The DC-9 at Zurich (?curid=26738236), Aero Icarus, BY-SA 2.0.
+
+**Creative Commons, version BY-SA 4.0.** The DC-8 at Gatwick (?curid=171702874), Lewis Grant. The memorial garden (?curid=149174014), Taoheedah. The ATR 42 (?curid=201179412), Tom Kowalski.
+
+The words of the licences are at creativecommons.org/licenses, under
+by/3.0, by-sa/2.0, by-sa/3.0 and by-sa/4.0. Anyone may copy these
+photographs on the same terms, and nothing in the copyright notice of
+this book takes that right away. The photographers have not endorsed the
+book.
+
 # Acknowledgments
 
 This book stands on the work of other people. It could not exist without
