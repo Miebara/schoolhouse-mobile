@@ -29,9 +29,9 @@ some of the people I would most like to have heard from left none that I
 could find. Some reports have never been released either. The clearest
 case is the Hercules transport of the Nigerian Air Force, numbered NAF
 911, that crashed into a swamp at Ejigbo, on the edge of Lagos, on 26
-September 1992. It was the deadliest crash of a Nigerian military
-aircraft, with 163 dead by the count of the government of the day, and
-its report is still closed to the public.[^ch05-latimes][^ch05-oputa]
+September 1992. I know of no crash of a Nigerian military aircraft that
+killed more people. The government of the day counted 163 dead, and its
+report is still closed to the public.[^ch05-latimes][^ch05-oputa]
 Chapter 5 tells what is known. When the trail stops there, or anywhere
 else in the book, the text says that it stops.
 
@@ -58,9 +58,10 @@ date and they could be included. Chapter 11 tells what is known of the
 crash and gives their names.
 
 The book closes on 23 December 2026. Some of the stories in it had not
-ended by that date. One of the two trials of Hadi Sirika was adjourned
-to 4 February 2027, and some former workers of Nigeria Airways had still
-not been paid.[^ch16-efcc][^ch03-guardianoct]
+ended by that date. The two trials of Hadi Sirika, a former minister of
+aviation, were adjourned, one to 4 February 2027 and the other to 23
+March, and some former workers of Nigeria Airways had still not been
+paid.[^ch16-efcc][^ch16-dec17][^ch03-guardianoct]
 
 # The Places in This Book
 
@@ -102,14 +103,14 @@ crew were tested. In several of them, the Jeddah fire above all, it had
 gone wrong on paper.
 
 Bad paper did not cause every crash. When ADC Flight 086 fell into the
-lagoon at Ejirin in 1996, the errors had been made in minutes by people
-who were qualified to be there. When an EAS Airlines jet fell on Kano in
-2002, the investigators did not link the disorder in its logbooks to the
-fall. The loss of Bellview Flight 210 in October 2005 was never
-explained at all. Slack records were so common that most of the flights
-made under them landed safely. But they hid the faults that could have
-been caught, and after a crash they hid the
-reason.[^ch07-report][^ch06-report]
+lagoon at Ejirin in 1996, the errors had been made in minutes, by a
+qualified crew and by a control service whose staff the report found
+short of training. When an EAS Airlines jet fell on Kano in 2002, the
+investigators did not link the disorder in its logbooks to the fall. The
+loss of Bellview Flight 210 in October 2005 was never explained at all.
+Slack records were so common that most of the flights made under them
+landed safely. But they hid the faults that could have been caught, and
+after a crash they hid the reason.[^ch07-report][^ch06-report]
 
 In 2007 the International Civil Aviation Organization, the United
 Nations agency that sets the rules for flying, compared the results of
@@ -118,9 +119,10 @@ was weak at licensing, at inspection and at following up known dangers,
 the relationship with accidents was "very strong".[^fm-wp24] In 2020
 Khadijah Abdullahi Habib and Cengiz Turkoglu published in the journal
 Aerospace a study of 70 accident reports issued in Nigeria for the years
-2009 to 2019. Maintenance had played a part in 11. The factors that
-contributed most were weak oversight by the operator and the regulator,
-poor inspection and failure to follow procedures.[^fm-mdpi]
+2009 to 2019. Maintenance had played a part in 11, and in those 11 the
+maintenance factors that contributed most were weak oversight by the
+operator and the regulator, poor inspection and failure to follow
+procedures.[^fm-mdpi]
 
 I find that hopeful, because these are things a country can mend.
 Nigeria has shown that some of it can be done. Its regulator, the
@@ -141,12 +143,12 @@ lowest official or standard count for each. They are the ones told at
 length here and not a complete list. Sixty of them were pupils of Loyola
 Jesuit College in Abuja, who were on their way home for Christmas when
 Sosoliso Flight 1145 crashed at Port Harcourt in December
-2005.[^ch08-sosreport] The figures are less solid than bars on a page
-make them look. At Kano in 2002 the official count may be too low, or
-the popular one too high, and Chapter 7 sets out the reasons for
-preferring the lower.[^ch07-report][^ch07-irin7] Nobody can say how many
-officers were on the Hercules at Ejigbo in 1992, because by more than
-one account there was no list.[^ch05-omoigui][^ch05-asn]
+2005.[^ch08-america] The figures are less solid than bars on a page make
+them look. At Kano in 2002 the official count may be too low, or the
+popular one too high, and Chapter 7 sets out the reasons for preferring
+the lower.[^ch07-report][^ch07-irin7] Nobody can say how many officers
+were on the Hercules at Ejigbo in 1992, because by more than one account
+there was no list.[^ch05-omoigui][^ch05-asn]
 
 ![Twelve accidents told in this book and the people they killed, in the air and on the ground. Kano 2002 uses the official report, and the Red Cross counted 149. Ejigbo 1992 uses the figure in accident databases, and the government of the day said 163.](figures/fig-01-toll.png)
 

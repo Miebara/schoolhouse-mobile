@@ -175,9 +175,11 @@ the report came, it was more exact than the minister. The tower had
 passed on the wind, again and again, and had warned of gusts. The
 history of the flight records no instruction to wait. As long as the
 weather was within limits, the investigators wrote, the decision to go
-"rested with the captain".[^ch09-report] On Thursday, four days after
-the crash, the minister was moved, and exchanged jobs with the minister
-of culture, Femi Fani-Kayode.[^ch09-sacked]
+"rested with the captain". It also wrote that the gusts would have
+required the crew to delay, as a matter of good
+airmanship.[^ch09-report] On Thursday, four days after the crash, the
+minister was moved, and exchanged jobs with the minister of culture,
+Femi Fani-Kayode.[^ch09-sacked]
 
 ## The empty page
 
@@ -191,17 +193,19 @@ feet.[^ch09-report]
 
 Boeing took the recorded data and flew it again in a simulator. It
 thought that the aircraft might have been able to get through if the
-standard recovery had been flown.[^ch09-report] The people in the
-simulator knew what was coming. The report then turns to what the crew
-had been taught.
+standard recovery had been flown.[^ch09-report] It was an engineering
+simulation, with the controls set to follow the recovery, and no pilot
+had to recognise the wind. The report then turns to what the crew had
+been taught.
 
 The training device in Brussels on which both men had practised could
 not reproduce windshear. The Nigerian regulator had approved it anyway.
 The simulator training of the first officer had not included the
 condition or the recovery from it. The captain had been given some, on a
-device that did not match his aircraft. One instructor had trained the
-captain for command and had then examined him too, in the simulator and
-in the aircraft, and the regulator knew it. In the file of the first
+device that did not match his aircraft, but his last two sessions, in
+March and September 2006, had included none. One instructor had trained
+the captain for command and had then examined him too, in the simulator
+and in the aircraft, and the regulator knew it. In the file of the first
 officer the recorded flying hours went down instead of up on several
 occasions, and the licensing office had let it pass.[^ch09-report]
 

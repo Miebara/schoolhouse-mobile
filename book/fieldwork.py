@@ -228,7 +228,7 @@ P = [
  "Who told you that you were removed, and how?",
  "Which airline should you have grounded and did not?",
  "How much of the quiet since 2012 was your work, and how much was luck?"]),
-("Government, regulators and investigators", "The other heads of the authority. Fidelis Onyeyiri, Joyce Nkemakolam, Folayele Akinkuotu, Muhtar Usman, Musa Nuhu, and Chris Najomo, who holds the post now", 1, "Najomo through the public affairs office of the authority. For Nuhu, go through the lawyers.", "Almost none of these removals was explained. Nobody has asked them all the same questions.", "none was explained in public", [
+("Government, regulators and investigators", "The other heads of the authority. Fidelis Onyeyiri, Joyce Nkemakolam, Folayele Akinkuotu, Muhtar Usman, Musa Nuhu, and Chris Najomo, who holds the post now", 1, "Najomo through the public affairs office of the authority. For Nuhu, go through the lawyers.", "Almost none of these removals was explained. Nobody has asked them all the same questions.", "in none have I found", [
  "Ask every one of them the same six questions, so that the answers can be compared.",
  "Who told you that you were appointed, and who told you that you were removed?",
  "Were you ever told to ground an airline, or not to ground one? By whom?",
@@ -298,7 +298,7 @@ P = [
  "Was the fuel tested? What was found?",
  "Who sat on the panel, when did it report, and to whom?",
  "Would you agree to be quoted by name? If not, how may I describe you?"]),
-("The armed forces", "The Nigerian Air Force today. The chief of the air staff, Sunday Aneke, and the director of public relations", 1, "By letter to the directorate of public relations at headquarters in Abuja. Send the questions with the letter.", "No full report on any Nigerian military crash has been found that the public can read.", "I have found no public reply from the air force", [
+("The armed forces", "The Nigerian Air Force today. The chief of the air staff, Sunday Aneke, and the director of public relations", 1, "By letter to the directorate of public relations at headquarters in Abuja. Send the questions with the letter.", "No full report on any Nigerian military crash has been found that the public can read.", "I don't have knowledge about the", [
  "Will the report on Igbokoda be published, and when?",
  "Will the air force release the report on NAF 911 to the families, after 34 years?",
  "What happened to the 27 findings of 2021? Which were carried out?",
@@ -327,7 +327,7 @@ P = [
  "To Lina Colacci. What did Dolores write in the journal? May I quote it?",
  "To the investigators. Is there a list of the pilgrims anywhere, in Jeddah, Montreal or Ottawa?",
  "Was anybody ever charged or disciplined for the changed figures?"]),
-("Outside Nigeria", "Millenium Engine Associates of Miami, Pratt and Whitney, and Lockheed Martin", 0, "In writing only. Expect a short answer or none. Print what they say, or that they did not answer.", "No public reply from the workshop has been traced. The government said in 2001 that it was waiting for a report from the maker of the Hercules.", "No public reply from Millenium", [
+("Outside Nigeria", "Millenium Engine Associates of Miami, Pratt and Whitney, and Lockheed Martin", 0, "In writing only. Expect a short answer or none. Print what they say, or that they did not answer.", "No public reply from the workshop has been traced. The government said in 2001 that it was waiting for a report from the maker of the Hercules.", "No public reply has been traced from Millenium", [
  "To the workshop. What is your reply to the report on the fuel tubes?",
  "To Pratt and Whitney. Why was the bulletin not made an alert?",
  "To Lockheed Martin. Did you examine NAF 911 or its engines? When was your report sent, and to whom?"]),

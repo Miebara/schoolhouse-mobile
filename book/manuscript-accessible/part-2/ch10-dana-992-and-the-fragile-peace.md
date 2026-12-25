@@ -110,20 +110,23 @@ suspected carbon monoxide in 27 of the deaths, which would mean that
 those people had been alive and breathing in the fire. Laboratory
 results showed it in nine.[^ch10-report] Oyetade Komolafe, the
 magistrate who sat as coroner, later spoke of twelve.[^ch10-coroner] The
-fire service came promptly, by the official account, and then ran out of
-water. A bad road and a vast crowd kept the engines from refilling, and
-the recovery of the dead was interrupted by looting.[^ch10-report] The
-same crowd also tried to help. Neighbours pulled a little girl from a
-damaged house, and a resident named Ajadi talked to a reporter from
-SaharaReporters as he fetched water for the fire.[^ch13-sahara]
+rescuers came promptly, by the official account, but the fire service
+then ran out of water. A bad road and a vast crowd kept the engines from
+refilling, and the recovery of the dead was interrupted by
+looting.[^ch10-report] The same crowd also tried to help. Neighbours
+pulled a little girl from a damaged house, and a resident named Ajadi
+talked to a reporter from SaharaReporters as he fetched water for the
+fire.[^ch13-sahara]
 
 The Lagos State University Teaching Hospital took samples from 323
 relatives, in about 160 families, and sent them with those of the dead
 to a specialist company in Britain. By the end 148 people had been given
-a name with certainty and three bodies had not. The flight crew could
-not be identified at all, and the report does not explain why these
-numbers fall short of its own toll of 159. The list was put up on a wall
-for the families to read, and some were telephoned.[^ch13-dana]
+a name with certainty and three bodies had not. The two pilots could not
+be identified at all. The pathologists counted nine names on the
+passenger list that they could not account for, and suggested that some
+people had not travelled or had travelled under other names, or that the
+fire had left nothing to identify.[^ch10-report] The list was put up on
+a wall for the families to read, and some were telephoned.[^ch13-dana]
 
 ## The paper behind the captain
 
@@ -151,20 +154,24 @@ then the second engine had stopped responding.[^ch10-report]
 
 The flight data recorder had burned and could not be read, so the
 investigators worked from the voices alone. One of the parts they wanted
-to test, the fuel manifold of the right engine, which is the pipework that shares
-out the fuel among the burners,[^ch10-manifold] never came back from the
-firm that took the engines apart.[^ch10-report]
+to test, the fuel manifold of the right engine, which is the pipework
+that shares out the fuel among the burners,[^ch10-manifold] was never
+supplied. One page of the report says that the airline did not provide
+it, and another says that the firm which took the engines apart sent
+them back without it.[^ch10-report]
 
 ![The two recorders of flight 992 after the fire.](figures/photos/dana-recorders.jpg "Accident Investigation Bureau, Nigeria.")
 
-Behind the captain they found a trail of paper that should have stopped
-him. In 2009 the American Federal Aviation Administration had suspended
-him over a heavy landing and the repair of some panels, neither of which
-had been reported or entered in the log. The reference letters he gave
-to Dana were unsigned, and the airline had made background checks that
-the report calls inadequate. In five days of training flights in April
-his instructors wrote one adverse remark after another, and there was no
-sign that anything had been corrected before he was
+Behind the captain they found a trail of paper that should have raised
+questions, although the report also found that he was certified to fly
+the aircraft. In 2009 the American Federal Aviation Administration had
+suspended him over a heavy landing and the repair of some panels,
+neither of which had been reported or entered in the log. The reference
+letters he gave to Dana were unsigned, and the airline had made
+background checks that the report calls inadequate. In five days of
+training flights in April his instructors wrote one adverse remark after
+another. The last remark, on 1 May, was a good one, but there was no
+sign that the earlier faults had been corrected before he was
 passed.[^ch10-report] So why the engines failed was never proved. Thin
 tubes that carry fuel to the burners were found broken, bent or pinched
 in both of them, but the bureau was "unable to confirm" a leak or a
@@ -194,15 +201,23 @@ nothing else. She had borrowed from her children to rebuild. "It is true
 we are alive but we are dead already," she said. Nobody at the office of
 the airline would comment to the newspaper.[^ch10-umbrella]
 
-About three years after the crash another newspaper, The Point, went
-back. The family of Chioma Ogbonnaya, six people, had lost everything
-they owned in a building that was destroyed. "We did not remove a pin
-from the house," she said. The airline had given them 200,000 naira
-towards somewhere to live. Daniel Omowunmi, the pastor, said that he had
-been paid 30,000 dollars, and nothing after that. James Okafor had lost
-his brother, whose wife was already dead, and the two children had gone
-to the village to be brought up by their grandparents. The spokesman of
-the airline did not comment, despite several calls.[^ch10-point]
+In February 2016 another newspaper, The Point, went back. The family of
+Chioma Ogbonnaya, six people, had lost everything they owned in a
+building that was destroyed. "We did not remove a pin from the house,"
+she said. The airline had given them 200,000 naira towards somewhere to
+live. Daniel Omowunmi, the pastor, said that he had been paid 30,000
+dollars, and nothing after that. James Okafor had lost his brother,
+whose wife was already dead, and the two children had gone to the
+village to be brought up by their grandparents. The spokesman of the
+airline did not comment, despite several calls.[^ch10-point]
+
+The courts moved more slowly than the insurers had promised. In June
+2015 the Federal High Court in Lagos ruled for 23 of the families that
+the airline ought to have paid the first 30,000 dollars within 30 days
+of the crash.[^ch10-idris] In January 2025, more than twelve years after
+it, the Supreme Court upheld an award of 250,000 dollars to Femi
+Anibaba, who had lost his wife, and held that the law allows damages for
+grief as well as for lost income.[^ch10-supreme]
 
 Over the next years the airline was stopped and started several times.
 Its licence was suspended two days after the crash and restored three

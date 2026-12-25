@@ -19,13 +19,13 @@ employer knew it, and it had let him fly.[^ch03-ph87]
 
 Then they made a list, and the list is the best picture I know of a
 Nigerian airport in the 1980s. The radar was shut down. The main radio
-beacon that guides aircraft in was unserviceable, and so were the device
-that tells a pilot his distance and the part of the landing system that
-shows the correct slope down to the runway. The tape recorder in the
-control tower had been out of order for seventeen months. The approach
-lights and several other aids did work. The fire station, which was
-meant to have 120 men and had 46, was without an ambulance, a fast
-rescue vehicle or a radio.[^ch03-ph87]
+beacon that guides aircraft in was unserviceable, and so were one of the
+devices that tell a pilot his distance and the part of the landing
+system that shows the correct slope down to the runway. The tape
+recorder in the control tower had been out of order for seventeen
+months. The approach lights and several other aids did work. The fire
+station, which was meant to have 120 men and had 46, was without an
+ambulance, a fast rescue vehicle or a radio.[^ch03-ph87]
 
 The accident could be survived, the report said, "only because there was
 no fire outbreak".[^ch03-ph87]
@@ -151,8 +151,9 @@ for want of equipment.[^ch03-decker]
 Hadiza Lantana Oboh, who stayed with the national airline, was flying as
 a first officer on its Boeing 737s by 1984 and is remembered as the only
 woman pilot the airline ever employed. She was murdered at her home in
-Lagos on 8 February 1998, and no conviction has been
-reported.[^ch03-oboh][^ch03-obohville]
+Lagos on 8 February 1998, and no conviction has been reported. Four
+suspects were brought to court that June, and those who were given bail
+are said to have fled.[^ch03-oboh][^ch03-obohville]
 
 ## Flight 470
 
@@ -165,11 +166,12 @@ wanted to study aeronautical engineering in Canada. Three others were
 with him, Kabir Adenuga, Kenny Rasaq Lawal and Benneth Oluwadaisi, aged
 between 22 and 24.[^ch03-archivi][^ch03-ogunderu] The envelope held a
 statement for the pilot. By his own account Ogunderu sprayed tear gas
-into the cockpit while a companion pointed a pistol. The pistol was a
-toy, although the crew had no way to know that.[^ch03-ogunderu] The
-petrol was real. They had brought it aboard in kegs hidden in raffia
-bags. The metal detector at the domestic terminal in Lagos had broken
-down in 1987 and had never been repaired.[^ch03-archivi]
+into the cockpit while a companion pointed a pistol. He said that the
+pistol was a toy, although the crew had no way to know
+that.[^ch03-ogunderu] The petrol was real. They had brought it aboard in
+kegs hidden in raffia bags. The metal detector at the domestic terminal
+in Lagos had broken down in 1987 and had never been
+repaired.[^ch03-archivi]
 
 Less than eleven weeks earlier, on 11 August, the United States had
 stopped direct flights to and from Lagos because the airport did not
@@ -229,12 +231,14 @@ die.[^ch03-archivi][^ch03-asn470] Five were hurt, among them Ogunderu.
 The foreign minister of Niger called the raid a great
 success.[^ch03-ap28]
 
-The four served nine years and four months in Niger.[^ch03-icir] Three
-weeks after the raid General Sani Abacha pushed Shonekan aside and
-Nigeria was under a soldier again.[^ch03-archivi] Captain Makpo said, in
-words published by the website Aviationline, that he had been promised a
-cash reward and a national honour. He died on 18 March 2024, aged 84,
-and by his own account had received neither.[^ch03-makpo]
+The four served nine years and four months in Niger by one account,
+although another says that they left prison in
+2002.[^ch03-icir][^ch03-ogunderu] Three weeks after the raid General
+Sani Abacha pushed Shonekan aside and Nigeria was under a soldier
+again.[^ch03-archivi] Captain Makpo said, in words published by the
+website Aviationline, that he had been promised a cash reward and a
+national honour. He died on 18 March 2024, aged 84, and by his own
+account had received neither.[^ch03-makpo]
 
 ## The last aircraft
 
@@ -263,14 +267,25 @@ and former officials. Two former ministers of aviation were named, Alabo
 Graham-Douglas and the retired admiral Patrick Koshoni. The London
 headquarters had reportedly been sold for half its value. Some of the
 people in the report had gone to court to stop its publication, although
-the news agency that said so did not give their names. These were the
-findings of a commission, and it convicted nobody. On 31 December 2003 a
-Nigerian press report carried by allAfrica said that the federal
-government had itself rejected the report of the
-commission.[^ch03-fgreject] I could read only the opening of that story.
-I have not found a published reply from either former
-minister.[^ch03-bbc03][^ch03-iol] Even the size of the debt was unclear.
-The BBC gave 60 million dollars. The Guardian of Nigeria gave 528
+the news agency that said so did not give their
+names.[^ch03-bbc03][^ch03-iol] These were the findings of a commission,
+and it convicted nobody.
+
+Premium Times later reported that the cabinet had approved a draft white
+paper on the report in December 2002, and had ordered prosecutions, and
+that nothing came of it.[^ch03-ptairways] In October 2018 the House of
+Representatives resolved to find out why.[^ch03-reps18] Other signs
+point the other way. On 31 December 2003 a Nigerian press report carried
+by allAfrica said that the federal government had itself rejected the
+report of the commission.[^ch03-fgreject] I could read only the opening
+of that story. I have not found a published reply from either former
+minister, and neither can give one now, since Koshoni died in January
+2020 and Graham-Douglas in April 2022.[^ch03-koshoni][^ch03-graham] One
+former managing director named by the commission, Mohammed Joji, told
+Premium Times in 2013 that the charges against him were a witch hunt,
+that the white paper had never been gazetted, and that he had not been
+charged.[^ch03-ptairways] Even the size of the debt was unclear. The BBC
+gave 60 million dollars. The Guardian of Nigeria gave 528
 million.[^ch03-bbc03][^ch03-guardian17]
 
 ## The people who were owed
@@ -330,21 +345,27 @@ Relatives of the dead came too. Seun Wright, whose mother had been an
 engineer with the airline, said that more than 150 names had been left
 off the list.[^ch03-punch18]
 
-In September 2021 the government side declared the matter closed, and
-Nzene agreed. "We have been cleared," he said.[^ch03-metric21] Many of
-those he spoke for did not agree. Seven months later a group of them
-asked the Nigerian Civil Aviation Authority to refuse a licence to
-Nigeria Air, the proposed new national airline, until they were paid the
-33 billion that lay between the 78 billion they had claimed and the 45
-billion the cabinet had approved.[^ch03-guardian22]
+In May 2019 the president approved the second half.[^ch03-half19] Money
+began to arrive around the end of that year, but it did not reach
+everyone, and in June 2021 a last group of about 1,000 people was still
+waiting.[^ch03-ind19][^ch03-nt21] That September the government side
+declared the matter closed, and Nzene agreed. "We have been cleared," he
+said.[^ch03-metric21] Many of those he spoke for did not agree. Seven
+months later a group of them asked the Nigerian Civil Aviation Authority
+to refuse a licence to Nigeria Air, the proposed new national airline,
+until they were paid the 33 billion that lay between the 78 billion they
+had claimed and the 45 billion the cabinet had
+approved.[^ch03-guardian22]
 
 In June 2025 President Bola Tinubu approved a final 36 billion
-naira.[^ch03-sun26] The reports do not say how the figure was reached. A
-year went by. Between 16 and 18 June 2026 four elderly former employees,
-Ore Salako, Ayuba Kyari, Prex Porbeni and Chris Aligbe, travelled to
-Abuja to ask why nobody had been paid. Officials at the finance ministry
-told them that the file could not be processed, because the document
-bearing the approval of the president was
+naira.[^ch03-sun26] The reports explain the figure in different ways.
+The Guardian called it half of an approved 72 billion, and The Sun
+called it the balance of the 78 billion.[^ch03-guardianjun][^ch03-sun26]
+A year went by. Between 16 and 18 June 2026 four elderly former
+employees, Ore Salako, Ayuba Kyari, Prex Porbeni and Chris Aligbe,
+travelled to Abuja to ask why nobody had been paid. Officials at the
+finance ministry told them that the file could not be processed, because
+the document bearing the approval of the president was
 missing.[^ch03-guardianjun][^ch03-guardianaug] In late August it was
 reported to have been found.[^ch03-journal]
 
@@ -357,10 +378,10 @@ apologised.[^ch03-thisday26][^ch03-businessday26] Then he was asked
 about inflation. The sums would be paid as documented, he said, with
 nothing added for the years.[^ch03-thisday26] The Rio Times, a newspaper
 in Brazil, valued the whole payment at 13.6 million
-dollars.[^ch03-riotimes] By then the delay had eaten most of what was
-left. The half of the 45 billion that had not been paid was worth about
-73 million dollars at the official rate of 2017. At the rate of
-September 2026 it was worth about 17 million.[^ch03-wbfx]
+dollars.[^ch03-riotimes] By then the delay had eaten most of what the
+money was worth. Half of the 45 billion was worth about 74 million
+dollars at the official rate of 2017. At the rate of September 2026 the
+same number of naira was worth about 17 million.[^ch03-wbfx]
 
 By 19 October the number paid had reached
 3,300.[^ch03-finance][^ch03-punch26] The former workers have put the
@@ -374,4 +395,7 @@ union chairman, Ibekwe Festus Ezeala, said over
 There is no official count.
 
 At the end of October 2026 families of the dead still stood in line at
-Lagos airport to prove who they were.[^ch03-guardianoct]
+Lagos airport to prove who they were.[^ch03-guardianoct] A month later
+Omolola Oloworaran, the head of the National Pension Commission,
+promised to look into complaints from people who had still received
+nothing.[^ch03-pencom]

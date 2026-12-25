@@ -1,13 +1,14 @@
 # Chapter 14. The Economics of Keeping Aircraft Flying
 
 Heat made the metal of the fuel tube expand, and in time it tired and
-cracked. The company that made the engine knew it. By 2001 Pratt and
-Whitney, the American maker, had counted 94 engines of one family
+cracked. The company that made the engine knew it. By October 2003 Pratt
+and Whitney, the American maker, had counted 94 engines of one family
 removed early, one shut down in flight, two aircraft turned back, and
-one fire that stayed inside its casing.[^ch12-dana] More than 2,900
-engines of that series were built, so it was a rare fault.[^ch13-jt8d]
-In October 2003 it issued Service Bulletin 6452, which offered a new
-tube in better metal that would last about twice as long.[^ch12-dana]
+one fire in 2001 that stayed inside its casing.[^ch12-dana] More than
+2,900 engines of that series were built, so it was a rare
+fault.[^ch13-jt8d] That month it issued Service Bulletin 6452, which
+offered a new tube in better metal that would last about twice as
+long.[^ch12-dana]
 
 The manufacturer gave the cure a low urgency code and did not issue it
 as an alert, and no authority had made it compulsory. The Nigerian
@@ -31,11 +32,12 @@ workshop. What this proved about flight 992 the report could not settle.
 In one place it says that the damage led to leaks. In another it says
 that leaks could not be confirmed. The tube from the left engine showed
 no sign of a break before the impact, and the one from the right engine
-was never tested, because it had not been sent back after the engines
-were taken apart.[^ch12-dana] Dana Air said that its engineers had no
-way to inspect fuel lines inside an assembled engine.[^ch12-ap]
+was never tested, because it was never supplied.[^ch12-dana] Dana Air
+said that its engineers had no way to inspect fuel lines inside an
+assembled engine.[^ch12-ap]
 
-No public reply from Millenium Engine Associates has been traced.
+No public reply has been traced from Millenium Engine Associates, which
+later changed its name to Global Engine Maintenance.[^ch12-dana]
 
 The crash is often told as the story of an airline that ignored a
 warning, but the report does not say that any rule was broken when the
@@ -76,8 +78,7 @@ to keep, and it goes to the buyer who can afford the first and may not
 manage the second. A survey by Vanguard that year found that the average
 aircraft at Air Peace was 19 years old, and at Ethiopian Airlines under
 six. The youngest Nigerian fleet belonged to Arik, which had bought new,
-and which was also the airline with the largest known
-debt.[^ch12-vanguardage]
+and which had been taken over because of its debts.[^ch12-vanguardage]
 
 ## Money that could not leave
 
@@ -85,8 +86,8 @@ Foreign airlines sold tickets in Nigeria for naira and could not turn
 the naira into dollars to take home. At its peak in June 2023 the sum
 trapped in the country was 850 million dollars. By April 2024 the
 International Air Transport Association reported that 98 percent had
-been cleared, though the airlines had lost heavily on the way, because
-the naira had been devalued.[^ch12-iata]
+been cleared, though the airlines had lost money on the way, because the
+naira had been devalued.[^ch12-iata]
 
 A leasing company looks at a country in the same way, and asks whether
 an aircraft that it lends can be got back. Chris Aligbe dates the damage

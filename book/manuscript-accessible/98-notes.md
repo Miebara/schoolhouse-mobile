@@ -12,7 +12,8 @@ either follows the higher one or tells the reader about the conflict.
 For several of the worst accidents an official report could be read
 directly, in whole or in large part. That is so for Jeddah, for the ADC
 crashes of 1996 and 2006, for Kano in 2002, for Bellview, Sosoliso and
-Dana, for Associated Airlines, and for the landing at Benin City in
+Dana, for Associated Airlines, and, in a preliminary form only, for the
+landing at Benin City in
 2026.[^ch04-report][^ch06-report][^ch09-report][^ch07-report][^ch08-belreport][^ch08-sosreport][^ch10-report][^ch10-assoc][^ch17-nsib]
 
 ## Where the ground is softer
@@ -27,7 +28,7 @@ in Chapter 5 leans on the military historian Nowa Omoigui, on
 newspapers, on the Oputa commission and on the memoir of Ibrahim
 Babangida, who was head of state. The article in Newswatch that first
 set out the findings was available to me only in a summary on a public
-Facebook page.[^ch05-omoigui][^ch05-ibb][^ch05-newswatch]
+Facebook page.[^ch05-omoigui][^ch05-ibb][^ch05-nws]
 
 I have read the court rulings in this book only through the press. Two
 matter most. One is the 2009 ruling on the ADC crash, quoted by J. K.

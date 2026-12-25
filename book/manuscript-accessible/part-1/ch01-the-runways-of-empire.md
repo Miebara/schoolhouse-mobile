@@ -172,9 +172,9 @@ and a surveyor of the British Air Registration Board, the body that
 certified aircraft as fit to fly.[^ch01-hansard] The left wing was found
 three quarters of a mile from the rest of the wreck. Rivets inside it
 had failed, then a main beam, and the wing had come off in the
-air.[^ch01-waac]
+air.[^ch01-ce]
 
-![Men recover the left wing of the Bristol Freighter from the forest near Calabar, in a plate from the report that the government published in 1955.](figures/photos/calabar-1955-wing.jpg "Government of the Federation of Nigeria, 1955. Public domain.")
+![Men recover the left wing of the Bristol Freighter from the forest north of Calabar, in a plate from the report that the government published in 1955.](figures/photos/calabar-1955-wing.jpg "Government of the Federation of Nigeria, 1955. Public domain.")
 
 On 3 May the Colonial Secretary, Alan Lennox-Boyd, answered a question
 in the House of Commons. The board had found that neither the airline
@@ -185,18 +185,20 @@ government in Nigeria, he added, "has decided to publish the Report of
 the Board of Investigation, and this will be done as soon as
 possible".[^ch01-hansard]
 
-It was published within months.[^ch01-waac] Few of the crashes in the
-rest of this book were explained so openly.
+It was published within months.[^ch01-ce] Few of the crashes in the rest
+of this book were explained so openly.
 
-Openness did not mean that every warning was taken up. When on 24 June
+Openness did not mean that every request was granted. When on 24 June
 1956 an Argonaut of the British Overseas Airways Corporation took off
 from Kano beside a thunderstorm, the wind reversed at about 250 feet,
 the aircraft lost its speed and it came down among trees. Of the 45
 people on board 32 were killed. The Nigerian board asked for an
 international committee to study the danger of taking off and landing
 near thunderstorms. London answered that a great deal was known already
-and that "the real problem is to apply the known
-lessons".[^ch01-argonaut]
+and that "the real problem is to apply the known lessons". It promised
+instead to revise its own circular on thunderstorms, and to issue
+another on the dangers that the crash at Kano had shown, and Nigeria
+agreed.[^ch01-argonaut]
 
 ![An Argonaut of the British Overseas Airways Corporation at London in 1954. The aircraft lost at Kano two years later was of this type.](figures/photos/argonaut-1954.jpg "RuthAS. Creative Commons BY 3.0.")
 

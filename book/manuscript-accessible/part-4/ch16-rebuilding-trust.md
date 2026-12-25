@@ -8,12 +8,12 @@ land at Abuja on the afternoon of Friday 26 May 2023, when the
 government of President Muhammadu Buhari had three days left in
 office.[^ch16-landing]
 
-At the airport he told reporters that the aircraft was the first of 35
-planned over five years. "This airplane will be here and we will
-commence the demonstration flight to show that we can do it," he said.
-On television that night Obiora Okonkwo, the spokesman of the Airline
-Operators of Nigeria, said the aircraft belonged to Ethiopian Airlines
-and had a Nigeria Air sticker on it.[^ch16-landing]
+At the airport he told reporters that the aircraft was one of 35 planned
+over five years. "This airplane will be here and we will commence the
+demonstration flight to show that we can do it," he said. On television
+that night Obiora Okonkwo, the spokesman of the Airline Operators of
+Nigeria, said the aircraft belonged to Ethiopian Airlines and had a
+Nigeria Air sticker on it.[^ch16-landing]
 
 Within days it was gone. Tayib Odunowo, the head of the Nigerian
 Airspace Management Agency, later told a House of Representatives
@@ -108,9 +108,9 @@ with Richard Branson and a model aircraft.[^ch16-aligbe]
 The government chose the Virgin Group in September 2004, and Virgin
 would hold 49 percent of the new carrier and Nigerian investors 51
 percent.[^ch16-flight2005] The first service left Lagos for London on 28
-June 2005 with a large Airbus A340.[^ch16-wiki] "Nigeria has waited a
-long time for a new airline like this," said its chief executive, Simon
-Harford.[^ch16-flight2005]
+June 2005 with a large Airbus A340.[^ch16-exit][^ch16-wiki] "Nigeria has
+waited a long time for a new airline like this," said its chief
+executive, Simon Harford.[^ch16-flight2005]
 
 Passengers liked it, and even Aligbe concedes that it was easily the
 first choice at home and along the West African coast. His complaint is
@@ -125,20 +125,23 @@ Then the government of President Obasanjo, which had made those
 promises, left office in 2007, and its successor took a different view
 of the terminal. The airline was ordered to move its domestic flights to
 the new building next door. It refused twice, on the strength of its
-agreement with the previous administration, and lost.[^ch16-wiki] In
-August 2008 Virgin Atlantic was reported to be in talks to sell its
-share.[^ch16-exit] In January 2009 the airline gave up London and
-Johannesburg.[^ch16-traveller] In September 2009 the Virgin name came
-off and the airline became Nigerian Eagle, the title Yuguda had wanted
-six years before. In June 2010 a new majority owner, the businessman
-Jimoh Ibrahim, renamed it Air Nigeria, the title Chikwe had wanted nine
-years before.[^ch16-wiki]
+agreement with the previous administration, and
+lost.[^ch16-exit][^ch16-wiki] In August 2008 Virgin Atlantic was
+reported to be in talks to sell its share.[^ch16-exit] In January 2009
+the airline gave up London and Johannesburg.[^ch16-traveller] In
+September 2009 the Virgin name came off and the airline became Nigerian
+Eagle, the title Yuguda had wanted six years before. In June 2010 a new
+majority owner, the businessman Jimoh Ibrahim, renamed it Air Nigeria,
+the title Chikwe had wanted nine years before.[^ch16-wiki]
 
 In June 2012 the Nigerian Civil Aviation Authority grounded it while it
-checked the aircraft.[^ch14-foxair] On 10 September it closed, as Chapter
-13 has told, and it did not come back. Aligbe puts the debts left behind at about 35 billion
-naira, and says much of that was carried from the Virgin
-years.[^ch16-aligbe]
+checked the aircraft. Ibrahim denied it. "We are not grounded by
+anybody," he said, "but we decided not to fly today."[^ch14-foxair] On
+10 September it closed, as Chapter 13 has told, and it did not come
+back. Aligbe puts the debts left behind at about 35 billion naira, and
+says much of that was carried from the Virgin years. Ibrahim said that
+he had paid the whole debt and that the bank had given him a "debt-free
+Certificate".[^ch16-aligbe]
 
 ![Attempts at a successor to Nigeria Airways. Air Nigeria was blocked in 2002 and Nigerian Global was rejected in 2003. Virgin Nigeria flew from 2005 and closed as Air Nigeria in 2012. Nigeria Air was unveiled in 2018, shown in 2023, and voided by a court in 2024.](figures/fig-09-successors.png)
 
@@ -157,17 +160,19 @@ strategic and had nothing to do with politics," Sirika
 said.[^ch16-suspended] No reason was given. He did not let it go, and in
 September 2022, by now the minister, he announced that a group led by
 Ethiopian Airlines was the preferred bidder. Ethiopian would have 49
-percent, Nigerian investors 46 and the government 5.[^ch16-bid] The
-Airline Operators of Nigeria went to the Federal High Court in Lagos to
-stop it. They said they had been shut out of an unfair contest and that
-the new carrier would destroy them.[^ch16-void]
+percent, Nigerian investors 46 and the government
+5.[^ch16-bid][^ch16-cablecourt] The Airline Operators of Nigeria went to
+the Federal High Court in Lagos to stop it. They said they had been shut
+out of an unfair contest and that the new carrier would destroy
+them.[^ch16-void]
 
 That case was still open, and by the account of the House committee an
 order of the court was in force, when the aircraft landed in Abuja on 26
-May 2023.[^ch16-reps] Sirika was asked about it at the airport. He said
-that people were within their rights to go to court and that the
-government was within its own rights to promote
-development.[^ch16-landing]
+May 2023.[^ch16-reps] Sirika was asked about it at the airport, and he
+denied that the case stood in his way. "No, it is not subjudice," he
+said. "If it is, we are not going to embark upon it." He added that
+people were within their rights to go to court and that the government
+was within its own rights to promote development.[^ch16-landing]
 
 Eleven days afterwards, on 6 June, committees of both houses called the
 officials in. The acting head of Nigeria Air, Captain Dapo Olumide, told
@@ -212,17 +217,17 @@ May 2024, when the Economic and Financial Crimes Commission brought
 Sirika before the High Court of the Federal Capital Territory with his
 daughter Fatima, her husband Jalal Hamma and a company, Al Buraq Global
 Investment. They pleaded not guilty to six counts and were given
-bail.[^ch16-arraign] The prosecution says that he used his office to
-steer a contract of 1.5 billion naira, for work at the airport in
-Katsina, to Al Buraq. It says he steered another of 1.3 billion naira,
-for advice on starting Nigeria Air, to Tianaero Nigeria Limited, the
-firm of a friend, Gabriel Tilmann.[^ch16-efcc] A separate trial concerns
-contracts said to be worth 19.4 billion naira and involves his brother
-Ahmad and a company, Enginos Nigeria Limited.
-
-Sirika and his brother have pleaded not guilty.[^ch16-brother] In that
-trial prosecution witnesses were still in the box on 17 December 2026,
-and it resumes in March 2027.[^ch16-dec17]
+bail.[^ch16-arraign][^ch16-efcc] The prosecution says that he used his
+office to steer a contract of 1.5 billion naira, for work at the airport
+in Katsina, to Al Buraq. It says he steered another of 1.3 billion
+naira, for advice on starting Nigeria Air, to Tianaero Nigeria Limited,
+the firm of a friend, Gabriel Tilmann.[^ch16-efcc] A separate trial
+concerns contracts said to be worth 19.4 billion naira and involves his
+brother Ahmad and two companies, Enginos Nigeria Limited and Samahah
+Integrated Investment Limited. All the defendants have pleaded not
+guilty to its ten counts.[^ch16-brother][^ch16-dec17] In that trial
+prosecution witnesses were still in the box on 17 December 2026, and it
+resumes in March 2027.[^ch16-dec17]
 
 No charge asks the court to decide whether the unveiling in Abuja was a
 fraud, but the unveiling came up all the same. On 10 June 2026 an
@@ -233,8 +238,10 @@ before the government left. The aircraft was to stand at Abuja for
 "The chartered flight will be operated by the Ethiopian Airlines crew in
 Ethiopian Airlines uniform." The Nigerian side "may put together local
 models who will be in Nigeria Air uniforms to pose for ceremonial
-pictures".[^ch16-models] The document was read by a witness for the
-prosecution, and the defence has not yet called its case.
+pictures".[^ch16-models] The agreement does not match the account given
+in 2023, which had the aircraft gone by 27 May. The document was read by
+a witness for the prosecution, and the defence has not yet called its
+case.
 
 The defence has had some success with the evidence, since in April the
 judge refused to admit statements that the daughter of Sirika and her
@@ -262,12 +269,12 @@ added.[^ch16-keyamo2026]
 
 The workers of Nigeria Airways, whose story is told in Chapter 3, waited
 through every one of these attempts. In September 2026 the finance
-minister announced 18 billion naira for a first group of about 2,700 of
-them, and apologised for the delay.[^ch16-workers]
+minister announced 18 billion naira in benefits for 2,700 of them, and
+apologised for the delay.[^ch16-workers]
 
 Later that year, at a conference in Lagos, Harold Demuren, the former
 head of the regulator, called for a new national carrier, professionally
-managed and protected from politics.[^ch16-furor] On 7 December Keyamo
+managed and backed by political will.[^ch16-furor] On 7 December Keyamo
 said on television that private investors could apply. A government
 commission would test whether they had the money, and the name of
 Nigeria Airways would be made available to those who

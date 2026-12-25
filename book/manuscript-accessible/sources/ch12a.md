@@ -22,8 +22,6 @@
 [^al-okadabio]: Website of Gabriel Igbinedion, "Okada Airline", from his biography, in two parts. http://www.igbinedion.net/oair.htm and https://igbinedion.net/oair2.htm (written in 1994 with his help)
 [^al-pulse]: Pulse Nigeria, "This is how the Okada got its name", 17 February 2020. https://pulse.ng/news/local/how-okada-got-its-name/tx1173q
 [^al-okadawiki]: Wikipedia, "Okada Air", citing Flight International and the Aviation Safety Network. https://en.wikipedia.org/wiki/Okada_Air
-[^al-pprune]: PPRuNe forum, "On Nigeria's Okada Air", June 2013. https://www.pprune.org/african-aviation/516110-nigeria-s-okada-air.html (an unsigned recollection, first posted on another site)
-[^al-allafrica]: allAfrica, "Nigeria: Igbinedion Fumes Over Denial of Licence to Okada Airlines", 4 August 2004. https://allafrica.com/stories/200408040534.html (seen only in a search result)
 [^al-kabowiki]: Wikipedia, "Kabo Air". https://en.wikipedia.org/wiki/Kabo_Air (the date on which the offices were sealed is given elsewhere as 27 February 2017)
 [^al-dankabo]: Hassan Auwalu Muhammad, Nigerian Tracker, "How Northern Leaders Betrayed Late Dankabo", 19 July 2020. https://nigeriantracker.com/2020/07/19/how-northern-leaders-betrayed-late-dankabo/ (opinion)
 [^al-comet]: Dan Alo, The Comet, "Danjuma, Igbinedion, 64 others lose airline licences", 17 November 2000, as copied to a discussion group the same day. https://groups.google.com/g/soc.culture.nigeria/c/LmKdc7M9YRg
@@ -41,3 +39,10 @@
 [^al-ojebode]: EbunOluwa Ojebode, "Causes of Airline Failure: A Study of Defunct African Airlines", thesis, Finland, 2022. https://www.theseus.fi/handle/10024/788493 (summary only)
 [^al-virgin]: Joseph Amankwah-Amoah, Yaw A. Debrah and Moses Acquaah, "Business failures in institutionally weak environments", International Business Review, 2023, as accepted for publication. https://kar.kent.ac.uk/101281/1/2024IBR_May2023_accepted.pdf (pages 14 to 29)
 [^al-budd]: Lucy Budd, Graham Francis, Ian Humphreys and Stephen Ison, "Grounded: Characterising the market exit of European low cost airlines", Journal of Air Transport Management 34, 2014, pages 78 to 85. https://repository.lboro.ac.uk/articles/journal_contribution/9451205 (summary only)
+[^al-encomium]: Femi Oyewale, Encomium, "IRS Airlines' hope of resumption dims as N4.6 billion plane crash lands", 20 May 2014. https://encomium.ng/irs-airlines-hope-of-resumption-dims-as-n4-6-billion-plane-crash-lands
+[^al-ibrahimun]: Joel Oladele, The Guardian (Nigeria), "Jimoh Ibrahim presents credentials to UN Chief as Nigeria's envoy", 21 April 2026. https://guardian.ng/featured/jimoh-ibrahim-presents-credentials-to-un-chief-as-nigerias-envoy
+[^al-senate13]: Channels Television, "Senate Directs CBN To Recover N35.5bn Aviation Fund From Air Nigeria", 29 January 2013. https://channelstv.com/2013/01/29/senate-directs-cbn-to-recover-n35-5bn-aviation-fund-from-air-nigeria
+[^al-will13]: The Will, as carried by The Nigerian Voice, "Dana: Senate Calls for Demuren's Sack", 30 January 2013. https://www.thenigerianvoice.com/news/106753/dana-senate-calls-for-demuren039s-sack.html
+[^al-bdletters]: Ngozi Ekugo, BusinessDay, "Court admits evidence of Arumemi-Ikhide acknowledging Arik air's debt to AMCON in trial", 29 October 2026. https://businessday.ng/news/legal-business/article/court-admits-evidence-of-arumemi-ikhide-acknowledging-arik-airs-debt-to-amcon-in-trial
+[^al-sunkuru]: Lukman Olabiyi, The Sun (Nigeria), "EFCC witness admits Union Bank granted facilities to Arik Air", 12 December 2026. https://thesun.ng/efcc-witness-admits-union-bank-granted-facilities-to-arik-air
+[^al-tvc]: Kazeem Kasali, TVC News, "N76bn, $31.5m Fraud: Witness Says Union Bank Confirmed Arik Air's Foreign Loan Was Performing", 10 December 2026. https://www.tvcnews.tv/n76bn-31-5m-fraud-witness-says-union-bank-confirmed-arik-airs-foreign-loan-was-performing/

@@ -5,7 +5,7 @@
 | 1 November 1925 | Aircraft of the Royal Air Force land at Kano, having touched Maiduguri earlier the same day.[^ch01-orange] |
 | 5 February 1955 | A Bristol Freighter of the West African Airways Corporation crashes near Calabar. Thirteen die.[^ch01-asn1955] |
 | 24 June 1956 | A BOAC Argonaut crashes in a storm after takeoff from Kano. Thirty two die.[^ch01-argonaut] |
-| 1 October 1958 | The company that becomes Nigeria Airways begins flying.[^ch02-wiki] |
+| 1 October 1958 | The company that becomes Nigeria Airways begins flying.[^ch02-decker][^ch02-wiki] |
 | 1 May 1961 | The government buys out its partners in the airline.[^ch02-decker] |
 | 5 June 1969 | A Nigerian fighter shoots down a Red Cross aircraft on its way to Biafra with relief.[^ch02-frus] |
 | 20 November 1969 | A VC10 of Nigeria Airways crashes on approach to Lagos. All 87 aboard die.[^ch02-asnvc10] |
@@ -22,7 +22,7 @@
 | 7 November 1996 | ADC Flight 086 dives into the Lagos lagoon. All 144 aboard die.[^ch06-report] |
 | January 2000 | The Nigerian Civil Aviation Authority dates its history from this month.[^ch11-ncaa20] |
 | 4 May 2002 | EAS Flight 4226 crashes into the Gwammaja district of Kano.[^ch07-report] |
-| 17 April 2003 | An Airbus in the colours of Nigerian Global arrives at Lagos.[^ch16-mg] |
+| 17 April 2003 | An Airbus in the colours of Nigerian Global arrives in Nigeria.[^ch16-mg] |
 | May 2003 | The federal cabinet orders the liquidation of Nigeria Airways.[^ch03-thisday03] |
 | 22 October 2005 | Bellview Flight 210 crashes at Lisa. All 117 aboard die.[^ch08-belreport] |
 | 10 December 2005 | Sosoliso Flight 1145 burns at Port Harcourt. The dead number 108.[^ch08-sosreport] |
@@ -38,13 +38,13 @@
 | 16 February 2013 | The reports on Bellview and ADC 053 are released.[^ch09-release] |
 | March 2013 | Harold Demuren is removed as head of the regulator.[^ch10-pmnews] |
 | 3 October 2013 | A charter of Associated Airlines crashes at Lagos. Sixteen die.[^ch10-assoc] |
-| 12 August 2015 | A Bristow helicopter falls into the Lagos lagoon. Six die.[^ch10-bristow] |
+| 12 August 2015 | A Bristow helicopter falls into the Lagos lagoon. Six die.[^ch12-bristowrep] |
 | 9 February 2017 | The state debt agency takes over Arik Air.[^ch12-arikrot] |
 | 13 March 2017 | The final report on Dana 992 is published.[^ch10-apreport] |
 | 21 May 2021 | An air force aircraft crashes at Kaduna. General Attahiru and ten others die.[^ch10-kaduna] |
 | September 2022 | Nigeria drops off the American list, because no Nigerian airline had flown there for two years.[^ch10-cat1] |
 | 5 August 2024 | A Federal High Court voids the Nigeria Air sale.[^ch16-cablecourt] |
-| 24 October 2024 | An Eastwind Aviation helicopter crashes off Bonny. Eight die.[^ch10-eastwind] |
+| 24 October 2024 | An Eastwind Aviation helicopter crashes in the Bight of Bonny. Eight die.[^ch10-eastwind] |
 | April 2026 | An international mission scores Nigerian oversight at 91.45 percent, subject to review.[^ch17-icvm] |
 | 23 July 2026 | An Enugu Air jet overruns at Benin City. All 68 aboard are unhurt.[^ch17-nsib] |
 | 5 October 2026 | An air force ATR 42 crashes at Igbokoda. All 25 aboard die.[^ch10-reuters] |
@@ -167,7 +167,7 @@ an aircraft and engineers write what they did about it.
 **Thrust reverser.** The device that turns the push of an engine forward to slow the aircraft after landing.
 
 **TRACON.** The national radar network, taken into use at Lagos in 2009
-and commissioned in 2010.[^ch06-thesis][^ch09-defenceweb]
+and commissioned in 2010.[^ch06-trust][^ch06-thisday18]
 
 **Windshear.** A sudden change in the speed or direction of the wind over a short distance. See Chapter 9.
 

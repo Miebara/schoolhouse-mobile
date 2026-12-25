@@ -33,9 +33,9 @@ State on 15 December 2012.[^ch10-yakowa]
 The passengers were mostly majors and officers of equal rank from the
 navy and the air force. They were the senior class at Jaji, the
 fifteenth to take the course, and they had been in Lagos to tour the
-navy.[^ch05-omoigui] Among them were five officers from Ghana and one
-each from Tanzania, Zimbabwe and Uganda.[^ch05-asn] Such a course is
-where an army sends the people it expects to promote.
+navy.[^ch05-omoigui][^ch05-vanguard12] Among them were five officers
+from Ghana and one each from Tanzania, Zimbabwe and Uganda.[^ch05-asn]
+Such a course is where an army sends the people it expects to promote.
 
 They should have left on the Friday, but the Hercules developed a fault
 and did not go,[^ch05-vanguard12] and on the Saturday it was put off
@@ -49,7 +49,9 @@ engines, delivered to Nigeria in the 1970s and numbered NAF 911. It was
 built to seat 92 soldiers. More than 150 people got in. Omoigui wrote
 that most had no seat belts and that some of the luggage was
 loose.[^ch05-omoigui] The two pilots were Wing Commanders J. P.
-Alabesunu and A. S. Mamadi.[^ch05-omoigui][^ch05-vanguard12]
+Alabesunu and A. S. Mamadi.[^ch05-omoigui][^ch05-vanguard12] The website
+Archivi.ng, working from newspapers of the time, spells the surname of
+the first pilot Alaboson.[^ch05-archivi]
 
 ![A C-130 of the Nigerian Air Force, the type that was lost at Ejigbo. The record of the picture does not say which aircraft of the fleet this is, or when it was taken.](figures/photos/c130.jpg "Bob Adams. Creative Commons BY-SA 2.0.")
 
@@ -60,10 +62,11 @@ engine failed. The nose dropped and the aircraft went into a mangrove
 swamp.[^ch05-asn] The air had been clear and visibility
 good.[^ch05-latimes]
 
-Funke Akanni, one of the people in the streets of Ejigbo who had watched
-it go over, was quoted as calling it one of the most dangerously low
-flights. Bola Arije, a resident of Okota, compared the noise of the
-impact to an earthquake.[^ch05-abiyamo]
+Funke Akanni, a resident of Ejigbo, was quoted as calling it one of the
+most dangerously low flights. Bola Arije, a resident of Okota, compared
+the noise of the impact to an earthquake. Their words were collected
+later by a blog, which does not name the newspapers it took them
+from.[^ch05-abiyamo]
 
 ## Sunday
 
@@ -75,14 +78,14 @@ Omoigui, who reported both, could not say which was right. A few
 civilians and airmen got close to the place that night and turned back,
 because it was too dark and the swamp too deep.[^ch05-omoigui]
 
-The government said the crash was not confirmed until Sunday morning,
-when bodies were seen floating.[^ch05-independent] Hundreds of relatives
-had reached the swamp by then, and a reporter for the Associated Press
-heard the screams of women. Clothes, shoes and toiletries were spread
-over the surface.[^ch05-latimes] The nose and one wing were buried in
-the mud. An airline pilot who had come to look, and whom the agency did
-not name, was overheard as he told a general that he thought it was
-engine failure.[^ch05-latimes]
+The crash was not confirmed until Sunday morning, when bodies were seen
+floating.[^ch05-independent] Hundreds of relatives had reached the swamp
+by then, and a reporter for the Associated Press heard the screams of
+women. Clothes, shoes and toiletries were spread over the
+surface.[^ch05-latimes] The nose and one wing were buried in the mud. An
+airline pilot who had come to look, and whom the agency did not name,
+was overheard as he told a general that he thought it was engine
+failure.[^ch05-latimes]
 
 Local people went at the wreck with iron bars, axes and
 cutlasses.[^ch05-archivi] There was talk of a chain saw, but with
@@ -106,16 +109,21 @@ of the time, as collected by the website Archivi.ng, and the historian
 Omoigui agree that no organised rescue came when it might have
 mattered.[^ch05-archivi][^ch05-omoigui] It has been said ever since that
 some of them lived for a time after the
-impact.[^ch05-omoigui][^ch05-newtelegraph] No document from 1992 that I
-have seen supports this, and no official has confirmed or denied it, so
-the families have had to live with the question.
+impact.[^ch05-omoigui][^ch05-newtelegraph] Omoigui wrote of reports that
+notes had been scribbled inside the wreck.[^ch05-omoigui] The magazine
+Newswatch was told by its sources, according to a later summary of its
+story, that the official panel had put the deaths down to suffocation,
+after swamp water entered through a crack in the tail.[^ch05-nws] I have
+found no official statement on it, so the families have had to live with
+the question.
 
 ## How many
 
 The government announced 163 dead and aviation databases give 159, while
 the families who went before a national commission spoke for 186
-officers.[^ch05-latimes][^ch05-baaa][^ch05-oputa] By more than one
-account there was no passenger list.[^ch05-omoigui][^ch05-asn]
+officers.[^ch05-latimes][^ch05-baaa][^ch05-oputa] Babangida gives 159 in
+his memoirs, with nine foreigners among them.[^ch05-ibb] By more than
+one account there was no passenger list.[^ch05-omoigui][^ch05-asn]
 
 They were buried together in Abuja on 5 October with full military
 honours.[^ch05-omoigui] The government had called off the celebrations
@@ -131,22 +139,24 @@ named Elegbede,[^ch05-omoigui] and then nothing was heard.
 
 In its issue of 17 May 1993 the magazine Newswatch told its readers that
 the findings had not been made public, and that its request to interview
-the head of the air force had not been granted.[^ch05-newswatch] Its
-reporters therefore wrote down what military sources had told them.
+the head of the air force had not been
+granted.[^ch05-newswatch][^ch05-nws] Its reporters therefore wrote down
+what military sources had told them.
 
-I know the issue only through a detailed summary, published on the
-anniversary in 2026, which sets out what it said. The panel had reported
-to the ruling military council. It put the crash down to the failure of
-engine number two, which was thought to be the best of the four, and on
-which engineers had worked that same day. The other engines had not
-given enough thrust. Maintenance methods were poor and some of the
-manuals were out of date.[^ch05-nws]
+I know the issue only through a detailed summary, posted on Facebook on
+the anniversary in 2026, which sets out what it said. The panel had
+reported to the ruling military council. It put the crash down to the
+failure of engine number two, which was thought to be the best of the
+four, and on which engineers had worked that same day. The other engines
+had not given enough thrust. Maintenance methods were poor and some of
+the manuals were out of date.[^ch05-nws]
 
 For about seven months, the summary goes on, the aircraft had been
 grounded, until roughly three weeks before the crash. Four days before
-the end it had been sent to move cars belonging to the president, and at
-Abuja it had needed up to three hours of repairs to a propeller. It was
-released for service on 25 September, the day before it fell.[^ch05-nws]
+the end it had been sent to move the official cars of the president, and
+at Abuja it had needed up to three hours of repairs to a propeller. It
+was released for service on 25 September, the day before it
+fell.[^ch05-nws]
 
 The sources of the magazine did not think the aircraft was too heavy,
 but they did think it was badly packed. There were more people than
@@ -205,14 +215,16 @@ official, filed a petition of her own. She suspected that the passengers
 had been deliberately ordered on to a faulty plane. She did not appear
 on the day and the commission struck the petition out without hearing
 it.[^ch05-oputa] No evidence of sabotage or of a plot has ever been made
-public, and Babangida has called the idea a wicked rumour.[^ch05-ibb]
+public, and Babangida has put the talk of sabotage down to mischief
+makers and called the story of a plot a more wicked version of the
+rumour.[^ch05-ibb]
 
 When the main petition was called, on 17 July 2001, the two sides asked
-for time to settle, and on 19 September they signed. The Ministry of
-Defence promised school fees, pensions, gratuities, houses and cars. The
-fourth and last clause concerned the report. It would be given to the
-petitioners "as soon as it is received by the Chief of Air Staff from
-the manufacturers of the C-130 Hercules aircraft".[^ch05-oputa]
+for time to settle, and on 19 September 2001 they signed. The Ministry
+of Defence promised school fees, pensions, gratuities, houses and cars.
+The fourth and last clause concerned the report. It would be given to
+the petitioners "as soon as it is received by the Chief of Air Staff
+from the manufacturers of the C-130 Hercules aircraft".[^ch05-oputa]
 
 That was nine years after the crash. If Newswatch was right, a report
 had been in the hands of the ruling council since May 1993 or earlier.

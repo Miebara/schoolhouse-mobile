@@ -15,10 +15,13 @@ the bottom to mark the place, and when he had finished fishing he went
 home.[^ch06-report]
 
 He was the nearest witness to the death of 144 people, and he had not
-seen it. Nobody in the villages had. The person who came closest to
-seeing was in a room at the airport in Lagos, 32 nautical miles away,
-where a radar controller watched a label with the number of the flight
-beside it. He said that it dropped off his screen.[^ch06-report]
+seen it. Nobody in the villages had. The Associated Press reported the
+next day that the crew of another aircraft had seen a ball of
+fire,[^ch06-ap] although the investigators found no fire in the
+air.[^ch06-report] The man whose job was to watch was in a room at the
+airport in Lagos, 32 nautical miles away, where a radar controller
+watched a label with the number of the flight beside it. He said that it
+dropped off his screen.[^ch06-report]
 
 ## The best in the country
 
@@ -27,7 +30,8 @@ afternoon.[^ch06-randle] It was a Boeing 727 built in 1969, with 134
 passengers and a crew of ten.[^ch06-report] Port Harcourt is the centre
 of the oil industry, and the route was popular with foreign oil staff.
 The British government thought that six of its citizens were on
-board.[^ch06-ap]
+board,[^ch06-ap] though the spokesman of the airline later counted five
+foreigners in all.[^ch06-ukim]
 
 One of the Nigerians was Claude Ake, 57, a political scientist who had
 been engaged to teach that term at Yale. The year before, he had
@@ -259,9 +263,10 @@ after the crash, although Ukim says that the checks found nothing wrong
 with its aircraft, and it lost the money it had put down on five
 more.[^ch06-ukim][^ch06-randle] Ukim, who spoke for the airline, has
 also alleged that officials tried to hide what had happened, and that
-the details of the controller on duty were removed from the
-record.[^ch06-ukim] No official answer to that has been reported. The
-published report does not give the name of the controller.[^ch06-report]
+the details of the controller on duty were removed from the record. He
+also wrote that years later the government quietly owned up.[^ch06-ukim]
+I have found no public statement in which it did so. The published
+report does not give the name of the controller.[^ch06-report]
 
 Judgment came on 10 November 2009, thirteen years after the crash.
 Justice Charles Archibong found that the government bodies he was
@@ -274,8 +279,8 @@ appealed.[^ch06-randle]
 
 The panel had asked for a national body to deal with
 disasters,[^ch06-report] and this recommendation at least was followed
-by a law. In March 1999 Act 12 of that year set up the National
-Emergency Management Agency.[^ch06-nema]
+by a law. In March 1999 Act 12, amended later that year by Act 50, set
+up the National Emergency Management Agency.[^ch06-nema]
 
 ## The new screens
 

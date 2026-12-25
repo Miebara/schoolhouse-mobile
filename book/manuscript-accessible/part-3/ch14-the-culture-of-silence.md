@@ -76,10 +76,10 @@ international procedure had to be followed first.[^ch08-senate]
 After the Dana crash in June 2012 a campaign group called the Right to
 Know Initiative went through the website of the bureau. It counted 24
 reports there, all posted in 2008 and 2009. Since March 2009 nothing had
-been added. The group listed 32 further crashes and incidents for which
-it could find no report at all, Bellview, the second ADC crash and Kano
-among them, and wrote to four offices of government to ask for
-them.[^ch14-r2k]
+been added. The group listed 32 further crashes and incidents, by its
+own count, which has some entries twice, for which it could find no
+report at all, Bellview, the second ADC crash and Kano among them, and
+wrote to four offices of government to ask for them.[^ch14-r2k]
 
 That same June the Sunday Punch put the question to Captain Muhtar
 Usman, who then ran the bureau and would later run the regulator. The
@@ -118,13 +118,14 @@ does protect the raw evidence of an inquiry, so that witnesses will go
 on talking to investigators.[^ch14-annex13] But it assumes that the
 report will follow.
 
-A year passed, and another, in which the bureau did put out a
-preliminary report and four short statements, as Annex 13
-asks.[^ch14-dana] On 1 June 2016 Okwulehie spoke at a school in Abuja,
-among the girls his wife had taught. Audits of the airlines had been
-carried out, he said, "but they are just wasting in the shelves." He
-asked for them, and for the final report on the crash. "The aviation
-industry is not a secret cult."[^ch14-dailypost]
+The bureau had put out a preliminary report in September 2012, and it
+published four short statements in the time it took to finish, as Annex
+13 asks.[^ch14-dana] The final report did not come. On 1 June 2016
+Okwulehie spoke at the school in Abuja where his wife had been
+principal. Audits of the airlines had been carried out, he said, "but
+they are just wasting in the shelves." He asked for them, and for the
+final report on the crash. "The aviation industry is not a secret
+cult."[^ch14-dailypost]
 
 On 2 September lawyers for 26 families wrote to the Minister of
 Transport, Rotimi Amaechi. The causes of the crash "remain unknown more
@@ -151,9 +152,11 @@ tender papers and the invoices. When it did not get them it went to
 court. A year later Justice Ibrahim Buba dismissed the suit at the
 Federal High Court in Lagos. The information, he ruled, fell under an
 exception for material already published, since the allocation was in
-the federal budget.[^ch14-icirfoi] The House of Representatives had
-said, ten months before, that the purchase was not in the
-budget.[^ch14-voicecars]
+the federal budget. He also accepted objections about notice and about
+the power of the court to hear the case.[^ch14-icirfoi] The minister has
+said that the cars were properly bought.[^ch12-nationod] The House of
+Representatives had said, ten months before, that the purchase was not
+in the budget.[^ch14-voicecars]
 
 The difference may lie in the question. The budget held a sum for
 vehicles, and the House had found that this purchase went beyond it.
@@ -163,8 +166,9 @@ vehicles, and the House had found that this purchase went beyond it.
 The accident bureau is now the Nigerian Safety Investigation Bureau, and
 it covers railways, roads and boats as well. The law that created it in
 2022 says that it "shall immediately after the completion of an
-investigation" publish the final report. The minister and the president
-no longer stand in the way.[^ch14-nsib44]
+investigation" publish the final report. The president is still sent a
+copy, but nothing in the section makes the public wait for
+him.[^ch14-nsib44]
 
 The flow had improved even before the law, and by May 2022 the bureau
 had released 75 aviation reports since 2007, by its own count, and all
@@ -193,25 +197,28 @@ but it does not say when an investigation must be finished.
 
 Some of the silence comes before the crash, as when former pilots of
 Dana told the investigators that defects were left out of the technical
-log. The investigators confirmed some of what they said. Then they
-pointed out that the pilots had taken part in it, and had told nobody at
-the time.[^ch14-dana]
+log. Most of them had been dismissed or had left in anger, the report
+noted, and said that they were owed money. The investigators confirmed
+some of what they said. Then they pointed out that the pilots had taken
+part in it, and had told nobody at the time.[^ch14-dana]
 
 Twelve years later the bureau met the habit again, at Eastwind Aviation,
-the company whose helicopter flew into the sea off Bonny in October
-2024. Pilots there were discouraged from any entry of defects in the log
-by their own hand. They told the engineers, who made the entries. The
-manager said this was because some entries by pilots could not be read,
-and the bureau called the practice unsafe. It also found that the
-helicopter had no flight data recorder, although the law required one. A
-test report sent to the regulator had described the recorders as
-working, but it dated from the time of an earlier owner.[^ch10-eastwind]
+the company whose helicopter flew into the sea in the Bight of Bonny in
+October 2024. Pilots there were discouraged from any entry of defects in
+the log by their own hand. They told the engineers, who made the
+entries. The manager said this was because some entries by pilots could
+not be read, and the bureau called the practice unsafe. It also found
+that the helicopter had no flight data recorder, although the law
+required one. A test report sent to the regulator had described the
+recorders as working, but it dated from the time of an earlier
+owner.[^ch10-eastwind]
 
 In April 2018, at the end of the report on Associated Airlines, the
 bureau asked the regulator for a confidential system through which
 people could speak.[^ch14-blueprint] The Civil Aviation Act of 2022
-orders the regulator to run one, without punishment, and to protect the
-identity of those who use it.[^ch14-caa]
+orders the regulator to run a voluntary one, without punishment, beside
+a compulsory one that can punish, and to protect the identity of those
+who use it.[^ch14-caa]
 
 John Nnorom had not waited for any such system. On 4 June 2012, the day
 after the Dana crash, a public letter began to circulate from him. He
@@ -231,8 +238,9 @@ What became of the money has been told in Chapter 13, and no court has
 settled it.
 
 Nine days after the letter from Nnorom the regulator stopped Air Nigeria
-from flying while it checked the aircraft.[^ch14-foxair] Its own letter
-to the airline, as published by SaharaReporters, said that what had made
-it act was a text message from someone inside, whose name it did not
-give, with a list of unpaid bills. It ended with the words "Pls help if
-you can."[^ch14-sahara]
+from flying while it checked the aircraft.[^ch14-foxair] The airline was
+soon in the air again, and on 19 June the regulator acted a second time.
+Its own letter to the airline, as published by SaharaReporters, said
+that what had made it act this time was a text message from someone
+inside, whose name it did not give, with a list of unpaid bills. It
+ended with the words "Pls help if you can."[^ch14-sahara]

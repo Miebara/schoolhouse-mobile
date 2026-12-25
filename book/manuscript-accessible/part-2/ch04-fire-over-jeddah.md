@@ -325,11 +325,11 @@ was unsafe, later pleaded guilty to eight counts of fraud connected with
 the business and was ordered to pay 234,000 dollars to creditors. In
 1998, seven years after the fire, the federal government declared that
 there had been deficiencies at Nationair, especially in
-maintenance.[^ch04-citynews][^ch04-simple][^ch04-wiki]
+maintenance.[^ch04-citynews][^ch04-simple][^ch04-pax][^ch04-wiki]
 
 The flight attendants of the Toronto base raised money among themselves
 for a plaque and planted a cherry tree. It honours the crew and the
-pilgrims together.[^ch04-memorial]
+pilgrims together.[^ch04-memorial][^ch04-citynews]
 
 The spare wheels that had waited behind a locked door in Accra flew back
 to Jeddah unused. The lead mechanic had thought of fitting them in

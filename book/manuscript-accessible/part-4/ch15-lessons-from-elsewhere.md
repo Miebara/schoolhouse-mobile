@@ -2,11 +2,11 @@
 
 # Chapter 16. Lessons from Elsewhere
 
-On the afternoon of 17 August 2001 the Federal Aviation Administration
-in Washington put out a news release about South Korea. The country, it
-said, "does not comply with international safety standards". It had been
-moved from Category 1 to Category 2, the grade the Americans give when
-they conclude that a government does not properly supervise its own
+On 17 August 2001 the Federal Aviation Administration in Washington put
+out a news release about South Korea. The country, it said, "does not
+comply with international safety standards". It had been moved from
+Category 1 to Category 2, the grade the Americans give when they
+conclude that a government does not properly supervise its own
 airlines.[^ch15-faakorea]
 
 Prime Minister Lee Han-dong called an emergency meeting with his foreign
@@ -89,14 +89,15 @@ belly, slid off the end of the runway and hit a concrete mound that
 carried a landing aid.
 
 Of the 181 people aboard, 179 died. The final report has not been
-published. In January 2026 the transport ministry told the National
-Assembly that the mound had not met the standard. It stood 199 metres
-from the end of the runway, inside the zone where such a structure is
-supposed to break when it is hit.[^ch15-muan] On the American list of
-April 2025, four months after the crash, South Korea was still in
-Category 1.[^ch15-iasalist] The grade measures whether a government is
-able to supervise, and does not promise that every airport has been
-looked at.
+published. In December 2026 the investigators gave the families a draft,
+and the families said that it lacked evidence.[^ch15-khan] In January
+2026 the transport ministry told the National Assembly that the mound
+had not met the standard. It stood 199 metres from the end of the
+runway, inside the zone where such a structure is supposed to break when
+it is hit.[^ch15-muan] On the American list of April 2025, four months
+after the crash, South Korea was still in Category 1.[^ch15-iasalist]
+The grade measures whether a government is able to supervise, and does
+not promise that every airport has been looked at.
 
 ## Indonesia, and the long way back
 
@@ -130,10 +131,10 @@ had been given three months to improve.[^ch15-aljazeera07] In 2009
 parliament passed a new aviation act to replace the law of
 1992.[^ch15-icaowp] Even so, Europe released the airlines only a few at
 a time. Garuda and a handful of others came off the list from 2009
-onward. Lion Air, Batik Air and Citilink waited until
-2016.[^ch15-jakpost] In August of that year the United States restored
-Category 1, nine years and four months after it was taken
-away.[^ch15-faaindo] On 14 June 2018 the Commission cleared every
+onward. Lion Air, Batik Air and Citilink waited until June
+2016.[^ch15-jakpost][^ch15-eu16] In August of that year the United
+States restored Category 1, nine years and four months after it was
+taken away.[^ch15-faaindo] On 14 June 2018 the Commission cleared every
 remaining airline in the country.[^ch15-jakpost] The Indonesian
 government reported that its score in the audit of the International
 Civil Aviation Organization, known as ICAO, had passed 80
@@ -189,13 +190,12 @@ Category 2 over serious concerns about government
 oversight.[^ch15-ghanacat2]
 
 What followed drew little attention because there was nothing to
-photograph. The Ghana Civil Aviation Authority worked through the ICAO
-audit questions one by one. In April 2019 an ICAO team came to check the
-answers, and the country came out with 89.89 percent, a provisional
-score that was reported as the highest in Africa. Levers Mabaso, the
-chairman of the regional safety group for Africa, said Ghana had moved
-from fifteenth place on the continent to first. He also warned his hosts
-not to relax, because South Africa had once been first and had
+photograph. In April 2019 an ICAO team came to check the work of the
+Ghana Civil Aviation Authority, and the country came out with 89.89
+percent, which was reported as the highest score in Africa. Levers
+Mabaso, the chairman of the regional safety group for Africa, said Ghana
+had moved from fifteenth place on the continent to first. He also warned
+his hosts not to relax, because South Africa had once been first and had
 relaxed.[^ch15-graphic]
 
 The American grade was slower to follow, for on the American list dated

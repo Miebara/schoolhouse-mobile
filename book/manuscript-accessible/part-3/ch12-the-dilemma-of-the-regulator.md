@@ -11,7 +11,7 @@ short of trained people.[^ch09-roundup]
 
 President Olusegun Obasanjo had put him in charge in December 2005, the
 month of the crash at Port Harcourt. He was 60 then and ran a cargo
-airline that he had founded himself. He had gone to school in Ijebu Ode,
+airline that he had helped to found. He had gone to school in Ijebu Ode,
 won a Soviet scholarship in 1965, learned Russian in Moscow and taken a
 degree in aeronautical engineering in Kiev. The Massachusetts Institute
 of Technology gave him a doctorate for work on turbine blades for jet
@@ -77,11 +77,13 @@ Sosoliso and ADC had killed 321 people on board in 53 weeks, and a count
 that begins at the worst moment is likely to improve. Between then and
 the start of June 2012, a survey of fatal accidents in The Atlantic
 Digest finds a single Nigerian airliner lost, a small turboprop flown
-without passengers in 2008.[^ch09-digest] But no large airliner had been
-lost in the five and a half years before Kano either, under the weaker
-regulator, although a small one crashed at Yola in 1997 and killed five
-people.[^ch12-yola] I think that money, inspectors and a man willing to
-say no made a difference, but so may the closing of the weakest
+without passengers in 2008.[^ch09-digest] But no airliner crash had
+killed more than five people in the five and a half years before Kano
+either, under the weaker regulator. A small airliner crashed at Yola in
+1997 and killed five,[^ch12-yola] and an ADC jet was wrecked at Calabar
+in the same year with the loss of one of the 55 people
+aboard.[^ch12-calabar] I think that money, inspectors and a man willing
+to say no made a difference, but so may the closing of the weakest
 airlines, and I cannot separate the two.
 
 ## Looking for the next one
@@ -117,12 +119,13 @@ would be unfair to mark them against a law not yet written. But one of
 them shows what the rules are for.
 
 On Dana flight 992 the two pilots knew that an engine had failed and
-told nobody on the ground. The captain talked of an investigation by the
-regulator.[^ch10-report] If people think that they will be punished for
-speaking they will not speak, and the company will learn of the danger
-from the wreck. Nor can everything be forgiven. The usual answer is that
-an honest mistake should be safe to report, while recklessness should
-not be protected.[^ch11-just]
+told nobody on the ground until the second had failed as well. The
+captain talked of an investigation by the regulator.[^ch10-report] If
+people think that they will be punished for speaking they will not
+speak, and the company will learn of the danger from the wreck. Nor can
+everything be forgiven. The usual answer is that an honest mistake
+should be safe to report, while recklessness should not be
+protected.[^ch11-just]
 
 It is possible to have the system on paper and not in life. In 2021 the
 regulator suspended the Boeing 737s of Azman Air after three incidents
@@ -172,7 +175,8 @@ trained on the type, he said, and Demuren had taken over at a time when
 the safety record of the country was at its lowest.[^ch11-ncaareply] A
 pressure group, the Civil Society Aviation Coalition, added that the
 investigators had not finished their work, so the House could not yet
-know why the aircraft fell.[^ch11-csac]
+know why the aircraft fell. Much of its statement was in the same words
+as that of the authority.[^ch11-csac]
 
 On the night of Monday 11 March 2013 a statement three paragraphs long
 came out of the office of the Secretary to the Government in Abuja.
@@ -227,23 +231,26 @@ court filing she said they were meant to protect visiting inspectors
 from the International Civil Aviation Organization at the height of the
 Boko Haram bombings.[^ch11-guardiancars] The House committee found that
 she had gone past her approval limit of 100 million naira and that the
-procurement had not followed due process. On 19 December 2013 the House
-asked the president to review her position. Her office accused the
-lawmakers of a hidden agenda.[^ch11-voicecars]
+procurement had not followed due process. She said that it
+had.[^ch12-nationod] On 19 December 2013 the House asked the president
+to review her position. Her office accused the lawmakers of a hidden
+agenda.[^ch11-voicecars]
 
 She was dropped from the cabinet on 12 February
 2014.[^ch11-vanguardcars] In August 2015 a Federal High Court judge
 ordered the anti corruption agencies to leave her alone over the cars
-until her suit against them was decided.[^ch11-guardiancars] No report
-shows that the matter of the cars ever came to trial, and no court has
-found that she did wrong in it. A separate case about ministry contracts
-did reach one. In December 2025 she and a former aide, Gloria Odita,
-were charged on five counts over about 2.4 billion naira, and both
-pleaded not guilty. On 26 March 2026, after talks between the two sides,
-Justice Hamza Muazu struck out the charges and discharged them both. Two
-companies linked to her pleaded guilty, by a plea that Oduah entered on
-their behalf, and were wound up, and 1.98 billion naira was forfeited to
-the state.
+until her suit against them was decided.[^ch11-guardiancars] That suit
+was dismissed in February 2016, because nothing that she complained of
+had happened in Lagos,[^ch12-nationod] and a second one failed in Abuja
+that October.[^ch12-whistler] No report shows that the matter of the
+cars ever came to trial, and no court has found that she did wrong in
+it. A separate case about ministry contracts did reach one. In December
+2025 she and a former aide, Gloria Odita, were charged on five counts
+over about 2.4 billion naira, and both pleaded not guilty. On 26 March
+2026, after talks between the two sides, Justice Hamza Muazu struck out
+the charges and discharged them both. Two companies linked to her
+pleaded guilty, by a plea that Oduah entered on their behalf, and were
+wound up, and 1.98 billion naira was forfeited to the state.
 
 Oduah has always denied wrongdoing.[^ch12-oduah]
 
@@ -268,7 +275,8 @@ takeoff began a recorded voice gave that warning, and then another, that
 the system which protects against a failed engine was not armed. The
 gauge for the right propeller showed about half the proper speed. "We
 are not getting it," the first officer said, and asked if they should
-stop. "No," said the captain, and told him to go on.[^ch10-assoc]
+stop. "No, let's continue," said the captain, who was
+flying.[^ch10-assoc]
 
 The aircraft was lifted off at about 95 knots, before its decision
 speed. It rose to 118 feet, stalled and fell into the Joint Users
@@ -279,11 +287,11 @@ company culture and "inadequate regulatory oversight".[^ch10-assoc]
 
 ## The chair
 
-In 2016 Demuren went to a breakfast meeting of the Aviation Safety Round
-Table Initiative, a body of industry professionals, in Lagos and was
-asked what had been the hardest part of the job. Political interference,
-he said.[^ch11-times] A year later he told another meeting of the same
-body that a minister had tried to influence him into decisions that
+In 2016 Demuren told a breakfast meeting in Lagos of the Aviation Safety
+Round Table Initiative, a body of industry professionals, that the
+greatest challenge facing the regulator was political
+interference.[^ch11-times] A year later he told another meeting of the
+same body that a minister had tried to influence him into decisions that
 might have harmed safety, and that he had refused.[^ch11-businessday] He
 did not name the minister in either report. He had served under six of
 them, by the names and dates in a list published by Pulse
@@ -291,9 +299,9 @@ Nigeria.[^ch11-pulse] Each had, on average, a little over a year to
 learn why an airline must sometimes be kept on the ground.
 
 In the history of the authority, which it counts from January 2000, the
-first head was sacked in May 2002, eleven days after the crash at Kano,
-before any inquiry had reported. The third left in the month of Port
-Harcourt. Demuren was removed nine months after Dana, and Folayele
+first head was sacked in May 2002, within eleven days of the crash at
+Kano, before any inquiry had reported. The third left in the month of
+Port Harcourt. Demuren was removed nine months after Dana, and Folayele
 Akinkuotu, who took over that July, was gone by the following March,
 when the president dismissed the heads of nearly all the aviation
 agencies together.[^ch11-ncaa20][^ch11-voa][^ch11-africanmanager] Muhtar
@@ -306,26 +314,30 @@ had no details of the reasons.[^ch11-ncaa20][^ch11-cable2017]
 
 The list is short, and I do not want to read too much into it. But most
 of these departures came soon after a crash or a change of minister, and
-none was explained in public by the quality of the safety work.
+in none have I found a failure in the safety work given as the official
+reason.
 
 A new Act, passed in 2022 while Hadi Sirika was minister, tried to
 protect the chair.[^ch12-sirikaact] The authority "shall not, except as
 provided under this Act, take directives from any person or authority."
-The president could now remove a director general only for listed
-causes, and only if the Senate agreed.[^ch11-act] The clause was soon
-tested. In December 2023 President Bola Tinubu dismissed the heads of
-the aviation agencies. For Musa Nuhu at the regulator he used a
-different word. Nuhu was suspended, so that the Economic and Financial
-Crimes Commission could investigate his tenure, and a director named
-Chris Najomo was put in to act.[^ch11-trust2024] Nuhu denied wrongdoing.
-In June 2024 his lawyers said that a report that he was about to be
-charged was false and defamatory, and no later report of a charge has
-been traced.[^ch11-nuhu] His term ran out while he was still suspended,
-and in February 2025 Najomo was confirmed in his place.[^ch11-najomo]
-The Senate was asked to approve the new man.
-
-I have found no record that it was ever asked to approve the removal of
-the old one.
+The list of causes stayed, and the president now needed the Senate to
+agree as well. The words in the old law that let him suspend a director
+general were gone.[^ch11-act][^ch09-act] The clause was soon tested. In
+December 2023 President Bola Tinubu dismissed the heads of the aviation
+agencies. For Musa Nuhu at the regulator he used a different word. Nuhu
+was suspended, so that the Economic and Financial Crimes Commission
+could investigate his tenure, and a director named Chris Najomo was put
+in to act.[^ch11-trust2024] Nuhu denied wrongdoing. In June 2024 his
+lawyers said that a report that he was about to be charged was false and
+defamatory, and no later report of a charge has been traced.[^ch11-nuhu]
+In October 2025 a court in Abuja dismissed a suit he had brought against
+a second agency, the anti corruption commission known as the ICPC. By
+its account it had invited him over three official vehicles that he had
+kept, and he had called the invitation harassment.[^ch12-icpc] His five
+years were due to end on 23 February 2025.[^ch12-najomo24] On the sixth
+of that month the Senate confirmed Najomo in his
+place.[^ch12-najomosen][^ch11-najomo] I have found no record that it was
+ever asked to approve the removal of the old one.
 
 ## The letter
 
@@ -350,9 +362,10 @@ If the minister was right about the audit, the regulator had let an
 unfit airline fly. If the round table was right about the law, the
 minister had taken a power that was not his. The power also runs the
 other way. One morning in June 2010, in the summer of the American
-grade, the authority grounded Arik Air and IRS Airlines over unpaid
-charges. The order was lifted at about ten, after the minister of the
-day, Fidelia Njeze, stepped in.[^ch11-proshare]
+grade, a revenue task force of the authority and the airspace agency
+grounded Arik Air and IRS Airlines over unpaid charges. The order was
+lifted at about ten, after the minister of the day, Fidelia Njeze,
+stepped in.[^ch11-proshare]
 
 ## What has not happened since
 
@@ -376,22 +389,24 @@ remove the people who ran the regulator.
 Helicopters are outside that record, and theirs is worse. In August 2015
 one belonging to Bristow fell into the lagoon at Lagos after a worn part
 of its controls came apart, and six of the twelve on board
-died.[^ch10-bristow] In August 2020 a small one ran out of fuel and
-crashed in the Opebi district of Lagos, where three people
-died.[^ch10-quorum] In October 2024 one run by Eastwind Aviation flew
-into the sea on its way to an oil platform, and all eight on board
-died.[^ch10-eastwind]
+died.[^ch10-bristow][^ch12-bristowrep] In August 2020 a small one ran
+out of fuel and crashed in the Opebi district of Lagos, where three
+people died.[^ch10-quorum][^ch12-opebi] In October 2024 one run by
+Eastwind Aviation flew into the sea on its way to an oil platform, and
+all eight on board died.[^ch10-eastwind]
 
 ## Five percent
 
 The authority gets nothing from the federal budget. It lives on its
 share of the ticket charge, which the airlines collect and pass
 on.[^ch11-arise] In July 2026 a bill before the National Assembly
-proposed to cut that share, to the benefit of the Nigerian Airspace
-Management Agency. Michael Achimugu, who speaks for the authority, told
-reporters in Abuja what the money bought. It kept inspectors trained,
-and paid well enough to lower the risk that they could be compromised.
-"The NCAA needs more funding, not less."[^ch11-tsc]
+proposed to cut that share, which the Act of 2022 had already trimmed to
+56 percent, to 40 percent, to the benefit of the Nigerian Airspace
+Management Agency.[^ch12-naape] Michael Achimugu, who speaks for the
+authority, told reporters in Abuja what the money bought. It kept
+inspectors trained, and paid well enough to lower the risk that they
+could be compromised. "The NCAA needs more funding, not
+less."[^ch11-tsc]
 
 In December Goodwin Ameh, an official of the same authority, explained
 the other half of the arrangement at a meeting in Lagos. The airlines

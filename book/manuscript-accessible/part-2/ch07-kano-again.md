@@ -128,9 +128,10 @@ deaths among their members.[^ch07-survey] The survey counted residents
 and not worshippers or visitors who happened to be in the street.
 Mohammed Tahir Agamou, the state commissioner for religious affairs,
 said that the remains could not all be told apart and that a combined
-burial could not wait. A count made in such conditions could easily run
-too high.[^ch07-bbc7] I think the lower figure is nearer the truth, but
-no authority has ever publicly reconciled the two.
+burial could not wait.[^ch07-bbc7] It seems to me that a count made in
+such conditions could easily run too high, and I think the lower figure
+is nearer the truth, but no authority has ever publicly reconciled the
+two.
 
 Fifty six of the dead could not be identified. Six trucks carried them,
 wrapped in white cloth, from the prayers at the palace of the emir to

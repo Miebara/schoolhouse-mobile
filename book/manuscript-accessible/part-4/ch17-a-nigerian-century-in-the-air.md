@@ -23,9 +23,9 @@ there had been no other choice.[^ch17-tower] What kept the airport open
 now was backup equipment carried in from elsewhere.[^ch17-sahara]
 
 The controllers moved to the tower of the airport fire station. A mobile
-control tower was to follow within days. It took until 18 March, because
-the concrete platform it was to stand on needed about three weeks to
-set.[^ch17-tower]
+control tower was to follow, and the agency had not expected it to take
+three weeks. It took until 18 March, because the concrete platform it
+was to stand on had to set.[^ch17-tower]
 
 Nobody died. The fire had taken away the voices of the controllers, and
 their screens were already in question.
@@ -38,11 +38,13 @@ seven years, and in that time there were seven ministers of aviation and
 seven project teams.[^ch06-thesis][^ch06-trust][^ch06-vanguard10] It was
 bought from the French company Thales for 66.5 million euros and opened
 in 2010, with an expected life of ten years. The support contract ended
-in 2014 and was not renewed.[^ch06-sun18] Four years later ThisDay
-reported that stations at Kano and Talata Mafara had been stripped to
-keep others going.[^ch06-thisday18] By 2026 the network was in its
-sixteenth year. "The components are becoming obsolete with no spare
-parts," Umar said. "The airspace is at risk of losing surveillance
+in 2014 and was not renewed.[^ch06-thisday18][^ch06-sun18] Four years
+later ThisDay reported that stations at Kano and Talata Mafara had been
+stripped to keep others going. The agency denied that the network had
+broken down, and said that it was working well and that spare parts were
+bought regularly.[^ch06-thisday18][^ch06-sun18] By 2026 the network was
+in its sixteenth year. "The components are becoming obsolete with no
+spare parts," Umar said. "The airspace is at risk of losing surveillance
 service."[^ch17-timebomb]
 
 When radar fails controllers go back to an older method, in which pilots
@@ -97,8 +99,9 @@ trained.[^ch16-inspectors] By October the staff unions said that
 training for the year had been halted. The authority blamed late budgets
 and debts owed by the airlines. A mark like this one, said Gbenga
 Onitilo, an analyst quoted in the same report in Leadership, shows that
-corrections have been made, and only time shows whether they
-last.[^ch17-training]
+corrections have been made, and only time shows whether they last. The
+same analyst stressed that the allegations had not been
+proved.[^ch17-training]
 
 ## The passengers
 
@@ -246,7 +249,7 @@ ran off. And there was the concrete.[^ch17-nsib]
 At Muan in South Korea, 19 months before, a Jeju Air Boeing 737 that had
 landed on its belly hit a concrete mound that carried a landing aid, and
 179 people died. The cause of that crash has not been
-settled.[^ch17-muan]
+settled.[^ch17-muan][^ch15-khan]
 
 More than twenty years separate the drain at Port Harcourt from the
 blocks at Benin. In that time Nigeria built a bureau that can read

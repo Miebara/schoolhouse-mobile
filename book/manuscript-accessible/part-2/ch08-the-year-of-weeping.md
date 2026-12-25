@@ -53,11 +53,11 @@ one.[^ch08-belreport]
 
 On Sunday morning Bode Ojajuni, a spokesman for the police in Lagos,
 said the wreck had been found near Kishi, a town far to the north in Oyo
-State.[^ch08-ap] Abilola Oloko, the spokesman for that state, said more
-than half of the people on board had survived.[^ch08-ajfirst] So
-reporters set off for Kishi, and so did a team from the American embassy
-in Abuja.[^ch08-ajait][^ch08-cable1] At the Lagos airport hundreds of
-relatives waited for news.[^ch08-bbcfirst]
+State.[^ch08-ap][^ch08-ajfirst] Abilola Oloko, the spokesman for that
+state, said more than half of the people on board had
+survived.[^ch08-ajfirst] So reporters set off for Kishi, and so did a
+team from the American embassy in Abuja.[^ch08-ajait][^ch08-cable1] At
+the Lagos airport hundreds of relatives waited for news.[^ch08-bbcfirst]
 
 The aircraft was nowhere near Kishi. It was in Ogun State, just 14
 nautical miles north of the runway it had left, on a plantation of cocoa
@@ -70,9 +70,9 @@ nine.[^ch08-belreport] The country, however, learned the truth from a
 private television station, African Independent Television. Its
 reporters found the site and broadcast it, and journalists on the road
 to Kishi turned round.[^ch08-ajait] Oloko withdrew his survivors and
-blamed confusion at the scene.[^ch08-ap] In the middle of the afternoon
-the American embassy cabled Washington with the correct location and
-called its team back.[^ch08-cable1]
+blamed confusion at the scene.[^ch08-ap] Late in the afternoon the
+American embassy cabled Washington with the correct location and called
+its team back.[^ch08-cable1]
 
 On Monday the National Broadcasting Commission ordered African
 Independent Television off the air. It objected to pictures of bodies,
@@ -95,7 +95,9 @@ wrong part of the country.
 Neither recorder was found.[^ch08-belreport] Early reports said they had
 been,[^ch08-bbcmourn] and the error has been repeated ever since. The
 investigators had wreckage, paper and one wristwatch, which had stopped
-at 8.40.[^ch08-avherald]
+at 8.40. The clock of the tape recorder in the tower could be two or
+three minutes out, so the times in this chapter may not agree to the
+minute.[^ch08-belreport]
 
 The paper told them a good deal, though it did not solve the case. On 29
 September a pilot had written that the controls were heavy and stiff
@@ -132,30 +134,33 @@ joined Bellview that October and was released to command on 9
 November.[^ch08-belreport] The company rule required 500 hours on the
 type before command, and he had 47. Some of the hours he had claimed on
 the 737, in support of his licence, had been spent in a classroom in
-Miami.[^ch08-avherald] The simulator results he had handed to the
+Miami.[^ch08-belreport] The simulator results he had handed to the
 regulator differed in many places from those the training school in
-Denver gave the investigators, and the report does not explain why.
-Against all this must be set the word of pilots who had flown with him,
-who said that his performance was satisfactory.[^ch08-belreport]
+Denver gave the investigators, and the report adds that some of the
+exercises had not been done and that the signatures of the instructor
+did not match. Against all this must be set the word of pilots who had
+flown with him, who said that his performance was
+satisfactory.[^ch08-belreport]
 
 By the time of the crash he did have more than 1,000 hours on the type.
 The report added up his flying over ten months and came to 1,864 hours,
-where the limit was 1,000 in a year. That number does not agree with
-another in the same report, which gives him 91 hours in his last 28
-days, and the investigators said that his true flying and rest times
-could not be established.[^ch08-avherald]
+where the limit was 1,000 in a year. That number does not agree with the
+total of the airline, which gave him 1,053 hours in his whole time with
+the company, and the investigators said that his true flying and rest
+times could not be established.[^ch08-belreport]
 
 Villagers spoke of an explosion in the air,[^ch08-abc] and with that
 came the suspicion of a bomb. A burnt piece of the fuselage lay about
 100 feet from the crater, and the bureau took the suspicion seriously
 enough to call in the State Security Service and the American FBI. The
 FBI laboratory found no trace of explosives, although it could not tell
-whether the fire had begun before the impact or after
-it.[^ch08-belreport] In 2012 a former aviation minister, Femi
-Fani-Kayode, said publicly that American findings pointed to something
-beyond the airline, which he declined to name. Vanguard, the newspaper
-that carried his remarks, had not seen the documents he
-described.[^ch08-doctoring]
+whether the fire had begun before the impact or after it. The airline
+told the investigators that it suspected an explosive, but the report
+said that it gave no evidence for this.[^ch08-belreport] In 2012 a
+former aviation minister, Femi Fani-Kayode, said publicly that American
+findings pointed to something beyond the airline, which he declined to
+name. Vanguard, the newspaper that carried his remarks, had not seen the
+documents he described.[^ch08-doctoring]
 
 In the end the report gave no cause, because the bureau "could not
 identify conclusive evidence". It listed what might have mattered, which
@@ -167,10 +172,10 @@ of 2009, the public was not shown it until February
 2013.[^ch08-avherald] Bellview rejected the findings and said that they
 had been shaped by politics inside the bureau.[^ch08-nation]
 
-The family of Captain Imasuen had by then gone to court as well. They
-sued the airline and its directors for compensation that they said had
-never been paid, and in May 2014 the National Industrial Court ruled
-that it could hear the case.[^ch08-imasuen]
+The family of Captain Imasuen also went to court. They sued the airline
+and its directors for compensation that they said had never been paid,
+and in May 2014 the National Industrial Court ruled that it could hear
+the case.[^ch08-imasuen]
 
 Where the aircraft fell there is a garden of remembrance, which
 President Obasanjo opened on the first anniversary, with the names of
@@ -256,9 +261,9 @@ there was a loud screeching sound, and then the impact.[^ch08-trust]
 The DC-9 came down at 2.08 on the grass 70 metres to the left of the
 runway. Sixty metres further on, the tail struck a concrete drain that
 stood exposed in the ground. One engine tore off and lodged there. The
-aircraft broke apart and burned along a trail more than a kilometre
-long. The report said the drain was badly placed and a real danger to
-anything landing there, and listed it as a contributory
+aircraft broke apart along a trail more than a kilometre long, and
+burned along most of it. The report said the drain was badly placed and
+a real danger to anything landing there, and listed it as a contributory
 factor.[^ch08-sosreport]
 
 ![The DC-9 that crashed at Port Harcourt, eight years earlier. It was then YU-AJH of the Yugoslav airline JAT, and is seen here at Zurich on 28 September 1997.](figures/photos/dc9-1997.jpg "Aero Icarus. Creative Commons BY-SA 2.0.")
@@ -278,8 +283,8 @@ Rescuers brought out seven people alive and 103 bodies, and five of the
 seven died in hospital.[^ch08-sosreport] Of the 108 dead, sixty were
 from Loyola Jesuit College, among them all three children of Daniel
 Ilabor, a boy and two girls.[^ch13-nbc][^ch08-jmc] In the first days the
-newspapers printed other figures for the pupils, from 50 to 75, and some
-of them still circulate.
+newspapers printed other figures for the pupils, from 50 to
+71,[^ch08-bbcshake] and some of them still circulate.
 
 The airport had lost power that day, and about the lights the report
 left little doubt. Officials of the airports authority said the fault
@@ -317,9 +322,9 @@ As for the cause, the official finding was the decision of the crew to
 continue below the minimum height without sight of the runway. The
 contributing factors were the late and mishandled climb, the weather and
 the drain. The report added that the unlit runway may have made it
-harder to see, and it noted that Sosoliso had never trained its pilots
-to recognise or escape a sudden change of wind near the
-ground.[^ch08-sosreport]
+harder to see, and it found no evidence in the training papers of
+Sosoliso that recognising or escaping a sudden change of wind near the
+ground was part of its simulator training.[^ch08-sosreport]
 
 ## The mothers
 
@@ -373,7 +378,8 @@ One of the seven people brought out alive was a doctor, Priscillia
 Alaigba. On the Monday she lay in intensive care at the University of
 Port Harcourt Teaching Hospital. "If she survives the next two weeks I
 think the battle has been won," the head of the hospital, Uriah Etawo,
-told the Associated Press.[^ch13-nbc] She did not.[^ch13-wiki]
+told the Associated Press.[^ch13-nbc] She is not among the two who
+lived.[^ch13-wiki]
 
 Okwuchi was first treated in a clinic run by the oil company Shell, and
 then flown to Johannesburg, where she spent seven months in
@@ -400,12 +406,13 @@ goodbye. In the fourth month her family told her that no other pupil had
 lived.[^ch08-sun]
 
 In 2019 she put the number of her operations at about 125 or 130. The
-only other survivor, she said, was a woman named Bunmi Amusan, who had
-not been burned but who remembered everything, and whom she thought the
-more heavily burdened of the two.[^ch08-punch] Okwuchi finished school,
-took a degree with first class honours in Texas, and in 2017 sang her
-way to the final of the American television contest "America's Got
-Talent".[^ch08-legit]
+only other survivor was a woman named Bunmi Amusan. Okwuchi said that
+she had not been burned,[^ch08-punch] although the Associated Press
+reported at the time that the other survivors had burns.[^ch13-nbc] She
+remembered everything, and Okwuchi thought her the more heavily burdened
+of the two.[^ch08-punch] She finished school, took a degree with first
+class honours in Texas, and in 2017 sang her way to the final of the
+American television contest "America's Got Talent".[^ch08-legit]
 
 She calls the pupils who died the 60 Angels. Asked in 2018 why she had
 worked so hard, she spoke of the people they had left behind. "I needed

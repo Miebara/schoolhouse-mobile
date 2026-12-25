@@ -34,7 +34,9 @@ the water. The navy sent sonar.[^ch14-airside] Five days after the crash
 the sister of Sunday Micheal told The Punch that she no longer asked for
 anything but the bodies. In Yenagoa the family of Godstmine Tarabina
 said that nobody from the air force had been in touch with
-them.[^ch11-legitcivil]
+them.[^ch11-legitcivil] The air force later said that it had stayed in
+contact with the families,[^ch10-recorder] and it held a meeting with
+them on 28 October.[^ch11-wreath]
 
 On the day of the crash the Nigerian Safety Investigation Bureau, which
 investigates civil accidents, had explained why its people were not on
@@ -47,8 +49,8 @@ written request" from the armed forces.[^ch10-s42] Other countries draw
 the same line, and the international convention on civil aviation does
 not cover state aircraft at all.[^ch10-chicago] An army has secrets to
 keep. But the rule means that when soldiers die in the air, the service
-that maintained the aircraft and gave the order to fly is also the one
-that decides what their families are told.
+that owned the aircraft and gave the order to fly is also the one that
+decides what their families are told.
 
 ## The boy on the hill
 
@@ -76,7 +78,9 @@ investigation.[^ch09-generals] The Bureau of Aircraft Accidents Archives
 gives the cause as a descent begun too early and continued below the
 safe height.[^ch09-dornier] In October 2026 a survey of the record in
 The Atlantic Digest, a Nigerian publication, said that no official cause
-had ever been published.[^ch09-digest]
+had ever been published.[^ch09-digest] The Sun, however, has written of
+an investigation report that spoke of a descent in poor
+weather.[^ch09-chia]
 
 Eighteen months later the same hills took a second aircraft, a civil
 one. A small Beechcraft of Wings Aviation, with three crew and no
@@ -91,12 +95,12 @@ sends out a signal when it goes down.[^ch13-nema]
 
 ## Four more
 
-Between 2012 and 2023 four other military aircraft were lost with
-prominent people or with many. On 15 December 2012 a Navy helicopter
-crashed in Bayelsa State, and all six on board died. One was the
-governor of Kaduna State, Patrick Yakowa, and another was General Owoye
-Azazi, who as a lieutenant colonel had driven out in the dark to look
-for the Hercules at Ejigbo.[^ch10-yakowa]
+Between 2012 and 2023 the armed forces lost other aircraft, and four of
+those losses follow here. On 15 December 2012 a Navy helicopter crashed
+in Bayelsa State, and all six on board died. One was the governor of
+Kaduna State, Patrick Yakowa, and another was General Owoye Azazi, who
+as a lieutenant colonel had driven out in the dark to look for the
+Hercules at Ejigbo.[^ch10-yakowa][^ch05-omoigui]
 
 On 21 February 2021 a King Air on its way to search for students and
 teachers kidnapped from a school at Kagara reported an engine failure,
@@ -107,7 +111,8 @@ General Ibrahim Attahiru, and ten others. None survived.[^ch10-kaduna]
 In August 2023 a helicopter sent to bring soldiers out of an ambush in
 Niger State crashed with seven wounded men, a crew of four and the
 bodies of fourteen others. The military counted all eleven of the living
-among its losses.[^ch10-chukuba]
+among its losses.[^ch10-chukuba] By some accounts it may have been shot
+down.[^ch10-digest]
 
 ## Twenty seven findings
 
@@ -122,20 +127,22 @@ In May 2022 the head of the bureau, Akin Olateru, said that he had
 stopped. "We are unable to continue with the investigation to the final
 stage because we have not been given most information we required," he
 said. He still waited for the air force to make even the first report
-public.[^ch14-guardiannaf][^ch14-punchnaf] I have found no public reply
-from the air force.
+public.[^ch14-guardiannaf][^ch14-punchnaf] When The Punch asked in May
+2023, the spokesman of the air force said, "I don't have knowledge about
+the matter."[^ch14-punchnaf]
 
 For the crash at Igbokoda the air force set up a board of twelve under
 one of its own officers, and gave seats on it to the Nigerian Safety
 Investigation Bureau and to the Nigerian Civil Aviation Authority. The
 Senate asked that the findings be made public.[^ch14-airside] On 6
-November the cockpit voice recorder was found, intact.[^ch10-recorder]
-Twenty days later, at a memorial service at the military cemetery in
-Abuja, President Bola Tinubu promised a flat to each of the 25 families,
-and 100 million naira to each of the nineteen whose dead had been in
-uniform.[^ch11-sunflats] The head of the air force, Air Marshal Sunday
-Aneke, told them that the service owed them "clear and honest
-communication".[^ch10-memorial]
+November the air force announced that the cockpit voice recorder had
+been found, intact, with part of the flight data
+recorder.[^ch10-recorder] Twenty days later, at a memorial service at
+the military cemetery in Abuja, President Bola Tinubu promised a flat to
+each of the 25 families, and 100 million naira to each of the nineteen
+whose dead had been in uniform.[^ch11-sunflats] The head of the air
+force, Air Marshal Sunday Aneke, told them that the service owed them
+"clear and honest communication".[^ch10-memorial]
 
 ## The names
 

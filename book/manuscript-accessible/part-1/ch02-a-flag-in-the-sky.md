@@ -220,9 +220,9 @@ The government of Jordan announced that the runway had collapsed under
 the aircraft.[^ch02-nyt73] Its version was that a depression in the
 surface had snapped the landing gear. Nigerian officials denied it, and
 said that Waterman had ignored an order from the tower not to land.
-Experts consulted by Time suggested that both might be partly right, and
-that a heavy load of extra fuel might have made matters
-worse.[^ch02-time]
+Experts consulted by Time suggested a combination of factors, among them
+a heavy load of extra fuel, although the aircraft was thought to be
+under its limit for landing.[^ch02-time]
 
 The Nigerian government set up a tribunal, which took more than two and
 a half years. Its findings, made public in Lagos on 17 September 1975,
@@ -263,6 +263,8 @@ published histories of the airline place its best days just before the
 Dutch departed.[^ch02-wiki] Decker records that the debt stood at 5
 million naira when they arrived and 22 million when they left, or
 roughly 8 million dollars and 36 million.[^ch02-decker][^ch03-wbfx]
+Decker himself puts the second figure at 44 million
+dollars.[^ch02-decker]
 
 By 1981 Nigeria Airways had been through thirteen chief executives in
 twenty one years. Eleven of them were foreigners, and the two Nigerians
