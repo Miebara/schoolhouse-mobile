@@ -177,8 +177,8 @@ the people it left unpaid. Part Two takes the great crashes in order,
 from Jeddah to Lagos, gives a chapter to the aircraft of the armed
 forces and the people who died in them, and ends with twelve accidents
 set side by side. Part Three looks across them for what repeats, in the
-office of the regulator, in the accounts of the airlines, and in
-silence. Part Four goes to South Korea, Indonesia, Ghana and Ethiopia,
+office of the regulator, in the private airlines that closed, in the
+cost of maintenance, and in silence. Part Four goes to South Korea, Indonesia, Ghana and Ethiopia,
 which faced the same problem, and follows the attempts to build a new
 national airline.
 

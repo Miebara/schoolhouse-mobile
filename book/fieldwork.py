@@ -305,7 +305,7 @@ P = [
  "Why was the civilian bureau not given the information it asked for?",
  "How many aircraft and how many people has the air force lost since 1992?",
  "What did the cockpit voice recorder of the ATR 42 tell you?"]),
-("The private airlines, for the possible new chapter", "Founders, families and managers of the private airlines that closed. Okada, Kabo, Chanchangi, Arik, Aero Contractors and Air Nigeria", 0, "Start with the Airline Operators of Nigeria and the Corporate Affairs Commission. On Arik there is a trial, so write to the lawyers of both sides and ask nothing about the evidence. Jimoh Ibrahim led Air Nigeria.", "The book gives the numbers of the collapse but no founder tells the story from the inside.", "there were about 150 airlines on its books", [
+("The private airlines, Chapter 13", "Founders, families and managers of the private airlines that closed. Okada, Kabo, Chanchangi, Arik, Aero Contractors and Air Nigeria", 0, "Start with the Airline Operators of Nigeria and the Corporate Affairs Commission. On Arik there is a trial, so write to the lawyers of both sides and ask nothing about the evidence. Jimoh Ibrahim led Air Nigeria.", "The book gives the numbers of the collapse but no founder tells the story from the inside.", "there were about 150 on its books", [
  "Why did you start an airline? What did people warn you about?",
  "How many aircraft did you begin with, how were they paid for, and what was the interest?",
  "In which year did it make its best profit? What was different then?",
@@ -314,7 +314,7 @@ P = [
  "What part of the failure was yours?",
  "When money was short, what did you do about maintenance? Who told you no?",
  "What was owed to workers on the last day, and has it been paid?"]),
-("The private airlines, for the possible new chapter", "People who worked for them. John Nnorom, formerly of Air Nigeria, and engineers, crews and ticket staff of three closed airlines", 0, "Through the unions of the air transport workers and the pilots. Ask for people from one airline that crashed and two that never did.", "Nnorom wrote in public the day after the Dana crash. The airline denied what was said and a criminal charge was later struck out.", "a public letter began to circulate from him", [
+("The private airlines, Chapter 13", "People who worked for them. John Nnorom, formerly of Air Nigeria, and engineers, crews and ticket staff of three closed airlines", 0, "Through the unions of the air transport workers and the pilots. Ask for people from one airline that crashed and two that never did.", "Nnorom wrote in public the day after the Dana crash. The airline denied what was said and a criminal charge was later struck out.", "a public letter began to circulate from him", [
  "When was the first month that salaries came late?",
  "What went missing first, the parts, the training, the fuel or the people?",
  "Were you asked to work or fly when you thought it was not safe?",
@@ -346,27 +346,27 @@ D = [  # part, what, holder, why, page anchor
  ("Accident reports on the VC10 of 1969 and the Boeing 707 of 1973", "National Archives at Ibadan and Kaduna, the safety bureau, the archives of the United Kingdom", "2", "Neither could be opened"),
  ("Interim report with 27 findings, 2021", "The safety bureau, Air Force Headquarters", "11", "Never published"),
  ("Certified copy of the 2009 ADC judgment and any appeal", "Federal High Court, Lagos", "6", "Read only in a newspaper column"),
- ("Certified copy of the Nigeria Air judgment of 5 August 2024 and any appeal", "Federal High Court, Lagos", "16", "Not known if it was appealed"),
+ ("Certified copy of the Nigeria Air judgment of 5 August 2024 and any appeal", "Federal High Court, Lagos", "17", "Not known if it was appealed"),
  ("Court files of the 1012 Parents and of the Imasuen family", "Federal High Court, National Industrial Court", "8", "The endings are unknown"),
  ("Report of the House of Representatives on the Dana crash, December 2012", "Clerk of the House, the National Assembly library", "12", "Known only from the press"),
  ("Report of the judicial commission on Nigeria Airways, and the white paper", "Cabinet Secretariat, Ministry of Justice", "3", "One press report says the government rejected it")]),
 ("Safety and the regulator", [
- ("Number of inspectors, vacancies and pay, each year from 2000", "Nigerian Civil Aviation Authority", "12 and 17", "Shows whether the watchers grew with the traffic"),
+ ("Number of inspectors, vacancies and pay, each year from 2000", "Nigerian Civil Aviation Authority", "12 and 18", "Shows whether the watchers grew with the traffic"),
  ("Serious incidents each year from 2000. Engine failures, runway excursions, air returns", "The regulator and the safety bureau", "12", "The quiet since 2012 may hide near misses"),
- ("Recommendations made, accepted, carried out and still open", "The safety bureau", "14", "The figure of 62 percent is from 2019"),
- ("Reports made to the confidential system since 2022", "The regulator, numbers only", "14", "Nobody knows if it is used"),
- ("Full 2023 and 2026 results of the international audit, area by area", "The regulator, the International Civil Aviation Organization", "17", "Only two areas are in the press"),
+ ("Recommendations made, accepted, carried out and still open", "The safety bureau", "15", "The figure of 62 percent is from 2019"),
+ ("Reports made to the confidential system since 2022", "The regulator, numbers only", "15", "Nobody knows if it is used"),
+ ("Full 2023 and 2026 results of the international audit, area by area", "The regulator, the International Civil Aviation Organization", "18", "Only two areas are in the press"),
  ("Dates of every removal at the head of the regulator, with the letters", "Secretary to the Government, the Senate", "12", "To show the pattern with proof")]),
 ("Aircraft and money", [
- ("Every aircraft on the register, with age, airline and whether it can fly", "The regulator, checked against the airlines", "13", "Tests the claim of 79 grounded out of 123"),
- ("Cost of A, C and D checks now, with where they are done", "Airlines and workshops", "13", "The figure in the book is from 2016"),
- ("Debts of airlines to the regulator, the airports and the banks", "The three agencies, the Asset Management Corporation", "13", "Links money to safety"),
- ("Every private airline licensed since 1981. Start, end, fleet, reason for closing, workers unpaid", "The regulator, the Corporate Affairs Commission, the unions, old newspapers", "3 and 13", "The backbone of a new chapter on the private airlines"),
- ("Money voted and money spent on Nigeria Air, 2017 to 2023", "Budget Office, Auditor General, Ministry of Aviation", "16", "3.8, 5 and 85 billion naira have all been claimed")]),
+ ("Every aircraft on the register, with age, airline and whether it can fly", "The regulator, checked against the airlines", "14", "Tests the claim of 79 grounded out of 123"),
+ ("Cost of A, C and D checks now, with where they are done", "Airlines and workshops", "14", "The figure in the book is from 2016"),
+ ("Debts of airlines to the regulator, the airports and the banks", "The three agencies, the Asset Management Corporation", "13 and 14", "Links money to safety"),
+ ("Every private airline licensed since 1981. Start, end, fleet, reason for closing, workers unpaid", "The regulator, the Corporate Affairs Commission, the unions, old newspapers", "3 and 13", "It would settle how many airlines Chapter 13 is about"),
+ ("Money voted and money spent on Nigeria Air, 2017 to 2023", "Budget Office, Auditor General, Ministry of Aviation", "17", "3.8, 5 and 85 billion naira have all been claimed")]),
 ("Airports, radar and rescue", [
- ("Fire trucks, water, foam and staff at each airport, needed and present", "Federal Airports Authority", "8 and 17", "Port Harcourt and Kano ran out of water"),
- ("Concrete, drains and other hazards near runways, and the date each was removed", "Federal Airports Authority, your own visit", "8 and 17", "The last line of the book depends on it"),
- ("Radar and radio failures each month since 2020", "Nigerian Airspace Management Agency, the controllers", "17", "Both sides claim the sky is as they say"),
+ ("Fire trucks, water, foam and staff at each airport, needed and present", "Federal Airports Authority", "8 and 18", "Port Harcourt and Kano ran out of water"),
+ ("Concrete, drains and other hazards near runways, and the date each was removed", "Federal Airports Authority, your own visit", "8 and 18", "The last line of the book depends on it"),
+ ("Radar and radio failures each month since 2020", "Nigerian Airspace Management Agency, the controllers", "18", "Both sides claim the sky is as they say"),
  ("Time from each crash to first rescuer and to first ambulance", "Reports, survivors, hospital records", "5 to 11", "A second table that nobody has made")]),
 ]
 V = [("Ejigbo", "The canal, the swamp and any memorial. Ask residents over fifty what they heard that night. Funke Akanni and Bola Arije were quoted at the time."),

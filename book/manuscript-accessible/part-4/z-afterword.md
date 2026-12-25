@@ -17,5 +17,5 @@ Nigeria, the body it was sent to, the date, and what was done. Anthony
 Awunor, a columnist of the Nigerian Tribune, asked for almost exactly
 that in December 2026.[^ch16-tribune] The Freedom of Information Act has
 been in force since 2011, and any citizen can use it, although the Media
-Rights Agenda, whose attempt is described in Chapter 14,
+Rights Agenda, whose attempt is described in Chapter 15,
 failed.[^ch14-foia]

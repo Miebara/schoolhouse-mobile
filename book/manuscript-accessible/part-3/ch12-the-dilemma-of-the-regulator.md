@@ -250,7 +250,7 @@ Oduah has always denied wrongdoing.[^ch12-oduah]
 The Nigerian Civil Aviation Authority, which exists to keep aircraft
 safe, had taken on a loan to buy cars that the House said its budget did
 not contain. A federal judge, Ibrahim Buba, whose ruling is described in
-Chapter 14, later said that the budget did provide for
+Chapter 15, later said that the budget did provide for
 them.[^ch14-icirfoi] The ministry above it had approved the purchase, at
 a time when the authority had no confirmed head.
 

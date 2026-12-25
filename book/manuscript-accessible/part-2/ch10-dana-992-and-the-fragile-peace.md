@@ -168,7 +168,7 @@ passed.[^ch10-report] So why the engines failed was never proved. Thin
 tubes that carry fuel to the burners were found broken, bent or pinched
 in both of them, but the bureau was "unable to confirm" a leak or a
 blockage in either.[^ch10-report] Another Dana jet lost an engine at
-Port Harcourt in October 2013, sixteen months later, and Chapter 13
+Port Harcourt in October 2013, sixteen months later, and Chapter 14
 follows the history of the part they had in common.
 
 ## What the families were told

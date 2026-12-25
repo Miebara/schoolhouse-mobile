@@ -11,6 +11,7 @@
 | 20 November 1969 | A VC10 of Nigeria Airways crashes on approach to Lagos. All 87 aboard die.[^ch02-asnvc10] |
 | 22 January 1973 | A pilgrim charter burns on landing at Kano. The toll is 176.[^ch02-asnkano] |
 | 1 March 1978 | A Fokker of Nigeria Airways and an air force jet collide near Kano. Eighteen die.[^ch03-kano78] |
+| September 1983 | Okada Air, owned by Gabriel Igbinedion, begins to fly.[^al-okadawiki] |
 | 28 November 1983 | A Fokker of Nigeria Airways crashes in fog at Enugu. Fifty three die.[^ch03-baaa] |
 | 10 January 1987 | A DC-10 of Nigeria Airways burns on a training flight at Ilorin. Nobody dies.[^ch03-baaa] |
 | 10 to 11 July 1991 | Nationair Flight 2120 is flown to Jeddah on soft tyres and burns the next morning with 261 aboard.[^ch04-report] |
@@ -28,13 +29,17 @@
 | 17 September 2006 | An air force Dornier hits a hill in Benue State. Thirteen die.[^ch09-dornier] |
 | 29 October 2006 | ADC Flight 053 crashes after takeoff from Abuja. Ninety six die.[^ch09-report] |
 | 14 November 2006 | The Civil Aviation Act takes effect.[^ch09-act] |
+| 30 April 2007 | Airlines must show new capital. Thirteen pass and seven lose their licences.[^ch09-recap] |
+| March 2010 | The Central Bank sets up a fund of 300 billion naira for power companies and airlines.[^al-cbn] |
 | 23 August 2010 | Nigeria is granted Category 1 by the United States.[^ch09-journey] |
 | 3 June 2012 | Dana Air Flight 992 crashes at Iju Ishaga, Lagos. The report counts 153 dead aboard and six on the ground.[^ch10-report] |
+| 10 September 2012 | Air Nigeria, once Virgin Nigeria, closes.[^ch16-shutdown] |
 | 15 December 2012 | A Navy helicopter crashes in Bayelsa State. Governor Yakowa, General Azazi and four others die.[^ch10-yakowa] |
 | 16 February 2013 | The reports on Bellview and ADC 053 are released.[^ch09-release] |
 | March 2013 | Harold Demuren is removed as head of the regulator.[^ch10-pmnews] |
 | 3 October 2013 | A charter of Associated Airlines crashes at Lagos. Sixteen die.[^ch10-assoc] |
 | 12 August 2015 | A Bristow helicopter falls into the Lagos lagoon. Six die.[^ch10-bristow] |
+| 9 February 2017 | The state debt agency takes over Arik Air.[^ch12-arikrot] |
 | 13 March 2017 | The final report on Dana 992 is published.[^ch10-apreport] |
 | 21 May 2021 | An air force aircraft crashes at Kaduna. General Attahiru and ten others die.[^ch10-kaduna] |
 | September 2022 | Nigeria drops off the American list, because no Nigerian airline had flown there for two years.[^ch10-cat1] |
@@ -81,11 +86,13 @@ regulator. It assesses other states too, and a pass is called Category
 
 # Appendix C. Glossary
 
-**A check, C check, D check.** Layers of planned maintenance, from light and frequent to heavy and rare. See Chapter 13.
+**A check, C check, D check.** Layers of planned maintenance, from light and frequent to heavy and rare. See Chapter 14.
 
 **Aileron.** The hinged panel near the tip of each wing that rolls the aircraft to the left or the right.
 
-**Annex 13.** The international rules for investigating accidents.[^ch14-annex13] See Chapter 14.
+**AMCON.** The Asset Management Corporation of Nigeria, a state company created to take over the bad debts of the banks and collect them. See Chapter 13.
+
+**Annex 13.** The international rules for investigating accidents.[^ch14-annex13] See Chapter 15.
 
 **Approach.** The last part of a flight, when the aircraft lines up with
 the runway and comes down towards it.
@@ -141,7 +148,7 @@ runway.
 
 **Receivership.** A legal state in which control of a company in debt is
 taken from its owners and given to somebody appointed to recover the
-money.
+money. See Chapter 13.
 
 **Safety management system.** The way an airline is required to look for its own dangers and deal with them before they cause an accident. See Chapter 12.
 

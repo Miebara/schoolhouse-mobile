@@ -7,7 +7,7 @@ from isbn import barcode
 from wing_ink import art
 HERE = os.path.dirname(os.path.abspath(__file__))
 AUTHOR = "Miebara Rommel"
-PAGES = 232
+PAGES = 248
 SPINE = float(sys.argv[1]) if len(sys.argv) > 1 else round(PAGES * 0.0025, 3)   # cream book paper, inches
 B, W, H = 0.125, 6.0, 9.0
 TW = 2 * W + SPINE + 2 * B; TH = H + 2 * B

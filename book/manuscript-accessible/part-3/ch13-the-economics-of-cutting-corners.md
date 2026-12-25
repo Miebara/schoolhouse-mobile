@@ -1,4 +1,4 @@
-# Chapter 13. The Economics of Keeping Aircraft Flying
+# Chapter 14. The Economics of Keeping Aircraft Flying
 
 Heat made the metal of the fuel tube expand, and in time it tired and
 cracked. The company that made the engine knew it. By 2001 Pratt and
@@ -41,98 +41,18 @@ The crash is often told as the story of an airline that ignored a
 warning, but the report does not say that any rule was broken when the
 old tube was left where it was.
 
-## Nine of thirty
+## Which bill can wait
 
-On Thursday 9 February 2017 the Asset Management Corporation of Nigeria,
-a state company created to collect the bad debts of the banks and known
-as AMCON, took over the largest airline in the country. It now had Arik
-Air, which carried more than half of the domestic passengers in the
-country.[^ch12-arikrot][^ch12-ptarik]
+In December 2026 Allen Onyema of Air Peace told a conference of the
+alumni of the Nigerian College of Aviation Technology that 79 of the 123
+aircraft in the country had been reported grounded the year before. That
+would leave 44 to fly. He argued for relief, and I have not seen the
+list behind his figure.[^ch12-onyema]
 
-Three days later its spokesman, Jude Nwauzor, described what the new
-managers had found. The airline had 30 aircraft and nine of them could
-fly. The other 21 were grounded, or in Europe for major checks, or stuck
-for some other reason. No fuel dealer would sell to it except for cash.
-The staff, he said, had not been paid for eleven months.[^ch12-arikrot]
-
-The head of the corporation, Ahmed Kuru, took the figures to a Senate
-committee. Arik owed AMCON 146 billion naira, which was about 480
-million dollars. With its debts to commercial banks and others the total
-came to 352.5 billion naira, about 1.15 billion
-dollars.[^ch12-ptarik][^ch03-wbfx] It owed 20 million dollars to
-Lufthansa Technik, the German company that maintained its
-aircraft.[^ch12-puncharik] By his own estimate the airline earned about
-7 billion naira a month.[^ch12-ptarik] At that rate the debt was more
-than four years of every naira it took in, with nothing left over for
-fuel.
-
-The other side of this has reached a court, where in January 2025 Kuru
-himself was charged, together with Kamilu Omokide, a former receiver
-manager of Arik, Captain Roy Ilegbodu, the chief executive whom the
-corporation had installed there, Union Bank, and a company called Super
-Bravo Limited. The charges include conspiracy, stealing and abuse of
-office, and all the defendants pleaded not guilty.[^ch13-channelskuru]
-The petition came from the founders and shareholders of the airline. In
-October 2026 an investigator for the Economic and Financial Crimes
-Commission told the judge that the central debt had never been bad at
-all, and that Kuru had appointed the receiver alone. The defence
-answered with resolutions of the AMCON board, and the judge admitted
-them in evidence. In an earlier hearing the same witness had agreed that
-no money had been traced to the accounts of Kuru or the chief
-executive.[^ch12-ptcourt] AMCON, for its part, points to a judgment of
-the Court of Appeal that upheld its right to take the airline
-over.[^ch12-chav]
-
-The trial has not ended. The size of the debt is in dispute, and the
-count of nine aircraft in thirty comes from the corporation whose former
-head is now on trial.
-
-A year before it moved on Arik, AMCON had dissolved the board of Aero
-Contractors, which has flown in Nigeria since 1959. The debt was put at
-about 20 billion naira by The Punch and 32 billion by
-TheNiche.[^ch12-aero][^ch12-aeroniche] On 31 August 2016 Aero stopped
-its scheduled services. Three of its eleven aircraft were airworthy. The
-man in charge by then, long after the debts were made, was Folayele
-Akinkuotu, the former head of the regulator met in the last
-chapter.[^ch12-aeroniche][^ch12-ncaa20]
-
-Before Aero there was Air Nigeria, once called Virgin Nigeria, and in
-June 2012, in the weeks after the Dana crash, the regulator wrote it a
-letter that was obtained by the website SaharaReporters. As the website
-reported it, the letter said that only two of the eleven aircraft of the
-airline were in working order. One had been in Romania since the
-previous September. Its inspection was finished, but there was no engine
-for it.[^ch12-sahara] The chairman, Jimoh Ibrahim, denied that the
-airline had been grounded at all. It had never had a crash, he told
-reporters, and "we will never crash."[^ch12-foxair]
-
-Nine of thirty, three of eleven, two of eleven. These were airlines in
-collapse, counted on their worst days, and they are not a picture of
-every fleet. None of the three, either, is among the airlines whose
-crashes are told in this book. Debt can ground an aircraft as well as
-endanger it. In December 2026 Allen Onyema, the chairman of Air Peace,
-told a conference of the alumni of the Nigerian College of Aviation
-Technology that 79 of the 123 aircraft in the country had been reported
-grounded the year before. That would leave 44 to fly. He argued for
-relief, and I have not seen the list behind his figure.[^ch12-onyema]
-
-## The register
-
-When the regulator opened for business in January 2000 there were about
-150 airlines on its books. By 2006 there were 28, and in February 2017
-eight or nine. Sam Adurogboye, who spoke for the authority, offered this
-as proof that it was doing its work. Had it not regulated, he said, the
-airlines would have been "dropping from the sky." The operators gave
-other reasons, among them the price of the dollar, the lack of a
-workshop at home and the weight of taxes.[^ch12-pruned]
-
-Among the dead airlines he listed are Bellview, Sosoliso, ADC and EAS.
-There are more than twenty others, and the reasons offered for them were
-rules and money, not wreckage.[^ch12-pruned] In December 2026 the
-regulator held a meeting in Lagos on whether the survivors could pay
-their way. Its own audits showed that many of them struggled, with bank
-loans at up to 30 percent.[^ch12-arise] A company in that position has
-to decide, each month, which bill can wait.
+The regulator met the airlines in Lagos in the same month to ask whether
+they could pay their way. Its own audits showed that many of them
+struggled, with bank loans at up to 30 percent.[^ch12-arise] A company
+in that position has to decide, each month, which bill can wait.
 
 ## Twenty five years old
 

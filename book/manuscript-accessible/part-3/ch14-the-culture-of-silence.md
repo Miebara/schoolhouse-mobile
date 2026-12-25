@@ -1,4 +1,4 @@
-# Chapter 14. The Culture of Silence
+# Chapter 15. The Culture of Silence
 
 The boy was eight and the girl was five, and they did not know why they
 were there. Their mother, Esther Ekene, a civil servant, had brought
@@ -227,13 +227,8 @@ aircraft.[^ch14-ynaija] He said that he had resigned, and in 2013 the
 police withdrew the charge, and a magistrate struck out the case and
 discharged and acquitted him.[^ch14-nnoromfree]
 
-On the money, the House of Representatives said that 35.5 billion naira
-of public funds lent to the airline had been diverted.[^ch12-voicereps]
-Jimoh Ibrahim, the former chairman, told a Senate committee in 2016 that
-neither he nor the airline had taken the loan,[^ch14-ubapunch] and
-ThisDay reported that the committee cleared him of
-diversion.[^ch14-cleared] No court ruling on the dispute has been
-traced.
+What became of the money has been told in Chapter 13, and no court has
+settled it.
 
 Nine days after the letter from Nnorom the regulator stopped Air Nigeria
 from flying while it checked the aircraft.[^ch14-foxair] Its own letter

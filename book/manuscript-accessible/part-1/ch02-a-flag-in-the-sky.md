@@ -253,7 +253,7 @@ Lagos.[^ch02-time]
 
 Two thousand miles to the east, Ethiopia had found another way to run an
 airline. In 1953 Ethiopian Airlines signed a contract with its American
-managers that bound them to train their own replacements, and Chapter 15
+managers that bound them to train their own replacements, and Chapter 16
 tells how that turned out.[^ch15-soas]
 
 Nigeria tried something similar, late and fast, when in September 1979

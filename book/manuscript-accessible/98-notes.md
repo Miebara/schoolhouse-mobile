@@ -44,13 +44,20 @@ staff and debts of Nigeria Airways, and a few dates and names elsewhere,
 come through Wikipedia.[^ch03-wiki] A few facts were seen only in a
 search result or an abstract, and the source list says so each time.
 
-Chris Aligbe, whose columns are used in Chapters 3, 13 and 16, was the
+Chris Aligbe, whose columns are used in Chapters 3, 14 and 17, was the
 spokesman of Nigeria Airways. He was a player in the events he describes
 and has strong views about the ministers. American diplomatic cables
 record what officials were told, which is not always what was so. The
 statement that no scheduled airliner has had a fatal accident since 2012
 rests on a survey by The Atlantic Digest, which is a newspaper article
 and not a complete census.[^ch10-digest]
+
+Chapter 13 is about living people and companies who dispute what is said
+of them. I have put to none of them a question of my own. Each criticism
+is given to the person or the newspaper that made it, and where an
+answer was printed the answer stands beside it. Some of the dates at
+which small airlines closed rest on a single report. The case over Arik
+Air was still in court when this was written.
 
 Where naira are turned into dollars I have used the average official
 rate of the year from the World Bank. The street rate was often much

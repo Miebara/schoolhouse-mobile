@@ -1,4 +1,4 @@
-# Chapter 16. The Painted Aeroplane
+# Chapter 17. The Painted Aeroplane
 
 "We are here. To Almighty God be all the glory," the minister wrote on
 Twitter. "It has been a very long, tedious, daunting, and difficult
@@ -135,12 +135,8 @@ Jimoh Ibrahim, renamed it Air Nigeria, the title Chikwe had wanted nine
 years before.[^ch16-wiki]
 
 In June 2012 the Nigerian Civil Aviation Authority grounded it while it
-checked the aircraft.[^ch14-foxair] On 10 September it closed. Ibrahim
-blamed "staff disloyalty and environmental challenges" and dismissed
-more than 500 people, whose unions protested over unpaid wages.
-"Corporations are like individuals, who can naturally get sick," he
-said, and he hoped to revive the company in a year.[^ch16-shutdown] It
-did not come back. Aligbe puts the debts left behind at about 35 billion
+checked the aircraft.[^ch14-foxair] On 10 September it closed, as Chapter
+13 has told, and it did not come back. Aligbe puts the debts left behind at about 35 billion
 naira, and says much of that was carried from the Virgin
 years.[^ch16-aligbe]
 
